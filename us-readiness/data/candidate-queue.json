@@ -28,8 +28,8 @@
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
-      "decision": "US26-0063 remains. Nov28 notice 712691 listing retrieved; detail inaccessible; Nov24 100,000 Dth/day constraint last verified, not current capacity. Recheck operator.",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "decision": "Retain US26-0063. Nov28 condition listing 712691 retrieved, detailed notice inaccessible. No new capacity/restoration established.",
+      "last_review": "2026-11-28T13:00:30-05:00",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -85,7 +85,15 @@
           "previous_status": "published",
           "previous_decision": "Keep US26-0063; Nov27 operator notice 712690 failed retrieval; last verified 100,000 Dth/day restriction retained as historical snapshot, not asserted current. No confirmed additional restoration.",
           "decision": "US26-0063 remains. Nov28 notice 712691 listing retrieved; detail inaccessible; Nov24 100,000 Dth/day constraint last verified, not current capacity. Recheck operator."
+        },
+        {
+          "decision": "US26-0063 remains. Nov28 notice 712691 listing retrieved; detail inaccessible; Nov24 100,000 Dth/day constraint last verified, not current capacity. Recheck operator.",
+          "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+          "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text."
         }
+      ],
+      "latest_review_sources": [
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C"
       ]
     },
     {
@@ -314,8 +322,8 @@
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Temporary relocation and closures affecting local schools/businesses; reentry and final sampling unverified.",
-      "decision": "Nov28 EPA page displays sampling as of 5:45 PM CT, later than morning cutoff. Withhold purported new lab result; Nov26 preliminary evidence only. Planned activity not incident.",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "decision": "Retain planned watch, no incident ID. Nov28 Reuters report timestamped 09:55 UTC reports initial negligible contamination; EPA Nov28 official release says no lead in 38 post-event public water supply samples, but same page includes future-as-of 17:45 CT data relative to 13:00 EST scan. Treat EPA timing as inconsistent, do not accept later counts as contemporaneous; recheck dated primary release next cycle. No blanket all-clear.",
+      "last_review": "2026-11-28T13:00:30-05:00",
       "publication_ref": null,
       "region": "Midwest",
       "first_discovery_time": "Known by morning review; exact timestamp unavailable",
@@ -338,7 +346,16 @@
           "previous_decision": "Planned operation completed. EPA Nov26 reports no airborne lead detected so far; post-operation laboratory results pending. Watch only.",
           "status": "watch_only",
           "decision": "Nov28 EPA page displays sampling as of 5:45 PM CT, later than morning cutoff. Withhold purported new lab result; Nov26 preliminary evidence only. Planned activity not incident."
+        },
+        {
+          "decision": "Nov28 EPA page displays sampling as of 5:45 PM CT, later than morning cutoff. Withhold purported new lab result; Nov26 preliminary evidence only. Planned activity not incident.",
+          "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+          "continuity_impact": "Temporary relocation and closures affecting local schools/businesses; reentry and final sampling unverified."
         }
+      ],
+      "latest_review_sources": [
+        "https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled",
+        "https://www.aol.com/articles/first-soil-water-tests-iowa-095530000.html"
       ]
     },
     {
@@ -918,8 +935,8 @@
       "incident_id": "US26-0075",
       "proposed_class": "D1",
       "first_public_source": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
-      "decision": "US26-0075: WSSC lifted essential-only request Nov27 08:30 EST, safe normal water; Ameren Missouri Nov27 5:45 PM portal update reports 157,000 restored, localized work through weekend; Ameren Illinois Nov27 9:30 AM 38,000 restored, 5,700 remaining. Counts are separate snapshots, not additive. No national all-clear.",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
+      "last_review": "2026-11-28T13:00:30-05:00",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
       "publication_ref": null,
@@ -959,6 +976,10 @@
             "https://ameren.mediaroom.com/Ameren-Missouri-Storm-Restoration-Update",
             "https://ameren.mediaroom.com/2026-11-27-Ameren-Illinois-Storm-Communications-Update"
           ]
+        },
+        {
+          "decision": "US26-0075: WSSC lifted essential-only request Nov27 08:30 EST, safe normal water; Ameren Missouri Nov27 5:45 PM portal update reports 157,000 restored, localized work through weekend; Ameren Illinois Nov27 9:30 AM 38,000 restored, 5,700 remaining. Counts are separate snapshots, not additive. No national all-clear.",
+          "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented"
         }
       ],
       "review_status": "Material recovery after morning cutoff; WSSC original opened; PSE&G indexed official statement only. Current full Word register retrieved; storm includes WSSC, no duplicate.",
@@ -966,6 +987,10 @@
         "https://www.wsscwater.com/news/2026/november/final-update-830-am-friday-november-27-2026-essential-water-use-only-request",
         "https://ameren.mediaroom.com/Ameren-Missouri-Storm-Restoration-Update",
         "https://ameren.mediaroom.com/2026-11-27-Ameren-Illinois-Storm-Communications-Update"
+      ],
+      "latest_review_sources": [
+        "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
+        "https://water.phila.gov/notice/"
       ]
     },
     {
@@ -1115,10 +1140,10 @@
       "root_cause": "Environmental high tides, operator explanation; engineering detail unknown.",
       "continuity_impact": "Regional passenger rail and workforce access interruption; no confirmed freight effects, quantified passenger losses or audited business impact.",
       "duplicate_check": "Nov26 actual 70-record master recovered, no duplicate. Distinct segment/cause from 0078 and Northern California Humboldt.",
-      "decision": "US26-0077 operator advisory still displays Nov26-27 rail restrictions and planned bus substitutes. Actual through-service reopening not independently verified.",
+      "decision": "Retain US26-0077 and published class. Operator current advisory shows ongoing signal/weather delays; full through-service restoration not established. No duplicate ID.",
       "review_status": "Direct operator page retrieved; advisory not timestamped as of retrieval, no inference of actual current train operation.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "last_review": "2026-11-28T13:00:30-05:00",
       "publication_ref": null,
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1135,9 +1160,17 @@
           "previous_status": "qualified_unpublished",
           "previous_decision": "Retain US26-0077. Operator advisory remains displayed Nov27 reporting track damage and no through trains in San Clemente; no independently verified restoration timestamp. Recheck before next release.",
           "decision": "US26-0077 operator advisory still displays Nov26-27 rail restrictions and planned bus substitutes. Actual through-service reopening not independently verified."
+        },
+        {
+          "decision": "US26-0077 operator advisory still displays Nov26-27 rail restrictions and planned bus substitutes. Actual through-service reopening not independently verified.",
+          "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+          "continuity_impact": "Regional passenger rail and workforce access interruption; no confirmed freight effects, quantified passenger losses or audited business impact."
         }
       ],
       "additional_review_urls": [
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+      ],
+      "latest_review_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
       ]
     },
@@ -1383,6 +1416,71 @@
       "decision": "Regulatory determination, not observed outage or attack. Verify legal scope, exceptions and migration commitments; scheduled Dec1 publication, Dec2 notice and Jan1 2027 termination/removal. Public inspection document time-zone label not reconciled.",
       "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented"
+    },
+    {
+      "candidate_id": "US-CAND-20261126-PA-PHILADELPHIA-WATER",
+      "event_name": "West Philadelphia pumping station power loss and boil-water advisory",
+      "event_date_local": "2026-11-26 approximately 16:00 EST (21:00 UTC)",
+      "location": "Upper West Philadelphia, Pennsylvania",
+      "region": "Northeast",
+      "sector": "Water/wastewater",
+      "primary_risk_type": "Essential Services",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://water.phila.gov/drops/west-philadelphia-boil-water-2026-11-16/",
+      "first_public_report_timestamp": "Official advisory dated 2026-11-26; exact first posting time unavailable. Nov28 restoration reported 10:33 EST (15:33 UTC).",
+      "first_discovery_time": "First identified during this scan between 12:59:41 and 13:00:30 EST (17:59:41–18:00:30 UTC); exact per-result timestamp unavailable.",
+      "initial_source_type": "Category search; municipal operator notice and independent local reporting",
+      "additional_sources": [
+        {
+          "url": "https://water.phila.gov/notice/",
+          "status": "Retrieved; operator confirms advisory lifted and normal system operations"
+        },
+        {
+          "url": "https://www.inquirer.com/news/philadelphia/boil-water-advisory-west-philadelphia-thanksgiving-20261128.html",
+          "status": "Retrieved; restoration and testing confirmed"
+        }
+      ],
+      "occurrence": "Approximately 18,000 customer accounts in affected area; power loss caused pressure loss, some customers lost water; precautionary boil-water advisory lifted Nov28 morning. Operator reports normal service; local news reports no harmful bacteria in testing.",
+      "continuity_impact": "Food service, healthcare hygiene, hospitality, and emergency water procurement; stand down after facility-level confirmation.",
+      "root_cause": "Power interruption at pumping station confirmed; initiating power/pump failure under investigation; storm linkage plausible, not independently established by operator.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "duplicate_check": "No West Philadelphia match in Nov27 full PDF or queue; Philadelphia TRACON unrelated. Proposed nested consequence of US26-0075 only if weather linkage confirmed. Nov28 full unavailable; no new permanent ID.",
+      "review_status": "Verified onset and restoration; parent linkage pending.",
+      "decision": "Add material consequence and restoration to US26-0075 if storm linkage confirmed; otherwise review separate incident. Avoid double counting.",
+      "last_review": "2026-11-28T13:00:30-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261104-MS-GREENVILLE-CHEMICAL",
+      "event_name": "Loveland chemical plant fire and community protective order",
+      "event_date_local": "2026-11-04 morning CST; exact occurrence time not verified",
+      "location": "Greenville, Washington County, Mississippi",
+      "region": "Southeast",
+      "sector": "Industrial/manufacturing",
+      "primary_risk_type": "Industrial and Manufacturing",
+      "status": "qualified_unpublished",
+      "proposed_class": "D2 provisional",
+      "first_public_source": "https://www.actionnews5.com/2026/11/04/shelter-in-place-issued-following-chemical-plant-explosion-mississippi-delta/",
+      "first_public_report_timestamp": "2026-11-04 10:28 CST (11:28 EST; 16:28 UTC), earliest retrieved timestamped report; original official posting time unknown",
+      "first_discovery_time": "First identified during this scan between 12:59:41 and 13:00:30 EST (17:59:41–18:00:30 UTC); exact per-result timestamp unavailable.",
+      "initial_source_type": "Industrial/hazmat category search; older result returned despite 7-day query",
+      "additional_sources": [
+        {
+          "url": "https://www.fox6now.com/news/mississippi-chemical-plant-explosion-greenville",
+          "status": "Retrieved; corroborates official city statement and protective order"
+        }
+      ],
+      "occurrence": "Emergency management and city statements relayed by reporting confirm industrial fire, precautionary community shelter-in-place subsequently lifted and no reported injuries.",
+      "continuity_impact": "Temporary community restrictions and potential production, environmental and insurance exposure; plant restart and downstream impacts unknown.",
+      "root_cause": "Initiating cause not independently verified",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "duplicate_check": "No Greenville or Loveland match in Nov27 searchable full PDF or existing queue. Inside rolling 60-day window, outside 7-day scan. Nov28 private master unavailable; reconcile before allocating permanent ID.",
+      "review_status": "Material occurrence corroborated by official-source reporting; original local authority notice and restart not retrieved.",
+      "decision": "Retrospective D2 inclusion review; no permanent ID until complete register reconciliation.",
+      "last_review": "2026-11-28T13:00:30-05:00",
+      "publication_ref": null
     }
   ],
   "scan_log": [
@@ -1622,6 +1720,43 @@
       "regional_coverage": "Northeast NJ/NY/PA and New England storm; Southeast VA/NC/FL; Midwest MO/Iowa; South/Central TX Weatherford and category searches; West CA rail; national cloud and transport; PR/USVI category search and PR AP protest report, no verified new outage; AK/HI/Guam search incomplete, other territories unassessed. 72-hour/7-day search attempted, not exhaustive.",
       "publication_gap": "Repo manifest Nov27 revised 1 published-review; retrieved private full master; public homepage cached Nov25, Nov27 dated page and PDF inaccessible; live deployment not independently established.",
       "next_action": "Reconcile Cloud One evidence, WSSC closure and storm restoration in next master; recheck rail/SNG and site deployment; do not change manifest or publish."
+    },
+    {
+      "scan_date": "2026-11-28",
+      "scan_time": "Start 2026-11-28T12:59:41-05:00; clock checkpoint 2026-11-28T13:00:30-05:00. Individual retrieval times not instrumented.",
+      "baseline": "November 27 Rev1 publicly accessible full PDF (43 pages, 72 active/provisional, cutoff 2026-11-27 08:08:27 EST); public homepage and dated page retrieved. Manifest has no Nov28 edition. Drive folder/date-name searches found no Nov28 master; Nov28 morning cutoff unknown. No permanent ID assigned.",
+      "source_checks": {
+        "energy": [
+          "PHMSA newsroom latest Nov3; NRC CY26.xlsx link attempted, unsupported content type; SNG conditions list accessed, 712691 detail inaccessible; CBS/AP storm update."
+        ],
+        "water": [
+          "Philadelphia original utility notice and current official all-clear, local timestamped report; WSSC final notice rechecked."
+        ],
+        "telecom": [
+          "RedSky direct history Nov25–28 no reports; Bandwidth main status Nov26–28 Canada-destination SMS resolved 08:09 EST, U.S. materiality not established; history page partially populated; other vendor searches incomplete."
+        ],
+        "transport": [
+          "Pacific Surfliner current advisory, Brightline help landing, FAA advisory landing, BNSF/CSX category searches; USCG 403; full operator histories not verified."
+        ],
+        "cyber_cloud": [
+          "Google Cloud public snapshot 09:34 PST no broad severe incident; CISA 403, AWS unreadable; category searches no independently verified new case."
+        ],
+        "healthcare": [
+          "HHS press page; category search surfaced October UNM case already in Nov27 register US26-0023; no newly verified material case from reviewed sources."
+        ],
+        "payments": [
+          "Stripe loading; payment category/vendor searches inconclusive."
+        ],
+        "industrial_public_services": [
+          "Regional fire/hazmat searches surfaced November4 Greenville retrospective and previously known Weatherford; Iowa EPA and Reuters timing discrepancy; original Greenville emergency notice not retrieved."
+        ],
+        "territories": [
+          "Puerto Rico AP Nov27 highway protest and ongoing service issues; USVI Nov27 regional report on federal assistance proposal, not confirmed deployment/new outage; no distinct new verified event from these searches; AK/HI/Guam searched, sparse results."
+        ]
+      },
+      "regional_coverage": "Northeast Philadelphia, NY and NJ; Southeast Greenville, VA, FL; Midwest Iowa/MO; South/Central TX and AL operator followup; West CA rail, AK/HI search; national cloud/telecom and payments; PR/USVI/Guam searched. Not exhaustive; other territories and individual operators unassessed.",
+      "publication_gap": "Nov27 public homepage, dated page and 43-page PDF directly retrieved, resolving former access gap for that edition; Nov28 manifest entry absent and Drive search found no current master. Current morning cutoff unknown; deployment job not verified.",
+      "next_action": "Reconcile Philadelphia and Greenville against actual Nov28 master before assigning any new permanent ID. Update storm recovery, verify Iowa source chronology, rail and pipeline restoration. No issue/manifest changes."
     }
   ],
   "latest_review": {
