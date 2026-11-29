@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T08:39:18-05:00",
+  "updated_at": "2026-11-29",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -29,7 +29,7 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
       "decision": "Retain US26-0063. Nov28 condition listing 712691 retrieved, detailed notice inaccessible. No new capacity/restoration established.",
-      "last_review": "2026-11-28T13:00:30-05:00",
+      "last_review": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -94,6 +94,16 @@
       ],
       "latest_review_sources": [
         "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C"
+      ],
+      "afternoon_reviews": [
+        {
+          "review_time": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+          "review": "Operator lists notice 712692 covering Nov29; detail inaccessible. No revised restriction or all-clear independently supported. Preserve US26-0063.",
+          "source_urls": [
+            "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+            "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712692"
+          ]
+        }
       ]
     },
     {
@@ -946,7 +956,7 @@
       "proposed_class": "D1",
       "first_public_source": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
       "decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
@@ -1009,7 +1019,17 @@
         "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
         "https://water.phila.gov/notice/"
       ],
-      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it.",
+      "afternoon_reviews": [
+        {
+          "review_time": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+          "review": "NYSEG Nov29 08:45 EST operator notice: 785 Liberty and 463 Mechanicville customers remain out; majority expected restored by 14:00 EST, not yet confirmed. Times Union reports nearly 1,000 NYSEG accounts still out at 11:00 EST. Existing US26-0075; no new ID. Both reports postdate recorded morning research checkpoint 08:39:18 EST. Confirm facility service before stand-down.",
+          "source_urls": [
+            "https://www.nyseg.com/w/nyseg-nears-complete-restoration",
+            "https://www.timesunion.com/weather/article/nyseg-hundreds-without-power-thanksgiving-storm-22555068.php"
+          ]
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261125-MIA-FEDEX",
@@ -1644,8 +1664,17 @@
       "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
       "decision": "Watch, not qualifying standalone event absent measured material impact; verify direct operator updates and tenant call tests.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
-      "publication_ref": null
+      "last_review": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+      "publication_ref": null,
+      "afternoon_reviews": [
+        {
+          "review_time": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+          "review": "Operator current page still displays unresolved Dallas inbound calls from Verizon Wireless, original Nov27. No measured material downstream impact or 911 impairment; retain watch, not new incident.",
+          "source_urls": [
+            "https://status.bandwidth.com/"
+          ]
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261129-TX-POWER",
@@ -1677,6 +1706,33 @@
       "decision": "Watch only; no material operational disruption verified. Confirm any new damage before qualification.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
       "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261129-PR-SANJUAN-POWER",
+      "event_name": "San Juan region electricity interruption, November 29",
+      "event_date_local": "2026-11-29 early morning AST, exact onset unknown",
+      "region": "National/multiregion – US territories",
+      "location": "San Juan utility region, Puerto Rico",
+      "sector": "Energy and electricity",
+      "primary_risk_type": "Essential Services",
+      "status": "verifying",
+      "first_public_source": "https://787daily.com/news/2026-11-29-luma-reports-about-14-800-customers-without-power-in-san/",
+      "first_public_report_timestamp": "2026-11-29 08:24 AST (07:24 EST; 12:24 UTC) secondary summary of WAPA; earliest recovered report, not proven first",
+      "first_discovery_time": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+      "additional_sources": [
+        "https://wapa.tv/noticias/locales/luma-reporta-sobre-14-800-clientes-sin-servicio-en-la-regi-n-de-san-juan/article_008a0ee5-c71e-4329-9722-4187ea03c99f.html",
+        "https://lumapr.com/interruptions/?lang=en"
+      ],
+      "occurrence": "Secondary summary of WAPA quotes LUMA addressing several events, 16,277 islandwide affected, 14,818 San Juan region initially; 14,529 at 08:35 AST. Original WAPA and operator portal inaccessible; aggregate may include separate events.",
+      "root_cause": "Unknown; no single initiating event verified",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Potential facility uptime, refrigeration, generator fuel and workforce access; actual business losses unknown",
+      "duplicate_check": "Nov27 public full PDF US26-0064 describes Nov22–23 outage with unknown final restoration; no Nov29 event in existing queue at insertion; cannot establish separate onset or exclude overlap without direct operator history. Nov29 master not retrieved.",
+      "review_status": "Unresolved lead, not independently confirmed via primary operator; report predates morning checkpoint; do not claim morning omission without actual master",
+      "decision": "Retain uncounted pending primary confirmation of material outage, cause, distinct episode and restoration; do not assign permanent ID",
+      "last_review": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
       "publication_ref": null
     }
   ],
@@ -1991,6 +2047,43 @@
       "regional_coverage": "All six groups searched, named and category-based; USVI direct operator releases, PR/Guam broad search; AK/HI and other territories not independently assessed at operator level. No exhaustive 72-hour/7-day census.",
       "publication_gap": "Nov29 final QA and publication not yet verified; no manifest change authorized until gates pass.",
       "next_action": "Reconcile 0079–0087 (nine proposed additions, six D1, two H2, one D2), 3 continuing pre-window cases (0006/0007/0081), four existing and two proposed date-limited disclosures. Keep Dallas/Texas/earthquake separate watch; no evidence of coordinated hostile posture."
+    },
+    {
+      "scan_date": "2026-11-29",
+      "scan_time": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+      "baseline": "Mandatory control and workflow read; latest manifest Nov27 published-review; public homepage, dated page and 43-page PDF retrieved; PDF cover inspected and targeted register text compared (US26-0064/0075); last format-certified Nov24. Nov29 queue morning checkpoint 08:39:18 EST, private master not retrieved; no Nov28/29 manifest entry.",
+      "source_checks": {
+        "energy": [
+          "NYSEG official Nov29 08:45 update; Times Union 11am snapshot; PHMSA newsroom latest Nov3; NRC homepage initial-report index only; SNG 712692 detail inaccessible; LUMA and WAPA inaccessible, secondary report retrieved"
+        ],
+        "water": [
+          "Category sweep; Hastings FL localized advisory 26 customers via aggregator, original not verified; no new material case established"
+        ],
+        "telecom": [
+          "RedSky current history Nov25–29 no reported incidents; Bandwidth current page unresolved Dallas and resolved Canada; history shell unpopulated"
+        ],
+        "transport": [
+          "FAA newsroom, Brightline help center, BNSF holiday plans (scheduled); Pacific Surfliner and USCG inaccessible; regional flight/weather searches mixed stale results"
+        ],
+        "cyber_cloud": [
+          "Google Cloud 09:56 PST no broad severe incidents; AWS unreadable, CISA 403; category results include already queued FinCEN"
+        ],
+        "healthcare": [
+          "HHS press room retrieved; category search no independently verified new material case; hospital-level incomplete"
+        ],
+        "payments": [
+          "Stripe loading only; bank search inconclusive; no full provider coverage"
+        ],
+        "industrial_public_services": [
+          "Category searches returned historical and routine events; no new qualifying industrial event independently verified; emergency alert aggregator examined"
+        ],
+        "territories": [
+          "PR secondary San Juan lead; AK/HI weather advisories, Hawaiian Electric Nov21 no PSPS implemented; Guam/USVI operator-level checks incomplete"
+        ]
+      },
+      "regional_coverage": "Broad category searches across regions, targeted Northeast, South/Central, national, Southeast, West and territories; Midwest transport/weather checked in combined search; not exhaustive by state or operator. No 72h complete histories or 7d comprehensive census.",
+      "publication_gap": "Manifest and public page remain Nov27; no Nov28/29 manifest entries at read. Nov29 morning checkpoint exists in queue but master/release not verified.",
+      "next_action": "Carry NYSEG restoration under US26-0075; recheck PR lead and Dallas, Alabama; reconcile qualified unpublished backlog and latest full master before release."
     }
   ],
   "latest_review": {
