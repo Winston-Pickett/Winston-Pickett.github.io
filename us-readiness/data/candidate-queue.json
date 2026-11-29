@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29T08:39:18-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -518,7 +518,7 @@
       "location": "U.S. / Atlanta hub",
       "sector": "Aviation",
       "primary_risk_type": "Transportation and Logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0065",
       "first_public_source": "https://apnews.com/article/delta-atlanta-flight-delays-d4bdb732da930205ec3453d35c28daa2",
       "additional_sources": [
@@ -535,9 +535,10 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "AP opened; Delta confirmed weight-calculation automation failure; extensive delays; system restored Sunday; residual delays, actual costs unknown.",
       "decision": "Included in Nov25 private master; public release pending. Distinct from FAA and United.",
-      "last_review": "2026-11-25 08:38:54 EST (research cutoff; individual retrieval times not recorded)",
-      "publication_ref": null,
-      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch."
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
+      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch.",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261123-ORD-STAFF",
@@ -547,7 +548,7 @@
       "location": "Chicago, IL",
       "sector": "Aviation",
       "primary_risk_type": "Transportation and Logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0066",
       "first_public_source": "https://aerocorner.com/news/ohare-ground-stop-staffing-thanksgiving-week-november-23/",
       "additional_sources": [
@@ -564,9 +565,10 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "FAA-attributed staffing restriction ended; exact advisory times conflicting.",
       "decision": "Included in Nov25 private master; direct archived FAA notice unavailable.",
-      "last_review": "2026-11-25 08:38:54 EST (research cutoff; individual retrieval times not recorded)",
-      "publication_ref": null,
-      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch."
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
+      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch.",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261124-ORD-RADAR",
@@ -576,7 +578,7 @@
       "location": "Chicago, IL",
       "sector": "Aviation",
       "primary_risk_type": "Transportation and Logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0067",
       "first_public_source": "https://www.reuters.com/world/us/faa-issues-ground-stop-chicago-ohare-international-airport-2026-11-24/",
       "additional_sources": [
@@ -593,9 +595,10 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "FAA-attributed ground stop and delays; 47-minute average reported; final equipment repair unverified.",
       "decision": "Included in Nov25 private master; Reuters and ABC7 indexed, direct reopens failed; direct FAA status timeout.",
-      "last_review": "2026-11-25 08:38:54 EST (research cutoff; individual retrieval times not recorded)",
-      "publication_ref": null,
-      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch."
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
+      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch.",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261123-HUMBOLDT",
@@ -605,7 +608,7 @@
       "location": "Humboldt County, CA",
       "sector": "Coastal access / essential services",
       "primary_risk_type": "Essential Services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0068",
       "first_public_source": "https://www.khsu.org/2026-11-24/king-salmon-under-evacuation-orders-fields-landing-under-evacuation-warning",
       "additional_sources": [
@@ -620,9 +623,10 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "County order reproduced by KHSU and reported flooding; local closure and evacuation, final reopening unknown.",
       "decision": "Original county notice now retrieved: local emergency, evacuation effective Nov24, access closure until lifted. Maintain US26-0068 in Nov25 review, not yet verified live. No all-clear obtained.",
-      "last_review": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "publication_ref": null,
-      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch."
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
+      "duplicate_check": "Compared with Nov24 Rev2 full register and existing queue; distinct incident or planned watch.",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261124-WA-ELECTRIC",
@@ -677,8 +681,8 @@
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "last_review": "2026-11-26 12:06:23 EST cutoff",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "none established",
       "duplicate_check": "No match in Nov24 Rev2 live full PDF, Nov25 Drive full review text or existing candidate queue; reconcile latest full register again before permanent ID assignment.",
       "candidate_id": "US-CAND-20261124-FINCEN",
@@ -688,7 +692,7 @@
       "region": "National/multiregion",
       "sector": "Cyber/cloud; financial regulatory services",
       "primary_risk_type": "Cyber and Critical Infrastructure",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
       "first_public_report_timestamp": "2026-11-24 evening ET reported by The Record; exact initial notice timestamp unverified; dated order Nov24",
       "additional_sources": [
@@ -706,12 +710,13 @@
         "last_review": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented"
       },
       "incident_id": "US26-0069",
-      "proposed_class": "H2"
+      "proposed_class": "H2",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "last_review": "2026-11-26 12:06:23 EST cutoff",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "none established",
       "duplicate_check": "No match in Nov24 Rev2 live full PDF, Nov25 Drive full review text or existing candidate queue; reconcile latest full register again before permanent ID assignment.",
       "candidate_id": "US-CAND-20261123-ALLSTATE",
@@ -721,7 +726,7 @@
       "region": "National/multiregion",
       "sector": "Banking/payments and insurance digital services",
       "primary_risk_type": "Telecom and Data",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://nowgeorgia.com/breaking-allstate-reports-nationwide-service-outage-across-all-platforms/",
       "first_public_report_timestamp": "Nov24 dated local report (time unavailable); TechCrunch Nov25 10:08 EST (15:08 UTC)",
       "additional_sources": [
@@ -739,12 +744,13 @@
         "last_review": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented"
       },
       "incident_id": "US26-0070",
-      "proposed_class": "D2"
+      "proposed_class": "D2",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "last_review": "2026-11-26 12:06:23 EST cutoff",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "none established",
       "duplicate_check": "No match in Nov24 Rev2 live full PDF, Nov25 Drive full review text or existing candidate queue; reconcile latest full register again before permanent ID assignment.",
       "candidate_id": "US-CAND-20261117-VT-VALCOUR",
@@ -754,7 +760,7 @@
       "region": "Northeast",
       "sector": "Public services and telecom/911",
       "primary_risk_type": "Cyber and Critical Infrastructure",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.wcax.com/2026/11/18/vermont-takes-records-dispatch-system-offline-following-potential-security-incident/",
       "first_public_report_timestamp": "2026-11-18 05:44 EST (10:44 UTC), earliest retrieved; Nov24 update 15:13 EST (20:13 UTC)",
       "additional_sources": [
@@ -772,12 +778,13 @@
         "last_review": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented"
       },
       "incident_id": "US26-0071",
-      "proposed_class": "D2"
+      "proposed_class": "D2",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "last_review": "2026-11-26 12:06:23 EST cutoff",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "none established",
       "duplicate_check": "No match in Nov24 Rev2 live full PDF, Nov25 Drive full review text or existing candidate queue; reconcile latest full register again before permanent ID assignment.",
       "candidate_id": "US-CAND-20261124-CIA-OSINT",
@@ -787,7 +794,7 @@
       "region": "National/multiregion",
       "sector": "Cyber/cloud and government",
       "primary_risk_type": "Cyber and Critical Infrastructure",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.washingtonpost.com/politics/2026/11/24/cia-cyberattack-unclassified-system/5649b06a-e846-11f1-8db0-6f1e3c389e7c_story.html",
       "first_public_report_timestamp": "Nov24 15:43 EST (20:43 UTC) AP syndication; NYT first report cited, exact time not established; reports conflict about first disclosure date",
       "additional_sources": [
@@ -806,7 +813,8 @@
         "last_review": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented"
       },
       "incident_id": "US26-0072",
-      "proposed_class": "H2"
+      "proposed_class": "H2",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
@@ -841,7 +849,7 @@
       "region": "South/Central",
       "sector": "Industrial/manufacturing",
       "primary_risk_type": "Industrial and Manufacturing",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_class": "D2",
       "first_public_source": "https://www.cbsnews.com/texas/news/fire-weatherford-aerospace-texas-nov-25/",
       "first_public_report_timestamp": "2026-11-25 08:29 CST / 09:29 EST / 14:29 UTC earliest opened timestamped report; earlier KDFW video indexed at 08:12 CST / 09:12 EST / 14:12 UTC but direct retrieval failed; first report anywhere unknown",
@@ -885,8 +893,8 @@
       "duplicate_check": "No Weatherford Aerospace match in persistent queue before insertion. Distinct from Baytown minor fire. November 25 manifest morning cutoff 08:38:54 EST precedes earliest recovered indexed report; previous scan log confirms no Weatherford entry in afternoon findings. Dated register JSON files for Nov24/25 return 404; full PDFs not independently rechecked during this targeted follow-up. Reconcile latest validated full register before allocating permanent US26 ID.",
       "review_status": "Secondary city-sourced report reopened, no new material impact or restart verified.",
       "decision": "Retain US26-0073, included in Nov27 revised Word master. Nov26 local report cites city notice: fire controlled, no chemical leak reported, cleanup oversight by TCEQ, cause under investigation. Plant restart and downstream losses not established.",
-      "last_review": "2026-11-27 afternoon scan; clock checkpoint 13:02:14 EST (18:02:14 UTC); exact individual retrieval times not instrumented",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "previous_disposition": {
         "status": "qualified_unpublished",
         "decision": "Include provisionally D2 in next validated master; record all-clear separately from plant restart. Add to historical acceptance tests as a documented detection miss. No permanent incident ID until full register reconciliation. Recheck operator status, official investigation and environmental reporting before next release.",
@@ -904,7 +912,8 @@
       ],
       "additional_review_urls": [
         "https://weatherfordledger.com/news/2026-11-26-fire-at-weatherford-aerospace-under-control-no-injuries-shelter/"
-      ]
+      ],
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261125-AA1494",
@@ -913,16 +922,17 @@
       "location": "Phoenix, Arizona",
       "region": "West",
       "sector": "Aviation",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0074",
       "proposed_class": "H2",
       "first_public_source": "https://www.azfamily.com/2026/11/25/american-airlines-flight-diverted-phoenix-sky-harbor-over-unruly-passenger/",
       "decision": "Police/airline statements via reporting confirm diversion; motive and malicious intent unresolved; flight continued; no other injuries reported.",
-      "last_review": "2026-11-26 12:06:23 EST cutoff",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
-      "publication_ref": null,
-      "additional_sources": []
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
+      "additional_sources": [],
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261126-THANKSGIVING-STORM",
@@ -931,15 +941,15 @@
       "location": "Midwest/East Coast",
       "region": "National/multiregion",
       "sector": "Electricity and logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0075",
       "proposed_class": "D1",
       "first_public_source": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
       "decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
-      "last_review": "2026-11-28T13:00:30-05:00",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "additional_sources": [
         "https://www.reuters.com/business/environment/thanksgiving-storm-knocks-out-power-disrupts-flights-us-east-coast-2026-11-26/",
         "https://ameren.mediaroom.com/2026-11-26-Ameren-Missouri-Storm-Restoration-Update",
@@ -980,18 +990,26 @@
         {
           "decision": "US26-0075: WSSC lifted essential-only request Nov27 08:30 EST, safe normal water; Ameren Missouri Nov27 5:45 PM portal update reports 157,000 restored, localized work through weekend; Ameren Illinois Nov27 9:30 AM 38,000 restored, 5,700 remaining. Counts are separate snapshots, not additive. No national all-clear.",
           "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented"
+        },
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "published",
+          "prior_decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
         }
       ],
-      "review_status": "Material recovery after morning cutoff; WSSC original opened; PSE&G indexed official statement only. Current full Word register retrieved; storm includes WSSC, no duplicate.",
+      "review_status": "NYSEG November 28 8pm 1,781 Liberty accounts remain without power vs 5,823 at 8am; majority restoration projected Nov29 2pm EST, not confirmed. No separate storm ID.",
       "additional_review_urls": [
-        "https://www.wsscwater.com/news/2026/november/final-update-830-am-friday-november-27-2026-essential-water-use-only-request",
-        "https://ameren.mediaroom.com/Ameren-Missouri-Storm-Restoration-Update",
-        "https://ameren.mediaroom.com/2026-11-27-Ameren-Illinois-Storm-Communications-Update"
+        "https://www.nyseg.com/w/nyseg-advances-restoration-efforts-across-the-region-in-liberty",
+        "https://www.nyseg.com/w/nyseg-releases-daily-storm-restoration-work-plan-for-liberty-division",
+        "https://www.rge.com/w/rg-e-announces-estimated-time-of-restoration-for-fillmore-division",
+        "https://www.wsscwater.com/news/2026/november/final-update-830-am-friday-november-27-2026-essential-water-use-only-request"
       ],
       "latest_review_sources": [
         "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
         "https://water.phila.gov/notice/"
-      ]
+      ],
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261125-MIA-FEDEX",
@@ -1000,16 +1018,17 @@
       "location": "Miami, Florida",
       "region": "Southeast",
       "sector": "Aviation",
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0076",
       "proposed_class": "D2",
       "first_public_source": "https://abcnews.com/US/wireStory/fedex-airplane-overruns-runway-miami-airport-temporarily-closing-138460484",
       "decision": "Airport/FAA via AP; temporary airport capacity loss; no injuries; initiating cause unresolved.",
-      "last_review": "2026-11-26 12:06:23 EST cutoff",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
-      "publication_ref": null,
-      "additional_sources": []
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
+      "additional_sources": [],
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261125-LGA-ALERT",
@@ -1130,7 +1149,7 @@
       "region": "West",
       "sector": "Transport / passenger rail",
       "primary_risk_type": "Transportation and Logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
       "first_public_report_timestamp": "Operator advisory dated Nov26; precise original publication time unverified",
       "additional_sources": [
@@ -1143,8 +1162,8 @@
       "decision": "Retain US26-0077 and published class. Operator current advisory shows ongoing signal/weather delays; full through-service restoration not established. No duplicate ID.",
       "review_status": "Direct operator page retrieved; advisory not timestamped as of retrieval, no inference of actual current train operation.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-11-28T13:00:30-05:00",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
       "review_history": [
@@ -1172,7 +1191,8 @@
       ],
       "latest_review_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
-      ]
+      ],
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
@@ -1184,7 +1204,7 @@
       "region": "West",
       "sector": "Transport / passenger rail",
       "primary_risk_type": "Transportation and Logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
       "first_public_report_timestamp": "Current operator notice recovered Nov27; initial publication time unknown",
       "occurrence": "Operator describes emergency bus bridge from Oct17 through anticipated Dec7 while investigating track-circuit issues.",
@@ -1194,10 +1214,11 @@
       "decision": "Added as 0078 D2, retrospective Oct17 operational onset; scheduled mitigation not a planned initiating event.",
       "review_status": "Reviewed in Nov27 research",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-11-27 08:08:27 EST (13:08:27 UTC) research cutoff",
-      "publication_ref": null,
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
-      "malicious_evidence": "None established"
+      "malicious_evidence": "None established",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
     },
     {
       "candidate_id": "US-CAND-20261126-MD-WSSC-CONSERVATION",
@@ -1219,9 +1240,9 @@
       "continuity_impact": "Potential water-intensive operations constraints; 1.9m service population not actual outages.",
       "duplicate_check": "Nested impact of storm 0075; no separate incident count.",
       "decision": "Closed watch; original operator Nov27 08:30 EST release reopened. Nested in existing US26-0075, no separate ID.",
-      "review_status": "Restoration confirmed by original operator notice, after 08:08:27 EST cutoff; actual discovery during afternoon scan, exact time unavailable.",
+      "review_status": "Final first-party operator notice reopened; no additional event ID.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "publication_ref": null,
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1242,9 +1263,15 @@
           "additional_review_urls": [
             "https://www.wsscwater.com/news/2026/november/final-update-830-am-friday-november-27-2026-essential-water-use-only-request"
           ]
+        },
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "watch_only",
+          "prior_decision": "Closed watch; original operator Nov27 08:30 EST release reopened. Nested in existing US26-0075, no separate ID.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
         }
       ],
-      "restoration_time": "2026-11-27 08:30 EST / 13:30 UTC",
+      "restoration_time": "November 27 08:30 EST official conservation request lifted",
       "additional_review_urls": [
         "https://www.wsscwater.com/news/2026/november/final-update-830-am-friday-november-27-2026-essential-water-use-only-request"
       ]
@@ -1275,7 +1302,7 @@
     {
       "candidate_id": "US-CAND-20261127-USAF-CLOUDONE",
       "event_name": "Reported U.S. Air Force Cloud One cybersecurity intrusion",
-      "event_date_local": "Actual onset unknown; discovered within approximately past month per Reuters; public disclosure Nov27",
+      "event_date_local": "Onset disputed/unknown: AP Nov28 says early 2026; Reuters Nov27 says discovered during upgrade within preceding month. Neither gives exact onset.",
       "location": "United States federal Air Force cloud platform; exact physical location not established",
       "region": "National/multiregion",
       "sector": "Cyber/cloud and government",
@@ -1295,9 +1322,9 @@
       "foreign_warfare_attribution": "None established.",
       "continuity_impact": "Reported delays to application migration and updates; federal contractor cybersecurity assurance, modernization schedules and cloud-dependency controls. Actual private-sector service impacts not established.",
       "duplicate_check": "No Cloud One match in retrieved Nov27 Rev1 full Word text or prior queue. Distinct from CIA/ODNI and FinCEN; no permanent ID pending verification. Reuters timestamp precedes morning cutoff 08:08:27 EST by 2h 7m 27s.",
-      "review_status": "Credible material report; independent or official corroboration outstanding. Potential morning detection omission, not a proven occurrence.",
-      "decision": "Provisional H2, credible reported unauthorized access and disrupted modernization/updates; unknown onset, anonymous sources, USAF no platform-specific confirmation; no proven civilian outage or actor. No independent corroboration. First report before Nov27 cutoff; detection omission, not new Nov28 onset. Include only with uncertainty.",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "review_status": "AP independent source corroborates reported intrusion but describes limited impact, mitigation and no critical/classified impact. Reuters original reopening failed; indexed report retrieved. Official forensic confirmation unavailable.",
+      "decision": "H2 provisional disclosure only; no new Nov29 onset, preserve proposed 0079; clarify date conflict and do not represent in-window onset or confirmed foreign attribution. Government contractor workflow test.",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "publication_ref": null,
       "review_history": [
         {
@@ -1310,10 +1337,20 @@
           "first_public_source": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
           "first_public_report_timestamp": "2026-11-27 06:01 EST per Reuters",
           "decision": "Provisional H2, credible reported unauthorized access and disrupted modernization/updates; unknown onset, anonymous sources, USAF no platform-specific confirmation; no proven civilian outage or actor. No independent corroboration. First report before Nov27 cutoff; detection omission, not new Nov28 onset. Include only with uncertainty."
+        },
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Provisional H2, credible reported unauthorized access and disrupted modernization/updates; unknown onset, anonymous sources, USAF no platform-specific confirmation; no proven civilian outage or actor. No independent corroboration. First report before Nov27 cutoff; detection omission, not new Nov28 onset. Include only with uncertainty.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
         }
       ],
       "proposed_incident_id": "US26-0079",
-      "source_date": "2026-11-27"
+      "source_date": "2026-11-27",
+      "additional_review_urls": [
+        "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82",
+        "https://abcnews.com/Technology/wireStory/hackers-air-force-cloud-computing-system-critical-parts-138501478"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261028-DHS-DATA",
@@ -1328,9 +1365,18 @@
       "first_public_source": "https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/",
       "additional_review_urls": [],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "decision": "Reuters Oct28 independently verified subset; DHS potential breach acknowledged; exact scope/actor/onset unknown, Okta denied evidence its systems or data compromised. No confirmed service interruption. Retrospective, not new onset.",
-      "publication_ref": null
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "decision": "Retain 0080 H2 provisional disclosure; unknown onset, complete scope and mechanism, no foreign attribution.",
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Reuters Oct28 independently verified subset; DHS potential breach acknowledged; exact scope/actor/onset unknown, Okta denied evidence its systems or data compromised. No confirmed service interruption. Retrospective, not new onset.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "review_status": "Reuters indexed Oct28 report: agency aware of potential breach, some records corroborated; Okta denies evidence its systems/data compromised. Original reopen failed."
     },
     {
       "candidate_id": "US-CAND-20260929-MD-WSSC-POWER",
@@ -1344,13 +1390,22 @@
       "proposed_class": "D1",
       "first_public_source": "https://www.wsscwater.com/news/2026/september/update-935-pm-tuesday-september-29-2026-essential-water-use-only-request",
       "additional_review_urls": [
-        "https://www.wsscwater.com/news/2026/september/final-update-500-pm-wednesday-september-30-2026-essential-water-use-only",
-        "https://www.wsscwater.com/news/2026/october/wssc-water-fully-restores-power-inside-potomac-water-filtration-plant"
+        "https://www.wsscwater.com/news/2026/october/wssc-water-fully-restores-power-inside-potomac-water-filtration-plant",
+        "https://www.wsscwater.com/news/2026/september/update-1045-am-wednesday-september-30-2026-essential-water-use-only-request"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "decision": "Primary utility documented distinct September power failure and safe water, Sep30 5 PM EDT conservation lifted; Oct7 full power. Qualifies documented overlap with Sep30-Nov28 window; do not conflate with Thanksgiving storm.",
-      "publication_ref": null
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Primary utility documented distinct September power failure and safe water, Sep30 5 PM EDT conservation lifted; Oct7 full power. Qualifies documented overlap with Sep30-Nov28 window; do not conflate with Thanksgiving storm.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "review_status": "Operator Oct7 full electrical restoration reopened; Sep30 continued temporary configuration. Sept29 onset outside Oct1-Nov29 inclusive; documented in-window operational recovery overlap. Do not count as new onset."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STT-STJ",
@@ -1364,12 +1419,23 @@
       "proposed_class": "D1",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
       "additional_review_urls": [
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district"
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "decision": "Unit tripped during maintenance and remaining capacity insufficient; operator reported most feeders restored Nov18 7:30 PM AST, later generation limitations documented Nov25. No all-clear or malicious evidence.",
-      "publication_ref": null
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Unit tripped during maintenance and remaining capacity insufficient; operator reported most feeders restored Nov18 7:30 PM AST, later generation limitations documented Nov25. No all-clear or malicious evidence.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -1382,11 +1448,24 @@
       "proposed_incident_id": "US26-0083",
       "proposed_class": "D1",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
-      "additional_review_urls": [],
+      "additional_review_urls": [
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
+      ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "decision": "Operator reports propane supply disruption and diesel fallback; restoration Nov19. Distinct district and recovery; proximate cause substantiated, deeper terminal fault not confirmed. No hostile attribution.",
-      "publication_ref": null
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Operator reports propane supply disruption and diesel fallback; restoration Nov19. Distinct district and recovery; proximate cause substantiated, deeper terminal fault not confirmed. No hostile attribution.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified."
     },
     {
       "candidate_id": "US-CAND-20261123-VI-STX",
@@ -1399,11 +1478,24 @@
       "proposed_incident_id": "US26-0084",
       "proposed_class": "D1",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district",
-      "additional_review_urls": [],
+      "additional_review_urls": [
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
+      ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "decision": "Separate later interruption after Nov19 restoration; operator reports defective propane terminal control panel and constrained diesel reserves; restoration Nov24 10:30 PM EST; follow fuel replenishment and site recovery, not proof of sabotage.",
-      "publication_ref": null
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Separate later interruption after Nov19 restoration; operator reports defective propane terminal control panel and constrained diesel reserves; restoration Nov24 10:30 PM EST; follow fuel replenishment and site recovery, not proof of sabotage.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified."
     },
     {
       "candidate_id": "US-CAND-20261127-RETN",
@@ -1442,14 +1534,28 @@
       ],
       "occurrence": "Approximately 18,000 customer accounts in affected area; power loss caused pressure loss, some customers lost water; precautionary boil-water advisory lifted Nov28 morning. Operator reports normal service; local news reports no harmful bacteria in testing.",
       "continuity_impact": "Food service, healthcare hygiene, hospitality, and emergency water procurement; stand down after facility-level confirmation.",
-      "root_cause": "Power interruption at pumping station confirmed; initiating power/pump failure under investigation; storm linkage plausible, not independently established by operator.",
+      "root_cause": "Initial notice describes pumping station power loss; November 28 correction specifies pump failure and pressure loss; deeper initiating mechanism and storm linkage not established.",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "duplicate_check": "No West Philadelphia match in Nov27 full PDF or queue; Philadelphia TRACON unrelated. Proposed nested consequence of US26-0075 only if weather linkage confirmed. Nov28 full unavailable; no new permanent ID.",
-      "review_status": "Verified onset and restoration; parent linkage pending.",
-      "decision": "Add material consequence and restoration to US26-0075 if storm linkage confirmed; otherwise review separate incident. Avoid double counting.",
-      "last_review": "2026-11-28T13:00:30-05:00",
-      "publication_ref": null
+      "review_status": "Original utility notice and one-page official correction inspected; advisory lifted Nov28 after negative bacteria tests; state environmental regulator approved. Separate operator-specific water disruption; causal link to US26-0075 not proven.",
+      "decision": "Qualify independently D1 pending documented common cause; preserve source discrepancy, no duplicate with WSSC.",
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Add material consequence and restoration to US26-0075 if storm linkage confirmed; otherwise review separate incident. Avoid double counting.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "proposed_incident_id": "US26-0085",
+      "proposed_class": "D1",
+      "additional_review_urls": [
+        "https://water.phila.gov/wp-content/uploads/files/boil-advisory-ended-2026-11-28.pdf",
+        "https://water.phila.gov/drops/west-philadelphia-boil-water-2026-11-16/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261104-MS-GREENVILLE-CHEMICAL",
@@ -1477,9 +1583,100 @@
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "duplicate_check": "No Greenville or Loveland match in Nov27 searchable full PDF or existing queue. Inside rolling 60-day window, outside 7-day scan. Nov28 private master unavailable; reconcile before allocating permanent ID.",
-      "review_status": "Material occurrence corroborated by official-source reporting; original local authority notice and restart not retrieved.",
-      "decision": "Retrospective D2 inclusion review; no permanent ID until complete register reconciliation.",
-      "last_review": "2026-11-28T13:00:30-05:00",
+      "review_status": "AP Nov4 report reopened, quotes city, county emergency management, parent company and MDEQ. Fire extinguished, protective order lifted, original cause/production restart unknown.",
+      "decision": "Qualify retrospective D2; original authority release unavailable, do not imply sabotage.",
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": null,
+      "review_history": [
+        {
+          "review_time": "2026-11-29T08:39:18-05:00",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retrospective D2 inclusion review; no permanent ID until complete register reconciliation.",
+          "review": "November 29 follow-up; current evidence and disposition recorded."
+        }
+      ],
+      "proposed_incident_id": "US26-0086",
+      "additional_review_urls": [
+        "https://apnews.com/article/mississippi-chemical-plant-explosion-greenville-e8d2cf7ce9adc56e83a1036600b67ae9"
+      ]
+    },
+    {
+      "candidate_id": "US-CAND-20261127-IN-UNITED-FIDELITY",
+      "event_name": "United Fidelity Bank receivership and First Citizens transition",
+      "event_date_local": "2026-11-27; precise closure time not verified",
+      "location": "Indiana, Illinois, Colorado, Florida, U.S. Virgin Islands",
+      "region": "National/multiregion",
+      "sector": "Banking/payments",
+      "primary_risk_type": "Banking and Payments",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0087",
+      "proposed_class": "D1",
+      "first_public_source": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+      "first_public_report_timestamp": "FDIC bulletin Nov27 19:22 EST (00:22 UTC Nov28); earlier OCC release dated Nov27 exact time unknown",
+      "initial_source_type": "AP article links; financial-sector category follow-up",
+      "additional_sources": [
+        "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
+        "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx"
+      ],
+      "occurrence": "OCC closed bank and appointed FDIC receiver; substantially all deposits/assets assumed. 22 branches across four states and USVI. FDIC says normal transaction access continues; no general payment outage.",
+      "continuity_impact": "Treasury confirm Monday payroll/settlement, access, account exceptions and credit commitments. FDIC reports $5.9bn assets, $5.4bn deposits as of Sep30; estimated DIF cost $1.83bn, not customer loss.",
+      "root_cause": "OCC unsafe/unsound condition and likely inability to meet obligations; underlying financial drivers not disclosed in OCC release",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "None established",
+      "duplicate_check": "No United Fidelity header in recovered Nov27 full register; new ID after prior proposed 0079-0084 and 0085-0086",
+      "decision": "Qualifying major financial counterparty transition D1, not a cyberattack or system-wide bank outage; acquiring bank notes exclusions for certain brokered deposits and other accounts.",
+      "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261127-TX-DALLAS-BANDWIDTH",
+      "event_name": "Dallas inbound calls from Verizon Wireless",
+      "event_date_local": "Nov27 17:04 EST notice; actual onset unknown",
+      "location": "Dallas TX",
+      "region": "South/Central",
+      "sector": "Telecom/911",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/incidents/n41t2vmlx4zd",
+      "first_public_report_timestamp": "Nov27 17:04 EST",
+      "initial_source_type": "72h operator status sweep",
+      "occurrence": "Provider reports investigation into possible inbound call completion problems.",
+      "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
+      "decision": "Watch, not qualifying standalone event absent measured material impact; verify direct operator updates and tenant call tests.",
+      "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261129-TX-POWER",
+      "event_name": "Texas power outage aggregate",
+      "event_date_local": "Nov29 05:30 CST snapshot",
+      "location": "Texas",
+      "region": "South/Central",
+      "sector": "Energy",
+      "status": "needs_recheck",
+      "first_public_source": "https://theoutagedesk.com/storms/texas-2026-11-29/",
+      "initial_source_type": "Regional category search",
+      "occurrence": "Third-party tracker reports 17,339 accounts out in Texas, mixed causes; primary utility confirmation and common cause unavailable.",
+      "decision": "Watch aggregate, do not count as single storm/attack without confirming distinct operator events, footprint and cause.",
+      "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261128-CA-EARTHQUAKE",
+      "event_name": "Southern California M5 earthquake",
+      "event_date_local": "Nov28 PST; exact occurrence time not reviewed",
+      "location": "Southern California",
+      "region": "West",
+      "sector": "Essential services",
+      "status": "watch_only",
+      "first_public_source": "https://apnews.com/article/460c69c2bd9ad3c3dc5a6de449a80d25",
+      "initial_source_type": "Regional disruption search",
+      "occurrence": "AP reports earthquake; LAFD found no immediate damage or injuries in city inspection and resumed normal operations.",
+      "decision": "Watch only; no material operational disruption verified. Confirm any new damage before qualification.",
+      "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
+      "last_review": "2026-11-29T08:39:18-05:00",
       "publication_ref": null
     }
   ],
@@ -1757,12 +1954,49 @@
       "regional_coverage": "Northeast Philadelphia, NY and NJ; Southeast Greenville, VA, FL; Midwest Iowa/MO; South/Central TX and AL operator followup; West CA rail, AK/HI search; national cloud/telecom and payments; PR/USVI/Guam searched. Not exhaustive; other territories and individual operators unassessed.",
       "publication_gap": "Nov27 public homepage, dated page and 43-page PDF directly retrieved, resolving former access gap for that edition; Nov28 manifest entry absent and Drive search found no current master. Current morning cutoff unknown; deployment job not verified.",
       "next_action": "Reconcile Philadelphia and Greenville against actual Nov28 master before assigning any new permanent ID. Update storm recovery, verify Iowa source chronology, rail and pipeline restoration. No issue/manifest changes."
+    },
+    {
+      "scan_date": "2026-11-29",
+      "scan_time": "Morning research checkpoint 2026-11-29T08:39:18-05:00; precise individual retrieval times not instrumented",
+      "baseline": "Retrieved actual November27 Rev1 full DOCX: 72 unique active/provisional register headings, H1 9 H2 11 D1 27 D2 25; 3 separate historical carry-ins. November28 Drive name search no result; manifest Nov27 published-review. Public landing and dated page retrieved, PDF web re-fetch inaccessible; prior Nov28 scan did retrieve. Approved Nov24 abbreviated Word recovered.",
+      "source_checks": {
+        "energy": [
+          "NYSEG/RG&E operator updates; PHMSA newsroom latest Nov3; SNG list 712692 detail inaccessible; Texas tracker, operator cause not confirmed; WAPA Nov19/25 original official mirror retrieved"
+        ],
+        "water": [
+          "WSSC final Nov27, Sep30 and Oct7; Philadelphia official original and correction PDF visually inspected"
+        ],
+        "telecom": [
+          "RedSky displayed Nov26–29 no incident reports; Bandwidth Dallas current direct notice and prior Canada message"
+        ],
+        "transport": [
+          "Pacific Surfliner current notice; Brightline help landing; FAA newsroom; CSX customer news; BNSF/USCG inaccessible"
+        ],
+        "cyber_cloud": [
+          "Reuters indexed Cloud One/DHS, originals failed; AP Cloud One full reopened; CISA 403, Google Cloud no broad severe incidents 05:29 PST, AWS unreadable, SEC search shell"
+        ],
+        "healthcare": [
+          "HHS press room opened, category searches stale; no comprehensive hospital operator inventory"
+        ],
+        "payments": [
+          "FDIC, OCC, First Citizens original notices; Stripe loading only"
+        ],
+        "industrial_public_services": [
+          "AP Greenville full opened; FBI list opened, broader searches selective"
+        ],
+        "territories": [
+          "WAPA official mirror; Puerto Rico and Guam broad category search, sparse; others unassessed"
+        ]
+      },
+      "regional_coverage": "All six groups searched, named and category-based; USVI direct operator releases, PR/Guam broad search; AK/HI and other territories not independently assessed at operator level. No exhaustive 72-hour/7-day census.",
+      "publication_gap": "Nov29 final QA and publication not yet verified; no manifest change authorized until gates pass.",
+      "next_action": "Reconcile 0079–0087 (nine proposed additions, six D1, two H2, one D2), 3 continuing pre-window cases (0006/0007/0081), four existing and two proposed date-limited disclosures. Keep Dallas/Texas/earthquake separate watch; no evidence of coordinated hostile posture."
     }
   ],
   "latest_review": {
-    "review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-    "baseline": "November 27 Rev1 review archive, 72 active/provisional; full source document and archive artifact recovered. November 24 last certified.",
-    "provisional_reconciliation": "6 proposed additions: H2 +2, D1 +4, total 78 if accepted. No expiry; September29 WSSC qualifying overlap. No new November28 onset established. IDs proposed, not public.",
-    "coverage": "WSSC, WAPA, Ameren, Reuters, Federal Register, rail advisory, RedSky opened; Bandwidth, SNG, FAA and other status histories partially inaccessible; incomplete 72h/7d coverage. No national all-clear."
+    "review": "November 29 morning checkpoint 2026-11-29T08:39:18-05:00",
+    "baseline": "72 active/provisional in actual Nov27 Word, three historical carry-ins separate; November28 private master not found.",
+    "provisional_reconciliation": "81 if all nine proposed additions accepted, H1 9 H2 13 D1 33 D2 26; 3 documented continuing pre-window operational overlaps, 6 date-limited disclosures, 3 older separate carry-ins. Cloud One early-2026 onset reported, no proof new onset.",
+    "coverage": "Selective source review; known evidence/date conflicts and incomplete operator access; see scan_log."
   }
 }
