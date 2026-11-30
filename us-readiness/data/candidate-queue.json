@@ -28,8 +28,8 @@
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
-      "decision": "Retain US26-0063. Nov28 condition listing 712691 retrieved, detailed notice inaccessible. No new capacity/restoration established.",
-      "last_review": "2026-11-30T08:19:21-05:00",
+      "decision": "Preserve US26-0063; verify operator nomination/capacity and force majeure status before stand-down.",
+      "last_review": "2026-11-30T12:58:43-05:00",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -57,7 +57,7 @@
       "first_public_report_timestamp": "2026-11-22 08:22 EST (earliest local report identified in historical test; not necessarily first anywhere)",
       "first_discovery_time": "2026-11-24 prior user referral / morning review; exact first timestamp unavailable",
       "duplicate_check": "November 23 published Word register absent; November 24 private draft already assigns US26-0063; do not create another ID.",
-      "review_status": "Recheck incomplete; direct notice unavailable.",
+      "review_status": "SNG listing 712693 for Nov30 reopened; detail unavailable. No revised constraint or full restoration verified.",
       "incident_id": "US26-0063",
       "previous_disposition": {
         "status": "qualified_unpublished",
@@ -94,10 +94,22 @@
         {
           "review_time": "2026-11-30T08:19:21-05:00",
           "review": "Nov 30: conditions listing 712693 present; individual notice inaccessible. Nov 24 100,000 Dth/day restriction historical only, not a current flow assertion."
+        },
+        {
+          "review_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+          "prior_status": "published",
+          "prior_decision": "Retain US26-0063. Nov28 condition listing 712691 retrieved, detailed notice inaccessible. No new capacity/restoration established.",
+          "prior_review_status": "Recheck incomplete; direct notice unavailable.",
+          "review": "Direct operator list, detail inaccessible.",
+          "source_urls": [
+            "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+            "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712693"
+          ]
         }
       ],
       "latest_review_sources": [
-        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C"
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712693"
       ],
       "afternoon_reviews": [
         {
@@ -959,8 +971,8 @@
       "incident_id": "US26-0075",
       "proposed_class": "D1",
       "first_public_source": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
-      "decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
-      "last_review": "2026-11-30T08:19:21-05:00",
+      "decision": "Preserve US26-0075. Stand down only upon individual facility verification.",
+      "last_review": "2026-11-30T12:58:43-05:00",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
@@ -1014,9 +1026,19 @@
         {
           "review_time": "2026-11-30T08:19:21-05:00",
           "review": "Nov 30: NYSEG Nov 29 08:45 EST primary notice recovered: 785 Liberty and 463 Mechanicville accounts out; later Times Union reporting approx 210 households across three counties at 15:30 EST; different coverage and units. No universal all-clear."
+        },
+        {
+          "review_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+          "prior_status": "published",
+          "prior_decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
+          "prior_review_status": "Restoration progress carried into Nov29 completed private master; full restoration unverified.",
+          "review": "Rechecked later Sunday snapshot; no new event.",
+          "source_urls": [
+            "https://www.timesunion.com/weather/article/nyseg-hundreds-without-power-thanksgiving-storm-22555068.php"
+          ]
         }
       ],
-      "review_status": "Restoration progress carried into Nov29 completed private master; full restoration unverified.",
+      "review_status": "Times Union Nov29 updated report: approximately 210 NYSEG accounts remained without service at 15:30 EST across cited counties; near-restoration, not total recovery. Same report already retrieved in Nov30 morning scan; no new all-clear.",
       "additional_review_urls": [
         "https://www.nyseg.com/w/nyseg-advances-restoration-efforts-across-the-region-in-liberty",
         "https://www.nyseg.com/w/nyseg-releases-daily-storm-restoration-work-plan-for-liberty-division",
@@ -1025,7 +1047,8 @@
       ],
       "latest_review_sources": [
         "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
-        "https://water.phila.gov/notice/"
+        "https://water.phila.gov/notice/",
+        "https://www.timesunion.com/weather/article/nyseg-hundreds-without-power-thanksgiving-storm-22555068.php"
       ],
       "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it.",
       "afternoon_reviews": [
@@ -1197,10 +1220,10 @@
       "root_cause": "Environmental high tides, operator explanation; engineering detail unknown.",
       "continuity_impact": "Regional passenger rail and workforce access interruption; no confirmed freight effects, quantified passenger losses or audited business impact.",
       "duplicate_check": "Nov26 actual 70-record master recovered, no duplicate. Distinct segment/cause from 0078 and Northern California Humboldt.",
-      "decision": "Retain US26-0077 and published class. Operator current advisory shows ongoing signal/weather delays; full through-service restoration not established. No duplicate ID.",
-      "review_status": "Direct operator page retrieved; advisory not timestamped as of retrieval, no inference of actual current train operation.",
+      "decision": "Preserve US26-0077; separate from US26-0078 track-circuit bus bridge; verify actual service.",
+      "review_status": "Operator still lists ongoing signal/weather delays between San Clemente Pier and Oceanside. Full reopening not established.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "2026-11-30T12:58:43-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1222,6 +1245,16 @@
           "decision": "US26-0077 operator advisory still displays Nov26-27 rail restrictions and planned bus substitutes. Actual through-service reopening not independently verified.",
           "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
           "continuity_impact": "Regional passenger rail and workforce access interruption; no confirmed freight effects, quantified passenger losses or audited business impact."
+        },
+        {
+          "review_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+          "prior_status": "published",
+          "prior_decision": "Retain US26-0077 and published class. Operator current advisory shows ongoing signal/weather delays; full through-service restoration not established. No duplicate ID.",
+          "prior_review_status": "Direct operator page retrieved; advisory not timestamped as of retrieval, no inference of actual current train operation.",
+          "review": "Operator advisory reopened.",
+          "source_urls": [
+            "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+          ]
         }
       ],
       "additional_review_urls": [
@@ -1486,8 +1519,8 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
-      "decision": "Unit tripped during maintenance and remaining capacity insufficient; operator reported most feeders restored Nov18 7:30 PM AST, later generation limitations documented Nov25. No all-clear or malicious evidence.",
+      "last_review": "2026-11-30T12:58:43-05:00",
+      "decision": "Preserve proposed US26-0082 D1. Update continuing district generation constraint as follow-up; no separate ID without documented new initiating event. Confirm actual commissioned capacity and site service, not projected restoration.",
       "publication_ref": null,
       "review_history": [
         {
@@ -1501,11 +1534,24 @@
           "prior_status": "qualified_unpublished",
           "prior_decision": "Unit tripped during maintenance and remaining capacity insufficient; operator reported most feeders restored Nov18 7:30 PM AST, later generation limitations documented Nov25. No all-clear or malicious evidence.",
           "review": "Included in private November 29 full master, heading ID reconciled against 72 existing Nov27 cards. Publication still pending; preserve candidate status."
+        },
+        {
+          "review_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Unit tripped during maintenance and remaining capacity insufficient; operator reported most feeders restored Nov18 7:30 PM AST, later generation limitations documented Nov25. No all-clear or malicious evidence.",
+          "prior_review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified.",
+          "review": "Major operational clarification; exact posting hour not disclosed, so relation to Nov30 morning discovery cannot be determined by timestamp alone.",
+          "source_urls": [
+            "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/29/wapa-advances-multiple-generation-solutions-to-bring-relief-to-st.-thomas-st.-john-additional-10-mw-expected-to-significantly-reduce-rotational-outages"
+          ]
         }
       ],
-      "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified.",
+      "review_status": "WAPA Nov29 primary release verifies extended rotational service restrictions and recurring equipment problems following Thanksgiving improvement; additional 10 MW planned but not operational in notice; further repair and capacity milestones conditional.",
       "private_master_ref": "https://drive.google.com/file/d/1nLzlgf3OfCGRbtrtmPc4L9VXbAziMzQp/view",
-      "private_master_incident_id": "US26-0082"
+      "private_master_incident_id": "US26-0082",
+      "latest_review_sources": [
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/29/wapa-advances-multiple-generation-solutions-to-bring-relief-to-st.-thomas-st.-john-additional-10-mw-expected-to-significantly-reduce-rotational-outages"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -1754,9 +1800,9 @@
       "initial_source_type": "72h operator status sweep",
       "occurrence": "Provider reports investigation into possible inbound call completion problems.",
       "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
-      "decision": "Watch, not qualifying standalone event absent measured material impact; verify direct operator updates and tenant call tests.",
+      "decision": "Retain watch-only; test actual inbound enterprise calls and continue monitoring until final resolution. No demonstrated 911 impairment or material standalone event.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "2026-11-30T08:19:21-05:00",
+      "last_review": "2026-11-30T12:58:43-05:00",
       "publication_ref": null,
       "afternoon_reviews": [
         {
@@ -1778,7 +1824,23 @@
         {
           "review_time": "2026-11-30T08:19:21-05:00",
           "review": "Nov 30: original Bandwidth notice n41t2vmlx4zd remains unresolved; possible inbound call failure, measured customer or 911 impact not verified. Watch only."
+        },
+        {
+          "review_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+          "prior_status": "watch_only",
+          "prior_decision": "Watch, not qualifying standalone event absent measured material impact; verify direct operator updates and tenant call tests.",
+          "review": "Post-morning cutoff partial recovery; no permanent incident ID.",
+          "source_urls": [
+            "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
+          ]
         }
+      ],
+      "review_status": "Operator Nov30 09:55 EST (14:55 UTC) reports expected call behavior and monitoring; not final resolution; downstream impact still unquantified.",
+      "root_cause": "Not disclosed",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "latest_review_sources": [
+        "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
       ]
     },
     {
@@ -1837,9 +1899,9 @@
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Potential facility uptime, refrigeration, generator fuel and workforce access; actual business losses unknown",
       "duplicate_check": "Nov27 full Word and Nov29 private master recovered. Prior US26-0064 Nov22–23 event retained. Nov29 morning master did not contain this lead; evidence predates morning checkpoint. Added to current private master as uncounted watch; cannot reconcile as independent incident without event-level evidence.",
-      "review_status": "Metro Puerto Rico independently attributes multiple early-morning interruptions to LUMA, without cause or aggregate count. Secondary tracker at 13:35 AST (12:35 EST) displays 3306 islandwide, including 1005 planned and 2301 fault-related. Not proof of same-event recovery; individual episodes and direct operator history unverified.",
-      "decision": "Retain uncounted pending primary confirmation of material outage, cause, distinct episode and restoration; do not assign permanent ID",
-      "last_review": "2026-11-30T08:19:21-05:00",
+      "review_status": "Nov29 secondary LUMA summary reopened; luz.pr outage history explicitly stale since Sep2, cannot use displayed count as event-specific restoration.",
+      "decision": "Retain uncounted pending direct event-level evidence and duplicate clearance against US26-0064.",
+      "last_review": "2026-11-30T12:58:43-05:00",
       "publication_ref": null,
       "review_history": [
         {
@@ -1851,7 +1913,22 @@
         {
           "review_time": "2026-11-30T08:19:21-05:00",
           "review": "Nov 30: no direct operator-level incident confirmation recovered; aggregate outage count does not establish a distinct incident. Remains uncounted."
+        },
+        {
+          "review_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+          "prior_status": "verifying",
+          "prior_decision": "Retain uncounted pending primary confirmation of material outage, cause, distinct episode and restoration; do not assign permanent ID",
+          "prior_review_status": "Metro Puerto Rico independently attributes multiple early-morning interruptions to LUMA, without cause or aggregate count. Secondary tracker at 13:35 AST (12:35 EST) displays 3306 islandwide, including 1005 planned and 2301 fault-related. Not proof of same-event recovery; individual episodes and direct operator history unverified.",
+          "review": "No independently verified closure.",
+          "source_urls": [
+            "https://787daily.com/news/2026-11-29-luma-reports-about-14-800-customers-without-power-in-san/",
+            "https://luz.pr/en/"
+          ]
         }
+      ],
+      "latest_review_sources": [
+        "https://787daily.com/news/2026-11-29-luma-reports-about-14-800-customers-without-power-in-san/",
+        "https://luz.pr/en/"
       ]
     },
     {
@@ -1940,6 +2017,86 @@
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
       "last_review": "2026-11-30T08:19:21-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261130-OR-WIND-POWER",
+      "event_name": "Western Oregon wind-related widespread power disruption",
+      "event_date_local": "2026-11-30 morning PST, exact onset not verified",
+      "location": "Western Oregon, especially coastal Lincoln County",
+      "region": "West",
+      "sector": "Energy/electricity and public services",
+      "primary_risk_type": "Essential Services",
+      "status": "qualified_unpublished",
+      "proposed_class": "D1 (weather-related, provisional pending event-level operator reconciliation)",
+      "first_public_source": "https://www.kptv.com/2026/11/30/live-updates-strong-winds-knock-out-power-thousands-oregon-coast/",
+      "first_public_report_timestamp": "Earliest recovered occurrence report KPTV Nov30 07:12 PST (10:12 EST; 15:12 UTC); later entries in live page with times after scan not used. Nov29 weather warning is forecast, not occurrence report.",
+      "first_discovery_time": "Retrieved during afternoon search before clock checkpoint 2026-11-30T12:58:43-05:00 (17:58:43 UTC); exact per-result retrieval instant uninstrumented.",
+      "initial_source_type": "Category search followed by named Oregon operator and local reporting",
+      "additional_sources": [
+        "https://www.klcc.org/news-briefs/2026-11-30/high-winds-cause-widespread-power-outages-in-western-oregon",
+        "https://theoutagedesk.com/storms/oregon-2026-11-30/",
+        "https://www.pacificpower.net/outages-safety.html",
+        "https://portlandgeneral.com/outages",
+        "https://mail.hgr.oyn.mybluehost.me/active-alerts/my/us/urgency/expected"
+      ],
+      "occurrence": "KPTV confirms widespread wind-related outage; KLCC published 09:10 PST (12:10 EST; 17:10 UTC) cites PowerOutage.us about 40,000 statewide accounts and more than 14,000 Lincoln County, and reports district school closures. Outage Desk 25,732 peak at 07:17 PST is different tracker coverage/snapshot; counts not additive. Utility map retrieved but lacks comparable dated peak; PGE JS shell. No completed restoration verified.",
+      "continuity_impact": "Confirmed school closure reported; commercial exposure includes workforce availability, site electricity, refrigeration and route access; actual losses unknown.",
+      "root_cause": "Strong winds supported by local reporting and relayed NWS warning; individual asset faults unverified.",
+      "malicious_evidence": "None reported or established",
+      "foreign_warfare_attribution": "None established",
+      "duplicate_check": "New November30 Western Oregon episode distinct in date and geography from November25–26 Midwest/East storm US26-0075 and November24 Washington watch. No matching candidate ID in current 60-record queue or November29 private master; November30 morning research log shows additions only 0088–0090, current full master not retrieved. First located occurrence report after 08:19:21 EST cutoff.",
+      "review_status": "Verified occurrence and material community disruption via two local reports, provisional D1. Direct operator historical peak/closure statement not recovered; source count discrepancy disclosed.",
+      "decision": "Include in next authorized edition after final cross-register check; no permanent ID yet. Verify local facility service and utility recovery; do not declare Oregon all-clear.",
+      "last_review": "2026-11-30T12:58:43-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261130-TWILIO-CONSOLE-FUNDING",
+      "event_name": "Twilio console add-funds impairment",
+      "event_date_local": "2026-11-30; actual onset unknown",
+      "location": "Twilio console; specific U.S. tenant scope not disclosed",
+      "region": "National/multiregion",
+      "sector": "Telecom/cloud and billing",
+      "status": "watch_only",
+      "first_public_source": "https://status.twilio.com/incidents/hzqht4l00lvs",
+      "first_public_report_timestamp": "2026-11-30 08:38 PST (11:38 EST; 16:38 UTC) operator identified; update 09:40 PST",
+      "first_discovery_time": "Before 2026-11-30T12:58:43-05:00 clock checkpoint; exact retrieval instant not recorded",
+      "occurrence": "Some customers cannot add funds via console due to unavailable card list; engineers investigating.",
+      "continuity_impact": "Potential prepaid service continuity if funds run low; no documented voice, emergency calling, payment network or widespread downstream outage.",
+      "root_cause": "Console funding issue; underlying cause not disclosed",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "duplicate_check": "No Twilio console funding candidate match in queue; distinct from Bandwidth Dallas and previous billing incidents; no new ID.",
+      "review_status": "Direct operator notice, material downstream effects not established.",
+      "decision": "Retain watch; validate alternate billing method and service balances if dependent, qualify only if verified material service loss.",
+      "last_review": "2026-11-30T12:58:43-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261129-FL-AIRFLOW",
+      "event_name": "Florida multi-airport holiday traffic restrictions",
+      "event_date_local": "2026-11-29",
+      "location": "Florida airports",
+      "region": "Southeast",
+      "sector": "Transportation/logistics",
+      "status": "verifying",
+      "first_public_source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11292026&advn=85",
+      "first_public_report_timestamp": "Nov29 19:02 UTC (14:02 EST) signed FAA advisory 085 for one Florida airport; earliest broader region timestamp unverified.",
+      "first_discovery_time": "Before 2026-11-30T12:58:43-05:00 clock checkpoint; exact retrieval instant not recorded",
+      "additional_sources": [
+        "https://aerocorner.com/news/thanksgiving-sunday-florida-sfo-newark-ground-stops-november-29/",
+        "https://news-usa.today/faa-ground-stops-slow-thanksgiving-flights-at-sfo-newark-florida-airports/"
+      ],
+      "occurrence": "FAA signed one volume-related stop; secondary reports describe multi-airport departure holds, some exceeding two hours. Direct Jacksonville Center history and actual movement data not obtained.",
+      "continuity_impact": "Potential crew/passenger/cargo delay and missed commitments; quantified realized commercial impact unknown.",
+      "root_cause": "Holiday demand/volume according to FAA and secondary reports; no single common initiating failure verified.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "duplicate_check": "No Florida regional candidate match; distinct from proposed 0089 SFO and 0090 Newark, but do not aggregate as separate incident until causal and materiality checks; morning log indicates SFO/Newark only; actual morning master unavailable.",
+      "review_status": "Verified one control program, broader materiality pending. Some stops reportedly lifted.",
+      "decision": "Keep uncounted pending direct archive and actual flight impact; normal demand management alone insufficient.",
+      "last_review": "2026-11-30T12:58:43-05:00",
       "publication_ref": null
     }
   ],
@@ -2346,6 +2503,43 @@
       "register_reconciliation": "83 unique IDs; 81 + 3 D1 - 1 D1 (Azure US26-0006) = 83; H1 9 H2 13 D1 35 D2 26. 70 dated in-window, seven qualifying prior-onset overlaps, six date-limited disclosures, four excluded historical carry-ins. New IDs 0088–0090. 12 qualified_unpublished versus last public review. No classification revisions.",
       "publication_gap": "Local full DOCX, Word-exported PDF and LinkedIn derivative generated and rendered. Drive upload explicitly returned BLOCKED_FILE_REFERENCE: unavailable for connector egress. Final full-size visual and historical source-link audit incomplete; no public release. Previous public edition unchanged.",
       "next_action": "Keep prior private Nov29 master and queue; revalidate new IDs, overlap/age-off, visual and all required source checks, use authorized storage and release path only."
+    },
+    {
+      "scan_date": "2026-11-30",
+      "scan_time": "2026-11-30 afternoon research; first source retrievals between 12:57:15 and 12:58:43 EST (17:57:15–17:58:43 UTC); exact per-result discovery instants not recorded",
+      "baseline": "Required control/workflow and queue read before web research. Public landing and Nov27 dated page confirm 72 active/provisional; public PDF fetch failed, actual Nov27 Rev1 full Word text retrieved from private Drive. Nov29 completed full Word retrieved; Nov30 morning checkpoint 08:19:21 EST and 83 unique IDs from morning queue log, no Nov30 master in listed Drive folder. Latest published register unchanged. Twelve prior qualified_unpublished entries retained plus Oregon candidate.",
+      "source_checks": {
+        "energy": [
+          "PHMSA newsroom Nov3 latest; NRC initial-report index only; SNG Nov30 listing, detail denied; Oregon local reports, tracker, Pacific Power partial live map and PGE shell; NYSEG direct notice 502, Times Union updated; Santee Cooper inconsistent trackers, no corroborated outage"
+        ],
+        "water": [
+          "Seven-day category search yielded sparse/unrelated results; no verified additional water event; no comprehensive state utility history"
+        ],
+        "telecom": [
+          "Bandwidth current page and Dallas individual notice 09:55 monitoring, Canada postmortem and UK resolved not U.S. impact; RedSky current page no reported Nov25–30; Twilio console incident direct notice"
+        ],
+        "transport": [
+          "Pacific Surfliner direct advisory, FAA newsroom and signed FAA 085, 088, 102 plus local Florida report; NAS board JS shell; Brightline and BNSF unavailable, CSX news shell; USCG denied"
+        ],
+        "cyber_cloud": [
+          "Google Cloud snapshot 09:48 PST no broad severe incidents; AWS unreadable, CISA denied; category searches selective"
+        ],
+        "healthcare": [
+          "HHS press room; Monadnock prior Nov23 restrictions through Nov30 reconfirmed, direct hospital unavailable; no all-clear"
+        ],
+        "payments": [
+          "Stripe loading, Square inaccessible, Twilio console funding direct"
+        ],
+        "industrial_public_services": [
+          "Broad industrial/public emergency searches, no new independently verified industrial incident in retrieved results; PHMSA/NRC limitations"
+        ],
+        "territories": [
+          "WAPA Nov29 direct release, Puerto Rico secondary summary and stale aggregator; Guam/AK/HI broad search sparse; remaining territories unassessed"
+        ]
+      },
+      "regional_coverage": "Category-based searches attempted across Northeast, Southeast, Midwest, South/Central, West incl AK/HI, national and territories; uneven results, operator histories not exhaustive and no complete 72h/7d census.",
+      "publication_gap": "Homepage and manifest still Nov27, three daily dates Nov28–30 missing; Nov30 morning log describes Drive transfer blocked and incomplete final QA; no Nov30 file in Drive folder. Nov29 private full preserved.",
+      "next_action": "Oregon new qualified candidate, WAPA continuing impairment clarification under proposed 0082, Dallas monitoring recovery, Florida and Twilio uncounted. Reconcile prior 12 qualified unpublished and Oregon against actual Nov30 master when available. No new public issue or permanent IDs; no Europe change."
     }
   ],
   "latest_review": {
