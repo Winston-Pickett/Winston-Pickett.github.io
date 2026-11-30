@@ -795,6 +795,65 @@
       ],
       "resultingRecordCount": 174,
       "note": "Added exact findings published November 16 and 18, 2026. Records preserve field periods, respondent populations, index-quartile definitions, reported-versus-current status, unweighted-result status, subgroup-count omissions and metric qualifiers; recommendations, implementation guidance, secondary coverage, duplicate evidence and uncertain or inaccessible sources were excluded."
+    },
+    {
+      "date": "2026-11-30",
+      "action": "weekly-research-update",
+      "recordsAdded": 7,
+      "recordsUpdated": 0,
+      "recordsArchived": 0,
+      "recordIdsAdded": [
+        "P-21",
+        "O-29",
+        "O-30",
+        "O-31",
+        "A-49",
+        "C-16",
+        "C-17"
+      ],
+      "categoriesAffected": [
+        "Planning & forecasting",
+        "Operating model",
+        "AI in finance",
+        "Cash & working capital"
+      ],
+      "sourcesUsed": [
+        "Gartner, Gartner Survey Finds CFOs Focused on Finance Efficiency, Cost Optimization and Stronger Data Foundations for First Half of 2027",
+        "CPA Ontario, The CFO Vantage Point: The Rapid Rise of the Value Creator",
+        "Citi, Moving beyond net terms: A finance leader's guide to trade finance"
+      ],
+      "candidatesRejected": [
+        {
+          "source": "Deloitte European CFO Survey, Autumn 2026",
+          "reason": "The original page provides methodology and exact metrics but still does not display a publication date, so release within the November 23-29 research window could not be verified."
+        },
+        {
+          "source": "AFP, 2026 FP&A Benchmarking Survey Report: Integrated Planning",
+          "reason": "The public source provides sample coverage but no verifiable publication date within the current research window."
+        },
+        {
+          "source": "AFP, 2026 Treasury Benchmarking Survey and 2026 Liquidity Survey",
+          "reason": "These reports were released in September 2026 and are outside the current window; their public findings are already represented or were previously screened."
+        },
+        {
+          "source": "FTI Consulting, Unlocking Enterprise Value Through Enterprise Performance Management",
+          "reason": "The November 24 article is implementation guidance that republishes selected findings from FTI's February 2026 Global CFO Survey rather than a newly fielded study."
+        },
+        {
+          "source": "ETR Digital and treasuryXL, Working Capital Reality Check 2026",
+          "reason": "The public page does not provide a verifiable publication date within the current research window and does not publish a complete survey methodology."
+        },
+        {
+          "source": "BDO, 2026 Audit Innovation Survey",
+          "reason": "The original survey was published November 4, 2026, outside the current research window."
+        },
+        {
+          "source": "Secondary coverage of CPA Ontario's CFO research",
+          "reason": "Excluded because CPA Ontario's original report, methodology and dated release were publicly accessible."
+        }
+      ],
+      "resultingRecordCount": 181,
+      "note": "Added exact findings published November 23-26, 2026. Records preserve field periods, respondent populations, subgroup-count omissions, historical-versus-current-versus-forward-looking status, company-size and geography qualifiers, and units; advice, implementation guidance, secondary coverage, duplicate evidence and uncertain publication dates were excluded."
     }
   ]
 }

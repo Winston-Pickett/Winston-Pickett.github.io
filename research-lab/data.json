@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-30",
   "themes": [
     {
       "id": "planning",
@@ -3854,6 +3854,160 @@
       },
       "addedOn": "2026-11-23",
       "updatedOn": "2026-11-23",
+      "status": "active"
+    },
+    {
+      "id": "P-21",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "52% / 50%",
+      "title": "Top finance priorities for the first half of 2027",
+      "finding": "Fifty-two percent of CFOs ranked improving finance process efficiency among their top five priorities for the first half of 2027, while 50% placed optimizing enterprise costs among their top five.",
+      "coverage": "100 finance leaders surveyed by Gartner; the public release uses CFOs when reporting priority selections and does not state respondent-role mix, geography, industries or company-size criteria",
+      "period": "September 2026 survey; priorities for the first half of 2027",
+      "published": "November 23, 2026",
+      "type": "Forward-looking priority selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Gartner",
+        "title": "Gartner Survey Finds CFOs Focused on Finance Efficiency, Cost Optimization and Stronger Data Foundations for First Half of 2027",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-23-gartner-survey-finds-cfos-focused-on-finance-efficiency-cost-optimization",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "O-29",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "76% / 53% / 48% / 46% / 44% / 44%",
+      "title": "Expanded finance-leadership responsibilities",
+      "finding": "Finance leaders reported direct or substantial responsibility for strategic planning and value creation (76%), technology strategy (53%), data governance (48%), talent and workforce strategy (46%), cybersecurity risk management (44%) and AI deployment and governance (44%).",
+      "coverage": "More than 300 CPAs in CFO and senior finance leadership roles; 75% held CFO titles, 20% were VPs of Finance or senior finance leaders, 58% worked at organizations with at least 100 employees and 87% worked primarily in Ontario; CPA Ontario also interviewed eight CFOs from public and private companies",
+      "period": "May 2026 survey; CFO interviews conducted May-July 2026",
+      "published": "November 26, 2026",
+      "type": "Current reported leadership responsibility",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "CPA Ontario",
+        "title": "The CFO Vantage Point: The Rapid Rise of the Value Creator",
+        "url": "https://assets.cpaontario.ca/insights/thought-leadership/pdfs/cfo-report.pdf",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "O-30",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "61% / 68%",
+      "title": "Shift from value protection toward value creation",
+      "finding": "Sixty-one percent of finance leaders said their role had shifted toward value creation—strategic partnership, data and AI—over the prior three to five years; the share was 68% among respondents at organizations with at least 100 employees.",
+      "coverage": "More than 300 CPAs in CFO and senior finance leadership roles; 75% held CFO titles, 20% were VPs of Finance or senior finance leaders, 58% worked at organizations with at least 100 employees and 87% worked primarily in Ontario; the public report does not state the exact respondent count for the 100-or-more-employee subgroup",
+      "period": "May 2026 survey; reported change over the prior three to five years",
+      "published": "November 26, 2026",
+      "type": "Historical self-reported role shift",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "CPA Ontario",
+        "title": "The CFO Vantage Point: The Rapid Rise of the Value Creator",
+        "url": "https://assets.cpaontario.ca/insights/thought-leadership/pdfs/cfo-report.pdf",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "O-31",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "83% (61% / 22%)",
+      "title": "Expected expansion or transformation of the CFO role",
+      "finding": "Eighty-three percent expected the CFO role to expand or transform over the next five years: 61% expected expansion into new responsibilities and 22% expected significant transformation.",
+      "coverage": "More than 300 CPAs in CFO and senior finance leadership roles; 75% held CFO titles, 20% were VPs of Finance or senior finance leaders, 58% worked at organizations with at least 100 employees and 87% worked primarily in Ontario",
+      "period": "May 2026 survey; outlook for the next five years",
+      "published": "November 26, 2026",
+      "type": "Forward-looking role expectation",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "CPA Ontario",
+        "title": "The CFO Vantage Point: The Rapid Rise of the Value Creator",
+        "url": "https://assets.cpaontario.ca/insights/thought-leadership/pdfs/cfo-report.pdf",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "A-49",
+      "theme": "ai",
+      "themeLabel": "AI in finance",
+      "metric": "68% / 44%",
+      "title": "Finance-leader involvement in AI decisions and governance",
+      "finding": "Sixty-eight percent of surveyed finance leaders were the primary decision-maker or significantly involved in organization-wide AI decisions, and 44% held direct or substantial responsibility for AI deployment and governance.",
+      "coverage": "More than 300 CPAs in CFO and senior finance leadership roles; 75% held CFO titles, 20% were VPs of Finance or senior finance leaders, 58% worked at organizations with at least 100 employees and 87% worked primarily in Ontario",
+      "period": "May 2026 survey",
+      "published": "November 26, 2026",
+      "type": "Current AI decision and governance responsibility",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "CPA Ontario",
+        "title": "The CFO Vantage Point: The Rapid Rise of the Value Creator",
+        "url": "https://assets.cpaontario.ca/insights/thought-leadership/pdfs/cfo-report.pdf",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "C-16",
+      "theme": "cash",
+      "themeLabel": "Cash & working capital",
+      "metric": "67% / 60%",
+      "title": "Reliance on net payment terms",
+      "finding": "Sixty-seven percent of respondents said their organizations used net payment terms with suppliers, and 60% said their organizations offered net payment terms to customers.",
+      "coverage": "152 executives at director level or above at companies with US$300 million to US$5 billion in annual revenue; 83% worked in finance, accounting or treasury; respondents represented companies headquartered across 16 countries, with 75% headquartered in the United States, United Kingdom, Canada, Germany, India or China; Studio by Informa TechTarget conducted the survey for Citi",
+      "period": "April 1-29, 2026",
+      "published": "November 25, 2026",
+      "type": "Current accounts-payable and accounts-receivable practice",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Citi",
+        "title": "Moving beyond net terms: A finance leader's guide to trade finance",
+        "url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-services-beyond-net-terms-finance-leaders-guide-trade-finance.pdf",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "C-17",
+      "theme": "cash",
+      "themeLabel": "Cash & working capital",
+      "metric": "42% / 27%",
+      "title": "Trade-finance familiarity and provider-guidance barrier",
+      "finding": "Forty-two percent said they were very familiar with trade finance or documentary trade products, while 27% cited insufficient provider guidance as a barrier to adopting or expanding trade-finance solutions.",
+      "coverage": "152 executives at director level or above at companies with US$300 million to US$5 billion in annual revenue; 83% worked in finance, accounting or treasury; respondents represented companies headquartered across 16 countries, with 75% headquartered in the United States, United Kingdom, Canada, Germany, India or China; Studio by Informa TechTarget conducted the survey for Citi",
+      "period": "April 1-29, 2026",
+      "published": "November 25, 2026",
+      "type": "Current familiarity and adoption-barrier response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Citi",
+        "title": "Moving beyond net terms: A finance leader's guide to trade finance",
+        "url": "https://www.citigroup.com/rcs/citigpa/storage/public/citi-services-beyond-net-terms-finance-leaders-guide-trade-finance.pdf",
+        "accessedOn": "2026-11-30"
+      },
+      "addedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
       "status": "active"
     }
   ]
