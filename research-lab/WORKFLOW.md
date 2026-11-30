@@ -75,3 +75,7 @@ If any validation is uncertain, do not publish the candidate.
 Add verified records to `data.json`, update `lastUpdated`, and append one entry to `update-log.json`. Do not automatically delete existing records. Mark a record `superseded` or `archived` only when the original publisher corrects, withdraws, or replaces it, and document the reason in the update log.
 
 After publishing, verify the live Research Lab, record count, theme filters, source links, privacy link, and Google Analytics tag.
+
+## Latest additions navigation
+
+The page derives release dates from active records' immutable `addedOn` dates in `data.json`. The newest date with active additions determines the Latest Research Additions view, count and NEW markers; the overall last-updated date remains `lastUpdated`. Preserve each existing record's original `addedOn` on correction and assign the actual publication date to new records. Use the same date for all additions in a publication cycle. Historical date filters are generated automatically; no manual HTML edits or secondary research dataset are required. Share `/research-lab/?release=latest#research-records` for the newest additions or use an ISO date in the release parameter for a fixed historical view. Verify latest count against the update log, date filters, combined theme filters, direct links, mobile layout and return to all research after every publication.
