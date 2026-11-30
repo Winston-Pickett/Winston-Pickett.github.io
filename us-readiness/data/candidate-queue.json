@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30T08:19:21-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -29,7 +29,7 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
       "decision": "Retain US26-0063. Nov28 condition listing 712691 retrieved, detailed notice inaccessible. No new capacity/restoration established.",
-      "last_review": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
+      "last_review": "2026-11-30T08:19:21-05:00",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -90,6 +90,10 @@
           "decision": "US26-0063 remains. Nov28 notice 712691 listing retrieved; detail inaccessible; Nov24 100,000 Dth/day constraint last verified, not current capacity. Recheck operator.",
           "last_review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
           "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text."
+        },
+        {
+          "review_time": "2026-11-30T08:19:21-05:00",
+          "review": "Nov 30: conditions listing 712693 present; individual notice inaccessible. Nov 24 100,000 Dth/day restriction historical only, not a current flow assertion."
         }
       ],
       "latest_review_sources": [
@@ -956,7 +960,7 @@
       "proposed_class": "D1",
       "first_public_source": "https://apnews.com/article/e8bc9bc454c933dacffe89b1139c4d3c",
       "decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
-      "last_review": "November 29 afternoon edition completion review, after 13:45 EST user request; precise individual retrieval times not instrumented",
+      "last_review": "2026-11-30T08:19:21-05:00",
       "first_discovery_time": "November 26 follow-up; exact first retrieval time not instrumented",
       "foreign_warfare_attribution": "none established",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
@@ -1006,6 +1010,10 @@
           "prior_status": "published",
           "prior_decision": "Preserve US26-0075. CBS/AP Nov28 12:43 EST cites national tracker just under 200,000 accounts without electricity by midday vs >900,000 Thursday peak; not operator census or storm-only denominator. West Philadelphia water disruption/restoration separately queued pending causal linkage. WSSC restoration retained. No national all-clear.",
           "review": "November 29 follow-up; current evidence and disposition recorded."
+        },
+        {
+          "review_time": "2026-11-30T08:19:21-05:00",
+          "review": "Nov 30: NYSEG Nov 29 08:45 EST primary notice recovered: 785 Liberty and 463 Mechanicville accounts out; later Times Union reporting approx 210 households across three counties at 15:30 EST; different coverage and units. No universal all-clear."
         }
       ],
       "review_status": "Restoration progress carried into Nov29 completed private master; full restoration unverified.",
@@ -1748,7 +1756,7 @@
       "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
       "decision": "Watch, not qualifying standalone event absent measured material impact; verify direct operator updates and tenant call tests.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "November 29 afternoon edition completion review, after 13:45 EST user request; precise individual retrieval times not instrumented",
+      "last_review": "2026-11-30T08:19:21-05:00",
       "publication_ref": null,
       "afternoon_reviews": [
         {
@@ -1764,6 +1772,12 @@
           "source_urls": [
             "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
           ]
+        }
+      ],
+      "review_history": [
+        {
+          "review_time": "2026-11-30T08:19:21-05:00",
+          "review": "Nov 30: original Bandwidth notice n41t2vmlx4zd remains unresolved; possible inbound call failure, measured customer or 911 impact not verified. Watch only."
         }
       ]
     },
@@ -1825,7 +1839,7 @@
       "duplicate_check": "Nov27 full Word and Nov29 private master recovered. Prior US26-0064 Nov22–23 event retained. Nov29 morning master did not contain this lead; evidence predates morning checkpoint. Added to current private master as uncounted watch; cannot reconcile as independent incident without event-level evidence.",
       "review_status": "Metro Puerto Rico independently attributes multiple early-morning interruptions to LUMA, without cause or aggregate count. Secondary tracker at 13:35 AST (12:35 EST) displays 3306 islandwide, including 1005 planned and 2301 fault-related. Not proof of same-event recovery; individual episodes and direct operator history unverified.",
       "decision": "Retain uncounted pending primary confirmation of material outage, cause, distinct episode and restoration; do not assign permanent ID",
-      "last_review": "November 29 afternoon edition completion review, after 13:45 EST user request; precise individual retrieval times not instrumented",
+      "last_review": "2026-11-30T08:19:21-05:00",
       "publication_ref": null,
       "review_history": [
         {
@@ -1833,8 +1847,100 @@
           "previous_decision": "Retain uncounted pending primary confirmation of material outage, cause, distinct episode and restoration; do not assign permanent ID",
           "previous_review_status": "Unresolved lead, not independently confirmed via primary operator; report predates morning checkpoint; do not claim morning omission without actual master",
           "previous_duplicate_check": "Nov27 public full PDF US26-0064 describes Nov22–23 outage with unknown final restoration; no Nov29 event in existing queue at insertion; cannot establish separate onset or exclude overlap without direct operator history. Nov29 master not retrieved."
+        },
+        {
+          "review_time": "2026-11-30T08:19:21-05:00",
+          "review": "Nov 30: no direct operator-level incident confirmation recovered; aggregate outage count does not establish a distinct incident. Remains uncounted."
         }
       ]
+    },
+    {
+      "candidate_id": "US-CAND-20261001-AL-MAPLESVILLE-RAIL",
+      "event_name": "Maplesville, Alabama Norfolk Southern derailment",
+      "event_date_local": "2026-10-01 (local date; time unverified)",
+      "region": "Southeast",
+      "location": "Maplesville, Alabama",
+      "sector": "Transportation and Logistics",
+      "primary_risk_type": "Transportation and Logistics",
+      "proposed_incident_id": "US26-0088",
+      "proposed_class": "D1",
+      "first_public_source": "https://www.wbrc.com/2026/10/02/trains-moving-again-maplesville-after-thursday-derailment-cleanup-timeline-still-unknown/",
+      "first_public_report_timestamp": "2026-10-02 04:48 CDT earliest recovered source; earlier reporting possible",
+      "initial_source_type": "Local report quoting operator; retrospective overlap search",
+      "additional_sources": [
+        "https://www.wbrc.com/2026/10/05/cleanup-continues-maplesville-after-train-derailment-road-closures-remain/",
+        "https://www.wsfa.com/2026/10/21/cleanup-complete-after-norfolk-southern-train-derailment-maplesville/"
+      ],
+      "occurrence": "Confirmed in local reporting quoting carrier; train movement resumed October 2; local road closures and cleanup October 5, operator cleanup completion October 21.",
+      "continuity_impact": "Rail and road access disruption, local business exposure; no audited losses, car counts vary. Qualifying October 2+ overlap.",
+      "root_cause": "Credible preliminary carrier explanation of vehicle-related damage to crossing; final liability unverified.",
+      "duplicate_check": "Distinct from US26-0009 Springville and prior 81 unique private register IDs.",
+      "decision": "Retain as retrospective overlap, not new November occurrence; validate actual supplier/road recovery.",
+      "status": "qualified_unpublished",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
+      "last_review": "2026-11-30T08:19:21-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261129-CA-SFO-WIND",
+      "event_name": "San Francisco airport wind-related arrival restrictions",
+      "event_date_local": "2026-11-29 PST, program extends into 2026-11-30",
+      "region": "West",
+      "location": "San Francisco International Airport, California",
+      "sector": "Transportation and Logistics",
+      "primary_risk_type": "Transportation and Logistics",
+      "proposed_incident_id": "US26-0089",
+      "proposed_class": "D1",
+      "first_public_source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11292026&advn=102",
+      "first_public_report_timestamp": "Signed FAA advisory 102 2026-11-29 20:40 UTC (15:40 EST), earlier notices exist",
+      "initial_source_type": "AP travel reporting followed by FAA signed historical advisory",
+      "additional_sources": [
+        "https://apnews.com/article/3b69ca488898a3325505353f761c89db",
+        "https://aerocorner.com/news/thanksgiving-sunday-florida-sfo-newark-ground-stops-november-29/",
+        "https://www.editusa.com/news/sfo-wind-flight-delays-november-29-2026"
+      ],
+      "occurrence": "Confirmed: signed FAA revised arrival program assigned 213-minute average and 450-minute maximum delays; ground stop canceled. Scheduled through 04:59 EST Nov 30; individual delays and actual final recovery unverified.",
+      "continuity_impact": "Time-sensitive connections, staffing and delivery exposure; national delay totals not assigned to SFO; no audited losses.",
+      "root_cause": "FAA-confirmed weather/wind and capacity restriction.",
+      "duplicate_check": "Distinct airport restriction from Newark; no equivalent existing record in recovered Nov29 master.",
+      "decision": "D1; test actual flight/cargo arrival and stand down on verified completion.",
+      "status": "qualified_unpublished",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
+      "last_review": "2026-11-30T08:19:21-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261129-NJ-EWR-VOLUME",
+      "event_name": "Newark airport volume-related arrival restrictions",
+      "event_date_local": "2026-11-29 EST",
+      "region": "Northeast",
+      "location": "Newark Liberty International Airport, New Jersey",
+      "sector": "Transportation and Logistics",
+      "primary_risk_type": "Transportation and Logistics",
+      "proposed_incident_id": "US26-0090",
+      "proposed_class": "D1",
+      "first_public_source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11292026&advn=105",
+      "first_public_report_timestamp": "Signed FAA advisory 105 2026-11-29 21:03 UTC (16:03 EST); earlier notices exist",
+      "initial_source_type": "FAA-attributed aviation reporting, followed by signed historical advisory",
+      "additional_sources": [
+        "https://aerocorner.com/news/thanksgiving-sunday-florida-sfo-newark-ground-stops-november-29/",
+        "https://www.editusa.com/news/newark-ewr-faa-ground-stop-november-29-2026"
+      ],
+      "occurrence": "Confirmed ground stop 15:49–17:00 EST in FAA signed advisory; airport volume. Earlier flow program reported 193-minute average assigned delay; later report 71-minute average assignment, different snapshots. Actual individual delays and final recovery unverified.",
+      "continuity_impact": "Multi-region arrival disruption and freight/staff exposure; no audited business loss.",
+      "root_cause": "FAA-confirmed traffic volume; separate staffing plans reported, realized staffing shortage not independently established.",
+      "duplicate_check": "Distinct from SFO wind and earlier FAA disruptions; no equivalent ID in prior 81.",
+      "decision": "D1; check arrivals and actual contractual deadlines, not national delay aggregate.",
+      "status": "qualified_unpublished",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
+      "last_review": "2026-11-30T08:19:21-05:00",
+      "publication_ref": null
     }
   ],
   "scan_log": [
@@ -2202,12 +2308,52 @@
       "regional_coverage": "Targeted follow-up of afternoon material findings only, not a new national scan.",
       "publication_gap": "Private current issue stored in Drive; homepage and manifest still Nov27. Public release not performed. All existing candidate and published IDs retained.",
       "next_action": "Complete remaining full-size visual QA/release verification before publishing; keep San Juan uncounted and nine qualified candidates unpublished until public release."
+    },
+    {
+      "scan_date": "2026-11-30",
+      "scan_time": "Morning research cutoff 2026-11-30T08:19:21-05:00 (13:19:21 UTC); individual discovery times not instrumented",
+      "baseline": "Recovered actual Nov29 afternoon full Word from private Drive (81 unique active/provisional IDs), Nov27 Rev1 published-review full Word/PDF (72), approved Nov24 abbreviated Word style reference. Verified style definitions identical. Manifest remains Nov27 published-review; last certified Nov24. No blank reset.",
+      "source_checks": {
+        "energy": [
+          "NYSEG Nov29 operator primary and Times Union later report retrieved; PHMSA newsroom; SNG 712693 listing only, detail inaccessible."
+        ],
+        "water": [
+          "WSSC final Nov27 clearance retrieved; Philadelphia clearance retained from prior."
+        ],
+        "telecom": [
+          "Bandwidth Dallas original notice, Canada SMS postmortem, RedSky history; incomplete other carriers."
+        ],
+        "transport": [
+          "Signed FAA advisories 102 SFO and 105 Newark, AP, AeroCorner, Edit USA; Pacific Surfliner; NTSB; local Maplesville and Springville reports; direct FAA current board shell and Brightline inaccessible; port/other carrier coverage incomplete."
+        ],
+        "cyber_cloud": [
+          "Google Cloud public status snapshot; MSU IT Oct1 and Oct2 local report; CISA denied; AWS unreadable; SEC search shell."
+        ],
+        "healthcare": [
+          "HHS press page; Monadnock reported restrictions through Nov30, no current operator all-clear; hospital inventory incomplete."
+        ],
+        "payments": [
+          "FDIC and First Citizens originals reopened; Monday transactions unverified; Stripe loading only."
+        ],
+        "industrial_public_services": [
+          "FBI and regional category searches, PHMSA; NRC error; USCG denied."
+        ],
+        "territories": [
+          "Prior WAPA records preserved; San Juan remains uncounted; current operator-level AK/HI/Guam/USVI evidence incomplete."
+        ]
+      },
+      "regional_coverage": "Selective six-region/category sweep and seven-day lookback; attempted 72-hour operator histories, not exhaustive. Additional retrospective overlap review. No verified national hostile posture change.",
+      "register_reconciliation": "83 unique IDs; 81 + 3 D1 - 1 D1 (Azure US26-0006) = 83; H1 9 H2 13 D1 35 D2 26. 70 dated in-window, seven qualifying prior-onset overlaps, six date-limited disclosures, four excluded historical carry-ins. New IDs 0088–0090. 12 qualified_unpublished versus last public review. No classification revisions.",
+      "publication_gap": "Local full DOCX, Word-exported PDF and LinkedIn derivative generated and rendered. Drive upload explicitly returned BLOCKED_FILE_REFERENCE: unavailable for connector egress. Final full-size visual and historical source-link audit incomplete; no public release. Previous public edition unchanged.",
+      "next_action": "Keep prior private Nov29 master and queue; revalidate new IDs, overlap/age-off, visual and all required source checks, use authorized storage and release path only."
     }
   ],
   "latest_review": {
-    "review": "November 29 morning checkpoint 2026-11-29T08:39:18-05:00",
-    "baseline": "72 active/provisional in actual Nov27 Word, three historical carry-ins separate; November28 private master not found.",
-    "provisional_reconciliation": "81 if all nine proposed additions accepted, H1 9 H2 13 D1 33 D2 26; 3 documented continuing pre-window operational overlaps, 6 date-limited disclosures, 3 older separate carry-ins. Cloud One early-2026 onset reported, no proof new onset.",
-    "coverage": "Selective source review; known evidence/date conflicts and incomplete operator access; see scan_log."
+    "review": "November 30 morning",
+    "review_time": "2026-11-30T08:19:21-05:00",
+    "baseline": "Nov29 private master 81; Nov27 public review 72; Nov24 last format-certified",
+    "provisional_reconciliation": "83 H1 9 H2 13 D1 35 D2 26; 7 overlap, 6 date-limited; US26-0006 aged out; 0088–0090 added; 12 qualified unpublished.",
+    "coverage": "Selective primary/operator and independent reporting; signed FAA source notices recovered; gaps in full operator histories and historic link re-audit.",
+    "publication_status": "Withheld; connector egress blocked private Drive upload; final QA not certified."
   }
 }
