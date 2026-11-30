@@ -42,6 +42,15 @@
       line-height: 1.65;
     }
 
+    .latest-tools { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; margin-top:24px; }
+    .latest-action { display:inline-block; background:#e6c36e; color:#153149; border:1px solid #e6c36e; border-radius:4px; padding:12px 20px; font-weight:700; text-decoration:none; }
+    .latest-action:hover,.latest-action:focus-visible { background:#fff; color:#153149; }
+    .latest-summary { color:#dce4ea; font-size:14px; }
+    .release-tools { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:0 0 24px; }
+    .release-tools select { background:transparent; color:var(--ink); border:1px solid #a9a294; border-radius:4px; padding:9px 12px; max-width:100%; }
+    .release-tools a { color:var(--navy); text-decoration:underline; font-size:14px; }
+    .new-marker { background:#153149; color:#fff; padding:3px 7px; border-radius:3px; font-size:10px; letter-spacing:.08em; margin-left:8px; }
+    #research-records { scroll-margin-top:100px; }
     .lab-proof {
       background: #153149;
       color: var(--ivory);
@@ -393,6 +402,10 @@
       <p class="eyebrow gold">Finance Transformation Research Lab</p>
       <h1>The data behind the changing finance function.</h1>
       <p class="lab-deck">An indexed collection of reported benchmarks, survey findings, industry volumes, and respondent expectations covering FP&amp;A, planning, finance technology, AI, risk, treasury, and working capital.</p>
+      <div class="latest-tools">
+        <a class="latest-action" id="latest-link" href="?release=latest#research-records">View Latest Research Additions</a>
+        <span class="latest-summary" id="latest-summary" aria-live="polite">Loading latest research update...</span>
+      </div>
     </section>
 
     <section class="lab-proof" aria-label="Research collection summary">
@@ -402,12 +415,17 @@
       <div><strong id="study-period">-</strong><span>Study period</span></div>
     </section>
 
-    <section class="lab-shell">
+    <section class="lab-shell" id="research-records">
       <div class="method-panel">
         <h2>Research record</h2>
         <p>This release preserves the reporting period, respondent base or benchmark coverage, and original source for each entry. Survey findings, benchmarks, industry statistics, and respondent expectations remain identified by type. Percentages from different studies have not been combined or normalized. No recommendations or implementation guidance are included.</p>
       </div>
 
+      <div class="release-tools">
+        <label for="release-filter">Research additions:</label>
+        <select id="release-filter" disabled><option value="all">All research</option></select>
+        <a href="?release=all#research-records" id="all-research">View all research</a>
+      </div>
       <p class="filter-label">Filter by research theme</p>
       <div class="filter-bar" role="group" aria-label="Research theme filters">
         <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All records</button>
@@ -453,12 +471,12 @@
         return value ? `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd>` : "";
       }
 
-      function renderCard(record) {
+      function renderCard(record, latestDate) {
         const source = record.source || {};
         const sourceUrl = /^https:\/\//.test(source.url || "") ? source.url : "#";
         return `
-          <article class="data-card" data-theme="${escapeHtml(record.theme)}">
-            <div class="card-kicker"><span class="theme-tag">${escapeHtml(record.themeLabel)}</span><span class="record-id">${escapeHtml(record.id)}</span></div>
+          <article class="data-card" data-theme="${escapeHtml(record.theme)}" data-added="${escapeHtml(record.addedOn)}">
+            <div class="card-kicker"><span class="theme-tag">${escapeHtml(record.themeLabel)}</span><span class="record-id">${escapeHtml(record.id)}${record.addedOn === latestDate ? '<span class="new-marker">NEW</span>' : ""}</span></div>
             <p class="metric">${escapeHtml(record.metric)}</p>
             <h2>${escapeHtml(record.title)}</h2>
             <p class="finding">${escapeHtml(record.finding)}</p>
@@ -466,6 +484,7 @@
               ${metadataRow("Coverage", record.coverage)}
               ${metadataRow("Period", record.period)}
               ${metadataRow("Published", record.published)}
+              ${metadataRow("Added", record.addedOn ? formatDate(record.addedOn) : "")}
               ${metadataRow("Type", record.type)}
               <dt>Source</dt><dd><a class="source-link" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noreferrer">${escapeHtml(source.title)}</a></dd>
             </dl>
@@ -493,7 +512,17 @@
           return record.status === "active";
         });
 
-        grid.innerHTML = records.map(renderCard).join("");
+        const dates = [...new Set(records.map(record => record.addedOn).filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date)))].sort().reverse();
+        const latestDate = dates[0] || "";
+        const release = document.getElementById("release-filter");
+        const latestCount = records.filter(record => record.addedOn === latestDate).length;
+        document.getElementById("latest-summary").textContent = "Last updated " + formatDate(dataset.lastUpdated) + (latestDate ? " • " + latestCount + " additions on " + formatDate(latestDate) : "");
+        for (const date of dates) {
+          const count = records.filter(record => record.addedOn === date).length;
+          release.add(new Option((date === latestDate ? "Latest: " : "") + formatDate(date) + " (" + count + ")", date));
+        }
+        release.disabled = false;
+        grid.innerHTML = records.map(record => renderCard(record, latestDate)).join("");
         grid.setAttribute("aria-busy", "false");
 
         const sources = new Set(records.map(function (record) {
@@ -518,7 +547,7 @@
         function applyFilter(filter) {
           let visible = 0;
           Array.from(grid.querySelectorAll(".data-card")).forEach(function (card) {
-            const show = filter === "all" || card.dataset.theme === filter;
+            const show = (filter === "all" || card.dataset.theme === filter) && (release.value === "all" || card.dataset.added === release.value);
             card.hidden = !show;
             if (show) visible += 1;
           });
@@ -534,11 +563,27 @@
           });
         });
 
+        function readRelease() {
+          const requested = new URLSearchParams(location.search).get("release");
+          release.value = requested === "latest" && latestDate ? latestDate : dates.includes(requested) ? requested : "all";
+        }
+        function syncRelease(value) {
+          const url = new URL(location.href);
+          if (value === "all") url.searchParams.delete("release");
+          else url.searchParams.set("release", value === latestDate ? "latest" : value);
+          history.replaceState(null, "", url);
+          applyFilter(buttons.find(button => button.getAttribute("aria-pressed") === "true").dataset.filter);
+        }
+        release.addEventListener("change", () => syncRelease(release.value));
+        readRelease();
         applyFilter("all");
+        if (location.hash === "#research-records") document.getElementById("research-records").scrollIntoView();
+        window.addEventListener("popstate", () => { readRelease(); applyFilter(buttons.find(button => button.getAttribute("aria-pressed") === "true").dataset.filter); });
       } catch (error) {
         grid.setAttribute("aria-busy", "false");
         grid.innerHTML = '<p class="lab-load-state">The research dataset could not be loaded. Please refresh the page or return shortly.</p>';
         visibleCount.textContent = "0";
+        document.getElementById("latest-summary").textContent = "Latest update unavailable.";
         console.error(error);
       }
     }());
