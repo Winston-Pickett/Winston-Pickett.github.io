@@ -6,6 +6,34 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-11-30",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-11-30/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
+      "status": "published-review",
+      "revision": "Reconstructed full master incorporating morning and afternoon research; release November 30, 2026",
+      "pages": 50,
+      "bytes": 773012,
+      "sha256": "1060085d27f995e0cd66290345241cf05cf49562cc9cb023759e262f3c0d200a",
+      "research_cutoff": "November 30 morning 8:19:21 a.m. EST; afternoon source checkpoint 12:58:43 p.m. EST; targeted completion rechecks",
+      "format_certified": false,
+      "note": "Western Oregon wind-related power outages (US26-0091), continuing USVI generation constraints, Dallas calling recovery monitoring, distinct SFO and Newark arrival restrictions, and retrospective Maplesville rail overlap. No newly verified coordinated hostile posture. The November 30 original morning files were not recovered. This Word-derived master is reconstructed from the actual November 29 private 81-record master and the persisted November 30 morning and afternoon evidence. Four D1 additions, one D1 age-off (Azure US26-0006, mitigated October 1) and no class revisions yield 84 active/provisional records. Seven qualifying overlaps, six date-limited disclosures and four separate historical carry-ins are identified. Oregon statewide outage figures are dated tracker estimates. WAPA planned generation is not confirmed commissioned; Dallas calls are under monitoring, not declared finally resolved. 446 PDF hyperlink annotations and 189 distinct URI destinations. Publisher-authorized review release; historical source coverage is selective. Structural and binary checks completed, but complete full-size visual certification and retrospective source-by-source re-audit are not claimed. The PDF retains its pre-deployment publication wording; this dated page records the archive release status."
+    },
+    {
+      "date": "2026-11-29",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-11-29/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-29_FULL.pdf",
+      "status": "published-review",
+      "revision": "Completed private afternoon master; delayed release November 30, 2026",
+      "pages": 48,
+      "bytes": 694340,
+      "sha256": "1a81372ffd1b00df119c3f66acd61761f0ff6fd8d66acedd32f372c9fabf9947",
+      "research_cutoff": "November 29 morning 8:39:18 a.m. EST; afternoon scan began 1:00 p.m. EST; targeted completion follow-up",
+      "format_certified": false,
+      "note": "United Fidelity Bank transition, Thanksgiving recovery, territorial power disruptions, Philadelphia water recovery and retrospective cybersecurity and industrial evidence. Nine additions to November 27. Nine qualifying additions (six D1, two H2, one D2) relative to the November 27 published review. Three qualifying overlaps and six date-limited disclosures remain within the 81 tracked records; three older carry-ins remain separate. The November 28 original edition could not be recovered and is not represented as published. 344 PDF hyperlink annotations and 177 distinct URI destinations. Publisher-authorized review release; historical source coverage is selective. Structural and binary checks completed, but complete full-size visual certification and retrospective source-by-source re-audit are not claimed. The PDF retains its pre-deployment publication wording; this dated page records the archive release status."
+    },
+    {
       "date": "2026-11-27",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-11-27/",
@@ -23,6 +51,20 @@
       "original_bytes": 589461,
       "original_sha256": "7855b9dbe78935fe8915a56be74699d41ab8ab6f9ce90be13beca566e5aeeba4",
       "original_revision_note": "Thanksgiving storm recovery, Maryland WSSC water conservation, Southern California Pacific Surfliner disruptions and Puerto Rico utility governance. No material verified change in national hostile posture; selective source coverage. 72 active/provisional records (H1 9, H2 11, D1 27, D2 25); three historical carry-ins separate; 264 link annotations. Original pending-publication wording retained. Live deployment verified separately."
+    },
+    {
+      "date": "2026-11-26",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-11-26/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-26_FULL.pdf",
+      "status": "published-review",
+      "revision": "Archived original private supplement; delayed release November 30, 2026",
+      "pages": 40,
+      "bytes": 568462,
+      "sha256": "657fa0b605720f59f592fa7fbb05f05ce1316e177fbfd62ea26d041ecea175fe",
+      "research_cutoff": "November 26, 2026, 12:06:23 p.m. EST",
+      "format_certified": false,
+      "note": "Thanksgiving storm and power disruptions, Weatherford Aerospace fire, federal cyber disclosures and emergency communications. Eight additions to the prior review; no inference of coordinated hostile action. The November 26 original private Word-derived PDF is archived without changing its historical research cutoff or source evidence. The targeted supplement added eight records (three H2, one D1 and four D2), with four date-limited disclosures and three separate historical carry-ins. It does not represent a new nationwide scan. 220 PDF hyperlink annotations and 134 distinct URI destinations. Publisher-authorized review release; historical source coverage is selective. Structural and binary checks completed, but complete full-size visual certification and retrospective source-by-source re-audit are not claimed. The PDF retains its pre-deployment publication wording; this dated page records the archive release status."
     },
     {
       "date": "2026-11-25",
