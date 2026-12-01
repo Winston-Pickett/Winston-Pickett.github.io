@@ -2274,7 +2274,12 @@
       "review_status": "Official city source and regional corroboration reviewed December 1",
       "decision": "Include retrospective incident, not a December 1 onset; retain advisory until verified rescission.",
       "last_review": "2026-12-01T08:53:04-05:00",
-      "publication_ref": null
+      "publication_ref": null,
+      "finalization_recheck_20261201": {
+        "date_et": "2026-12-01",
+        "review": "Municipal direct opening returned verification challenge; indexed municipal notice and opened KCTV Nov 29 report corroborate operational disruption. November 30 municipal update in search index retains localized precautionary advisory; no later rescission established. Keep D2 and do not infer malicious origin.",
+        "status": "qualified_unpublished"
+      }
     },
     {
       "candidate_id": "US-CAND-20261201-LA-AMTRAK-LAFAYETTE",
@@ -2289,7 +2294,9 @@
       "first_public_report_timestamp": "November 23, 2026; earliest report not established",
       "first_discovery_time": "December 1 morning review; exact individual retrieval time uninstrumented",
       "additional_sources": [
-        "https://www.theguardian.com/us-news/2026/nov/23/amtrak-derailment-louisiana"
+        "https://www.theguardian.com/us-news/2026/nov/23/amtrak-derailment-louisiana",
+        "https://apnews.com/article/c8bd186f5279c3e72da41f212d94b04e",
+        "https://abcnews.com/US/amtrak-train-derails-after-striking-truck-louisiana/story?id=138369354"
       ],
       "occurrence": "Corroborated reports citing responders and operator confirm train-truck collision, derailment and passenger transfer by bus; five reported minor injuries. Direct original incident notice not recovered.",
       "continuity_impact": "Passenger disruption and alternate transport; verify route and contractual dependencies. No audited loss.",
@@ -2300,7 +2307,12 @@
       "review_status": "Corroborating reports reviewed December 1; direct responder original not retrieved",
       "decision": "Include historical discovery; do not label as today's new occurrence or infer driver fault.",
       "last_review": "2026-12-01T08:53:04-05:00",
-      "publication_ref": null
+      "publication_ref": null,
+      "finalization_recheck_20261201": {
+        "date_et": "2026-12-01",
+        "review": "Short AP link successfully reopened; ABC Nov 23 opened, quoting Amtrak and local authorities: Nov 22 train/truck collision, 95 customers onboard, five reported minor injuries, alternate bus transport. Direct operator/authority original not recovered. No change to onset date or attribution; retain pending root-cause distinction.",
+        "status": "qualified_unpublished"
+      }
     }
   ],
   "scan_log": [
@@ -2792,6 +2804,19 @@
       "strategic_readiness": "DOE Orlando Stanton order effective Dec1 through Feb28 is separate readiness; no actual outage established. https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
       "publication_gap": "Nov30 dated page cache miss and cache-busted homepage inaccessible on independent retrieval; do not certify public live status.",
       "next_action": "Reconcile all legacy records, two new candidates 0092–0093, age-offs, V2 register populations and ratings; preserve prior release pending all V2 gates."
+    },
+    {
+      "scan_date": "2026-12-01",
+      "scan_time": "late morning EST; exact per-source retrieval times not captured",
+      "baseline": "Recovered private 86-record V2 checkpoint; not a new nationwide scan",
+      "source_checks": [
+        "Opened BNSF Oct 15 operator article supports six-day recovery of El Paso washouts (US26-0007), late September onset; https://www.bnsf.com/news-media/railtalk/service/flood-recovery-fall-2026.html",
+        "Opened ABC and short AP alternate sources for US26-0093; opened KCTV for US26-0092, municipality direct access challenged",
+        "Opened Philadelphia Water Department alternate official URL https://vip.phlwater.com/drops/west-philadelphia-boil-water-2026-11-16/ confirms actual Nov 26 onset and Nov 28 repeal despite slug; opened OCC Nov 27 receiver notice https://occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
+        "DOE official order register https://www.energy.gov/ceser/2026-doe-202c-orders confirms Stanton 202-26-53; Eddystone 202-26-52, Wagner 202-26-25B and Campbell 202-26-51 require readiness reconciliation, not incident counts."
+      ],
+      "publication_gap": "Indexed Nov 30 dated page and homepage found; direct dated page cache miss, direct homepage still shows Nov 27 and PDF retrieval inaccessible. V2 document and source audit remains incomplete. No publication change.",
+      "next_action": "Reconcile readiness/strategic records, update source links in Word, complete historical date audit and final visual QA; keep all stable IDs."
     }
   ],
   "latest_review": "2026-12-01T08:53:04-05:00"
