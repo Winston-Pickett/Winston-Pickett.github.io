@@ -1890,9 +1890,9 @@
       "initial_source_type": "72h operator status sweep",
       "occurrence": "Provider reports investigation into possible inbound call completion problems.",
       "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
-      "decision": "Retain watch-only; test actual inbound enterprise calls and continue monitoring until final resolution. No demonstrated 911 impairment or material standalone event.",
+      "decision": "Retain watch-only, resolved per operator; confirm enterprise call testing",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "2026-11-30T12:58:43-05:00",
+      "last_review": "2026-12-01T08:53:04-05:00",
       "publication_ref": null,
       "afternoon_reviews": [
         {
@@ -1925,11 +1925,14 @@
           ]
         }
       ],
-      "review_status": "Operator Nov30 09:55 EST (14:55 UTC) reports expected call behavior and monitoring; not final resolution; downstream impact still unquantified.",
+      "review_status": "Operator notice checked Dec1: resolved Nov30 14:53 EST; no material downstream or 911 disruption established",
       "root_cause": "Not disclosed",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "latest_review_sources": [
+        "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
+      ],
+      "additional_sources": [
         "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
       ]
     },
@@ -2179,9 +2182,9 @@
       "malicious_evidence": "None reported or established",
       "foreign_warfare_attribution": "None established",
       "duplicate_check": "New November30 Western Oregon episode distinct in date and geography from November25–26 Midwest/East storm US26-0075 and November24 Washington watch. No matching candidate ID in current 60-record queue or November29 private master; November30 morning research log shows additions only 0088–0090, current full master not retrieved. First located occurrence report after 08:19:21 EST cutoff.",
-      "review_status": "Verified occurrence and material community disruption via two local reports, provisional D1. Direct operator historical peak/closure statement not recovered; source count discrepancy disclosed.",
-      "decision": "US26-0091 D1 provisional; included in Nov30 full master, exact first onset unknown; earlier reported occurrence after morning cutoff. Verify facility service and operator restoration. No complete all-clear.",
-      "last_review": "2026-11-30T12:58:43-05:00",
+      "review_status": "Nov30 evening reporting shows partial restoration, not current all-clear; coastal workforce and power dependencies remain conditional",
+      "decision": "Retain existing ID; assess site-specific restoration, do not count a new event.",
+      "last_review": "2026-12-01T08:53:04-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
       "review_history": [
         {
@@ -2245,6 +2248,58 @@
       "review_status": "Verified one control program, broader materiality pending. Some stops reportedly lifted.",
       "decision": "Keep uncounted pending direct archive and actual flight impact; normal demand management alone insufficient.",
       "last_review": "2026-11-30T12:58:43-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261201-MO-EXCELSIOR-WATER",
+      "incident_id": "US26-0092",
+      "event_name": "Excelsior Springs water treatment power interruption and boil advisory",
+      "event_date_local": "2026-11-29 03:48 CST (04:48 EST), operator-reported power outage",
+      "location": "Excelsior Springs, Missouri",
+      "region": "Midwest",
+      "sector": "Water & wastewater",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://cityofesmo.com/index.php/boil-advisory-notice-2/",
+      "first_public_report_timestamp": "November 29, 2026; exact first publication time unverified",
+      "first_discovery_time": "December 1 morning review; exact individual retrieval time uninstrumented",
+      "additional_sources": [
+        "https://www.kctv5.com/2026/11/29/excelsior-springs-asks-residents-conserve-water-after-treatment-plant-power-outage/"
+      ],
+      "occurrence": "City reported electrical interruption disabled treatment plant pumping, tower reserves declined; conservation request and localized precautionary boil advisory. November 30 municipal update did not establish all-clear.",
+      "continuity_impact": "Verify potable water availability for affected establishments, sanitation, staffing and inventory. Actual financial losses unknown.",
+      "root_cause": "Electrical outage stopped pumping; upstream initiating mechanism not established. D2; sector 02; mechanism 15; provisional S3.",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "Unknown; no evidence established",
+      "duplicate_check": "No matching candidate or Nov30 master event; distinct from WSSC, Spartanburg and prior storm-related localized water notices",
+      "review_status": "Official city source and regional corroboration reviewed December 1",
+      "decision": "Include retrospective incident, not a December 1 onset; retain advisory until verified rescission.",
+      "last_review": "2026-12-01T08:53:04-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261201-LA-AMTRAK-LAFAYETTE",
+      "incident_id": "US26-0093",
+      "event_name": "Amtrak passenger train collision and derailment near Lafayette",
+      "event_date_local": "2026-11-22 CST; precise time conflicting",
+      "location": "Lafayette area, Louisiana",
+      "region": "South/Central",
+      "sector": "Rail, road & logistics",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://apnews.com/article/crash-derailment-louisiana-train-amtrak-c8bd186f5279c3e72da41f212d94b04e",
+      "first_public_report_timestamp": "November 23, 2026; earliest report not established",
+      "first_discovery_time": "December 1 morning review; exact individual retrieval time uninstrumented",
+      "additional_sources": [
+        "https://www.theguardian.com/us-news/2026/nov/23/amtrak-derailment-louisiana"
+      ],
+      "occurrence": "Corroborated reports citing responders and operator confirm train-truck collision, derailment and passenger transfer by bus; five reported minor injuries. Direct original incident notice not recovered.",
+      "continuity_impact": "Passenger disruption and alternate transport; verify route and contractual dependencies. No audited loss.",
+      "root_cause": "Collision substantiated, initiating reason truck was on crossing not finally determined. D1 proximate non-hostile collision, mechanism 15 unresolved initiating cause; S3 provisional.",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "Unknown; no evidence established",
+      "duplicate_check": "No matching candidate or Nov30 register card; distinct from Alabama derailments",
+      "review_status": "Corroborating reports reviewed December 1; direct responder original not retrieved",
+      "decision": "Include historical discovery; do not label as today's new occurrence or infer driver fault.",
+      "last_review": "2026-12-01T08:53:04-05:00",
       "publication_ref": null
     }
   ],
@@ -2695,14 +2750,49 @@
       "baseline": "November 29 actual full Word and November 30 morning/afternoon queue reviewed. 84 active/provisional; 80 previous active retained, four D1 additions US26-0088–0091, Azure US26-0006 aged off but preserved as separate historical record. H1 9 H2 13 D1 36 D2 26; 71 dated in-window, seven qualifying overlaps, six date-limited disclosures, four separate carry-ins. Original November 30 morning files not recovered; reconstructed full master and LinkedIn derivative stored in Drive.",
       "publication_gap": "Authorized repository review release committed atomically for November 26, 29, 30; manifest and latest/archives verified at commit 78b716a43e6162cdf9d52025b811beb3d177991e. PDF sizes and blob hashes matched; deployment run 46493862022 succeeded. Separate site-standard run 46493861471 failed locked CSS .home-page .hero{min-height:540px}; release did not change CSS. Public web retrieval returned cached Nov27 homepage and failed on new URLs including cache-busted attempts; independent live verification pending. November 28 original unrecovered, no fabricated dated edition.",
       "next_action": "Recheck public homepage and all three public dated PDF URLs; mark these 13 as published only after independent verification. Preserve 0079–0091 IDs and existing history. No Europe or email change."
+    },
+    {
+      "scan_date": "2026-12-01",
+      "scan_time": "2026-12-01T08:53:04-05:00",
+      "baseline": "Recovered actual November 30 full Word with 84 legacy active/provisional IDs and four historical carry-ins; manifest review release not certified V2. Exact approved artwork recovered. V2 window October 3–December 1.",
+      "source_checks": {
+        "energy": [
+          "WAPA November 29; Oregon local reports and outage snapshots; DOE emergency order 202-26-53"
+        ],
+        "water": [
+          "Excelsior Springs municipal November 29–30 and KCTV; WSSC prior overlap"
+        ],
+        "telecom": [
+          "Bandwidth Dallas resolved Nov30; RedSky history; Twilio watch"
+        ],
+        "transport": [
+          "Pacific Surfliner current advisory; AP and Guardian Lafayette collision; Springville Oct3 local police/operator account"
+        ],
+        "cyber_cloud": [
+          "Google Cloud status; CISA inaccessible; AWS unreadable; SEC search shell; MSU operator records; Vicksburg Oct5 report"
+        ],
+        "healthcare": [
+          "HHS press listing, selective category search; comprehensive operator coverage incomplete"
+        ],
+        "payments": [
+          "Stripe loading only; no complete provider review"
+        ],
+        "industrial_public_services": [
+          "FBI, PHMSA, FAA and NTSB index; NRC inaccessible"
+        ],
+        "territories": [
+          "WAPA direct Nov29; Puerto Rico and other territory operator coverage incomplete"
+        ]
+      },
+      "historical_overlap_checks": [
+        "US26-0009 restricted rail speeds October 3 and following days: https://www.wbrc.com/2026/10/03/authorities-provide-update-st-clair-county-train-derailment/",
+        "US26-0010 municipal utility payment disruption October 5: https://www.wapt.com/article/vicksburg-city-systems-down-after-ransomware-attack/74038740",
+        "US26-0024 October 1 password reset date is not verified intrusion onset; reassess date-limited denominator"
+      ],
+      "strategic_readiness": "DOE Orlando Stanton order effective Dec1 through Feb28 is separate readiness; no actual outage established. https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+      "publication_gap": "Nov30 dated page cache miss and cache-busted homepage inaccessible on independent retrieval; do not certify public live status.",
+      "next_action": "Reconcile all legacy records, two new candidates 0092–0093, age-offs, V2 register populations and ratings; preserve prior release pending all V2 gates."
     }
   ],
-  "latest_review": {
-    "review": "November 30 morning",
-    "review_time": "2026-11-30T08:19:21-05:00",
-    "baseline": "Nov29 private master 81; Nov27 public review 72; Nov24 last format-certified",
-    "provisional_reconciliation": "83 H1 9 H2 13 D1 35 D2 26; 7 overlap, 6 date-limited; US26-0006 aged out; 0088–0090 added; 12 qualified unpublished.",
-    "coverage": "Selective primary/operator and independent reporting; signed FAA source notices recovered; gaps in full operator histories and historic link re-audit.",
-    "publication_status": "Withheld; connector egress blocked private Drive upload; final QA not certified."
-  }
+  "latest_review": "2026-12-01T08:53:04-05:00"
 }
