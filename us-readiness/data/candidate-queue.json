@@ -2828,6 +2828,67 @@
       "foreign_warfare_attribution": "None established",
       "publication_ref": null,
       "register_eligibility": "watch_only; excluded from incident denominator until evidence establishes materiality"
+    },
+    {
+      "candidate_id": "US26-0102",
+      "incident_id": "US26-0102",
+      "event_name": "Greater Los Angeles storm-related mandatory access restrictions and service closures",
+      "event_date_local": "Nov 30 18:00 PST mandatory evacuations (21:00 EST); Dec 1 county closure schedule",
+      "region": "West",
+      "location": "Los Angeles County, California",
+      "sector": "15",
+      "primary_sector": "15",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "provisional_severity": "S4",
+      "business_relevance": "R4",
+      "evidence_grade": "E1",
+      "operational_status": "degraded",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://lacounty.gov/emergency/",
+      "first_public_report_timestamp": "Nov 30 official announcement; Reuters Nov 30 20:30 EST",
+      "additional_sources": [
+        "https://mayor.lacity.gov/news/mayor-bass-signs-local-emergency-declaration-urges-angelenos-work-home-tuesday-due-dangerous",
+        "https://mayor.lacity.gov/news/winter-storm-update-evacuations-ordered-roughly-215-properties-and-near-recent-burn-scar-areas",
+        "https://www.reuters.com/business/environment/southern-california-braces-widespread-flooding-cyclonic-storm-2026-12-01/"
+      ],
+      "occurrence": "County emergency page documents closures of parks, offices and some schools, reduced staffing and alternate services; mandatory restrictions in affected evacuation areas. Reuters corroborates closures and protective orders.",
+      "continuity_impact": "Staffing, public service, commercial venue and access restrictions. Actual storm-caused damage, power loss, transport loss and dollar impact not yet measured; separate rail record US26-0101.",
+      "root_cause": "Environmental hazard prompted implemented service/access restrictions; no malicious action reported.",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "None established",
+      "first_discovery_time": "2026-12-01 user-raised omission; exact initial time not captured",
+      "last_review": "2026-12-01T14:12:47-05:00",
+      "decision": "Include as one multi-agency disruption; distinguish pre-cutoff order/closure announcements and later county updates. Linked readiness record US26-RDY-LA-2026-11-30",
+      "duplicate_check": "No LA storm-closure identity in prior queue; US26-0101 distinct actual rail suspension; US26-0091 Oregon distinct geography",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US26-RDY-LA-2026-11-30",
+      "incident_id": "US26-RDY-LA-2026-11-30",
+      "event_name": "Los Angeles local emergency declaration and protective mobilization",
+      "event_date_local": "2026-11-30 PST",
+      "region": "West",
+      "location": "Los Angeles, CA",
+      "sector": "16",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "provisional_severity": "NA",
+      "business_relevance": "R4",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://mayor.lacity.gov/news/mayor-bass-signs-local-emergency-declaration-urges-angelenos-work-home-tuesday-due-dangerous",
+      "additional_sources": [
+        "https://mayor.lacity.gov/news/winter-storm-update-evacuations-ordered-roughly-215-properties-and-near-recent-burn-scar-areas",
+        "https://lacounty.gov/emergency/",
+        "https://www.reuters.com/business/environment/southern-california-braces-widespread-flooding-cyclonic-storm-2026-12-01/"
+      ],
+      "occurrence": "Mayor signed local emergency declaration; EOC activated; approximately 215 properties ordered evacuated; work-from-home recommendation.",
+      "root_cause": "Storm forecast and flood/debris-flow risk; preventive action not evidence of attack.",
+      "decision": "Readiness population only, linked to US26-0102; no incident double count.",
+      "first_discovery_time": "December 1 user-raised omission; exact time not captured",
+      "last_review": "2026-12-01T14:12:47-05:00",
+      "publication_ref": null
     }
   ],
   "scan_log": [
@@ -3383,6 +3444,18 @@
       "historical_discoveries": "Dallas existing watch promoted to historical qualifying 0100; separate Dec1 rail 0101; 0028 cause and 0034 clinical status updates preserve IDs. Two watch-only new candidates. No detection delay exact because per-result timestamps not captured.",
       "publication_gap": "Dated Nov30 page and PDF now accessible, homepage still shows Nov27 from yesterday crawl; cache-busted fetch inaccessible; Dec1 not released per adoption. No manifest or issue change. Map release gate remains mandatory, not assessed for release in exception-only run.",
       "next_action": "Integrate 0100/0101 and 0028/0034 changes into next authorized validated master; recheck R4 duplicate/classification and current service; finish missing source coverage and live homepage verification, map gate. Do not publish or email."
+    },
+    {
+      "scan_date": "2026-12-01",
+      "scan_time": "14:12 EST correction checkpoint",
+      "baseline": "R4 review",
+      "source_checks": [
+        "County emergency original and Reuters opened; mayor direct originals timed out but indexed official texts available",
+        "LA declaration pre-cutoff; actual mandatory access restrictions and announced Dec1 closure measures separately tracked",
+        "Existing US26-0100 and 0101 queued for incorporation"
+      ],
+      "publication_gap": "R5 targeted correction; do not claim live publication until verified",
+      "next_action": "Reconcile new incident and readiness records in R5 and update document/map; retain source limitations."
     }
   ],
   "latest_review": "2026-12-01T12:57:57-05:00"
