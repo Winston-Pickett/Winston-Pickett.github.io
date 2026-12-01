@@ -11,13 +11,13 @@
       "page": "/us-readiness/2026-12-01/",
       "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-01_FULL.pdf",
       "status": "published-review",
-      "revision": "V2 R5 Los Angeles correction; publisher-requested review reissue",
+      "revision": "V2 R6 heatmap-only correction; publisher-requested review reissue",
       "pages": 57,
-      "bytes": 1427838,
-      "sha256": "104595c31b36120106fc8a117e0161efc43de05174b1480f59bb33b91f1a9ff7",
+      "bytes": 1420481,
+      "sha256": "1237007ac6457ccc1b453ed9ca67348f6c0ff57f12ed13d60ee2e026a732d947",
       "research_cutoff": "December 1, 2026, 8:57:15 a.m. EST; targeted historical follow-up 12:13:21 p.m. EST; targeted Los Angeles correction 2:12:47 p.m. EST",
       "format_certified": false,
-      "note": "Los Angeles emergency declaration and storm-related service closures, Pacific Surfliner suspension, and confirmed Dallas inbound call disruption; prior findings retained. No material verified change in national hostile posture. Publisher-requested corrected review release. Rolling October 3–December 1 window: 85 provisional incidents (79 documented operational dates/ranges and six older overlaps), eight date-limited disclosures, 11 readiness and one strategic record. LA protective mobilization is counted separately from actual service/access restrictions; rail suspension and Dallas calls are separate dependencies. Historical source/date and full-size visual certification remain incomplete; collection is not exhaustive. Public deployment requires independent verification."
+      "note": "Los Angeles emergency declaration and storm-related service closures, Pacific Surfliner suspension, and confirmed Dallas inbound call disruption; prior findings retained. No material verified change in national hostile posture. Publisher-requested corrected review release. Rolling October 3–December 1 window: 85 provisional incidents (79 documented operational dates/ranges and six older overlaps), eight date-limited disclosures, 11 readiness and one strategic record. LA protective mobilization is counted separately from actual service/access restrictions; rail suspension and Dallas calls are separate dependencies. Historical source/date and full-size visual certification remain incomplete; collection is not exhaustive. Public deployment requires independent verification. R6 removes the redundant collection-status column from the severity heatmap only; collection limitations remain disclosed beneath the table and in methodology. All counts, research cutoff, 57 pages and analytical content are unchanged."
     },
     {
       "date": "2026-11-30",
