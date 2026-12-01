@@ -1,5 +1,8 @@
 # U.S. Domestic Threat & Business Readiness Daily | Production Workflow
 
+> **Controlling user-approved V2 standard, November 30, 2026:** Read [Readiness Intelligence Series V2 frozen standard](../readiness-standards/V2_FROZEN_STANDARD.md) first, together with the [adoption log](../readiness-standards/ADOPTION_STATUS.md). It governs both newsletters through the December 30 review and remains in force until an approved revision. It supersedes conflicting legacy cover/layout/anonymity-within-approved-artwork, fixed-section/page-2-contents, mixed-category, two-calendar-month, register-placement and page-numbering rules below. Apply the same 18 sectors, 15 mechanisms, separate incident/readiness/strategic populations, 60-calendar-day window, definitions and continuous Page X of Y navigation. Preserve daily research, stable IDs, evidence, authorized delivery, Word-first/PDF parity and release validation. Record-level migration is required; prototype totals are not automatically comparable. Routine factual and functional fixes continue; optional redesign waits for review. Each daily run retains its regional scope and unrelated tasks/destinations remain unchanged.
+
+
 **Status:** controlling workflow, November 16, 2026
 **Model:** Adapt Europe Readiness Daily. Its GitHub `WORKFLOW.md`, `FORMAT_STANDARD.md`, October 19, 2026 Revised 1 Word master, and later approved executive-outlook and ten-section structural amendments are the authoritative source for the design and publishing *process*. No new independent article, dashboard, infographic carousel or PDF-first design is authorized.
 **Frequency:** every day including weekends and quiet-news days, America/New_York, scheduled around 8:00 a.m. ET, subject to completion of actual research and validation.

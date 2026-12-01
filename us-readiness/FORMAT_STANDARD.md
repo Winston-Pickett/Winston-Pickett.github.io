@@ -1,5 +1,8 @@
 # U.S. Domestic Readiness | Locked Format Standard
 
+> **Controlling user-approved V2 standard, November 30, 2026:** Read [Readiness Intelligence Series V2 frozen standard](../readiness-standards/V2_FROZEN_STANDARD.md) first, together with the [adoption log](../readiness-standards/ADOPTION_STATUS.md). It governs both newsletters through the December 30 review and remains in force until an approved revision. It supersedes conflicting legacy cover/layout/anonymity-within-approved-artwork, fixed-section/page-2-contents, mixed-category, two-calendar-month, register-placement and page-numbering rules below. Apply the same 18 sectors, 15 mechanisms, separate incident/readiness/strategic populations, 60-calendar-day window, definitions and continuous Page X of Y navigation. Preserve daily research, stable IDs, evidence, authorized delivery, Word-first/PDF parity and release validation. Record-level migration is required; prototype totals are not automatically comparable. Routine factual and functional fixes continue; optional redesign waits for review. Each daily run retains its regional scope and unrelated tasks/destinations remain unchanged.
+
+
 **Status:** Adopt European Readiness Daily's October 19, 2026 Revised 1 Word visual system and its approved November 2026 structural amendments, adapted only for the U.S. market.
 **Read with:** `us-readiness/WORKFLOW.md`, `european-readiness/WORKFLOW.md`, `european-readiness/FORMAT_STANDARD.md`.
 **Visual master:** private approved Europe Readiness Word master, copied to a separately verified U.S. derivative. Do not use a newly designed or PDF-first substitute.
