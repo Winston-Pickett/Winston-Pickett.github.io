@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-01",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-01/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-01_FULL.pdf",
+      "status": "published-review",
+      "revision": "V2 R4 map-corrected full review edition; publisher-directed release",
+      "pages": 55,
+      "bytes": 1394268,
+      "sha256": "6b368d14df53247a29dea63b973cba42df734fc5eb37196a92c0d383dd33b172",
+      "research_cutoff": "December 1, 2026, 8:57:15 a.m. EST; targeted historical follow-up 12:13:21 p.m. EST",
+      "format_certified": false,
+      "note": "Missouri water, Louisiana rail, Oregon power recovery and six retrospective cyber-related disruptions; new executive summary, common matrices and corrected geographic map. No material verified change in national hostile posture. Publisher-directed review release of the complete R4 Word-exported PDF. Rolling October 3–December 1 window: 82 provisional incidents (76 documented operational dates/ranges and six older overlaps), eight date-limited disclosures, 10 readiness and one strategic record. Historical source/date and full-size visual certification remain incomplete; collection is not exhaustive. The PDF retains private/pending wording from production. No claim of finalized V2 certification or real-time visibility."
+    },
+    {
       "date": "2026-11-30",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-11-30/",
