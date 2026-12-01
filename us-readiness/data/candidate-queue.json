@@ -29,7 +29,7 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
       "decision": "Preserve US26-0063; verify operator nomination/capacity and force majeure status before stand-down.",
-      "last_review": "2026-11-30T12:58:43-05:00",
+      "last_review": "2026-12-01T12:57:57-05:00",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -57,7 +57,7 @@
       "first_public_report_timestamp": "2026-11-22 08:22 EST (earliest local report identified in historical test; not necessarily first anywhere)",
       "first_discovery_time": "2026-11-24 prior user referral / morning review; exact first timestamp unavailable",
       "duplicate_check": "November 23 published Word register absent; November 24 private draft already assigns US26-0063; do not create another ID.",
-      "review_status": "SNG listing 712693 for Nov30 reopened; detail unavailable. No revised constraint or full restoration verified.",
+      "review_status": "SNG Dec1 condition listing 712695 posted Nov30 14:22:56 portal time; detail inaccessible. Nov24 restriction historical; no restoration or current capacity verified.",
       "incident_id": "US26-0063",
       "previous_disposition": {
         "status": "qualified_unpublished",
@@ -109,7 +109,7 @@
       ],
       "latest_review_sources": [
         "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712693"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712695"
       ],
       "afternoon_reviews": [
         {
@@ -120,7 +120,38 @@
             "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712692"
           ]
         }
-      ]
+      ],
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-01T12:57:57-05:00",
+          "previous_fields": {
+            "review_status": "SNG listing 712693 for Nov30 reopened; detail unavailable. No revised constraint or full restoration verified.",
+            "latest_review_sources": [
+              "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+              "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712693"
+            ]
+          },
+          "changes": {
+            "primary_sector": "01",
+            "primary_mechanism": "15",
+            "register_class": "incident",
+            "proposed_class": "D2",
+            "operational_status": "unknown/stale",
+            "investigation_status": "open/last known",
+            "review_status": "SNG Dec1 condition listing 712695 posted Nov30 14:22:56 portal time; detail inaccessible. Nov24 restriction historical; no restoration or current capacity verified.",
+            "latest_review_sources": [
+              "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+              "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712695"
+            ]
+          }
+        }
+      ],
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "operational_status": "unknown/stale",
+      "investigation_status": "open/last known"
     },
     {
       "candidate_id": "US-CAND-20261118-SC-WATER",
@@ -1549,7 +1580,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-30T12:58:43-05:00",
+      "last_review": "2026-12-01T12:57:57-05:00",
       "decision": "Preserve proposed US26-0082 D1. Update continuing district generation constraint as follow-up; no separate ID without documented new initiating event. Confirm actual commissioned capacity and site service, not projected restoration.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
       "review_history": [
@@ -1583,15 +1614,42 @@
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
         }
       ],
-      "review_status": "WAPA Nov29 primary release verifies extended rotational service restrictions and recurring equipment problems following Thanksgiving improvement; additional 10 MW planned but not operational in notice; further repair and capacity milestones conditional.",
+      "review_status": "Nov30 Pasquines report corroborates continued weekend rotations, planned additional 10MW and power vessel; no commissioning verified. Existing 0082, not separate new event.",
       "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/29/wapa-advances-multiple-generation-solutions-to-bring-relief-to-st.-thomas-st.-john-additional-10-mw-expected-to-significantly-reduce-rotational-outages"
+        "https://pasquines.us/2026/11/30/wapa-standby-generators-power-vessel-us-virgin-islands-blackouts/"
       ],
       "incident_id": "US26-0082",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register.",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-01T12:57:57-05:00",
+          "previous_fields": {
+            "proposed_class": "D1",
+            "review_status": "WAPA Nov29 primary release verifies extended rotational service restrictions and recurring equipment problems following Thanksgiving improvement; additional 10 MW planned but not operational in notice; further repair and capacity milestones conditional.",
+            "latest_review_sources": [
+              "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/29/wapa-advances-multiple-generation-solutions-to-bring-relief-to-st.-thomas-st.-john-additional-10-mw-expected-to-significantly-reduce-rotational-outages"
+            ]
+          },
+          "changes": {
+            "primary_sector": "01",
+            "primary_mechanism": "08",
+            "register_class": "incident",
+            "proposed_class": "D1",
+            "operational_status": "degraded as of Nov30 secondary report; Dec1 status unverified",
+            "review_status": "Nov30 Pasquines report corroborates continued weekend rotations, planned additional 10MW and power vessel; no commissioning verified. Existing 0082, not separate new event.",
+            "latest_review_sources": [
+              "https://pasquines.us/2026/11/30/wapa-standby-generators-power-vessel-us-virgin-islands-blackouts/"
+            ]
+          }
+        }
+      ],
+      "primary_sector": "01",
+      "primary_mechanism": "08",
+      "register_class": "incident",
+      "operational_status": "degraded as of Nov30 secondary report; Dec1 status unverified"
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -1880,19 +1938,19 @@
     {
       "candidate_id": "US-CAND-20261127-TX-DALLAS-BANDWIDTH",
       "event_name": "Dallas inbound calls from Verizon Wireless",
-      "event_date_local": "Nov27 17:04 EST notice; actual onset unknown",
+      "event_date_local": "2026-11-25 15:49 CST–2026-11-30 07:58 CST (21:49 UTC Nov25–13:58 UTC Nov30); operator postmortem",
       "location": "Dallas TX",
       "region": "South/Central",
       "sector": "Telecom/911",
-      "status": "watch_only",
+      "status": "qualified_unpublished",
       "first_public_source": "https://status.bandwidth.com/incidents/n41t2vmlx4zd",
       "first_public_report_timestamp": "Nov27 17:04 EST",
       "initial_source_type": "72h operator status sweep",
-      "occurrence": "Provider reports investigation into possible inbound call completion problems.",
-      "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
-      "decision": "Retain watch-only, resolved per operator; confirm enterprise call testing",
+      "occurrence": "Postmortem Dec1 04:42 EST confirms inbound calls from Verizon Wireless users to Bandwidth Dallas numbers failed to complete during the documented interval; actual restoration Nov30 13:58 UTC; resolved notice 14:53 EST; investigation ongoing separately.",
+      "continuity_impact": "More than four days of confirmed localized intercarrier call failure; potential missed customer/support calls and service-level exposure. Actual number of calls, 911 effects and financial loss unknown.",
+      "decision": "Include as historical discovery/qualification of existing candidate, not Dec1 new onset; preserve candidate ID and new reserved incident ID. CIO verify actual inbound call tests, audit missed contact/SLA exposure, stand down on verified service.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "2026-12-01T08:53:04-05:00",
+      "last_review": "2026-12-01T12:57:57-05:00",
       "publication_ref": null,
       "afternoon_reviews": [
         {
@@ -1925,8 +1983,8 @@
           ]
         }
       ],
-      "review_status": "Operator notice checked Dec1: resolved Nov30 14:53 EST; no material downstream or 911 disruption established",
-      "root_cause": "Not disclosed",
+      "review_status": "Verified operator postmortem; materially upgraded from possible impact to realized service interruption.",
+      "root_cause": "Not yet disclosed; operator confirms occurrence and recovery, not cause.",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "latest_review_sources": [
@@ -1934,7 +1992,64 @@
       ],
       "additional_sources": [
         "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
-      ]
+      ],
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-01T12:57:57-05:00",
+          "previous_fields": {
+            "status": "watch_only",
+            "event_date_local": "Nov27 17:04 EST notice; actual onset unknown",
+            "occurrence": "Provider reports investigation into possible inbound call completion problems.",
+            "continuity_impact": "Actual failed call count, enterprise/911 impact and root cause not verified.",
+            "root_cause": "Not disclosed",
+            "review_status": "Operator notice checked Dec1: resolved Nov30 14:53 EST; no material downstream or 911 disruption established",
+            "decision": "Retain watch-only, resolved per operator; confirm enterprise call testing",
+            "latest_review_sources": [
+              "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
+            ]
+          },
+          "changes": {
+            "incident_id": "US26-0100",
+            "proposed_incident_id": "US26-0100",
+            "status": "qualified_unpublished",
+            "event_date_local": "2026-11-25 15:49 CST–2026-11-30 07:58 CST (21:49 UTC Nov25–13:58 UTC Nov30); operator postmortem",
+            "occurrence": "Postmortem Dec1 04:42 EST confirms inbound calls from Verizon Wireless users to Bandwidth Dallas numbers failed to complete during the documented interval; actual restoration Nov30 13:58 UTC; resolved notice 14:53 EST; investigation ongoing separately.",
+            "continuity_impact": "More than four days of confirmed localized intercarrier call failure; potential missed customer/support calls and service-level exposure. Actual number of calls, 911 effects and financial loss unknown.",
+            "primary_sector": "04",
+            "primary_mechanism": "15",
+            "register_class": "incident",
+            "proposed_class": "D2",
+            "provisional_severity": "S3",
+            "business_relevance": "R3",
+            "evidence_grade": "E2",
+            "operational_status": "resolved",
+            "investigation_status": "open",
+            "root_cause": "Not yet disclosed; operator confirms occurrence and recovery, not cause.",
+            "review_status": "Verified operator postmortem; materially upgraded from possible impact to realized service interruption.",
+            "decision": "Include as historical discovery/qualification of existing candidate, not Dec1 new onset; preserve candidate ID and new reserved incident ID. CIO verify actual inbound call tests, audit missed contact/SLA exposure, stand down on verified service.",
+            "duplicate_check": "Nov30 full PDF pp4–5,11,46,48 treated Dallas as uncounted watch; Dec1 morning queue retained watch despite resolution; 0100 absent from PDF and queue; adoption R3 max 0099. Reconcile pending master before release.",
+            "latest_review_sources": [
+              "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
+            ],
+            "last_material_update": "2026-12-01T04:42:00-05:00",
+            "qualification_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured"
+          }
+        }
+      ],
+      "incident_id": "US26-0100",
+      "proposed_incident_id": "US26-0100",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "provisional_severity": "S3",
+      "business_relevance": "R3",
+      "evidence_grade": "E2",
+      "operational_status": "resolved",
+      "investigation_status": "open",
+      "duplicate_check": "Nov30 full PDF pp4–5,11,46,48 treated Dallas as uncounted watch; Dec1 morning queue retained watch despite resolution; 0100 absent from PDF and queue; adoption R3 max 0099. Reconcile pending master before release.",
+      "last_material_update": "2026-12-01T04:42:00-05:00",
+      "qualification_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured"
     },
     {
       "candidate_id": "US-CAND-20261129-TX-POWER",
@@ -2219,10 +2334,39 @@
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "duplicate_check": "No Twilio console funding candidate match in queue; distinct from Bandwidth Dallas and previous billing incidents; no new ID.",
-      "review_status": "Direct operator notice, material downstream effects not established.",
-      "decision": "Retain watch; validate alternate billing method and service balances if dependent, qualify only if verified material service loss.",
-      "last_review": "2026-11-30T12:58:43-05:00",
-      "publication_ref": null
+      "review_status": "Twilio Dec1 06:44 PST monitoring; 08:04 PST (11:04 EST) adding funds normal, ongoing stability monitoring. No final closure verified.",
+      "decision": "Retain watch; verify account balances and funding transactions before stand-down; no material downstream service impairment proven.",
+      "last_review": "2026-12-01T12:57:57-05:00",
+      "publication_ref": null,
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-01T12:57:57-05:00",
+          "previous_fields": {
+            "review_status": "Direct operator notice, material downstream effects not established.",
+            "decision": "Retain watch; validate alternate billing method and service balances if dependent, qualify only if verified material service loss."
+          },
+          "changes": {
+            "primary_sector": "04",
+            "primary_mechanism": "09",
+            "register_class": "incident candidate only; not counted",
+            "proposed_class": "D2",
+            "operational_status": "recovering/monitoring",
+            "review_status": "Twilio Dec1 06:44 PST monitoring; 08:04 PST (11:04 EST) adding funds normal, ongoing stability monitoring. No final closure verified.",
+            "decision": "Retain watch; verify account balances and funding transactions before stand-down; no material downstream service impairment proven.",
+            "latest_review_sources": [
+              "https://status.twilio.com/incidents/hzqht4l00lvs"
+            ]
+          }
+        }
+      ],
+      "primary_sector": "04",
+      "primary_mechanism": "09",
+      "register_class": "incident candidate only; not counted",
+      "proposed_class": "D2",
+      "operational_status": "recovering/monitoring",
+      "latest_review_sources": [
+        "https://status.twilio.com/incidents/hzqht4l00lvs"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261129-FL-AIRFLOW",
@@ -2271,15 +2415,44 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "Unknown; no evidence established",
       "duplicate_check": "No matching candidate or Nov30 master event; distinct from WSSC, Spartanburg and prior storm-related localized water notices",
-      "review_status": "Official city source and regional corroboration reviewed December 1",
+      "review_status": "Indexed official Nov30 notice retains localized advisory pending test; local report projected noon lifting, not verified. No Dec1 rescission established.",
       "decision": "Include retrospective incident, not a December 1 onset; retain advisory until verified rescission.",
-      "last_review": "2026-12-01T08:53:04-05:00",
+      "last_review": "2026-12-01T12:57:57-05:00",
       "publication_ref": null,
       "finalization_recheck_20261201": {
         "date_et": "2026-12-01",
         "review": "Municipal direct opening returned verification challenge; indexed municipal notice and opened KCTV Nov 29 report corroborate operational disruption. November 30 municipal update in search index retains localized precautionary advisory; no later rescission established. Keep D2 and do not infer malicious origin.",
         "status": "qualified_unpublished"
-      }
+      },
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-01T12:57:57-05:00",
+          "previous_fields": {
+            "review_status": "Official city source and regional corroboration reviewed December 1"
+          },
+          "changes": {
+            "primary_sector": "02",
+            "primary_mechanism": "15",
+            "register_class": "incident",
+            "proposed_class": "D2",
+            "operational_status": "recovering; localized advisory last verified Nov30",
+            "review_status": "Indexed official Nov30 notice retains localized advisory pending test; local report projected noon lifting, not verified. No Dec1 rescission established.",
+            "latest_review_sources": [
+              "https://cityofesmo.com/index.php/boil-advisory-notice-2/",
+              "https://www.northwestmoinfo.com/local-news/city-of-excelsior-springs-expected-to-lift-boil-order-by-noon-monday/"
+            ]
+          }
+        }
+      ],
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "operational_status": "recovering; localized advisory last verified Nov30",
+      "latest_review_sources": [
+        "https://cityofesmo.com/index.php/boil-advisory-notice-2/",
+        "https://www.northwestmoinfo.com/local-news/city-of-excelsior-springs-expected-to-lift-boil-order-by-noon-monday/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261201-LA-AMTRAK-LAFAYETTE",
@@ -2474,6 +2647,181 @@
       "last_review": "2026-12-01",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261201-CA-SURFLINER-STORM",
+      "incident_id": "US26-0101",
+      "proposed_incident_id": "US26-0101",
+      "event_name": "Pacific Surfliner December 1 severe-weather corridor suspension",
+      "event_date_local": "2026-12-01 PST; exact onset not stated",
+      "location": "Los Angeles–Goleta, California",
+      "region": "West",
+      "sector": "09",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "provisional_severity": "S3",
+      "business_relevance": "R3",
+      "evidence_grade": "E2",
+      "operational_status": "active as of operator advisory; exact resumption not verified",
+      "investigation_status": "NA",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+      "first_public_report_timestamp": "2026-12-01 operator notice; time unavailable",
+      "occurrence": "Operator suspended all service Los Angeles–Goleta for Dec1; passengers already aboard returned to origin, several trains turned back or terminated, four other cancellations announced.",
+      "continuity_impact": "Commuter/staff travel and passenger connections disrupted; rebooking and alternative transport costs possible, no quantified loss.",
+      "root_cause": "Deteriorating storm/weather conditions; separate existing San Clemente signal problems contribute to southern route delays.",
+      "review_status": "Verified operator notice; exact posting time relative to morning cutoff unestablished.",
+      "decision": "Include as separate Dec1 incident (actual suspension, not merely forecast); COO confirm alternate transport and restart before standing down.",
+      "duplicate_check": "Distinct corridor/date/mechanism from US26-0077 Nov26 San Clemente washout and US26-0078 Oct17 track-circuit bus bridge; link related exposure, do not double count southern segment delays. No match in queue or Nov30 PDF baseline; reconcile pending R4.",
+      "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "last_review": "2026-12-01T12:57:57-05:00",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261201-FAA-0028-CAUSE",
+      "incident_id": "US26-0028",
+      "event_name": "FAA November 13 national ground stop: cause follow-up",
+      "event_date_local": "2026-11-13 EST; existing register onset",
+      "location": "National; El Dorado Arkansas implicated",
+      "region": "National/multiregion",
+      "sector": "07",
+      "primary_sector": "07",
+      "primary_mechanism": "10",
+      "secondary_mechanisms": [
+        "09",
+        "08"
+      ],
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "provisional_severity": "S5 (systemic disruption; reconcile existing rating)",
+      "business_relevance": "R3",
+      "evidence_grade": "E2 for contractor statement; hearing accounts corroborated by AP/Reuters",
+      "operational_status": "resolved Nov13; residual impacts historical",
+      "investigation_status": "final forensic finding not established",
+      "status": "published",
+      "first_public_source": "https://apnews.com/article/f81b0904331dafad6133f291e5f531a8",
+      "first_public_report_timestamp": "2026-11-13 initial event; exact timestamp not reverified",
+      "additional_sources": [
+        "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop",
+        "https://www.reuters.com/world/faa-chief-urges-congress-approve-501-billion-air-traffic-control-airports-2026-12-01/",
+        "https://apnews.com/article/f2aaaa3cde2fe6af57298ee59b9bd686",
+        "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/"
+      ],
+      "occurrence": "Existing US26-0028 national ground stop. Nov30 contractor cites router incompatibility compounded by telecom upgrade; Dec1 FAA administrator testimony reported by AP/Reuters identifies problematic installation and fiber fault; competing HPE position and final forensic review remain unresolved.",
+      "continuity_impact": "Change-management and shared-network failure risk; audit staged deployments, rollback, redundant path isolation and logistics contingencies.",
+      "root_cause": "Preliminary supported initiating mechanism human/contractor error (10), secondary technical incompatibility and equipment/path fault. Do not assign definitive legal fault; D1 unchanged.",
+      "review_status": "Major cause clarification after morning cutoff: Dec1 10 a.m. hearing; exact report publication time not captured. Nov30 contractor statement publication hour unknown.",
+      "decision": "Update existing 0028 and preserve earlier mechanism/confidence history; no new incident or outage. Confirm final report and permanent remediation.",
+      "duplicate_check": "Nov30 full PDF p15 explicitly identifies US26-0028 and unresolved final mechanism. New queue entry is a revision link to already published ID, not a count addition.",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
+      "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "last_review": "2026-12-01T12:57:57-05:00",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established"
+    },
+    {
+      "candidate_id": "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+      "incident_id": "US26-0034",
+      "event_name": "Monadnock Community Hospital cyber disruption: ongoing clinical restrictions",
+      "event_date_local": "2026-11-08 operator-confirmed first symptoms, existing onset",
+      "location": "Peterborough/Jaffrey/Antrim NH",
+      "region": "Northeast",
+      "sector": "10",
+      "primary_sector": "10",
+      "primary_mechanism": "15",
+      "secondary_mechanisms": [
+        "04 suspected"
+      ],
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "provisional_severity": "S3 provisional; reconcile existing rating",
+      "business_relevance": "R3",
+      "evidence_grade": "E3 current follow-up quoting hospital",
+      "operational_status": "degraded as of Nov30; Dec1 service status unconfirmed",
+      "investigation_status": "open",
+      "status": "published",
+      "first_public_source": "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
+      "first_public_report_timestamp": "Earlier event coverage not reverified; reviewed Nov17 update",
+      "additional_sources": [
+        "https://www.wmur.com/article/monadnock-hospital-cyber-investigation-11302026/74562585",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-extends-service-cancellations-amid-cyber-outage/",
+        "https://www.ally.security/incidents/monadnock-community-hospital-cyberincident-2026"
+      ],
+      "occurrence": "Nov30 regional reporting says outpatient lab, radiology and major elective surgery postponements continued; phone and online billing restored; Nov29 secondary summary reports fax restored and ambulance diversion continued. No Dec1 restoration notice retrieved.",
+      "continuity_impact": "Care referral capacity, postponed procedures, cash collection timing and rescheduling costs; actual loss unknown.",
+      "root_cause": "Hospital-confirmed cyber incident; hostile mechanism not independently proven; retain H2 pending evidence.",
+      "review_status": "Historical status clarification; primary Nov29 operator notice not independently retrieved, no claim of current outage based solely on open investigation.",
+      "decision": "Refresh 0034, verify hospital's latest direct service advisory before declaring recovery, no new ID.",
+      "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
+      "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "last_review": "2026-12-01T12:57:57-05:00",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established"
+    },
+    {
+      "candidate_id": "US-CAND-20261130-BW-CALL-REPORTING",
+      "event_name": "Bandwidth call reporting data delay",
+      "event_date_local": "2026-11-30 19:18–22:44 EST (Dec1 00:18–03:44 UTC)",
+      "location": "Bandwidth App, US tenant scope not specified",
+      "region": "National/multiregion (provider; footprint unverified)",
+      "sector": "04",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident candidate only; excluded from counted register pending materiality",
+      "proposed_class": "D2",
+      "provisional_severity": "S2",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "operational_status": "resolved",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/incidents/9fjsyl4chbjv",
+      "first_public_report_timestamp": "2026-11-30 22:03 EST",
+      "occurrence": "Operator Dec1 postmortem documents delayed/unqueryable call-report data and limited impact; no calling outage shown.",
+      "continuity_impact": "Possible delayed reconciliation/reporting; no material downstream service loss documented.",
+      "root_cause": "Not disclosed.",
+      "review_status": "Operator postmortem reviewed; resolved notice Nov30 23:14 EST.",
+      "decision": "Watch only; do not count as 911/call failure.",
+      "duplicate_check": "No queue or Nov30 PDF Call Reporting match; distinct from Dallas intercarrier calls.",
+      "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "last_review": "2026-12-01T12:57:57-05:00",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261130-TWILIO-SHORTCODE",
+      "event_name": "Twilio US/Canada short-code SMS delivery delays",
+      "event_date_local": "2026-11-30 PST, exact onset unknown; resolved Dec1 01:24 PST",
+      "location": "US carrier network including Puerto Rico Liberty; Canada scope not quantified",
+      "region": "National/multiregion + territories",
+      "sector": "04",
+      "primary_sector": "04",
+      "primary_mechanism": "13",
+      "register_class": "incident candidate only; not counted pending materiality",
+      "proposed_class": "D1",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "operational_status": "resolved",
+      "status": "watch_only",
+      "first_public_source": "https://status.twilio.com/incidents/fwr5h92x09qt",
+      "first_public_report_timestamp": "2026-11-30 09:59 PST (12:59 EST; 17:59 UTC)",
+      "occurrence": "Operator documented congestion-related queues/delivery delays including Liberty PR and Appalachian Wireless; Dec1 01:24 PST operator declared resolved.",
+      "continuity_impact": "Possible time-sensitive verification/notification delays; no quantified downstream material loss, emergency impact or widespread major-carrier outage shown.",
+      "root_cause": "Operator attributed to capacity shortage during high traffic.",
+      "review_status": "Operator incident history reviewed, distinct from generic holiday alert and console billing watch.",
+      "decision": "Watch-only pending evidence of material impact; verify delivery SLAs and fallback methods for exposed tenants.",
+      "duplicate_check": "No queue or Nov30 PDF Short-Code match; distinct from Twilio add-funds and Dallas.",
+      "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "last_review": "2026-12-01T12:57:57-05:00",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
       "publication_ref": null
     }
   ],
@@ -2991,7 +3339,46 @@
       ],
       "publication_gap": "Public homepage returns Nov 27; Nov 30 dated page cache miss; local DNS resolution failed. No new public release.",
       "next_action": "Integrate six IDs and correct TAKKT/Falls City date basis in R3; historical audit and release checks remain open."
+    },
+    {
+      "scan_date": "2026-12-01",
+      "scan_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "cutoff": "2026-12-01T12:57:57-05:00",
+      "window": "October 3–December 1 inclusive; 72h prior Nov28 afternoon; 7-day retrospective Nov25–Dec1; older relevant updates retained",
+      "baseline": "Nov30 dated public page and 50-page PDF now independently opened, cover screenshot and register excerpts reviewed; homepage cached Nov27, cache-busted request failed. Nov30 PDF confirms 84 legacy records, not certified V2. Dec1 morning cutoff 08:57:15 EST, R3/R4 private pending 82 provisional incidents + 10 readiness + 1 strategic per adoption log; no independent private master review this scan. No reset or claim of complete duplicate reconciliation.",
+      "source_checks": {
+        "10": "NC partial: HHS press listing latest Nov24; Monadnock Nov30 reporting, primary current hospital advisory unverified; other hospital operators not comprehensively checked",
+        "11": "NC partial: industrial category searches and CSB news index accessed, no comprehensive facility review",
+        "12": "NC partial: USDA FSIS 403, FDA recall landing page accessed but no complete recall review",
+        "13": "NC partial: CSB news index and NRC download inaccessible, hazmat category searches limited",
+        "14": "NC: no dedicated commercial/retail operator sweep",
+        "15": "NC partial: broad state/local emergency category searches; no systematic official local sweep",
+        "16": "NC partial: RedSky history, FEMA 403, weather alert mirrors; local PSAPs incomplete",
+        "17": "NC: defense releases 403; no systematic military operator review",
+        "18": "NC partial: weather alert mirror and cross-sector category searches; warnings not actual disruptions",
+        "01": "NC partial: SNG listing direct, detail inaccessible; PHMSA newsroom latest Nov3; National Response Center home linked CY26.xlsx but unsupported web retrieval; DOE Nov30 order already readiness; USVI Nov30 secondary; Oregon local update no all-clear",
+        "02": "NC partial: Excelsior Springs city indexed and local reports; wider regional utility/wastewater search inconclusive",
+        "03": "NC: NRC nuclear event page 403",
+        "04": "NC partial: Bandwidth current/history and two direct incident pages; RedSky official history Dec1 no reports, prior week maintenance; Twilio histories and direct short-code notice; broader carrier/PSAP coverage incomplete",
+        "05": "NC partial: Google Cloud current 09:39 PST no broad severe incident and history sampled; AWS blank, Azure stale Sep, CISA 403",
+        "06": "NC partial: Marqeta history Nov25–Dec1 no listed incidents; Stripe loading, FDIC 403; other payment providers unassessed",
+        "07": "NC partial: FAA current advisory timeout; L3Harris Nov30 and AP/Reuters Dec1 hearing; O'Hare prior event recheck",
+        "08": "NC: USCG releases 403, port-operator review incomplete",
+        "09": "NC partial: Pacific Surfliner actual suspension and other advisories; Brightline Nov2 and Nov20 restored notices, BNSF/CSX inaccessible paths; rail and road operators incomplete"
+      },
+      "region_sector_coverage": {
+        "Northeast": "Partial 02/04/10/15/16 category; hospital verified follow-up; remaining cells NC",
+        "Southeast": "Partial 01/02/09/11/13/16 searches, SNG and Brightline; remaining cells NC",
+        "Midwest": "Partial 02/07/10/11/13/16 searches, Excelsior and O'Hare; remaining cells NC",
+        "South/Central": "Partial 01/04/07/11/13 category, Dallas and Arkansas FAA cause; remaining cells NC",
+        "West": "Partial 01/07/09/16/18; OR/CA and Alaska warning, Hawaii stale Nov21 notice; remaining cells NC",
+        "National/multiregion": "Partial 01/04/05/06/07/10/11/12/13/15/16/17/18 source attempts; remaining cells NC",
+        "Territories": "Partial Puerto Rico Liberty SMS and LUMA context; USVI generation; Guam/CNMI weather mirror only, American Samoa not substantively assessed; all cells NC"
+      },
+      "historical_discoveries": "Dallas existing watch promoted to historical qualifying 0100; separate Dec1 rail 0101; 0028 cause and 0034 clinical status updates preserve IDs. Two watch-only new candidates. No detection delay exact because per-result timestamps not captured.",
+      "publication_gap": "Dated Nov30 page and PDF now accessible, homepage still shows Nov27 from yesterday crawl; cache-busted fetch inaccessible; Dec1 not released per adoption. No manifest or issue change. Map release gate remains mandatory, not assessed for release in exception-only run.",
+      "next_action": "Integrate 0100/0101 and 0028/0034 changes into next authorized validated master; recheck R4 duplicate/classification and current service; finish missing source coverage and live homepage verification, map gate. Do not publish or email."
     }
   ],
-  "latest_review": "2026-12-01T08:53:04-05:00"
+  "latest_review": "2026-12-01T12:57:57-05:00"
 }
