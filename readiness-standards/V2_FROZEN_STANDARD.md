@@ -20,6 +20,7 @@ Keep the established research rigor, mandatory regional strategic analysis, Word
 
 - Preserve each exact original LinkedIn header graphic, including portrait and embedded publication identity, at its original 16:9 aspect ratio. Do not crop, stretch, regenerate or redraw it.
 - Place it on page 1 above the edition date, key metrics, executive judgment and management priorities. Do not add a decorative cover that delays the executive content.
+- On page 1 of BOTH U.S. and European LinkedIn/abbreviated editions, show the permanent public publication URL in full as a clickable, readable line in the top identification area, directly after the edition date/research cutoff and before the awareness disclaimer and metric strip, matching the established U.S. example. U.S.: `https://winston-pickett.github.io/us-readiness/`; Europe: `https://winston-pickett.github.io/european-readiness/`. Do not replace the text with a generic "link in comments" or bury it in the footer. Apply consistently to the Word master/PDF derivatives where that top identification block is used. This is a user-requested presentation consistency correction dated December 1, 2026, not discretionary redesign.
 - Use the accepted U.S. navy/gold accents and European blue accents. Use the same analytical colors and definitions in both editions.
 - Repeat only a compact masthead on subsequent pages. Keep body pages light, legible and suitable for printing.
 - Preserve the explicit statement: "Public-source awareness and planning brief. Not an official intelligence bulletin."
