@@ -11,13 +11,13 @@
       "page": "/us-readiness/2026-12-01/",
       "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-01_FULL.pdf",
       "status": "published-review",
-      "revision": "V2 R4 map-corrected full review edition; publisher-directed release",
-      "pages": 55,
-      "bytes": 1394268,
-      "sha256": "6b368d14df53247a29dea63b973cba42df734fc5eb37196a92c0d383dd33b172",
-      "research_cutoff": "December 1, 2026, 8:57:15 a.m. EST; targeted historical follow-up 12:13:21 p.m. EST",
+      "revision": "V2 R5 Los Angeles correction; publisher-requested review reissue",
+      "pages": 57,
+      "bytes": 1427838,
+      "sha256": "104595c31b36120106fc8a117e0161efc43de05174b1480f59bb33b91f1a9ff7",
+      "research_cutoff": "December 1, 2026, 8:57:15 a.m. EST; targeted historical follow-up 12:13:21 p.m. EST; targeted Los Angeles correction 2:12:47 p.m. EST",
       "format_certified": false,
-      "note": "Missouri water, Louisiana rail, Oregon power recovery and six retrospective cyber-related disruptions; new executive summary, common matrices and corrected geographic map. No material verified change in national hostile posture. Publisher-directed review release of the complete R4 Word-exported PDF. Rolling October 3–December 1 window: 82 provisional incidents (76 documented operational dates/ranges and six older overlaps), eight date-limited disclosures, 10 readiness and one strategic record. Historical source/date and full-size visual certification remain incomplete; collection is not exhaustive. The PDF retains private/pending wording from production. No claim of finalized V2 certification or real-time visibility."
+      "note": "Los Angeles emergency declaration and storm-related service closures, Pacific Surfliner suspension, and confirmed Dallas inbound call disruption; prior findings retained. No material verified change in national hostile posture. Publisher-requested corrected review release. Rolling October 3–December 1 window: 85 provisional incidents (79 documented operational dates/ranges and six older overlaps), eight date-limited disclosures, 11 readiness and one strategic record. LA protective mobilization is counted separately from actual service/access restrictions; rail suspension and Dallas calls are separate dependencies. Historical source/date and full-size visual certification remain incomplete; collection is not exhaustive. Public deployment requires independent verification."
     },
     {
       "date": "2026-11-30",
