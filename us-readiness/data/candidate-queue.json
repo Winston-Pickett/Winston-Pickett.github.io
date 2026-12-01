@@ -2049,7 +2049,8 @@
       "investigation_status": "open",
       "duplicate_check": "Nov30 full PDF pp4–5,11,46,48 treated Dallas as uncounted watch; Dec1 morning queue retained watch despite resolution; 0100 absent from PDF and queue; adoption R3 max 0099. Reconcile pending master before release.",
       "last_material_update": "2026-12-01T04:42:00-05:00",
-      "qualification_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured"
+      "qualification_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
+      "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master"
     },
     {
       "candidate_id": "US-CAND-20261129-TX-POWER",
@@ -2361,12 +2362,13 @@
       ],
       "primary_sector": "04",
       "primary_mechanism": "09",
-      "register_class": "incident candidate only; not counted",
+      "register_class": "incident",
       "proposed_class": "D2",
       "operational_status": "recovering/monitoring",
       "latest_review_sources": [
         "https://status.twilio.com/incidents/hzqht4l00lvs"
-      ]
+      ],
+      "register_eligibility": "watch_only; excluded from incident denominator until evidence establishes materiality"
     },
     {
       "candidate_id": "US-CAND-20261129-FL-AIRFLOW",
@@ -2680,7 +2682,8 @@
       "last_review": "2026-12-01T12:57:57-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "publication_ref": null
+      "publication_ref": null,
+      "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master"
     },
     {
       "candidate_id": "US-CAND-20261201-FAA-0028-CAUSE",
@@ -2773,7 +2776,7 @@
       "sector": "04",
       "primary_sector": "04",
       "primary_mechanism": "15",
-      "register_class": "incident candidate only; excluded from counted register pending materiality",
+      "register_class": "incident",
       "proposed_class": "D2",
       "provisional_severity": "S2",
       "business_relevance": "R2",
@@ -2792,7 +2795,8 @@
       "last_review": "2026-12-01T12:57:57-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "publication_ref": null
+      "publication_ref": null,
+      "register_eligibility": "watch_only; excluded from incident denominator until evidence establishes materiality"
     },
     {
       "candidate_id": "US-CAND-20261130-TWILIO-SHORTCODE",
@@ -2803,7 +2807,7 @@
       "sector": "04",
       "primary_sector": "04",
       "primary_mechanism": "13",
-      "register_class": "incident candidate only; not counted pending materiality",
+      "register_class": "incident",
       "proposed_class": "D1",
       "provisional_severity": "NR",
       "business_relevance": "R2",
@@ -2822,7 +2826,8 @@
       "last_review": "2026-12-01T12:57:57-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "publication_ref": null
+      "publication_ref": null,
+      "register_eligibility": "watch_only; excluded from incident denominator until evidence establishes materiality"
     }
   ],
   "scan_log": [
