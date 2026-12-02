@@ -3048,11 +3048,25 @@
       "foreign_warfare_attribution": "none established",
       "review_status": "Verified county original plus independent reporting; historical discovery of Dec 1 occurrence after prior review cutoff or omitted from it (exact publication time unknown).",
       "duplicate_check": "No Ventura mention in Dec 1 full PDF; queue has LA US26-0102 and rail US26-0101, separate affected wastewater dependency and linked regional storm; do not double-count LA storm consequences. Numeric ID pending Dec 2 private master reconciliation.",
-      "decision": "Include one wastewater incident pending cross-edition reconciliation; operations/EHS review wastewater restrictions, alternate arrangements and beach reopening. No separate counts for each reported release without plant-level corroboration.",
+      "decision": "Included in private December 2 review as proposed US26-0103; retain qualified_unpublished status pending release, actual onset Dec 1, distinct wastewater dependency linked to US26-0102. Reopening unverified.",
       "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
       "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
       "last_review": "2026-12-02T12:58:00-05:00",
-      "publication_ref": null
+      "publication_ref": null,
+      "proposed_incident_id": "US26-0103",
+      "private_master_incident_id": "US26-0103",
+      "private_master_ref": "https://drive.google.com/file/d/1mUFr_lMAgbgX-TyXFV1-fAgH9jJfiiMn/view",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-02",
+          "review": "Reconciled against Dec 1 R6 private full Word and R5 structured register; proposed 0103 in December 2 private review. No recovered December 2 morning master; public release pending. County indexed alert and Dec 1 sampling page retrieved; independent local reporting corroborates material wastewater disruption. Not a new Dec 2 onset.",
+          "sources": [
+            "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/",
+            "https://rma.venturacounty.gov/divisions/environmental-health/ocean-water-quality-sampling-results/",
+            "https://www.latimes.com/california/story/2026-12-01/ventura-county-reeling-amid-deluge-overflowing-sewage-possible-fatality"
+          ]
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261202-OK-TULSA-BANDWIDTH",
@@ -3751,6 +3765,20 @@
       ],
       "publication_gap": "Dec 2 edition not listed or recovered; Dec 1 homepage and 57-page PDF independently retrieved, dated page direct open failed. Page 5 screenshot shows geographic basemap, international/state boundaries, class legend, scale, attribution; no new release certification. No public edition changes.",
       "next_action": "Reconcile Dec 2 morning cutoff and master before assigning numeric ID; preserve all historical records; verify Ventura reopening and other stale status, complete NC source sweeps. No issue release/email."
+    },
+    {
+      "scan_date": "2026-12-02",
+      "scan_time": "Targeted private edition reconstruction after user request; exact completion retrieval times not instrumented",
+      "baseline": "Actual December 1 R6 full Word and R5 structured register; 85 provisional incidents plus Ventura minus US26-0008 (Oct 3 recovery predates Oct 4 window) = 85 (80 dated and 5 overlaps); H1 11 H2 8 D1 40 D2 26; 11 readiness, 1 strategic and 8 date-limited separate. All historic IDs preserved. Dec 2 morning master unrecovered.",
+      "new_candidates": [
+        "US26-0103 (proposed; private only)"
+      ],
+      "source_checks": [
+        "Ventura indexed county release and sampling update, independent regional reports, Pacific Surfliner dated notice, Bandwidth postmortem, historical Springville and BNSF overlap evidence"
+      ],
+      "regional_coverage": "Targeted rechecks only, not a repeated national scan. Recorded afternoon collection NC across all groups.",
+      "publication_gap": "Full review Word and 58-page PDF plus 12-page-render LinkedIn image-table Word and structured JSON saved privately. Map checked in render. Continuous page sequence, 85 unique Appendix A IDs, selectable master tables, 382 PDF hyperlinks and 171 bookmarks checked; complete readable-size visual and historical source audit incomplete. No public issue or manifest change.",
+      "next_action": "Retain pending release until authorized and remaining gates passed."
     }
   ],
   "latest_review": "2026-12-02T12:58:00-05:00"
