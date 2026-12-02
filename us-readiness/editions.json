@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-02",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-02/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-02_FULL.pdf",
+      "status": "published-review",
+      "revision": "V2 afternoon review; publisher-directed release",
+      "pages": 58,
+      "bytes": 1473657,
+      "sha256": "e135398e7c72e4bd807b145887f3b673be47ee65b4fdfc11b62e7940fe30897b",
+      "research_cutoff": "December 2, 2026, 12:58 p.m. EST afternoon checkpoint; targeted rechecks; morning cutoff unrecovered",
+      "format_certified": false,
+      "note": "Ventura County wastewater releases and coastal closures, Los Angeles storm-related access and delivery restrictions, Dallas calling recovery and FAA cause clarification. No newly verified coordinated hostile activity. Publisher-directed review release. October 4 through December 2: 85 provisional incident records (80 dated or date-range records and five earlier overlaps), eight date-limited disclosures, 11 readiness and one strategic record. Ventura wastewater US26-0103 is a historical discovery of a December 1 occurrence; Des Moines rail US26-0008 aged off after October 3 restoration. The missing December 2 morning master was reconstructed from December 1 R6 and recorded afternoon findings. Collection is incomplete; full historical source and individual readable-size page certification remain outstanding. The PDF is preserved as prepared, including its pre-release wording. 382 PDF link annotations; 171 bookmarks."
+    },
+    {
       "date": "2026-12-01",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-01/",
