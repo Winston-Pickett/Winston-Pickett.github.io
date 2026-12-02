@@ -1,6 +1,18 @@
 import fs from "node:fs";
 import path from "node:path";
 
+function hasCssRule(css, requiredRule) {
+  const [, selector, declarations] = requiredRule.match(/^([^{}]+)\{([^{}]+)\}$/);
+  const normalize = value => value.trim().replace(/\s*:\s*/, ":");
+  const required = declarations.split(";").filter(Boolean).map(normalize);
+  const withoutComments = css.replace(/\/\*[\s\S]*?\*\//g, "");
+  return [...withoutComments.matchAll(/([^{}]+)\{([^{}]*)\}/g)].some(([, selectors, body]) => {
+    const matchesSelector = selectors.split(",").some(item => item.trim() === selector);
+    const actual = body.split(";").filter(Boolean).map(normalize);
+    return matchesSelector && required.every(declaration => actual.includes(declaration));
+  });
+}
+
 const root = process.cwd();
 const standard = JSON.parse(fs.readFileSync(path.join(root, "site-standard.json"), "utf8"));
 const failures = [];
@@ -47,7 +59,7 @@ if (!cssMatch) {
       ".home-page .scenario-visual{min-height:540px}",
       ".insights-page .site-header{height:76px}"
     ]) {
-      if (!css.includes(rule)) failures.push(`stylesheet: locked rule changed or missing: ${rule}`);
+      if (!hasCssRule(css, rule)) failures.push(`stylesheet: locked rule changed or missing: ${rule}`);
     }
   }
 }
@@ -62,3 +74,4 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(`Published site standard verified across ${standard.protectedPages.length} pages.`);
+
