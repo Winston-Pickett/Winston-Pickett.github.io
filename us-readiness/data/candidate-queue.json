@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -29,7 +29,7 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
       "decision": "Preserve US26-0063; verify operator nomination/capacity and force majeure status before stand-down.",
-      "last_review": "2026-12-01T12:57:57-05:00",
+      "last_review": "2026-12-02T12:58:00-05:00",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -57,7 +57,7 @@
       "first_public_report_timestamp": "2026-11-22 08:22 EST (earliest local report identified in historical test; not necessarily first anywhere)",
       "first_discovery_time": "2026-11-24 prior user referral / morning review; exact first timestamp unavailable",
       "duplicate_check": "November 23 published Word register absent; November 24 private draft already assigns US26-0063; do not create another ID.",
-      "review_status": "SNG Dec1 condition listing 712695 posted Nov30 14:22:56 portal time; detail inaccessible. Nov24 restriction historical; no restoration or current capacity verified.",
+      "review_status": "Dec 2 condition listing 712698 posted Dec 1 14:10:19 portal time; detail inaccessible. Nov 24 constraint is historical, not current flow. No verified restoration.",
       "incident_id": "US26-0063",
       "previous_disposition": {
         "status": "qualified_unpublished",
@@ -109,7 +109,7 @@
       ],
       "latest_review_sources": [
         "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712695"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712698"
       ],
       "afternoon_reviews": [
         {
@@ -143,6 +143,25 @@
               "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
               "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712695"
             ]
+          }
+        },
+        {
+          "review_time": "2026-12-02T12:58:00-05:00",
+          "previous_fields": {
+            "review_status": "SNG Dec1 condition listing 712695 posted Nov30 14:22:56 portal time; detail inaccessible. Nov24 restriction historical; no restoration or current capacity verified.",
+            "latest_review_sources": [
+              "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+              "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712695"
+            ],
+            "operational_status": "unknown/stale"
+          },
+          "changes": {
+            "review_status": "Dec 2 condition listing 712698 posted Dec 1 14:10:19 portal time; detail inaccessible. Nov 24 constraint is historical, not current flow. No verified restoration.",
+            "latest_review_sources": [
+              "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+              "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712698"
+            ],
+            "operational_status": "unknown/stale"
           }
         }
       ],
@@ -1580,8 +1599,8 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-01T12:57:57-05:00",
-      "decision": "Preserve proposed US26-0082 D1. Update continuing district generation constraint as follow-up; no separate ID without documented new initiating event. Confirm actual commissioned capacity and site service, not projected restoration.",
+      "last_review": "2026-12-02T12:58:00-05:00",
+      "decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
       "review_history": [
         {
@@ -1614,11 +1633,12 @@
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
         }
       ],
-      "review_status": "Nov30 Pasquines report corroborates continued weekend rotations, planned additional 10MW and power vessel; no commissioning verified. Existing 0082, not separate new event.",
+      "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
       "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
-        "https://pasquines.us/2026/11/30/wapa-standby-generators-power-vessel-us-virgin-islands-blackouts/"
+        "https://usvinetwork.com/power",
+        "https://www.wapa.vi/"
       ],
       "incident_id": "US26-0082",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
@@ -1644,12 +1664,32 @@
               "https://pasquines.us/2026/11/30/wapa-standby-generators-power-vessel-us-virgin-islands-blackouts/"
             ]
           }
+        },
+        {
+          "review_time": "2026-12-02T12:58:00-05:00",
+          "previous_fields": {
+            "operational_status": "degraded as of Nov30 secondary report; Dec1 status unverified",
+            "review_status": "Nov30 Pasquines report corroborates continued weekend rotations, planned additional 10MW and power vessel; no commissioning verified. Existing 0082, not separate new event.",
+            "latest_review_sources": [
+              "https://pasquines.us/2026/11/30/wapa-standby-generators-power-vessel-us-virgin-islands-blackouts/"
+            ],
+            "decision": "Preserve proposed US26-0082 D1. Update continuing district generation constraint as follow-up; no separate ID without documented new initiating event. Confirm actual commissioned capacity and site service, not projected restoration."
+          },
+          "changes": {
+            "operational_status": "degraded at Dec 2 07:51 AST secondary tracker snapshot; direct operator verification unavailable",
+            "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
+            "latest_review_sources": [
+              "https://usvinetwork.com/power",
+              "https://www.wapa.vi/"
+            ],
+            "decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication."
+          }
         }
       ],
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "degraded as of Nov30 secondary report; Dec1 status unverified"
+      "operational_status": "degraded at Dec 2 07:51 AST secondary tracker snapshot; direct operator verification unavailable"
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -2417,9 +2457,9 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "Unknown; no evidence established",
       "duplicate_check": "No matching candidate or Nov30 master event; distinct from WSSC, Spartanburg and prior storm-related localized water notices",
-      "review_status": "Indexed official Nov30 notice retains localized advisory pending test; local report projected noon lifting, not verified. No Dec1 rescission established.",
+      "review_status": "City notice reopened: testing and conditional lifting, not an actual rescission. No newer official confirmation located.",
       "decision": "Include retrospective incident, not a December 1 onset; retain advisory until verified rescission.",
-      "last_review": "2026-12-01T12:57:57-05:00",
+      "last_review": "2026-12-02T12:58:00-05:00",
       "publication_ref": null,
       "finalization_recheck_20261201": {
         "date_et": "2026-12-01",
@@ -2444,16 +2484,33 @@
               "https://www.northwestmoinfo.com/local-news/city-of-excelsior-springs-expected-to-lift-boil-order-by-noon-monday/"
             ]
           }
+        },
+        {
+          "review_time": "2026-12-02T12:58:00-05:00",
+          "previous_fields": {
+            "operational_status": "recovering; localized advisory last verified Nov30",
+            "review_status": "Indexed official Nov30 notice retains localized advisory pending test; local report projected noon lifting, not verified. No Dec1 rescission established.",
+            "latest_review_sources": [
+              "https://cityofesmo.com/index.php/boil-advisory-notice-2/",
+              "https://www.northwestmoinfo.com/local-news/city-of-excelsior-springs-expected-to-lift-boil-order-by-noon-monday/"
+            ]
+          },
+          "changes": {
+            "operational_status": "unknown/stale; local advisory last verified Nov 30",
+            "review_status": "City notice reopened: testing and conditional lifting, not an actual rescission. No newer official confirmation located.",
+            "latest_review_sources": [
+              "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
+            ]
+          }
         }
       ],
       "primary_sector": "02",
       "primary_mechanism": "15",
       "register_class": "incident",
       "proposed_class": "D2",
-      "operational_status": "recovering; localized advisory last verified Nov30",
+      "operational_status": "unknown/stale; local advisory last verified Nov 30",
       "latest_review_sources": [
-        "https://cityofesmo.com/index.php/boil-advisory-notice-2/",
-        "https://www.northwestmoinfo.com/local-news/city-of-excelsior-springs-expected-to-lift-boil-order-by-noon-monday/"
+        "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
       ]
     },
     {
@@ -2667,7 +2724,7 @@
       "provisional_severity": "S3",
       "business_relevance": "R3",
       "evidence_grade": "E2",
-      "operational_status": "active as of operator advisory; exact resumption not verified",
+      "operational_status": "unknown/stale; Dec 1 suspension verified, Dec 2 resumption not verified",
       "investigation_status": "NA",
       "status": "qualified_unpublished",
       "first_public_source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
@@ -2675,15 +2732,36 @@
       "occurrence": "Operator suspended all service Los Angeles–Goleta for Dec1; passengers already aboard returned to origin, several trains turned back or terminated, four other cancellations announced.",
       "continuity_impact": "Commuter/staff travel and passenger connections disrupted; rebooking and alternative transport costs possible, no quantified loss.",
       "root_cause": "Deteriorating storm/weather conditions; separate existing San Clemente signal problems contribute to southern route delays.",
-      "review_status": "Verified operator notice; exact posting time relative to morning cutoff unestablished.",
+      "review_status": "Operator advisory remains dated Dec 1; Dec 2 regional article describes Dec 1 suspension, not new onset or restart.",
       "decision": "Include as separate Dec1 incident (actual suspension, not merely forecast); COO confirm alternate transport and restart before standing down.",
       "duplicate_check": "Distinct corridor/date/mechanism from US26-0077 Nov26 San Clemente washout and US26-0078 Oct17 track-circuit bus bridge; link related exposure, do not double count southern segment delays. No match in queue or Nov30 PDF baseline; reconcile pending R4.",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-01T12:57:57-05:00",
+      "last_review": "2026-12-02T12:58:00-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "publication_ref": null,
-      "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master"
+      "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-02T12:58:00-05:00",
+          "previous_fields": {
+            "operational_status": "active as of operator advisory; exact resumption not verified",
+            "review_status": "Verified operator notice; exact posting time relative to morning cutoff unestablished."
+          },
+          "changes": {
+            "operational_status": "unknown/stale; Dec 1 suspension verified, Dec 2 resumption not verified",
+            "review_status": "Operator advisory remains dated Dec 1; Dec 2 regional article describes Dec 1 suspension, not new onset or restart.",
+            "latest_review_sources": [
+              "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+              "https://www.edhat.com/california/news/southern-california-storm-flooding-pacific-surfliner/"
+            ]
+          }
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://www.edhat.com/california/news/southern-california-storm-flooding-pacific-surfliner/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261201-FAA-0028-CAUSE",
@@ -2745,7 +2823,7 @@
       "provisional_severity": "S3 provisional; reconcile existing rating",
       "business_relevance": "R3",
       "evidence_grade": "E3 current follow-up quoting hospital",
-      "operational_status": "degraded as of Nov30; Dec1 service status unconfirmed",
+      "operational_status": "unknown/stale after Nov 30; full restoration not verified",
       "investigation_status": "open",
       "status": "published",
       "first_public_source": "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
@@ -2758,14 +2836,35 @@
       "occurrence": "Nov30 regional reporting says outpatient lab, radiology and major elective surgery postponements continued; phone and online billing restored; Nov29 secondary summary reports fax restored and ambulance diversion continued. No Dec1 restoration notice retrieved.",
       "continuity_impact": "Care referral capacity, postponed procedures, cash collection timing and rescheduling costs; actual loss unknown.",
       "root_cause": "Hospital-confirmed cyber incident; hostile mechanism not independently proven; retain H2 pending evidence.",
-      "review_status": "Historical status clarification; primary Nov29 operator notice not independently retrieved, no claim of current outage based solely on open investigation.",
+      "review_status": "Search returned Nov 23–24 reports and no newer official all-clear. Investigation and clinical restoration separate.",
       "decision": "Refresh 0034, verify hospital's latest direct service advisory before declaring recovery, no new ID.",
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-01T12:57:57-05:00",
+      "last_review": "2026-12-02T12:58:00-05:00",
       "malicious_evidence": "None established",
-      "foreign_warfare_attribution": "None established"
+      "foreign_warfare_attribution": "None established",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-02T12:58:00-05:00",
+          "previous_fields": {
+            "operational_status": "degraded as of Nov30; Dec1 service status unconfirmed",
+            "review_status": "Historical status clarification; primary Nov29 operator notice not independently retrieved, no claim of current outage based solely on open investigation."
+          },
+          "changes": {
+            "operational_status": "unknown/stale after Nov 30; full restoration not verified",
+            "review_status": "Search returned Nov 23–24 reports and no newer official all-clear. Investigation and clinical restoration separate.",
+            "latest_review_sources": [
+              "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-extends-service-cancellations-amid-cyber-outage/",
+              "https://www.nhpr.org/nh-news/2026-11-23/cyber-incident-monadnock-community-hospital-peterborough-newhampshire"
+            ]
+          }
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-extends-service-cancellations-amid-cyber-outage/",
+        "https://www.nhpr.org/nh-news/2026-11-23/cyber-incident-monadnock-community-hospital-peterborough-newhampshire"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261130-BW-CALL-REPORTING",
@@ -2844,7 +2943,7 @@
       "provisional_severity": "S4",
       "business_relevance": "R4",
       "evidence_grade": "E1",
-      "operational_status": "degraded",
+      "operational_status": "degraded at last reports; Dec 2 full recovery unverified",
       "status": "qualified_unpublished",
       "first_public_source": "https://lacounty.gov/emergency/",
       "first_public_report_timestamp": "Nov 30 official announcement; Reuters Nov 30 20:30 EST",
@@ -2854,15 +2953,44 @@
         "https://www.reuters.com/business/environment/southern-california-braces-widespread-flooding-cyclonic-storm-2026-12-01/"
       ],
       "occurrence": "County emergency page documents closures of parks, offices and some schools, reduced staffing and alternate services; mandatory restrictions in affected evacuation areas. Reuters corroborates closures and protective orders.",
-      "continuity_impact": "Staffing, public service, commercial venue and access restrictions. Actual storm-caused damage, power loss, transport loss and dollar impact not yet measured; separate rail record US26-0101.",
+      "continuity_impact": "Actual storm-related road, commercial and public service closures; company spokesperson confirmed DoorDash suspensions from Nov 30 17:30 PST in eight named communities, extended to Dec 2 09:00 PST subject to conditions. Dec 2 reporting describes power and flight disruptions; no audited business losses or current all-clear.",
       "root_cause": "Environmental hazard prompted implemented service/access restrictions; no malicious action reported.",
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 user-raised omission; exact initial time not captured",
-      "last_review": "2026-12-01T14:12:47-05:00",
-      "decision": "Include as one multi-agency disruption; distinguish pre-cutoff order/closure announcements and later county updates. Linked readiness record US26-RDY-LA-2026-11-30",
+      "last_review": "2026-12-02T12:58:00-05:00",
+      "decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs.",
       "duplicate_check": "No LA storm-closure identity in prior queue; US26-0101 distinct actual rail suspension; US26-0091 Oregon distinct geography",
-      "publication_ref": null
+      "publication_ref": null,
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-02T12:58:00-05:00",
+          "previous_fields": {
+            "operational_status": "degraded",
+            "continuity_impact": "Staffing, public service, commercial venue and access restrictions. Actual storm-caused damage, power loss, transport loss and dollar impact not yet measured; separate rail record US26-0101.",
+            "decision": "Include as one multi-agency disruption; distinguish pre-cutoff order/closure announcements and later county updates. Linked readiness record US26-RDY-LA-2026-11-30"
+          },
+          "changes": {
+            "operational_status": "degraded at last reports; Dec 2 full recovery unverified",
+            "continuity_impact": "Actual storm-related road, commercial and public service closures; company spokesperson confirmed DoorDash suspensions from Nov 30 17:30 PST in eight named communities, extended to Dec 2 09:00 PST subject to conditions. Dec 2 reporting describes power and flight disruptions; no audited business losses or current all-clear.",
+            "review_status": "Dec 1 city report confirms evacuation orders increased from approximately 215 to 217 properties; Dec 2 reporting confirms realized storm impacts. DoorDash reopening not verified. Ventura wastewater release separately queued by distinct affected dependency.",
+            "latest_review_sources": [
+              "https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles",
+              "https://www.the-independent.com/news/world/americas/doordash-los-angeles-storm-suspension-b3094780.html",
+              "https://people.com/doordash-temporarily-suspends-service-in-los-angeles-amid-severe-storms-12292938",
+              "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"
+            ],
+            "decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs."
+          }
+        }
+      ],
+      "review_status": "Dec 1 city report confirms evacuation orders increased from approximately 215 to 217 properties; Dec 2 reporting confirms realized storm impacts. DoorDash reopening not verified. Ventura wastewater release separately queued by distinct affected dependency.",
+      "latest_review_sources": [
+        "https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles",
+        "https://www.the-independent.com/news/world/americas/doordash-los-angeles-storm-suspension-b3094780.html",
+        "https://people.com/doordash-temporarily-suspends-service-in-los-angeles-amid-severe-storms-12292938",
+        "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"
+      ]
     },
     {
       "candidate_id": "US26-RDY-LA-2026-11-30",
@@ -2888,6 +3016,104 @@
       "decision": "Readiness population only, linked to US26-0102; no incident double count.",
       "first_discovery_time": "December 1 user-raised omission; exact time not captured",
       "last_review": "2026-12-01T14:12:47-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261201-CA-VENTURA-WASTEWATER",
+      "event_name": "Ventura County storm-related wastewater releases and beach closures",
+      "event_date_local": "2026-12-01 PST",
+      "region": "West",
+      "location": "Ventura County, California",
+      "primary_sector": "02",
+      "sector": "Water & wastewater",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "provisional_severity": "S3",
+      "business_relevance": "R4",
+      "evidence_grade": "E1",
+      "operational_status": "degraded; beach closure in force at Dec 1 notice, reopening unverified",
+      "investigation_status": "release volumes and plant restoration not fully verified",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/",
+      "first_public_report_timestamp": "2026-12-01 PST; exact posting time unavailable",
+      "additional_sources": [
+        "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage",
+        "https://www.sfgate.com/weather/article/socal-storm-los-angeles-ventura-22558863.php"
+      ],
+      "occurrence": "County confirms multiple sewage releases and closure of all county beaches until bacterial samples meet state standards; planned resampling Dec 7. Secondary reporting identifies Camarillo wastewater facility flooding and abnormal operation. No confirmed release volume or potable water contamination.",
+      "root_cause": "Severe storm and flooding; facility-level failure sequence not fully primary-verified.",
+      "continuity_impact": "Wastewater service impairment, coastal access restrictions, tourism/recreation interruption and remediation exposure; no quantified loss.",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "review_status": "Verified county original plus independent reporting; historical discovery of Dec 1 occurrence after prior review cutoff or omitted from it (exact publication time unknown).",
+      "duplicate_check": "No Ventura mention in Dec 1 full PDF; queue has LA US26-0102 and rail US26-0101, separate affected wastewater dependency and linked regional storm; do not double-count LA storm consequences. Numeric ID pending Dec 2 private master reconciliation.",
+      "decision": "Include one wastewater incident pending cross-edition reconciliation; operations/EHS review wastewater restrictions, alternate arrangements and beach reopening. No separate counts for each reported release without plant-level corroboration.",
+      "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
+      "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
+      "last_review": "2026-12-02T12:58:00-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261202-OK-TULSA-BANDWIDTH",
+      "event_name": "Bandwidth Tulsa local-market call impairment",
+      "event_date_local": "2026-12-02 EST (operator reporting)",
+      "region": "South/Central",
+      "location": "Tulsa, Oklahoma",
+      "primary_sector": "04",
+      "sector": "Telecommunications",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "provisional_severity": "S2",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "operational_status": "resolved 2026-12-02 08:50 EST",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/incidents/tbv0qj2kk4tn",
+      "first_public_report_timestamp": "2026-12-02T02:06:00-05:00",
+      "occurrence": "Operator reports impairment potentially affecting a portion of calls; observed recovery 05:56 EST and all repairs complete 08:50 EST.",
+      "root_cause": "Carrier repair confirmed; initiating mechanism not specified.",
+      "continuity_impact": "Possible missed calls; number, critical dependency and actual customer losses unreported.",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "review_status": "Operator original verified; limited materiality evidence.",
+      "duplicate_check": "Distinct date and market from Dallas/JFK/Cedar Rapids/Cincinnati queue records; Tulsa absent from Dec 1 PDF. Dec 2 morning comparison pending.",
+      "decision": "Retain uncounted watch pending evidence of material service or emergency-call impact; no 911 outage claim.",
+      "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
+      "register_eligibility": "in-window date; not counted pending materiality",
+      "last_review": "2026-12-02T12:58:00-05:00",
+      "publication_ref": null
+    },
+    {
+      "candidate_id": "US-CAND-20261202-US-TWILIO-TMOBILE-SNA",
+      "event_name": "Twilio T-Mobile authentication and lookup API failures",
+      "event_date_local": "2026-12-02 PST",
+      "region": "National/multiregion",
+      "location": "United States",
+      "primary_sector": "04",
+      "sector": "Telecommunications",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "provisional_severity": "S2",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "operational_status": "resolved 2026-12-02 05:35 PST (08:35 EST)",
+      "status": "watch_only",
+      "first_public_source": "https://status.twilio.com/incidents/8vkcf8kjgb8y",
+      "first_public_report_timestamp": "2026-12-02T01:06:00-08:00",
+      "occurrence": "Provider reported potential silent-network authentication and lookup API failures; fallback SMS OTP available; normal operation confirmed.",
+      "root_cause": "Provider identified cause but did not disclose it in notice.",
+      "continuity_impact": "Potential authentication friction, retry or fallback traffic; no broad login outage or financial loss established.",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "review_status": "Operator incident original checked.",
+      "duplicate_check": "Separate from prior short-code messaging and account-funding watches. Dec 2 morning comparison pending.",
+      "decision": "Uncounted watch; escalate only if enterprise materiality corroborated.",
+      "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
+      "register_eligibility": "in-window date; not counted pending materiality",
+      "last_review": "2026-12-02T12:58:00-05:00",
       "publication_ref": null
     }
   ],
@@ -3456,7 +3682,76 @@
       ],
       "publication_gap": "R5 targeted correction; do not claim live publication until verified",
       "next_action": "Reconcile new incident and readiness records in R5 and update document/map; retain source limitations."
+    },
+    {
+      "scan_date": "2026-12-02",
+      "scan_time": "2026-12-02T12:58:00-05:00",
+      "window": {
+        "rolling_60_calendar_dates": "2026-10-04 through 2026-12-02 inclusive; end actual review cutoff",
+        "retrospective_7_calendar_dates": "2026-11-26 through 2026-12-02",
+        "operator_72h": "2026-11-29 afternoon through Dec 2 afternoon; selective review only"
+      },
+      "baseline": "December 1 R6 public review PDF retrieved (57 pages, 85 provisional incidents; morning cutoff 08:57:15 EST; corrections through 14:12:47 EST). December 2 morning cutoff/private master not recovered: Drive folder search for date returned no matches and manifest latest Dec 1. Reconcile against any subsequently recovered Dec 2 master before assigning next US26 numeric ID.",
+      "source_checks": {
+        "10": "Partial: Monadnock recheck, HHS press room stale (Nov24).",
+        "11": "NC: broad industrial category search yielded stale/insufficient results; no facility-specific verification.",
+        "12": "Partial: food-recall category search surfaced secondary KIND recall and aggregator; original FDA not retrieved, no counted addition.",
+        "13": "NC: category searches and NRC homepage only; no case-level current spill feed beyond Ventura wastewater.",
+        "14": "Partial: DoorDash company-spokesperson reporting, LA storm closures; no broad retail source sweep.",
+        "15": "Partial: LA mayor official notices; other local/state authorities incomplete.",
+        "16": "Partial: LA protective notices and broad declaration queries, FEMA direct inaccessible; no complete jurisdiction coverage.",
+        "17": "NC: broad military base closure query, no verified current facility notice.",
+        "18": "Partial: regional storm reporting; no exhaustive multi-sector sweep.",
+        "01": "Partial: DOE order list, SNG conditions, PR/USVI secondary reports; SNG detail and WAPA unavailable, PHMSA/NRC case feed not obtained.",
+        "02": "Partial: Ventura county original, Missouri city notice; wider utility sweep incomplete.",
+        "03": "NC: NRC nuclear event index inaccessible.",
+        "04": "Partial: Bandwidth/Twilio primary recent incidents checked; RedSky inaccessible, PSAP sweep incomplete.",
+        "05": "Partial: Google Cloud snapshot, AWS blank, CISA inaccessible; no comprehensive cloud histories.",
+        "06": "NC: Stripe inaccessible; Marqeta history shell; no full payment sweep.",
+        "07": "Partial: California disruption reporting; FAA direct page inaccessible, no current full traffic archive.",
+        "08": "NC: USCG/NRC homepage and category search, no case-level maritime closure archive; weather alerts not closures.",
+        "09": "Partial: Pacific Surfliner advisory; Brightline direct page inaccessible; BNSF/CSX originals not retrieved."
+      },
+      "regional_coverage": {
+        "Northeast": "Partial: NH hospital recheck and broad queries; other state/local sources incomplete",
+        "Southeast": "Partial: AL pipeline, FL rail query/DOE order; other states incomplete",
+        "Midwest": "Partial: MO water; food recall category and broad emergency search; other states incomplete",
+        "South/Central": "Partial: Tulsa operator, TX/LA category queries; other state/local sources incomplete",
+        "West": "Partial: LA/Ventura official and rail; AK/HI category search not independent local verification",
+        "National/multiregion": "Partial: telecom, cloud, emergency agency attempts; other nationwide sources incomplete",
+        "territories": "Partial: PR and USVI secondary data; direct WAPA failed; Guam category query inconclusive; CNMI/American Samoa not independently checked"
+      },
+      "unavailable_sources": [
+        "https://status.redskytech.com/",
+        "https://status.stripe.com/history",
+        "https://health.aws.amazon.com/health/status (empty)",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2026/",
+        "https://www.fema.gov/disaster/declarations",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712698",
+        "https://www.wapa.vi/",
+        "https://www.faa.gov/air_traffic/publications/atpubs/atcscc_html/",
+        "https://www.gobrightline.com/train-service-alerts"
+      ],
+      "new_candidates": [
+        "US-CAND-20261201-CA-VENTURA-WASTEWATER",
+        "US-CAND-20261202-OK-TULSA-BANDWIDTH",
+        "US-CAND-20261202-US-TWILIO-TMOBILE-SNA"
+      ],
+      "historical_discoveries": [
+        "US-CAND-20261201-CA-VENTURA-WASTEWATER"
+      ],
+      "existing_records_reviewed": [
+        "US26-0102",
+        "US26-0101",
+        "US26-0063",
+        "US26-0092",
+        "US26-0034",
+        "US26-0082"
+      ],
+      "publication_gap": "Dec 2 edition not listed or recovered; Dec 1 homepage and 57-page PDF independently retrieved, dated page direct open failed. Page 5 screenshot shows geographic basemap, international/state boundaries, class legend, scale, attribution; no new release certification. No public edition changes.",
+      "next_action": "Reconcile Dec 2 morning cutoff and master before assigning numeric ID; preserve all historical records; verify Ventura reopening and other stale status, complete NC source sweeps. No issue release/email."
     }
   ],
-  "latest_review": "2026-12-01T12:57:57-05:00"
+  "latest_review": "2026-12-02T12:58:00-05:00"
 }
