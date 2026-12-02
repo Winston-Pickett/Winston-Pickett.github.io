@@ -3052,7 +3052,7 @@
       "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
       "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
       "last_review": "2026-12-02T12:58:00-05:00",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-02/",
       "proposed_incident_id": "US26-0103",
       "private_master_incident_id": "US26-0103",
       "private_master_ref": "https://drive.google.com/file/d/1mUFr_lMAgbgX-TyXFV1-fAgH9jJfiiMn/view",
@@ -3065,8 +3065,15 @@
             "https://rma.venturacounty.gov/divisions/environmental-health/ocean-water-quality-sampling-results/",
             "https://www.latimes.com/california/story/2026-12-01/ventura-county-reeling-amid-deluge-overflowing-sewage-possible-fatality"
           ]
+        },
+        {
+          "review_date": "2026-12-02",
+          "review": "Publisher-directed review release committed; Pages deployment 46968618708 succeeded. Independent public retrieval inconclusive; full historical and visual certification pending. Retain qualified_unpublished workflow status pending independent live verification."
         }
-      ]
+      ],
+      "incident_id": "US26-0103",
+      "repository_release_commit": "4866d9856946f06b1c68632ce045e3e18bae42ab",
+      "publication_qualification": "Publisher-directed review release committed; Pages deployment 46968618708 succeeded. Independent public retrieval inconclusive; full historical and visual certification pending. Retain qualified_unpublished workflow status pending independent live verification."
     },
     {
       "candidate_id": "US-CAND-20261202-OK-TULSA-BANDWIDTH",
@@ -3779,6 +3786,13 @@
       "regional_coverage": "Targeted rechecks only, not a repeated national scan. Recorded afternoon collection NC across all groups.",
       "publication_gap": "Full review Word and 58-page PDF plus 12-page-render LinkedIn image-table Word and structured JSON saved privately. Map checked in render. Continuous page sequence, 85 unique Appendix A IDs, selectable master tables, 382 PDF hyperlinks and 171 bookmarks checked; complete readable-size visual and historical source audit incomplete. No public issue or manifest change.",
       "next_action": "Retain pending release until authorized and remaining gates passed."
+    },
+    {
+      "scan_date": "2026-12-02",
+      "scan_time": "Publisher-directed release following private reconstruction; no new collection",
+      "baseline": "December 2 review PDF 58 pages, 85 provisional incidents, 11 readiness, one strategic; unchanged PDF bytes and all existing history preserved.",
+      "publication_gap": "Release commit 4866d9856946f06b1c68632ce045e3e18bae42ab verified PDF blob/size, dated page, homepage and manifest. Pages run 46968618708 succeeded. Independent homepage returned Dec 1 and Dec 2 dated page/PDF retrieval failed, including cache-busted retry. Separate site-standard run 46968618900 failed existing .home-page .hero{min-height:540px} rule; release did not alter stylesheet. Full historical and visual certification pending; review release only.",
+      "next_action": "Recheck public URLs, then update publication status; no email or Europe changes."
     }
   ],
   "latest_review": "2026-12-02T12:58:00-05:00"
