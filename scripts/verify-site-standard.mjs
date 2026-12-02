@@ -54,13 +54,31 @@ if (!cssMatch) {
   else {
     const css = fs.readFileSync(cssFile, "utf8");
     for (const rule of [
-      ".home-page .site-header{height:76px}",
-      ".home-page .hero{min-height:540px}",
-      ".home-page .scenario-visual{min-height:540px}",
-      ".insights-page .site-header{height:76px}"
+      `.insights-page .site-header{height:${standard.desktop.headerHeight}}`
     ]) {
       if (!hasCssRule(css, rule)) failures.push(`stylesheet: locked rule changed or missing: ${rule}`);
     }
+  }
+}
+
+const compactStyleId = standard.homepageLayout.styleId;
+const compactStyle = home.match(new RegExp(`<style id="${compactStyleId}">([\\s\\S]*?)</style>`));
+if (!compactStyle) {
+  failures.push(`index.html: active homepage layout style missing: ${compactStyleId}`);
+} else {
+  for (const rule of [
+    `.home-page .site-header{height:${standard.desktop.homepageHeaderHeight}}`,
+    `.home-page .hero{min-height:${standard.desktop.homepageHeroMinimumHeight}}`,
+    `.home-page .scenario-visual{min-height:${standard.desktop.homepageHeroMinimumHeight}}`
+  ]) {
+    if (!hasCssRule(compactStyle[1], rule)) failures.push(`homepage layout: required rule changed or missing: ${rule}`);
+  }
+}
+if (standard.homepageLayout.aboutBeforeArticleArchive) {
+  const aboutPosition = home.indexOf('id="about"');
+  const articlesPosition = home.indexOf('id="articles"');
+  if (aboutPosition < 0 || articlesPosition < 0 || aboutPosition > articlesPosition) {
+    failures.push("index.html: About must appear before the article archive");
   }
 }
 
@@ -74,4 +92,5 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(`Published site standard verified across ${standard.protectedPages.length} pages.`);
+
 

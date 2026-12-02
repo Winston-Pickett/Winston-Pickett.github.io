@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-19",
+  "version": "2026-12-02",
   "navigation": [
     {"label": "Experience", "href": "/experience"},
     {"label": "Insights", "href": "/insights"},
@@ -12,7 +12,12 @@
   "wordmarkHomeRequired": true,
   "desktop": {
     "headerHeight": "76px",
-    "homepageHeroMinimumHeight": "540px"
+    "homepageHeaderHeight": "64px",
+    "homepageHeroMinimumHeight": "320px"
+  },
+  "homepageLayout": {
+    "styleId": "homepage-compact-layout",
+    "aboutBeforeArticleArchive": true
   },
   "protectedPages": [
     "index.html",
@@ -26,3 +31,4 @@
     "privacy/index.html"
   ]
 }
+
