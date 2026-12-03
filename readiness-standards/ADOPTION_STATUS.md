@@ -149,3 +149,18 @@ Production runs should append dated, factual entries for completed migration mil
 
 ### 2026-12-03 | U.S. December 3 source-bounded release
 - Completed revised Word master, 39-page Word-exported PDF and 15-page abbreviated and LinkedIn Word renditions (three PNG tables in LinkedIn). Reconciled 81 dated/overlap incident records: H1 10, H2 8, D1 36, D2 27; S5 1, S4 15, S3 46, S2 13, S1 1, NR 5. Both matrices generated from same population. Four older overlaps, nine date-limited disclosures, 13 readiness, two strategic separately retained; eight prior provisional cases placed in nonadditive context on evidence/eligibility grounds. No new-onset frequency inferred. Source collection NC, not comprehensive. Retained source-access limitations and withheld unsupported original assertions. Final full/abbreviated output rendered, page bounds and continuous numbering checked; visual overview and key pages inspected. No universal historical or full-size every-page certification claimed. Full PDF 201 link annotations, 197 bookmarks. Private final-named files and register uploaded to established Drive folder; previous evidence preserved. Publisher-directed release; format certification flag remains false. No design, European edition, schedule or recipient changes. PDF SHA-256 f74690a45187e4ee4667ebd56f0f801d82ccfaf8b7eb537d489b5a2de304bc85. Live publication to be checked against dated page and public PDF.
+
+
+## December 3 Europe Revised 1: cumulative register correction
+
+User requested the correct final newsletter and challenged the unexplained 150-to-63 incident discontinuity. Record-by-record comparison established that no incident aged out; the earlier release had substituted a newly reviewed subset. All 187 exclusion decisions were reviewed against cumulative evidence and specific recovered sources.
+
+- Final counted population: 152 incidents, 49 readiness and 163 strategic records.
+- Incident bridge: 150 + 2 historical discoveries + 3 register reclassifications - 3 linked/unsupported records = 152; zero incident age-offs.
+- All 414 stable identities preserved; 50 nonadditive identities retain provenance and reasons.
+- Cause, attribution, severity and current status remain independent. Credible dated occurrence evidence is not discarded solely because a perpetrator is unidentified or a new source recheck was incomplete.
+- Corrected dated events, sector assignments, genuinely linked follow-ups and publication/onset confusion. Prior values remain in the cumulative audit.
+- Regenerated both matrices from the identical included incident set. Cleared stale zero-cell fills and corrected header contrast; preserved frozen styles, original artwork and geographic basemap.
+- Final full Word/PDF: 172 continuous pages, 1055 PDF link annotations; SHA256 `30129d0627e396f49ff9cac11da90217e197692bc24cae2d019e8a326f0f5782`. Full, abbreviated and LinkedIn derivatives passed page-by-page visual, identity, link and parity checks.
+- Collection remains NC. Final release status is not universal independent certification of all attributed claims. Earlier files remain in Git history and private revision storage.
+- Authorized destinations: existing public GitHub PDF/dated page/latest/archive/manifest and existing private Europe Word/register folder. No email or LinkedIn posting.

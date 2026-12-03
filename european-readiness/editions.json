@@ -8,26 +8,108 @@
       "title": "Europe Readiness Daily",
       "page": "/european-readiness/2026-12-03/",
       "pdf": "/european-readiness/editions/Europe_Readiness_Daily_2026-12-03.pdf",
-      "pages": 146,
-      "bytes": 2707852,
-      "status": "provisional",
+      "pages": 172,
+      "bytes": 3207301,
+      "status": "final",
       "format_standard": "Readiness V2 frozen standard November 30 2026; Section 13 evidence disposition",
       "pdf_transport": "direct_GitHub_Pages",
-      "sha256": "ece0eafbbd86fced8d231e199979eb51f750019464ac06482d6f94fa153be7a3",
+      "sha256": "30129d0627e396f49ff9cac11da90217e197692bc24cae2d019e8a326f0f5782",
       "research_cutoff": "2026-12-03 8:11 a.m. EST morning checkpoint; targeted intraday review followed",
       "window_start": "2026-10-05",
       "window_end": "2026-12-03",
-      "incident_records": 63,
-      "readiness_records": 40,
-      "strategic_records": 77,
+      "incident_records": 152,
+      "readiness_records": 49,
+      "strategic_records": 163,
       "historical_identities": 414,
-      "reviewed_records": 180,
-      "nonadditive_pending_records": 234,
-      "pdf_links": 745,
-      "collection_status": "NC - bounded reviewed subset; original historical narratives retained; source, classification and event-unit verification incomplete",
-      "source": "146-page Word-first restored V2 edition; automated pagination, text-boundary and internal-link QA passed",
+      "reviewed_records": 364,
+      "nonadditive_pending_records": 50,
+      "pdf_links": 1055,
+      "collection_status": "NC - cumulative retained register reconciled; credible reports and field-specific limitations explicit; no continental event-rate inference",
+      "source": "172-page corrected Word-first V2 edition; all identities, original narratives and links retained; page-by-page visual and structural verification complete",
       "pdf_sha256_validated": true,
-      "revision": "Restored full narrative edition, evidence population reconciled; 22-page abbreviated Word edition"
+      "revision": "Revised 1 - cumulative register reconciliation and matrix corrections",
+      "retained_records": 364,
+      "nonadditive_records": 50,
+      "incident_severity_not_rated": 70,
+      "revision_completed_utc": "2026-12-03T22:33:07Z",
+      "revision_completed_new_york": "2026-12-03T17:33:07-05:00",
+      "correction": "Earlier 63-incident subset replaced by 152 retained incidents; December 2 bridge: 150 + 2 + 3 - 3; no incident age-offs.",
+      "format_certified": true,
+      "full_independent_claim_certification": false,
+      "dec2_to_dec3_incident_reconciliation": {
+        "edition": "2026-12-03",
+        "baseline_edition": "2026-12-02",
+        "window_start": "2026-10-05",
+        "window_end": "2026-12-03",
+        "dec2_incidents": 150,
+        "carried_forward_incidents": 147,
+        "newly_discovered_incidents": 2,
+        "new_incident_ids": [
+          "DEU-HOCHFRANKEN-112-20261202",
+          "DEU-INIT-TICKETING-20261129"
+        ],
+        "reclassified_into_incidents": 3,
+        "reclassified_incident_ids": [
+          "FIN-RUS-WARSHIP-20261111",
+          "GBR-MOLESWORTH-20261008",
+          "RUS-MOSCOW-FLIGHTS-20261124"
+        ],
+        "removed_from_incident_denominator": 3,
+        "removed_incident_ids": [
+          "UKR-CHORNOMORSK-VESSELS-20261025",
+          "UKR-ENERGY-WATER-20261104",
+          "UKR-ZAKARPATTIA-UAS-20261117"
+        ],
+        "incident_ageoffs": 0,
+        "incident_ageoff_ids": [],
+        "final_incidents": 152,
+        "final_counts": {
+          "Readiness": 49,
+          "Strategic": 163,
+          "Incident": 152
+        },
+        "all_historical_identities": 414,
+        "nonadditive_identities": 50,
+        "dec2_eligible_counts": {
+          "Readiness": 66,
+          "Strategic": 149,
+          "Incident": 150
+        },
+        "all_record_transition_counts": {
+          "carried forward": 337,
+          "register reclassification": 23,
+          "newly discovered record": 4,
+          "age-off": 2,
+          "nonadditive correction": 3
+        },
+        "cause_totals": {
+          "H2": 45,
+          "D2": 80,
+          "H1": 26,
+          "D1": 1
+        },
+        "severity_totals": {
+          "NR": 70,
+          "S3": 41,
+          "S2": 28,
+          "S1": 4,
+          "S4": 9
+        },
+        "earlier_dec3_subset": {
+          "Incident": 63,
+          "Readiness": 40,
+          "Strategic": 77,
+          "nonadditive": 234
+        },
+        "correction": "Earlier December 3 counts substituted a newly reviewed subset for the retained population. This revision carries supported evidence forward, documents genuine corrections and keeps occurrence separate from cause, attribution, severity and review status.",
+        "interpretation": "A register reconciliation, not a change in the real-world incident rate. Collection remains NC."
+      },
+      "previous_revision": {
+        "sha256": "ece0eafbbd86fced8d231e199979eb51f750019464ac06482d6f94fa153be7a3",
+        "pages": 146,
+        "incident_records": 63,
+        "preserved_in_commit": "00a4ed24b605a8c48c340c95455b0f5ba3988eb0"
+      }
     },
     {
       "date": "2026-12-02",
