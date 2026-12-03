@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T08:26:14-05:00",
+  "updated_at": "2026-12-03T12:59:49-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -3138,7 +3138,7 @@
       "publication_ref": null
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "2026-12-03T12:59:49-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": null,
       "malicious_evidence": "none reported",
@@ -3155,8 +3155,8 @@
       "proposed_class": "D1",
       "provisional_severity": "S4",
       "business_relevance": "R4",
-      "evidence_grade": "E3",
-      "operational_status": "Actual load shedding Dec 2; further interruption risk Dec 3",
+      "evidence_grade": "E1",
+      "operational_status": "GPA confirms load shedding continued into Dec 3 local; additional rotations conditional; final restoration unverified.",
       "status": "qualified_unpublished",
       "proposed_incident_id": "US26-0104",
       "first_public_source": "https://guamnewsnetwork.com/news/gpa-implements-rotating-outages-as-generation-capacity",
@@ -3164,18 +3164,35 @@
       "additional_sources": [
         "https://www.kuam.com/story/370533099/emergency-power-outages-hit-guam-as-power-plants-break-down",
         "https://guamnewsnetwork.com/news/gpa-cites-human-error-in-ukudu-unit-trip-warns-of",
-        "https://www.kuam.com/story/370533187/could-loadshedding-continue"
+        "https://www.kuam.com/story/370533187/could-loadshedding-continue",
+        "https://www.guampowerauthority.com/news-and-media"
       ],
       "occurrence": "Actual rotating outages as generation capacity fell; multiple operator-quoted reports.",
       "root_cause": "Generating units unavailable; operator subsequently attributed one trip to human error; underlying technical findings not independently verified.",
       "continuity_impact": "Island power interruptions; verify backup fuel, site service and actual operating losses.",
-      "review_status": "Corroborated local reports quoting GPA; specific operator original not recovered.",
+      "review_status": "Official GPA news index opened, corroborated by local operator-quoted reports. 176 MW available reported Dec 3; peak shortfall persists. Exact current service not verified.",
       "duplicate_check": "Distinct territory and date; no matching Dec 2 baseline or queue record.",
       "decision": "Include as single qualifying disruption in next validated issue; no three separate counts.",
-      "register_eligibility": "In-window occurrence Dec 2"
+      "register_eligibility": "In-window occurrence Dec 2",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-03",
+          "review_time": "2026-12-03T12:59:49-05:00",
+          "review": "Primary source recovered, confirms actual continuation; retain equipment/mechanical primary as concurrent generating-unit unavailability, human error as substantiated secondary mechanism for one unit; no extra incident.",
+          "previous": {
+            "evidence_grade": "E3",
+            "operational_status": "Actual load shedding Dec 2; further interruption risk Dec 3",
+            "review_status": "Corroborated local reports quoting GPA; specific operator original not recovered."
+          },
+          "sources": [
+            "https://www.guampowerauthority.com/news-and-media",
+            "https://guamnewsnetwork.com/news/gpa-cites-human-error-in-ukudu-unit-trip-warns-of"
+          ]
+        }
+      ]
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "2026-12-03T12:59:49-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": null,
       "malicious_evidence": "none reported",
@@ -3193,19 +3210,40 @@
       "provisional_severity": "S2",
       "business_relevance": "R2",
       "evidence_grade": "E3",
-      "operational_status": "Power restored morning Dec 2; backlog reported",
+      "operational_status": "Resolved Dec 2: power restored around 08:00 EST; all delayed flights departed by 10:00 per airport website cited by Press Herald; parking disruption temporary.",
       "status": "qualified_unpublished",
       "proposed_incident_id": "US26-0105",
       "first_public_source": "https://www.wabi.tv/2026/12/02/power-outage-portland-jetport-causing-flight-delays/",
-      "first_public_report_timestamp": "2026-12-02 morning EST; exact earliest public report not established",
-      "additional_sources": [],
+      "first_public_report_timestamp": "2026-12-02 05:21 EST WMTW update; earliest located this review, not guaranteed first",
+      "additional_sources": [
+        "https://www.pressherald.com/2026/12/02/power-outage-briefly-delays-several-flights-at-portland-jetport/",
+        "https://www.nbcboston.com/news/local/power-outage-causes-flight-delays-at-portland-international-jetport/4057712/",
+        "https://www.wmtw.com/article/power-outage-at-the-portland-jetport-causing-flight-delays/74585671"
+      ],
       "occurrence": "Planned transformer work exceeded intended duration; airport director cited parts availability; at least nine delayed flights in updated reporting.",
       "root_cause": "Unexpected parts-related extension of planned work; detailed engineering cause not established.",
       "continuity_impact": "Actual departure and parking disruption; verify rebooking and costs.",
-      "review_status": "Direct local reporting quoting airport director; original airport notice not recovered.",
+      "review_status": "Two local reports quote airport official; nine delayed departures in later Press Herald update; direct operator original unavailable.",
       "duplicate_check": "No matching queue or baseline incident.",
       "decision": "Count only unexpected service disruption, not planned work itself.",
-      "register_eligibility": "In-window Dec 2"
+      "register_eligibility": "In-window Dec 2",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-03",
+          "review_time": "2026-12-03T12:59:49-05:00",
+          "review": "Restoration clarification; same event, not new occurrence.",
+          "previous": {
+            "operational_status": "Power restored morning Dec 2; backlog reported",
+            "first_public_report_timestamp": "2026-12-02 morning EST; exact earliest public report not established",
+            "review_status": "Direct local reporting quoting airport director; original airport notice not recovered."
+          },
+          "sources": [
+            "https://www.pressherald.com/2026/12/02/power-outage-briefly-delays-several-flights-at-portland-jetport/",
+            "https://www.nbcboston.com/news/local/power-outage-causes-flight-delays-at-portland-international-jetport/4057712/",
+            "https://www.wmtw.com/article/power-outage-at-the-portland-jetport-causing-flight-delays/74585671"
+          ]
+        }
+      ]
     },
     {
       "last_review": "2026-12-03T08:26:14-05:00",
@@ -3240,7 +3278,7 @@
       "register_eligibility": "In-window readiness Dec 2"
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "2026-12-03T12:59:49-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": null,
       "malicious_evidence": "none reported",
@@ -3250,28 +3288,57 @@
       "event_date_local": "2026-12-02 MST",
       "region": "West",
       "location": "Rimrock area, Arizona",
-      "primary_sector": "09",
-      "sector": "Rail, road & logistics",
+      "primary_sector": "18",
+      "sector": "Multi-sector / undetermined",
       "primary_mechanism": "11",
       "register_class": "incident",
       "proposed_class": "D1",
-      "provisional_severity": "NR",
+      "provisional_severity": "S3",
       "business_relevance": "R3",
       "evidence_grade": "E3",
-      "operational_status": "Evacuations and closures reported; current status needs recheck",
-      "status": "needs_recheck",
+      "operational_status": "Recovering: Rimrock GO evacuation lifted late Dec 2 MST, SET remains; road reopening not confirmed.",
+      "status": "qualified_unpublished",
       "first_public_source": "https://ktar.com/arizona-weather-news/evacuation-orders-issued-rimrock-area-yavapai-county-flooding",
-      "first_public_report_timestamp": "2026-12-02 MST; exact time not established",
+      "first_public_report_timestamp": "2026-12-02 14:23 MST / 16:23 EST AZFamily; earliest timed report located in this review",
       "additional_sources": [
-        "https://apnews.com/article/california-storm-flooding-rain-mudslides-rescue-0fada453289aad9c384c1b22c89a9b1a"
+        "https://apnews.com/article/california-storm-flooding-rain-mudslides-rescue-0fada453289aad9c384c1b22c89a9b1a",
+        "https://www.azfamily.com/2026/12/03/evacuations-issued-yavapai-county-crews-search-missing-man-cave-creek-floods/",
+        "https://apnews.com/article/0fada453289aad9c384c1b22c89a9b1a"
       ],
-      "occurrence": "Regional reports describe mandatory evacuation and road closures in Arizona.",
+      "occurrence": "Sheriff-quoted reporting confirms mandatory evacuation affecting area of approximately 30 homes and school closure; distinct Arizona access and public-service consequences. Some road closures reported elsewhere in Arizona; do not assign all to Yavapai.",
       "root_cause": "Flooding from regional storm system.",
       "continuity_impact": "Local access and workforce exposure; no quantified losses.",
-      "review_status": "Regional corroboration; extent, current orders and parent-event adjudication pending.",
-      "duplicate_check": "Related storm system; separate geographic exposure not automatically separate initiating event.",
-      "decision": "Retain material geographic extension; do not count as separate incident until adjudicated.",
-      "register_eligibility": "In-window reported impact; separate-count status pending"
+      "review_status": "Opened AZFamily updated report quoting YCSO; official emergency management page inaccessible. AP corroborates regional Arizona evacuations.",
+      "duplicate_check": "Related regional storm US26-0102; distinct Arizona jurisdiction and independently imposed evacuation and school closure, no duplicate California loss or parent count.",
+      "decision": "Proposed qualifying regional incident separate from CA closures; retain linked storm relationship. Stand down only upon actual local route/site clearance.",
+      "register_eligibility": "Dated Dec 2; in Oct 5–Dec 3 window; morning candidate promoted, not new Dec 3 onset.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-03",
+          "review_time": "2026-12-03T12:59:49-05:00",
+          "review": "Adjudicated previously unresolved candidate and partial restoration.",
+          "previous": {
+            "status": "needs_recheck",
+            "proposed_incident_id": null,
+            "primary_sector": "09",
+            "sector": "Rail, road & logistics",
+            "provisional_severity": "NR",
+            "business_relevance": "R3",
+            "operational_status": "Evacuations and closures reported; current status needs recheck",
+            "occurrence": "Regional reports describe mandatory evacuation and road closures in Arizona.",
+            "first_public_report_timestamp": "2026-12-02 MST; exact time not established",
+            "review_status": "Regional corroboration; extent, current orders and parent-event adjudication pending.",
+            "duplicate_check": "Related storm system; separate geographic exposure not automatically separate initiating event.",
+            "decision": "Retain material geographic extension; do not count as separate incident until adjudicated.",
+            "register_eligibility": "In-window reported impact; separate-count status pending"
+          },
+          "sources": [
+            "https://www.azfamily.com/2026/12/03/evacuations-issued-yavapai-county-crews-search-missing-man-cave-creek-floods/",
+            "https://apnews.com/article/0fada453289aad9c384c1b22c89a9b1a"
+          ]
+        }
+      ],
+      "proposed_incident_id": "US26-0107"
     },
     {
       "last_review": "2026-12-03T08:26:14-05:00",
@@ -3344,39 +3411,172 @@
       "register_eligibility": "In-window advisory"
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "2026-12-03T12:59:49-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": null,
-      "malicious_evidence": "Suspected, details unresolved",
+      "malicious_evidence": "Unauthorized access/data removal reported from provider breach notice; direct notice not retrievable.",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20260901-MD-LUMINIS-CYBER",
       "event_name": "Luminis Health historical cyber disruption",
-      "event_date_local": "2026-09-01 reported onset; overlap after Oct 5 unresolved",
+      "event_date_local": "Unauthorized access Aug 16–31 reported; Sept 1 public operational disruption; Oct 8 documented residual patient-record availability limitations.",
       "region": "Northeast",
       "location": "Maryland",
       "primary_sector": "10",
       "sector": "Healthcare & public health",
       "primary_mechanism": "04",
       "register_class": "incident",
-      "proposed_class": "H2",
-      "provisional_severity": "NR",
+      "proposed_class": "H1",
+      "provisional_severity": "S3",
       "business_relevance": "R3",
       "evidence_grade": "E3",
-      "operational_status": "Restoration reported in October; exact dates not recovered",
-      "status": "needs_recheck",
+      "operational_status": "Core systems restored by Oct 8 announcement; residual documentation reconciliation noted; Nov 30 operator indexed statement says no new care interruption. Investigation continues independently.",
+      "status": "qualified_unpublished",
       "first_public_source": "https://www.luminishealth.org/en/cybersecurity-incident-update",
       "first_public_report_timestamp": "September 2026; earliest timestamp not established",
       "additional_sources": [
         "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/luminis-health-restores-systems-following-cybersecurity-incident/",
-        "https://patch.com/maryland/annapolis/weeks-after-cyberattack-luminis-health-says-systems-are-restored"
+        "https://patch.com/maryland/annapolis/weeks-after-cyberattack-luminis-health-says-systems-are-restored",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/luminis-health-issues-breach-notice-after-cyberattack/",
+        "https://patch.com/maryland/annapolis/amp/34983936/weeks-after-cyberattack-luminis-health-says-systems-are-restored",
+        "https://response.idx.us/luminis-health-hipaa-substitute-notice"
       ],
-      "occurrence": "Historical cybersecurity-related downtime with phased recovery; October restoration report indexed.",
-      "root_cause": "Cyber incident reported; actual access and technical cause unresolved.",
-      "continuity_impact": "Clinical and administrative dependency; specific in-window effect unverified.",
-      "review_status": "Operator page direct returned stale version; indexed later updates not enough to establish Oct 5 overlap. Independent October 8 reports describe residual records reconciliation, but restoration completion time and qualifying effect require adjudication.",
+      "occurrence": "Oct 8 Becker and Patch reports quote health system restoration notice while some notes, lab and imaging results remained unavailable in MyChart during reconciliation. Dec 1 Becker report cites breach notice confirming unauthorized data removal Aug 16–31.",
+      "root_cause": "Reported unauthorized third-party access and data removal; entry method and actor unknown.",
+      "continuity_impact": "Historical clinical-record availability and revenue-cycle reconciliation; notification and privacy risk; no new care outage or quantified loss.",
+      "review_status": "Two Oct 8 reports opened/located corroborating actual record access limitations in-window; Nov 30 official indexed update but direct open returned stale Sept 18 snapshot; substitute breach notice inaccessible. H1 provisional E3.",
       "duplicate_check": "No matching queue/baseline record.",
-      "decision": "Historical candidate only; require actual documented in-window impact before inclusion.",
-      "register_eligibility": "Pre-window onset; overlap pending"
+      "decision": "Include as pre-window onset with documented Oct 8 operational overlap, not December onset; validate source directly in next master; count once, notification not separate incident.",
+      "register_eligibility": "Overlap Oct 8 record-access limitations within Oct 5–Dec 3; exact full documentation reconciliation end unknown.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-03",
+          "review_time": "2026-12-03T12:59:49-05:00",
+          "review": "Historical candidate qualified based on explicit residual operational effect, not investigation alone; new evidence of malicious access.",
+          "previous": {
+            "status": "needs_recheck",
+            "proposed_incident_id": null,
+            "event_date_local": "2026-09-01 reported onset; overlap after Oct 5 unresolved",
+            "proposed_class": "H2",
+            "provisional_severity": "NR",
+            "business_relevance": "R3",
+            "evidence_grade": "E3",
+            "operational_status": "Restoration reported in October; exact dates not recovered",
+            "occurrence": "Historical cybersecurity-related downtime with phased recovery; October restoration report indexed.",
+            "root_cause": "Cyber incident reported; actual access and technical cause unresolved.",
+            "malicious_evidence": "Suspected, details unresolved",
+            "continuity_impact": "Clinical and administrative dependency; specific in-window effect unverified.",
+            "review_status": "Operator page direct returned stale version; indexed later updates not enough to establish Oct 5 overlap. Independent October 8 reports describe residual records reconciliation, but restoration completion time and qualifying effect require adjudication.",
+            "decision": "Historical candidate only; require actual documented in-window impact before inclusion.",
+            "register_eligibility": "Pre-window onset; overlap pending"
+          },
+          "sources": [
+            "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/luminis-health-issues-breach-notice-after-cyberattack/",
+            "https://patch.com/maryland/annapolis/amp/34983936/weeks-after-cyberattack-luminis-health-says-systems-are-restored",
+            "https://response.idx.us/luminis-health-hipaa-substitute-notice"
+          ]
+        }
+      ],
+      "proposed_incident_id": "US26-0108"
+    },
+    {
+      "candidate_id": "US-CAND-20261202-CA-REDSKY-TT1116628",
+      "event_name": "Northern California emergency call routing fallback",
+      "event_date_local": "Dec 2 02:07–03:55 CST (03:07–04:55 EST; 00:07–01:55 PST)",
+      "region": "West",
+      "location": "Northern California",
+      "primary_sector": "16",
+      "sector": "Emergency services & civil protection",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "provisional_severity": "NA",
+      "business_relevance": "R3",
+      "evidence_grade": "E2",
+      "operational_status": "Resolved per operator at 03:55 CST Dec 2; notice 08:28 CST",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://redskytechnologies.statuspage.io/incidents/8l66gybxkz0t",
+      "first_public_report_timestamp": "2026-12-02 03:30 CST / 04:30 EST",
+      "additional_sources": [
+        "https://redskytechnologies.statuspage.io/"
+      ],
+      "occurrence": "Operator reports potential VoIP 911 effect at 12 dispatch centers and actual alternate relay routing; actual failed emergency calls not established.",
+      "root_cause": "Vendor maintenance according to operator; readiness class, not verified failed calls.",
+      "continuity_impact": "Emergency-route resilience; verify provider and dispatch-authority continuity, no inferred missed calls.",
+      "malicious_evidence": "none reported",
+      "review_status": "Opened original incident notice and seven-day displayed history; no other new displayed notices in Dec 3 to Nov 27 range.",
+      "duplicate_check": "TT1116628 distinct from earlier WV/OH/SC fallback, no matching Dec 2 full or queue record.",
+      "decision": "Add readiness only, stable candidate ID; propose US26-RDY-REDSKY-TT1116628 for production; no incident denominator change.",
+      "register_eligibility": "In-window protective fallback, restored Dec 2",
+      "first_discovery_time": "2026-12-03 afternoon scan, 12:58:46–12:59:49 EST checkpoint; exact per-source retrieval instant not captured",
+      "last_review": "2026-12-03T12:59:49-05:00",
+      "publication_ref": null,
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261201-CT-HOME-MARKET-AMMONIA",
+      "event_name": "Home Market Foods contained ammonia release",
+      "event_date_local": "Dec 1 evening EST; DEEP called about 22:15",
+      "region": "Northeast",
+      "location": "South Windsor, Connecticut",
+      "primary_sector": "13",
+      "sector": "Chemical & hazardous materials",
+      "primary_mechanism": "08",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E3",
+      "operational_status": "Leak isolated Dec 1, response complete; production restart unknown",
+      "status": "verifying",
+      "first_public_source": "https://www.aol.com/articles/firefighters-deep-investigating-possible-ammonia-041700000.html",
+      "first_public_report_timestamp": "Dec 2, 08:17 EST update; earliest original publication not established",
+      "additional_sources": [
+        "https://patch.com/connecticut/southwindsor/crews-stop-ammonia-leak-home-market-foods"
+      ],
+      "occurrence": "Local reports quote state DEEP and fire officials confirming indoor release; no reported injuries or neighboring threat.",
+      "root_cause": "Pump seal leak per officials quoted by Patch; underlying failure unknown.",
+      "continuity_impact": "Possible refrigeration/food production dependency; no verified shutdown, delayed shipments or losses.",
+      "malicious_evidence": "none reported",
+      "review_status": "Two local reports, primary agency notice not recovered; material operational impact not established.",
+      "duplicate_check": "No matching facility/date in Dec 2 full or queue; distinct from earlier chemical cases.",
+      "decision": "Watch/verify materiality before inclusion; do not count in matrices.",
+      "register_eligibility": "In-window occurrence, materiality pending",
+      "first_discovery_time": "2026-12-03 afternoon scan, 12:58:46–12:59:49 EST checkpoint; exact per-source retrieval instant not captured",
+      "last_review": "2026-12-03T12:59:49-05:00",
+      "publication_ref": null,
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261202-US-WELLS-DIGITAL",
+      "event_name": "Wells Fargo reported digital access complaints",
+      "event_date_local": "Dec 2 EST reported",
+      "region": "National/multiregion",
+      "location": "United States",
+      "primary_sector": "06",
+      "sector": "Banking & financial services",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E5",
+      "operational_status": "Unknown; no operator confirmation",
+      "status": "verifying",
+      "first_public_source": "https://beinsure.com/news/wells-fargo-outage-reports-surge-as-customers-face-issues/",
+      "first_public_report_timestamp": "Dec 2; exact article posting time unknown; tracker complaints reportedly increased 11:45 EST",
+      "additional_sources": [],
+      "occurrence": "Secondary tracker-based report of digital banking complaints; no independent operator confirmation.",
+      "root_cause": "Unknown",
+      "continuity_impact": "Potential payment and access delays; verify actual bank transactions, no quantified loss.",
+      "malicious_evidence": "none established",
+      "review_status": "Broad search mainly returned Nov 16 Chase event; no corroborating current bank statement retrieved.",
+      "duplicate_check": "Distinguish Nov 16 Chase US26-0032; no new incident ID.",
+      "decision": "Uncounted verification candidate; no claim of outage from complaints alone.",
+      "register_eligibility": "Reported in-window; occurrence/materiality not verified",
+      "first_discovery_time": "2026-12-03 afternoon scan, 12:58:46–12:59:49 EST checkpoint; exact per-source retrieval instant not captured",
+      "last_review": "2026-12-03T12:59:49-05:00",
+      "publication_ref": null,
+      "foreign_warfare_attribution": "none established"
     }
   ],
   "scan_log": [
@@ -4057,7 +4257,51 @@
       ],
       "publication_gap": "Dec 2 Pages deploy success; live home still Dec 1 and dated/PDF requests failed on repeat. Dec 3 release withheld, historical and visual certification incomplete.",
       "next_action": "Integrate qualified items, adjudicate AZ/MD and boundary overlaps, complete source and full-page QA; preserve prior edition."
+    },
+    {
+      "scan_date": "2026-12-03",
+      "scan_time": "12:58:46–12:59:49 EST source review checkpoint; individual retrieval times unavailable",
+      "baseline": "December 2 58-page full review, 85 provisional dated/overlap incidents, 8 date-limited, 11 readiness, 1 strategic; December 3 morning queue cutoff 08:26:14 EST. Morning added 7 candidates, no Dec 3 edition in manifest. Current 60 dates Oct 5–Dec 3; no new denominator certified; preserve all history, check US26-0009/0007 actual overlap.",
+      "new_candidates": [
+        "US-CAND-20261202-CA-REDSKY-TT1116628",
+        "US-CAND-20261201-CT-HOME-MARKET-AMMONIA",
+        "US-CAND-20261202-US-WELLS-DIGITAL"
+      ],
+      "updates": [
+        "Guam 0104 official source recovered, continued rotations Dec 3 local; Maine 0105 restored Dec 2; AZ candidate promoted 0107, GO lifted but SET remains; Luminis proposed 0108 historical Oct 8 overlap and confirmed unauthorized access reported; no new Dec 3 onset inferred."
+      ],
+      "coverage_by_sector": {
+        "10": "Partial Luminis, HHS press list; no national hospital census.",
+        "11": "Partial CT local industrial case, broad search.",
+        "12": "Partial FDA recall index and retail recall page; no verified material supply interruption.",
+        "13": "Partial CT ammonia lead, no NRC case feed.",
+        "14": "Partial broad closures/retail query and Walmart recall page; no comprehensive operator review.",
+        "15": "Partial AZ school/access and broad declaration queries.",
+        "16": "Partial RedSky and AZ evacuation; FEMA unavailable; other state/local feeds not complete.",
+        "17": "NC broad query/previous NSA item; no dedicated fresh defence source sweep.",
+        "18": "Partial AP regional storm and AZ; no comprehensive multiregion search.",
+        "01": "Partial: GPA official index, WAPA secondary, DOE order index, PHMSA press list, SNG daily list but detail 712700 unavailable; no full pipeline feed.",
+        "02": "Partial category search and inherited Ventura/MO watch; no new direct utility history.",
+        "03": "NC NRC event index inaccessible.",
+        "04": "Partial RedSky direct history Dec 3–Nov 27, Bandwidth shell, Twilio API partial, no PSAP-wide review.",
+        "05": "Partial Google Cloud dashboard, AWS blank, CISA inaccessible.",
+        "06": "Partial Wells tracker report unverified, Stripe loading, Marqeta shell.",
+        "07": "Partial Maine restoration via airport official quoted, FAA JS shell.",
+        "08": "NC USCG unavailable; broad category search only.",
+        "09": "Partial Surfliner dated Dec 1 advisory; Brightline/BNSF/CSX search inconclusive; AZ access review."
+      },
+      "coverage_by_region": {
+        "Northeast": "Partial Maine, CT and MD; other jurisdictions not individually checked.",
+        "Southeast": "Partial SNG/DOE, broad queries; no comprehensive state declarations or operator review.",
+        "Midwest": "NC broad category queries, no verified specific new source.",
+        "South/Central": "NC TX/LA industrial and port/rail queries, no verified specific new source.",
+        "West": "Partial AZ/CA rail and RedSky; AK/HI broad query only.",
+        "National/multiregion": "Partial agency/operator dashboards and finance searches; several inaccessible.",
+        "Territories": "Partial Guam official and USVI secondary, PR broad query; CNMI/American Samoa not individually verified."
+      },
+      "publication_gap": "Independent homepage now lists Dec 2 in Latest and Archive, but Dec 2 dated page/PDF direct and link clicks inaccessible. Dec 3 not in repository manifest; morning release withheld. No issue or map reissue authorized; map gate remains mandatory; no new map certified.",
+      "next_action": "Integrate promoted candidates in next validated master, separate readiness and uncounted watches; check date boundary overlaps, current restoration and complete coverage/visual gates. No email or Europe edits."
     }
   ],
-  "latest_review": "2026-12-03T08:26:14-05:00"
+  "latest_review": "2026-12-03T12:59:49-05:00"
 }
