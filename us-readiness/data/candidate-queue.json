@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T12:59:49-05:00",
+  "updated_at": "2026-12-03T13:13:00-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -3341,7 +3341,7 @@
       "proposed_incident_id": "US26-0107"
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "2026-12-03T13:04:40-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": null,
       "malicious_evidence": "Unauthorized access acknowledged; criminal attribution unverified",
@@ -3366,12 +3366,13 @@
       "first_public_report_timestamp": "2026-12-02 14:08 EST (report observed)",
       "additional_sources": [
         "https://www.reuters.com/legal/litigation/telehealth-platform-lifestance-health-discloses-data-breach-2026-12-02/",
-        "https://haveibeenpwned.com/Breach/LifeStance"
+        "https://haveibeenpwned.com/Breach/LifeStance",
+        "https://lifestance.com/patient-update/"
       ],
       "occurrence": "Company acknowledged unauthorized third-party vendor access; independent reporting and dataset assessment raise unresolved scope questions.",
       "root_cause": "Unauthorized access to vendor-held information; onset and technical mechanism not established.",
       "continuity_impact": "Privacy, vendor governance and notification exposure; no verified care interruption or quantified loss.",
-      "review_status": "Reuters and TechCrunch reports opened; primary company original and actual onset not established.",
+      "review_status": "Original operator patient update reviewed: unauthorized access to vendor-held data, no indication of EHR or own-system compromise; actual onset not established.",
       "duplicate_check": "No matching prior record.",
       "decision": "Separate date-limited disclosure; never count in dated incident denominator without onset/overlap evidence.",
       "register_eligibility": "Unknown onset; disclosure in window only"
@@ -3577,6 +3578,39 @@
       "last_review": "2026-12-03T12:59:49-05:00",
       "publication_ref": null,
       "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261202-FL-SSA-TIDEWORKS",
+      "proposed_incident_id": "US26-0109",
+      "event_name": "Jacksonville port tenant-gate IT interruption",
+      "event_date_local": "Dec 2 EST",
+      "region": "Southeast",
+      "location": "Jacksonville, Florida",
+      "primary_sector": "08",
+      "sector": "Maritime, shipping & ports",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "provisional_severity": "S3",
+      "business_relevance": "R3",
+      "evidence_grade": "E3",
+      "operational_status": "Recovery underway per operator spokesperson; full restoration unverified",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.bizjournals.com/jacksonville/news/2026/12/02/nationwide-outage-tideworks-impact.html",
+      "first_public_report_timestamp": "Dec 2 report, Dec 3 09:40 EST update",
+      "additional_sources": [],
+      "occurrence": "Actual tenant-gate truck-processing difficulties; main port gates reportedly operational; additional day of free time for import containers reported.",
+      "root_cause": "Remote power issue per SSA Marine spokesperson; initiating mechanism not established",
+      "continuity_impact": "Potential cargo delays, detention/demurrage and cash timing; throughput and loss unverified",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "review_status": "Indexed article and accessible preview reviewed; direct operator notice unavailable",
+      "duplicate_check": "New candidate ID, checked against 91 existing records and Dec 2 master",
+      "decision": "Retain in private checkpoint; no public release until gates pass",
+      "register_eligibility": "In-window Dec 2 onset",
+      "first_discovery_time": "December 3 targeted recovery review, individual timestamp not captured",
+      "last_review": "2026-12-03T13:04:40-05:00",
+      "publication_ref": null
     }
   ],
   "scan_log": [
@@ -4301,7 +4335,22 @@
       },
       "publication_gap": "Independent homepage now lists Dec 2 in Latest and Archive, but Dec 2 dated page/PDF direct and link clicks inaccessible. Dec 3 not in repository manifest; morning release withheld. No issue or map reissue authorized; map gate remains mandatory; no new map certified.",
       "next_action": "Integrate promoted candidates in next validated master, separate readiness and uncounted watches; check date boundary overlaps, current restoration and complete coverage/visual gates. No email or Europe edits."
+    },
+    {
+      "scan_date": "2026-12-03",
+      "scan_time": "13:04 EST targeted recovery cutoff",
+      "baseline": "Recovered prior Word/JSON and morning Dec 3 checkpoint; incorporated 12:59 EST exception scan.",
+      "new_candidates": [
+        "US-CAND-20261202-FL-SSA-TIDEWORKS"
+      ],
+      "updates": [
+        "US26-0109 provisional Jacksonville gate interruption; US26-0106 operator original recovered; US26-0007 overlap supported by BNSF six-day restoration; US26-0009 actual Oct 5+ effects unverified and moved outside denominator.",
+        "85 + 4 in-window discoveries + 1 older overlap - 1 unproven overlap = 89 provisional incident records; 9 date-limited, 13 readiness, 2 strategic separately.",
+        "Full 63-page Word/PDF, 15-page abbreviated Word and register persisted privately in established Drive folder."
+      ],
+      "publication_gap": "No Dec 3 release: inherited historical source/onset/severity audit and comprehensive operator/source coverage incomplete; selected source access limitations. Word/PDF rendered and page numbering/internal links checked. Dec 2 public experience verified by publisher and homepage recheck.",
+      "next_action": "Finish remaining historical evidence and external source-link audit, full-size visual review and authorized release verification; preserve frozen layout and Europe unchanged."
     }
   ],
-  "latest_review": "2026-12-03T12:59:49-05:00"
+  "latest_review": "2026-12-03T13:04:40-05:00"
 }
