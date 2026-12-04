@@ -11,13 +11,13 @@
       "page": "/us-readiness/2026-12-03/",
       "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-03_FULL.pdf",
       "status": "published-review",
-      "revision": "Source-bounded December 3 edition; publisher-directed release",
-      "pages": 39,
-      "bytes": 1217554,
-      "sha256": "f74690a45187e4ee4667ebd56f0f801d82ccfaf8b7eb537d489b5a2de304bc85",
+      "revision": "Historical operational detail restored; 87-record reconciliation; publisher-directed corrected review release",
+      "pages": 52,
+      "bytes": 1318017,
+      "sha256": "7888e0a629421024327a5ed86a940cecd90bf8b0acca27c76fcb1317592373a8",
       "research_cutoff": "December 3, 2026, 1:04 p.m. EST targeted recovery checkpoint; subsequent historical evidence review",
       "format_certified": false,
-      "note": "October 5 through December 3: 81 qualifying incident records, including four documented earlier overlaps; nine date-limited disclosures, 13 readiness and two strategic records separately retained. H1 10, H2 8, D1 36, D2 27. Severity reviewed against bounded evidence, including five NR ratings. The two matrices use the identical incident population. Source collection remains incomplete and no national incident frequency or comprehensive census is asserted. Prior source limitations and nonadditive historical context are disclosed."
+      "note": "October 5 through December 3: 87 provisionally eligible incidents (83 dated operational references, four prior overlaps), incident class H1 12 / H2 8 / D1 40 / D2 27. Nine date-limited disclosures, 13 readiness, two strategic records separate. December 2 historical narrative and operational context restored for 78 retained case cards; corrections and classifications dated December 3 take precedence. Sources and ongoing collection remain NC; full independent claim certification outstanding, so these totals are not national incident rates."
     },
     {
       "date": "2026-12-02",
