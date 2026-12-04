@@ -1,0 +1,35 @@
+name: U.S. Readiness public release verification
+on:
+  push:
+    paths:
+      - '.github/workflows/us-readiness-public-verification.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-public:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify December 4 public release over HTTPS
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='https://winston-pickett.github.io/us-readiness'
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/" -o home.html &&
+              curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/2026-12-04/" -o edition.html &&
+              curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/editions.json" -o editions.json &&
+              curl -fsSL --max-time 30 -H 'Cache-Control: no-cache' "$base/editions/US_Domestic_Readiness_Daily_2026-12-04_FULL.pdf" -o issue.pdf &&
+              grep -Fq '59 pages · 97 provisional dated/overlap incidents' home.html &&
+              grep -Fq '52 pages · 87 reported provisional incidents' home.html &&
+              grep -Fq '59 pages · 97 provisional dated/overlap incidents' edition.html &&
+              python -c 'import json; a=json.load(open("editions.json"))["editions"][0]; assert a["date"]=="2026-12-04" and a["pages"]==59 and a["bytes"]==1518950 and a["sha256"]=="9c2beb5d09d5d8355e330e0e7f08e35894650b936a39d820a18ae012856c23cc"' &&
+              echo '9c2beb5d09d5d8355e330e0e7f08e35894650b936a39d820a18ae012856c23cc  issue.pdf' | sha256sum --check; then
+              echo 'PASS: Public homepage, archive, dated page, manifest and PDF all verified over HTTPS.'
+              exit 0
+            fi
+            echo "Attempt $attempt: public release not yet independently verified."
+            sleep 8
+          done
+          exit 1
