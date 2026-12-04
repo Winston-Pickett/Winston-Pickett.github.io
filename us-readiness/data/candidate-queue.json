@@ -1447,7 +1447,7 @@
       "region": "National/multiregion",
       "sector": "Cyber/cloud and government",
       "primary_risk_type": "Cyber and Critical Infrastructure",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_class": "H2 subject to further corroboration",
       "first_public_source": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
       "first_public_report_timestamp": "2026-11-27 06:01 EST per Reuters",
@@ -1503,6 +1503,11 @@
           "prior_decision": "H2 provisional disclosure only; no new Nov29 onset, preserve proposed 0079; clarify date conflict and do not represent in-window onset or confirmed foreign attribution. Government contractor workflow test.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "proposed_incident_id": "US26-0079",
@@ -1514,8 +1519,8 @@
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0079",
       "incident_id": "US26-0079",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261028-DHS-DATA",
@@ -1524,7 +1529,7 @@
       "location": "National",
       "region": "National/multiregion",
       "sector": "Cyber/public services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0080",
       "proposed_class": "H2",
       "first_public_source": "https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/",
@@ -1559,14 +1564,19 @@
           "prior_decision": "Retain 0080 H2 provisional disclosure; unknown onset, complete scope and mechanism, no foreign attribution.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "review_status": "Reuters indexed Oct28 report: agency aware of potential breach, some records corroborated; Okta denies evidence its systems/data compromised. Original reopen failed.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0080",
       "incident_id": "US26-0080",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20260929-MD-WSSC-POWER",
@@ -1575,7 +1585,7 @@
       "location": "Maryland",
       "region": "Southeast",
       "sector": "Water/electricity",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0081",
       "proposed_class": "D1",
       "first_public_source": "https://www.wsscwater.com/news/2026/september/update-935-pm-tuesday-september-29-2026-essential-water-use-only-request",
@@ -1613,14 +1623,19 @@
           "prior_decision": "Primary utility documented distinct September power failure and safe water, Sep30 5 PM EDT conservation lifted; Oct7 full power. Qualifies documented overlap with Sep30-Nov28 window; do not conflate with Thanksgiving storm.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "review_status": "Operator Oct7 full electrical restoration reopened; Sep30 continued temporary configuration. Sept29 onset outside Oct1-Nov29 inclusive; documented in-window operational recovery overlap. Do not count as new onset.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0081",
       "incident_id": "US26-0081",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STT-STJ",
@@ -1629,7 +1644,7 @@
       "location": "St Thomas / St John, USVI",
       "region": "National/territories",
       "sector": "Energy",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0082",
       "proposed_class": "D1",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
@@ -1678,6 +1693,11 @@
           "prior_decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
@@ -1688,8 +1708,8 @@
         "https://www.wapa.vi/"
       ],
       "incident_id": "US26-0082",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "exception_revision_history": [
         {
           "review_time": "2026-12-01T12:57:57-05:00",
@@ -1745,7 +1765,7 @@
       "location": "St Croix, USVI",
       "region": "National/territories",
       "sector": "Energy",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0083",
       "proposed_class": "D1",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
@@ -1784,14 +1804,19 @@
           "prior_decision": "Operator reports propane supply disruption and diesel fallback; restoration Nov19. Distinct district and recovery; proximate cause substantiated, deeper terminal fault not confirmed. No hostile attribution.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0083",
       "incident_id": "US26-0083",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261123-VI-STX",
@@ -1800,7 +1825,7 @@
       "location": "St Croix, USVI",
       "region": "National/territories",
       "sector": "Energy",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0084",
       "proposed_class": "D1",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district",
@@ -1839,14 +1864,19 @@
           "prior_decision": "Separate later interruption after Nov19 restoration; operator reports defective propane terminal control panel and constrained diesel reserves; restoration Nov24 10:30 PM EST; follow fuel replenishment and site recovery, not proof of sabotage.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0084",
       "incident_id": "US26-0084",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261127-RETN",
@@ -1868,7 +1898,7 @@
       "region": "Northeast",
       "sector": "Water/wastewater",
       "primary_risk_type": "Essential Services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://water.phila.gov/drops/west-philadelphia-boil-water-2026-11-16/",
       "first_public_report_timestamp": "Official advisory dated 2026-11-26; exact first posting time unavailable. Nov28 restoration reported 10:33 EST (15:33 UTC).",
       "first_discovery_time": "First identified during this scan between 12:59:41 and 13:00:30 EST (17:59:41–18:00:30 UTC); exact per-result timestamp unavailable.",
@@ -1919,6 +1949,11 @@
           "prior_decision": "Qualify independently D1 pending documented common cause; preserve source discrepancy, no duplicate with WSSC.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "proposed_incident_id": "US26-0085",
@@ -1930,8 +1965,8 @@
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0085",
       "incident_id": "US26-0085",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261104-MS-GREENVILLE-CHEMICAL",
@@ -1941,7 +1976,7 @@
       "region": "Southeast",
       "sector": "Industrial/manufacturing",
       "primary_risk_type": "Industrial and Manufacturing",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_class": "D2 provisional",
       "first_public_source": "https://www.actionnews5.com/2026/11/04/shelter-in-place-issued-following-chemical-plant-explosion-mississippi-delta/",
       "first_public_report_timestamp": "2026-11-04 10:28 CST (11:28 EST; 16:28 UTC), earliest retrieved timestamped report; original official posting time unknown",
@@ -1989,6 +2024,11 @@
           "prior_decision": "Qualify retrospective D2; original authority release unavailable, do not imply sabotage.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "proposed_incident_id": "US26-0086",
@@ -1998,8 +2038,8 @@
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0086",
       "incident_id": "US26-0086",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261127-IN-UNITED-FIDELITY",
@@ -2009,7 +2049,7 @@
       "region": "National/multiregion",
       "sector": "Banking/payments",
       "primary_risk_type": "Banking and Payments",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0087",
       "proposed_class": "D1",
       "first_public_source": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
@@ -2049,13 +2089,18 @@
           "prior_decision": "Qualifying major financial counterparty transition D1, not a cyberattack or system-wide bank outage; acquiring bank notes exclusions for certain brokered deposits and other accounts.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0087",
       "incident_id": "US26-0087",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261127-TX-DALLAS-BANDWIDTH",
@@ -2064,7 +2109,7 @@
       "location": "Dallas TX",
       "region": "South/Central",
       "sector": "Telecom/911",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://status.bandwidth.com/incidents/n41t2vmlx4zd",
       "first_public_report_timestamp": "Nov27 17:04 EST",
       "initial_source_type": "72h operator status sweep",
@@ -2110,6 +2155,11 @@
           "prior_decision": "Include as historical discovery/qualification of existing candidate, not Dec1 new onset; preserve candidate ID and new reserved incident ID. CIO verify actual inbound call tests, audit missed contact/SLA exposure, stand down on verified service.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "review_status": "Verified operator postmortem; materially upgraded from possible impact to realized service interruption.",
@@ -2181,7 +2231,8 @@
       "qualification_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
       "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261129-TX-POWER",
@@ -2293,7 +2344,7 @@
       "root_cause": "Credible preliminary carrier explanation of vehicle-related damage to crossing; final liability unverified.",
       "duplicate_check": "Distinct from US26-0009 Springville and prior 81 unique private register IDs.",
       "decision": "Retain as retrospective overlap, not new November occurrence; validate actual supplier/road recovery.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
@@ -2313,13 +2364,18 @@
           "prior_decision": "Retain as retrospective overlap, not new November occurrence; validate actual supplier/road recovery.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0088",
       "private_master_incident_id": "US26-0088",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261129-CA-SFO-WIND",
@@ -2344,7 +2400,7 @@
       "root_cause": "FAA-confirmed weather/wind and capacity restriction.",
       "duplicate_check": "Distinct airport restriction from Newark; no equivalent existing record in recovered Nov29 master.",
       "decision": "D1; test actual flight/cargo arrival and stand down on verified completion.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
@@ -2364,13 +2420,18 @@
           "prior_decision": "D1; test actual flight/cargo arrival and stand down on verified completion.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0089",
       "private_master_incident_id": "US26-0089",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261129-NJ-EWR-VOLUME",
@@ -2394,7 +2455,7 @@
       "root_cause": "FAA-confirmed traffic volume; separate staffing plans reported, realized staffing shortage not independently established.",
       "duplicate_check": "Distinct from SFO wind and earlier FAA disruptions; no equivalent ID in prior 81.",
       "decision": "D1; check arrivals and actual contractual deadlines, not national delay aggregate.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
@@ -2414,13 +2475,18 @@
           "prior_decision": "D1; check arrivals and actual contractual deadlines, not national delay aggregate.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0090",
       "private_master_incident_id": "US26-0090",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261130-OR-WIND-POWER",
@@ -2430,7 +2496,7 @@
       "region": "West",
       "sector": "Energy/electricity and public services",
       "primary_risk_type": "Essential Services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_class": "D1 (weather-related, provisional pending event-level operator reconciliation)",
       "first_public_source": "https://www.kptv.com/2026/11/30/live-updates-strong-winds-knock-out-power-thousands-oregon-coast/",
       "first_public_report_timestamp": "Earliest recovered occurrence report KPTV Nov30 07:12 PST (10:12 EST; 15:12 UTC); later entries in live page with times after scan not used. Nov29 weather warning is forecast, not occurrence report.",
@@ -2468,14 +2534,19 @@
           "prior_decision": "Retain existing ID; assess site-specific restoration, do not count a new event.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0091",
       "proposed_incident_id": "US26-0091",
       "private_master_incident_id": "US26-0091",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register."
     },
     {
       "candidate_id": "US-CAND-20261130-TWILIO-CONSOLE-FUNDING",
@@ -2563,7 +2634,7 @@
       "location": "Excelsior Springs, Missouri",
       "region": "Midwest",
       "sector": "Water & wastewater",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://cityofesmo.com/index.php/boil-advisory-notice-2/",
       "first_public_report_timestamp": "November 29, 2026; exact first publication time unverified",
       "first_discovery_time": "December 1 morning review; exact individual retrieval time uninstrumented",
@@ -2652,10 +2723,16 @@
           "prior_decision": "Retain US26-0092 and historical severity; no new incident, no fresh restoration claim.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261201-LA-AMTRAK-LAFAYETTE",
@@ -2665,7 +2742,7 @@
       "location": "Lafayette area, Louisiana",
       "region": "South/Central",
       "sector": "Rail, road & logistics",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://apnews.com/article/crash-derailment-louisiana-train-amtrak-c8bd186f5279c3e72da41f212d94b04e",
       "first_public_report_timestamp": "November 23, 2026; earliest report not established",
       "first_discovery_time": "December 1 morning review; exact individual retrieval time uninstrumented",
@@ -2696,10 +2773,16 @@
           "prior_decision": "Include historical discovery; do not label as today's new occurrence or infer driver fault.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0094",
@@ -2712,7 +2795,7 @@
       "sector": "15",
       "proposed_class": "H1",
       "provisional_severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://governor.nebraska.gov/gov-pillen-signs-emergency-proclamation-following-cyber-security-incident",
       "first_public_report_timestamp": "2026-10-09 (reviewed report date, not necessarily earliest public report)",
       "additional_sources": [
@@ -2735,10 +2818,16 @@
           "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0095",
@@ -2751,7 +2840,7 @@
       "sector": "15",
       "proposed_class": "H1",
       "provisional_severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.jeromeschools.org/board-agendas-minutes/102326",
       "first_public_report_timestamp": "2026-10-18 (reviewed report date, not necessarily earliest public report)",
       "additional_sources": [
@@ -2773,10 +2862,16 @@
           "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0096",
@@ -2789,7 +2884,7 @@
       "sector": "10",
       "proposed_class": "H2",
       "provisional_severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.beckershospitalreview.com/healthcare-information-technology/digital-health/parkview-health-takes-network-offline-after-suspicious-activity/",
       "first_public_report_timestamp": "2026-10-19 (reviewed report date, not necessarily earliest public report)",
       "additional_sources": [
@@ -2811,10 +2906,16 @@
           "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0097",
@@ -2827,7 +2928,7 @@
       "sector": "15",
       "proposed_class": "H1",
       "provisional_severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.rrobserver.com/news/town-of-bernalillo-updates-residents-on-cyberattack-recovery/3170203",
       "first_public_report_timestamp": "2026-10-16 (reviewed report date, not necessarily earliest public report)",
       "additional_sources": [
@@ -2850,10 +2951,16 @@
           "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0098",
@@ -2866,7 +2973,7 @@
       "sector": "15",
       "proposed_class": "D2",
       "provisional_severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.ksb.uscourts.gov/bnc-service-disruption",
       "first_public_report_timestamp": "2026-10-27 (reviewed report date, not necessarily earliest public report)",
       "additional_sources": [
@@ -2888,10 +2995,16 @@
           "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0099",
@@ -2904,7 +3017,7 @@
       "sector": "05",
       "proposed_class": "H1",
       "provisional_severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.usnx.com/service-outage-due-to-cyberattack/",
       "first_public_report_timestamp": "2026-10-09 (reviewed report date, not necessarily earliest public report)",
       "additional_sources": [],
@@ -2924,10 +3037,16 @@
           "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261201-CA-SURFLINER-STORM",
@@ -2947,7 +3066,7 @@
       "evidence_grade": "E2",
       "operational_status": "unknown/stale; Dec 1 suspension verified, Dec 2 resumption not verified",
       "investigation_status": "NA",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
       "first_public_report_timestamp": "2026-12-01 operator notice; time unavailable",
       "occurrence": "Operator suspended all service Los Angeles–Goleta for Dec1; passengers already aboard returned to origin, several trains turned back or terminated, four other cancellations announced.",
@@ -2990,10 +3109,16 @@
           "prior_decision": "Include as separate Dec1 incident (actual suspension, not merely forecast); COO confirm alternate transport and restart before standing down.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261201-FAA-0028-CAUSE",
@@ -3192,7 +3317,7 @@
       "business_relevance": "R4",
       "evidence_grade": "E1",
       "operational_status": "degraded at last reports; Dec 2 full recovery unverified",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://lacounty.gov/emergency/",
       "first_public_report_timestamp": "Nov 30 official announcement; Reuters Nov 30 20:30 EST",
       "additional_sources": [
@@ -3246,10 +3371,16 @@
           "prior_decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-RDY-LA-2026-11-30",
@@ -3263,7 +3394,7 @@
       "proposed_class": "NA",
       "provisional_severity": "NA",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://mayor.lacity.gov/news/mayor-bass-signs-local-emergency-declaration-urges-angelenos-work-home-tuesday-due-dangerous",
       "additional_sources": [
         "https://mayor.lacity.gov/news/winter-storm-update-evacuations-ordered-roughly-215-properties-and-near-recent-burn-scar-areas",
@@ -3283,10 +3414,16 @@
           "prior_decision": "Readiness population only, linked to US26-0102; no incident double count.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261201-CA-VENTURA-WASTEWATER",
@@ -3304,7 +3441,7 @@
       "evidence_grade": "E1",
       "operational_status": "degraded; beach closure in force at Dec 1 notice, reopening unverified",
       "investigation_status": "release volumes and plant restoration not fully verified",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/",
       "first_public_report_timestamp": "2026-12-01 PST; exact posting time unavailable",
       "additional_sources": [
@@ -3342,8 +3479,8 @@
         }
       ],
       "incident_id": "US26-0103",
-      "repository_release_commit": "4866d9856946f06b1c68632ce045e3e18bae42ab",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "review_history": [
         {
           "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3351,6 +3488,11 @@
           "prior_decision": "Included in private December 2 review as proposed US26-0103; retain qualified_unpublished status pending release, actual onset Dec 1, distinct wastewater dependency linked to US26-0102. Reopening unverified.",
           "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-02/",
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ]
     },
@@ -3436,7 +3578,7 @@
       "business_relevance": "R4",
       "evidence_grade": "E1",
       "operational_status": "Recovering: GPA December 4 ChST confirms all feeders restored at morning statement, no active load shedding then; generation reserve remains constrained and future peak rotations possible.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0104",
       "first_public_source": "https://guamnewsnetwork.com/news/gpa-implements-rotating-outages-as-generation-capacity",
       "first_public_report_timestamp": "2026-12-02 22:03 ChST / 07:03 EST (earliest observed, not exhaustive)",
@@ -3493,11 +3635,17 @@
           "prior_decision": "Retain US26-0104 D1/S4 historical severity; verify premises and peak reliability before standing down backup generation.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0104",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3519,7 +3667,7 @@
       "business_relevance": "R2",
       "evidence_grade": "E3",
       "operational_status": "Resolved Dec 2: power restored around 08:00 EST; all delayed flights departed by 10:00 per airport website cited by Press Herald; parking disruption temporary.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0105",
       "first_public_source": "https://www.wabi.tv/2026/12/02/power-outage-portland-jetport-causing-flight-delays/",
       "first_public_report_timestamp": "2026-12-02 05:21 EST WMTW update; earliest located this review, not guaranteed first",
@@ -3559,11 +3707,17 @@
           "prior_decision": "Count only unexpected service disruption, not planned work itself.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0105",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3585,7 +3739,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E2",
       "operational_status": "Declaration issued Dec 2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/",
       "first_public_report_timestamp": "2026-12-02 PST; exact posting time not established",
       "additional_sources": [],
@@ -3603,11 +3757,17 @@
           "prior_decision": "Readiness only.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-RDY-CA-2026-12-02",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3629,7 +3789,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E3",
       "operational_status": "Recovering: Rimrock GO evacuation lifted late Dec 2 MST, SET remains; road reopening not confirmed.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://ktar.com/arizona-weather-news/evacuation-orders-issued-rimrock-area-yavapai-county-flooding",
       "first_public_report_timestamp": "2026-12-02 14:23 MST / 16:23 EST AZFamily; earliest timed report located in this review",
       "additional_sources": [
@@ -3678,11 +3838,17 @@
           "prior_decision": "Proposed qualifying regional incident separate from CA closures; retain linked storm relationship. Stand down only upon actual local route/site clearance.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0107",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3704,7 +3870,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E3",
       "operational_status": "Disclosure; no confirmed clinical service disruption",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0106",
       "first_public_source": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
       "first_public_report_timestamp": "2026-12-02 14:08 EST (report observed)",
@@ -3727,11 +3893,17 @@
           "prior_decision": "Separate date-limited disclosure; never count in dated incident denominator without onset/overlap evidence.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0106",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3753,7 +3925,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E2",
       "operational_status": "Official advisory issued",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "first_public_report_timestamp": "2026-12-02 EST; exact posting time not established",
       "additional_sources": [
@@ -3773,11 +3945,17 @@
           "prior_decision": "Strategic only, not an incident.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-STR-NSA-PQC-2026-12-02",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -3799,7 +3977,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E3",
       "operational_status": "Core systems restored by Oct 8 announcement; residual documentation reconciliation noted; Nov 30 operator indexed statement says no new care interruption. Investigation continues independently.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.luminishealth.org/en/cybersecurity-incident-update",
       "first_public_report_timestamp": "September 2026; earliest timestamp not established",
       "additional_sources": [
@@ -3853,11 +4031,17 @@
           "prior_decision": "Include as pre-window onset with documented Oct 8 operational overlap, not December onset; validate source directly in next master; count once, notification not separate incident.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0108",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261202-CA-REDSKY-TT1116628",
@@ -3874,7 +4058,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E2",
       "operational_status": "Resolved per operator at 03:55 CST Dec 2; notice 08:28 CST",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://redskytechnologies.statuspage.io/incidents/8l66gybxkz0t",
       "first_public_report_timestamp": "2026-12-02 03:30 CST / 04:30 EST",
       "additional_sources": [
@@ -3899,11 +4083,17 @@
           "prior_decision": "Add readiness only, stable candidate ID; propose US26-RDY-REDSKY-TT1116628 for production; no incident denominator change.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-RDY-REDSKY-TT1116628",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US-CAND-20261201-CT-HOME-MARKET-AMMONIA",
@@ -3987,7 +4177,7 @@
       "business_relevance": "R3",
       "evidence_grade": "E3",
       "operational_status": "Recovery underway per operator spokesperson; full restoration unverified",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.bizjournals.com/jacksonville/news/2026/12/02/nationwide-outage-tideworks-impact.html",
       "first_public_report_timestamp": "Dec 2 report, Dec 3 09:40 EST update",
       "additional_sources": [],
@@ -4010,11 +4200,17 @@
           "prior_decision": "Retain in private checkpoint; no public release until gates pass",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0109",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "register_class": "incident",
@@ -4178,12 +4374,12 @@
     },
     {
       "register_class": "incident",
-      "primary_mechanism": "15",
+      "primary_mechanism": "14",
       "proposed_class": "D1",
       "provisional_severity": "S3",
       "business_relevance": "R2",
       "evidence_grade": "E4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
@@ -4216,11 +4412,17 @@
           "prior_decision": "Verify FSIS and actual affected product lots before qualifying; no hostile attribution from ingredient origin.",
           "prior_publication_ref": null,
           "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        },
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
       "incident_id": "US26-0110",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
-      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0111",
@@ -4231,15 +4433,23 @@
       "primary_sector": "16",
       "primary_mechanism": "15",
       "proposed_class": "D2",
-      "provisional_severity": "S2",
+      "provisional_severity": "S3",
       "first_public_source": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20103026.pdf",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0112",
@@ -4253,12 +4463,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0113",
@@ -4272,12 +4490,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0114",
@@ -4291,12 +4517,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.wbbjtv.com/2026/12/02/jmcss-cybersecurity-incident-disrupts-technology-third-day/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0115",
@@ -4310,12 +4544,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://news.wttw.com/2026/12/01/cyberattack-impacting-cook-county-court-system-was-ransomware-issue-clerk-says",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0116",
@@ -4329,12 +4571,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://newsroom.collegeboard.org/securityupdate?excmpid=SM068-PR-1-LI",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0117",
@@ -4348,12 +4598,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.aol.com/articles/east-greenwich-investigating-cybersecurity-incident-230606000.html",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0118",
@@ -4367,12 +4625,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.kiro7.com/news/local/washingtons-good-go-website-customer-service-taken-offline-due-cybersecurity-threat/FCNYQYED6NFIXIHEYRRJQAGGYY/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0119",
@@ -4386,12 +4652,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.ctpost.com/waterbury/article/waterbury-schools-cyber-security-incident-22558119.php",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0120",
@@ -4405,12 +4679,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0121",
@@ -4424,12 +4706,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0122",
@@ -4443,12 +4733,20 @@
       "provisional_severity": "S3",
       "first_public_source": "https://www.waff.com/2026/12/02/rsa-member-portal-back-online-after-cybersecurity-attack/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-0123",
@@ -4458,16 +4756,24 @@
       "register_class": "date_limited",
       "primary_sector": "15",
       "primary_mechanism": "04",
-      "proposed_class": "H1",
-      "provisional_severity": "NR",
+      "proposed_class": null,
+      "provisional_severity": null,
       "first_public_source": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Separate nonadditive population in R4",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     },
     {
       "candidate_id": "US26-RDY-FL-HILLSBOROUGH-2026-12-02",
@@ -4481,12 +4787,20 @@
       "provisional_severity": null,
       "first_public_source": "https://hcfl.gov/newsroom/2026/12/02/dengue-fever-prompts-hillsborough-to-extend-state-of-local-emergency---december-2-2026",
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Separate nonadditive population in R4",
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
-      "publication_qualification": "Repository release prepared; live verification pending",
-      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+      "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "review_history": [
+        {
+          "review_time": "2026-12-04T15:17:07-05:00",
+          "prior_status": "qualified_unpublished",
+          "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        }
+      ],
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
     }
   ],
   "scan_log": [
@@ -5284,6 +5598,12 @@
       "review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "disposition": "R4 reconciled publication preparation; 97 provisional incidents; 10 date-limited; 14 readiness; 2 strategic. Unverified watches retained nonadditive; independent public deployment remains separate.",
       "updated_existing": 36
+    },
+    {
+      "date": "2026-12-04",
+      "review": "Public release independently verified at 15:17:07 EST",
+      "disposition": "R4 public release verified via Actions HTTPS job 47416997638; 97 provisional incidents, 10 date-limited, 14 readiness, 2 strategic. Mark only included/disclosed queue records published; unresolved watches retained. Corrected queue mechanism/severity fields to match R4 register.",
+      "updated_existing": 50
     }
   ],
   "latest_review": "October 6 through December 4: 97 provisional incident records (93 dated operational references and four older overlaps), H1 15 / H2 14 / D1 38 / D2 30. Ten date-limited disclosures, 14 readiness and two strategic records separate. Bridge: 81 source-bounded prior audited records + three requalified existing records + 13 retrospective discoveries. Collection NC; not a comprehensive census, a new-onset frequency comparison or independent certification of every historical detail."
