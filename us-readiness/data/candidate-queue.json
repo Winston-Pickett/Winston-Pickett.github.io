@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+  "updated_at": "2026-12-04",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1464,8 +1464,8 @@
       "duplicate_check": "No Cloud One match in retrieved Nov27 Rev1 full Word text or prior queue. Distinct from CIA/ODNI and FinCEN; no permanent ID pending verification. Reuters timestamp precedes morning cutoff 08:08:27 EST by 2h 7m 27s.",
       "review_status": "AP independent source corroborates reported intrusion but describes limited impact, mitigation and no critical/classified impact. Reuters original reopening failed; indexed report retrieved. Official forensic confirmation unavailable.",
       "decision": "H2 provisional disclosure only; no new Nov29 onset, preserve proposed 0079; clarify date conflict and do not represent in-window onset or confirmed foreign attribution. Government contractor workflow test.",
-      "last_review": "2026-11-29T08:39:18-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
@@ -1496,6 +1496,13 @@
           "prior_decision": "H2 provisional disclosure only; no new Nov29 onset, preserve proposed 0079; clarify date conflict and do not represent in-window onset or confirmed foreign attribution. Government contractor workflow test.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "H2 provisional disclosure only; no new Nov29 onset, preserve proposed 0079; clarify date conflict and do not represent in-window onset or confirmed foreign attribution. Government contractor workflow test.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "proposed_incident_id": "US26-0079",
@@ -1504,11 +1511,11 @@
         "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82",
         "https://abcnews.com/Technology/wireStory/hackers-air-force-cloud-computing-system-critical-parts-138501478"
       ],
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0079",
       "incident_id": "US26-0079",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261028-DHS-DATA",
@@ -1523,9 +1530,9 @@
       "first_public_source": "https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/",
       "additional_review_urls": [],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "decision": "Retain 0080 H2 provisional disclosure; unknown onset, complete scope and mechanism, no foreign attribution.",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1545,14 +1552,21 @@
           "prior_decision": "Retain 0080 H2 provisional disclosure; unknown onset, complete scope and mechanism, no foreign attribution.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain 0080 H2 provisional disclosure; unknown onset, complete scope and mechanism, no foreign attribution.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "review_status": "Reuters indexed Oct28 report: agency aware of potential breach, some records corroborated; Okta denies evidence its systems/data compromised. Original reopen failed.",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0080",
       "incident_id": "US26-0080",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20260929-MD-WSSC-POWER",
@@ -1570,9 +1584,9 @@
         "https://www.wsscwater.com/news/2026/september/update-1045-am-wednesday-september-30-2026-essential-water-use-only-request"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "decision": "Primary utility documented distinct September power failure and safe water, Sep30 5 PM EDT conservation lifted; Oct7 full power. Qualifies documented overlap with Sep30-Nov28 window; do not conflate with Thanksgiving storm.",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1592,14 +1606,21 @@
           "prior_decision": "Primary utility documented distinct September power failure and safe water, Sep30 5 PM EDT conservation lifted; Oct7 full power. Qualifies documented overlap with Sep30-Nov28 window; do not conflate with Thanksgiving storm.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Primary utility documented distinct September power failure and safe water, Sep30 5 PM EDT conservation lifted; Oct7 full power. Qualifies documented overlap with Sep30-Nov28 window; do not conflate with Thanksgiving storm.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "review_status": "Operator Oct7 full electrical restoration reopened; Sep30 continued temporary configuration. Sept29 onset outside Oct1-Nov29 inclusive; documented in-window operational recovery overlap. Do not count as new onset.",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0081",
       "incident_id": "US26-0081",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STT-STJ",
@@ -1618,9 +1639,9 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-02T12:58:00-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication.",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1650,10 +1671,17 @@
           "prior_decision": "Preserve proposed US26-0082 D1. Update continuing district generation constraint as follow-up; no separate ID without documented new initiating event. Confirm actual commissioned capacity and site service, not projected restoration.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
         "https://usvinetwork.com/power",
@@ -1661,7 +1689,7 @@
       ],
       "incident_id": "US26-0082",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register.",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation.",
       "exception_revision_history": [
         {
           "review_time": "2026-12-01T12:57:57-05:00",
@@ -1727,9 +1755,9 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "decision": "Operator reports propane supply disruption and diesel fallback; restoration Nov19. Distinct district and recovery; proximate cause substantiated, deeper terminal fault not confirmed. No hostile attribution.",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1749,14 +1777,21 @@
           "prior_decision": "Operator reports propane supply disruption and diesel fallback; restoration Nov19. Distinct district and recovery; proximate cause substantiated, deeper terminal fault not confirmed. No hostile attribution.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Operator reports propane supply disruption and diesel fallback; restoration Nov19. Distinct district and recovery; proximate cause substantiated, deeper terminal fault not confirmed. No hostile attribution.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified.",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0083",
       "incident_id": "US26-0083",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261123-VI-STX",
@@ -1775,9 +1810,9 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "decision": "Separate later interruption after Nov19 restoration; operator reports defective propane terminal control panel and constrained diesel reserves; restoration Nov24 10:30 PM EST; follow fuel replenishment and site recovery, not proof of sabotage.",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1797,14 +1832,21 @@
           "prior_decision": "Separate later interruption after Nov19 restoration; operator reports defective propane terminal control panel and constrained diesel reserves; restoration Nov24 10:30 PM EST; follow fuel replenishment and site recovery, not proof of sabotage.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Separate later interruption after Nov19 restoration; operator reports defective propane terminal control panel and constrained diesel reserves; restoration Nov24 10:30 PM EST; follow fuel replenishment and site recovery, not proof of sabotage.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "review_status": "Recovered operator releases using official lightspeed.viwapa.vi mirror after www timeout; Nov19 and Nov25 releases substantiate separate district and St Croix episodes. Latest Nov29 restoration not verified.",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0084",
       "incident_id": "US26-0084",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261127-RETN",
@@ -1849,8 +1891,8 @@
       "duplicate_check": "No West Philadelphia match in Nov27 full PDF or queue; Philadelphia TRACON unrelated. Proposed nested consequence of US26-0075 only if weather linkage confirmed. Nov28 full unavailable; no new permanent ID.",
       "review_status": "Original utility notice and one-page official correction inspected; advisory lifted Nov28 after negative bacteria tests; state environmental regulator approved. Separate operator-specific water disruption; causal link to US26-0075 not proven.",
       "decision": "Qualify independently D1 pending documented common cause; preserve source discrepancy, no duplicate with WSSC.",
-      "last_review": "2026-11-29T08:39:18-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1870,6 +1912,13 @@
           "prior_decision": "Qualify independently D1 pending documented common cause; preserve source discrepancy, no duplicate with WSSC.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualify independently D1 pending documented common cause; preserve source discrepancy, no duplicate with WSSC.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "proposed_incident_id": "US26-0085",
@@ -1878,11 +1927,11 @@
         "https://water.phila.gov/wp-content/uploads/files/boil-advisory-ended-2026-11-28.pdf",
         "https://water.phila.gov/drops/west-philadelphia-boil-water-2026-11-16/"
       ],
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0085",
       "incident_id": "US26-0085",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261104-MS-GREENVILLE-CHEMICAL",
@@ -1912,8 +1961,8 @@
       "duplicate_check": "No Greenville or Loveland match in Nov27 searchable full PDF or existing queue. Inside rolling 60-day window, outside 7-day scan. Nov28 private master unavailable; reconcile before allocating permanent ID.",
       "review_status": "AP Nov4 report reopened, quotes city, county emergency management, parent company and MDEQ. Fire extinguished, protective order lifted, original cause/production restart unknown.",
       "decision": "Qualify retrospective D2; original authority release unavailable, do not imply sabotage.",
-      "last_review": "2026-11-29T08:39:18-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "2026-11-29T08:39:18-05:00",
@@ -1933,17 +1982,24 @@
           "prior_decision": "Qualify retrospective D2; original authority release unavailable, do not imply sabotage.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualify retrospective D2; original authority release unavailable, do not imply sabotage.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "proposed_incident_id": "US26-0086",
       "additional_review_urls": [
         "https://apnews.com/article/mississippi-chemical-plant-explosion-greenville-e8d2cf7ce9adc56e83a1036600b67ae9"
       ],
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0086",
       "incident_id": "US26-0086",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261127-IN-UNITED-FIDELITY",
@@ -1971,8 +2027,8 @@
       "duplicate_check": "No United Fidelity header in recovered Nov27 full register; new ID after prior proposed 0079-0084 and 0085-0086",
       "decision": "Qualifying major financial counterparty transition D1, not a cyberattack or system-wide bank outage; acquiring bank notes exclusions for certain brokered deposits and other accounts.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "November 29 afternoon edition completion review, after 13:45 EST user request; precise individual retrieval times not instrumented",
@@ -1986,13 +2042,20 @@
           "prior_decision": "Qualifying major financial counterparty transition D1, not a cyberattack or system-wide bank outage; acquiring bank notes exclusions for certain brokered deposits and other accounts.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying major financial counterparty transition D1, not a cyberattack or system-wide bank outage; acquiring bank notes exclusions for certain brokered deposits and other accounts.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0087",
       "incident_id": "US26-0087",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261127-TX-DALLAS-BANDWIDTH",
@@ -2009,8 +2072,8 @@
       "continuity_impact": "More than four days of confirmed localized intercarrier call failure; potential missed customer/support calls and service-level exposure. Actual number of calls, 911 effects and financial loss unknown.",
       "decision": "Include as historical discovery/qualification of existing candidate, not Dec1 new onset; preserve candidate ID and new reserved incident ID. CIO verify actual inbound call tests, audit missed contact/SLA exposure, stand down on verified service.",
       "first_discovery_time": "During Nov29 morning review before checkpoint 08:39:18 EST; exact per-result discovery time not instrumented",
-      "last_review": "2026-12-01T12:57:57-05:00",
-      "publication_ref": null,
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "afternoon_reviews": [
         {
           "review_time": "2026-11-29 afternoon scan started 13:00 EST (18:00 UTC); individual retrieval times not instrumented",
@@ -2040,6 +2103,13 @@
           "source_urls": [
             "https://status.bandwidth.com/incidents/n41t2vmlx4zd"
           ]
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Include as historical discovery/qualification of existing candidate, not Dec1 new onset; preserve candidate ID and new reserved incident ID. CIO verify actual inbound call tests, audit missed contact/SLA exposure, stand down on verified service.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "review_status": "Verified operator postmortem; materially upgraded from possible impact to realized service interruption.",
@@ -2109,7 +2179,9 @@
       "duplicate_check": "Nov30 full PDF pp4–5,11,46,48 treated Dallas as uncounted watch; Dec1 morning queue retained watch despite resolution; 0100 absent from PDF and queue; adoption R3 max 0099. Reconcile pending master before release.",
       "last_material_update": "2026-12-01T04:42:00-05:00",
       "qualification_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master"
+      "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261129-TX-POWER",
@@ -2225,8 +2297,8 @@
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
-      "last_review": "2026-11-30T08:19:21-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "November 30, 2026, release commit 78b716a; Pages deploy job successful; independent public HTTP retrieval inconclusive",
@@ -2234,13 +2306,20 @@
           "prior_decision": "Retain as retrospective overlap, not new November occurrence; validate actual supplier/road recovery.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain as retrospective overlap, not new November occurrence; validate actual supplier/road recovery.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "incident_id": "US26-0088",
       "private_master_incident_id": "US26-0088",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261129-CA-SFO-WIND",
@@ -2269,8 +2348,8 @@
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
-      "last_review": "2026-11-30T08:19:21-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "November 30, 2026, release commit 78b716a; Pages deploy job successful; independent public HTTP retrieval inconclusive",
@@ -2278,13 +2357,20 @@
           "prior_decision": "D1; test actual flight/cargo arrival and stand down on verified completion.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "D1; test actual flight/cargo arrival and stand down on verified completion.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "incident_id": "US26-0089",
       "private_master_incident_id": "US26-0089",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261129-NJ-EWR-VOLUME",
@@ -2312,8 +2398,8 @@
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-11-30 morning research; exact individual discovery time not logged",
-      "last_review": "2026-11-30T08:19:21-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "November 30, 2026, release commit 78b716a; Pages deploy job successful; independent public HTTP retrieval inconclusive",
@@ -2321,13 +2407,20 @@
           "prior_decision": "D1; check arrivals and actual contractual deadlines, not national delay aggregate.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "D1; check arrivals and actual contractual deadlines, not national delay aggregate.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "incident_id": "US26-0090",
       "private_master_incident_id": "US26-0090",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261130-OR-WIND-POWER",
@@ -2359,8 +2452,8 @@
       "duplicate_check": "New November30 Western Oregon episode distinct in date and geography from November25–26 Midwest/East storm US26-0075 and November24 Washington watch. No matching candidate ID in current 60-record queue or November29 private master; November30 morning research log shows additions only 0088–0090, current full master not retrieved. First located occurrence report after 08:19:21 EST cutoff.",
       "review_status": "Nov30 evening reporting shows partial restoration, not current all-clear; coastal workforce and power dependencies remain conditional",
       "decision": "Retain existing ID; assess site-specific restoration, do not count a new event.",
-      "last_review": "2026-12-01T08:53:04-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
           "review_time": "November 30, 2026, release commit 78b716a; Pages deploy job successful; independent public HTTP retrieval inconclusive",
@@ -2368,14 +2461,21 @@
           "prior_decision": "Include in next authorized edition after final cross-register check; no permanent ID yet. Verify local facility service and utility recovery; do not declare Oregon all-clear.",
           "prior_incident_id": null,
           "review": "Reconciled into November 30 full master and committed to public repository; Pages deployment completed successfully. Independent retrieval returned stale homepage and unavailable dated pages/PDFs; do not treat as independently verified live."
+        },
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain existing ID; assess site-specific restoration, do not count a new event.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-30/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
         }
       ],
       "incident_id": "US26-0091",
       "proposed_incident_id": "US26-0091",
       "private_master_incident_id": "US26-0091",
-      "private_master_ref": "https://drive.google.com/file/d/1z2Cof0YFlV96R9R3TUChpLSRb2J_G_uQ/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "repository_release_commit": "78b716a43e6162cdf9d52025b811beb3d177991e",
-      "publication_qualification": "Repository review release and Pages deploy success verified; independent public retrieval pending. Retain qualified_unpublished status until live verification; ID assigned in reconciled full register."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261130-TWILIO-CONSOLE-FUNDING",
@@ -2479,8 +2579,8 @@
       "duplicate_check": "No matching candidate or Nov30 master event; distinct from WSSC, Spartanburg and prior storm-related localized water notices",
       "review_status": "Official municipal notice reopened; restoration clarification already included in Dec 3 corrected full register, queue synchronized.",
       "decision": "Retain US26-0092 and historical severity; no new incident, no fresh restoration claim.",
-      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
-      "publication_ref": null,
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "finalization_recheck_20261201": {
         "date_et": "2026-12-01",
         "review": "Municipal direct opening returned verification challenge; indexed municipal notice and opened KCTV Nov 29 report corroborate operational disruption. November 30 municipal update in search index retains localized precautionary advisory; no later rescission established. Keep D2 and do not infer malicious origin.",
@@ -2544,7 +2644,18 @@
       "operational_status": "December 1 city notice clears specified local boil-water advisory; full plant engineering recovery not established.",
       "latest_review_sources": [
         "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
-      ]
+      ],
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain US26-0092 and historical severity; no new incident, no fresh restoration claim.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261201-LA-AMTRAK-LAFAYETTE",
@@ -2571,13 +2682,24 @@
       "duplicate_check": "No matching candidate or Nov30 register card; distinct from Alabama derailments",
       "review_status": "Corroborating reports reviewed December 1; direct responder original not retrieved",
       "decision": "Include historical discovery; do not label as today's new occurrence or infer driver fault.",
-      "last_review": "2026-12-01T08:53:04-05:00",
-      "publication_ref": null,
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "finalization_recheck_20261201": {
         "date_et": "2026-12-01",
         "review": "Short AP link successfully reopened; ABC Nov 23 opened, quoting Amtrak and local authorities: Nov 22 train/truck collision, 95 customers onboard, five reported minor injuries, alternate bus transport. Direct operator/authority original not recovered. No change to onset date or attribution; retain pending root-cause distinction.",
         "status": "qualified_unpublished"
-      }
+      },
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Include historical discovery; do not label as today's new occurrence or infer driver fault.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-0094",
@@ -2602,10 +2724,21 @@
       "root_cause": "Confirmed malicious credential misuse per mayor; no state attribution.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-01",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
-      "publication_ref": null
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-0095",
@@ -2629,10 +2762,21 @@
       "root_cause": "Ransomware confirmed in board minutes; perpetrator and foreign attribution unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-01",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
-      "publication_ref": null
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-0096",
@@ -2656,10 +2800,21 @@
       "root_cause": "Hostile involvement suspected, not confirmed; precautionary shutdown is documented proximate mechanism. No foreign attribution.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-01",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
-      "publication_ref": null
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-0097",
@@ -2684,10 +2839,21 @@
       "root_cause": "Officials quoted confirming malicious cyberattack; exact intrusion date and actor unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-01",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
-      "publication_ref": null
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-0098",
@@ -2711,10 +2877,21 @@
       "root_cause": "Initiating mechanism and malicious nature unconfirmed; no foreign attribution. Material legal/creditor process disruption.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-01",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
-      "publication_ref": null
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-0099",
@@ -2736,10 +2913,21 @@
       "root_cause": "Provider-confirmed malicious attack; technique and actor unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-01",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
-      "publication_ref": null
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261201-CA-SURFLINER-STORM",
@@ -2769,10 +2957,10 @@
       "decision": "Include as separate Dec1 incident (actual suspension, not merely forecast); COO confirm alternate transport and restart before standing down.",
       "duplicate_check": "Distinct corridor/date/mechanism from US26-0077 Nov26 San Clemente washout and US26-0078 Oct17 track-circuit bus bridge; link related exposure, do not double count southern segment delays. No match in queue or Nov30 PDF baseline; reconcile pending R4.",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-02T12:58:00-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "register_eligibility": "Dated in-window qualifying incident; pending reconciliation into authorized master",
       "exception_revision_history": [
         {
@@ -2794,7 +2982,18 @@
       "latest_review_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
         "https://www.edhat.com/california/news/southern-california-storm-flooding-pacific-surfliner/"
-      ]
+      ],
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Include as separate Dec1 incident (actual suspension, not merely forecast); COO confirm alternate transport and restart before standing down.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261201-FAA-0028-CAUSE",
@@ -3007,10 +3206,10 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 user-raised omission; exact initial time not captured",
-      "last_review": "2026-12-02T12:58:00-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs.",
       "duplicate_check": "No LA storm-closure identity in prior queue; US26-0101 distinct actual rail suspension; US26-0091 Oregon distinct geography",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "exception_revision_history": [
         {
           "review_time": "2026-12-02T12:58:00-05:00",
@@ -3039,7 +3238,18 @@
         "https://www.the-independent.com/news/world/americas/doordash-los-angeles-storm-suspension-b3094780.html",
         "https://people.com/doordash-temporarily-suspends-service-in-los-angeles-amid-severe-storms-12292938",
         "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"
-      ]
+      ],
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US26-RDY-LA-2026-11-30",
@@ -3064,8 +3274,19 @@
       "root_cause": "Storm forecast and flood/debris-flow risk; preventive action not evidence of attack.",
       "decision": "Readiness population only, linked to US26-0102; no incident double count.",
       "first_discovery_time": "December 1 user-raised omission; exact time not captured",
-      "last_review": "2026-12-01T14:12:47-05:00",
-      "publication_ref": null
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Readiness population only, linked to US26-0102; no incident double count.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261201-CA-VENTURA-WASTEWATER",
@@ -3100,11 +3321,11 @@
       "decision": "Included in private December 2 review as proposed US26-0103; retain qualified_unpublished status pending release, actual onset Dec 1, distinct wastewater dependency linked to US26-0102. Reopening unverified.",
       "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
       "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
-      "last_review": "2026-12-02T12:58:00-05:00",
-      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-02/",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "proposed_incident_id": "US26-0103",
       "private_master_incident_id": "US26-0103",
-      "private_master_ref": "https://drive.google.com/file/d/1mUFr_lMAgbgX-TyXFV1-fAgH9jJfiiMn/view",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "exception_revision_history": [
         {
           "review_date": "2026-12-02",
@@ -3122,7 +3343,16 @@
       ],
       "incident_id": "US26-0103",
       "repository_release_commit": "4866d9856946f06b1c68632ce045e3e18bae42ab",
-      "publication_qualification": "Publisher-directed review release committed; Pages deployment 46968618708 succeeded. Independent public retrieval inconclusive; full historical and visual certification pending. Retain qualified_unpublished workflow status pending independent live verification."
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation.",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Included in private December 2 review as proposed US26-0103; retain qualified_unpublished status pending release, actual onset Dec 1, distinct wastewater dependency linked to US26-0102. Reopening unverified.",
+          "prior_publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-02/",
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261202-OK-TULSA-BANDWIDTH",
@@ -3187,9 +3417,9 @@
       "publication_ref": null
     },
     {
-      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261202-GU-GPA-LOADSHED",
@@ -3255,12 +3485,24 @@
             "https://guamnewsnetwork.com/news/375m-gpa-bond-bill-advanced-to-third-reading-file-amid"
           ]
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain US26-0104 D1/S4 historical severity; verify premises and peak reliability before standing down backup generation.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0104",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
-      "last_review": "2026-12-03T12:59:49-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261202-ME-PWM-POWER",
@@ -3309,12 +3551,24 @@
             "https://www.wmtw.com/article/power-outage-at-the-portland-jetport-causing-flight-delays/74585671"
           ]
         }
-      ]
+      ],
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Count only unexpected service disruption, not planned work itself.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0105",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261202-CA-GOV-EMERGENCY",
@@ -3341,12 +3595,24 @@
       "review_status": "Official proclamation page opened.",
       "duplicate_check": "Separate state action from Nov 30 local declaration; link US26-0102 and US26-0103 without counting as incident.",
       "decision": "Readiness only.",
-      "register_eligibility": "In-window readiness Dec 2"
+      "register_eligibility": "In-window readiness Dec 2",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Readiness only.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-RDY-CA-2026-12-02",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
-      "last_review": "2026-12-03T12:59:49-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261202-AZ-YAVAPAI-FLOOD",
@@ -3404,12 +3670,24 @@
           ]
         }
       ],
-      "proposed_incident_id": "US26-0107"
+      "proposed_incident_id": "US26-0107",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Proposed qualifying regional incident separate from CA closures; retain linked storm relationship. Stand down only upon actual local route/site clearance.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0107",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
-      "last_review": "2026-12-03T13:04:40-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "Unauthorized access acknowledged; criminal attribution unverified",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261202-US-LIFESTANCE-DISCLOSURE",
@@ -3441,12 +3719,24 @@
       "review_status": "Original operator patient update reviewed: unauthorized access to vendor-held data, no indication of EHR or own-system compromise; actual onset not established.",
       "duplicate_check": "No matching prior record.",
       "decision": "Separate date-limited disclosure; never count in dated incident denominator without onset/overlap evidence.",
-      "register_eligibility": "Unknown onset; disclosure in window only"
+      "register_eligibility": "Unknown onset; disclosure in window only",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Separate date-limited disclosure; never count in dated incident denominator without onset/overlap evidence.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0106",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
-      "last_review": "2026-12-03T08:26:14-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261202-US-NSA-PQC",
@@ -3475,12 +3765,24 @@
       "review_status": "Official releases opened.",
       "duplicate_check": "No matching queue record.",
       "decision": "Strategic only, not an incident.",
-      "register_eligibility": "In-window advisory"
+      "register_eligibility": "In-window advisory",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Strategic only, not an incident.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-STR-NSA-PQC-2026-12-02",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
-      "last_review": "2026-12-03T12:59:49-05:00",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
-      "publication_ref": null,
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "Unauthorized access/data removal reported from provider breach notice; direct notice not retrievable.",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20260901-MD-LUMINIS-CYBER",
@@ -3543,7 +3845,19 @@
           ]
         }
       ],
-      "proposed_incident_id": "US26-0108"
+      "proposed_incident_id": "US26-0108",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Include as pre-window onset with documented Oct 8 operational overlap, not December onset; validate source directly in next master; count once, notification not separate incident.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0108",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261202-CA-REDSKY-TT1116628",
@@ -3575,9 +3889,21 @@
       "decision": "Add readiness only, stable candidate ID; propose US26-RDY-REDSKY-TT1116628 for production; no incident denominator change.",
       "register_eligibility": "In-window protective fallback, restored Dec 2",
       "first_discovery_time": "2026-12-03 afternoon scan, 12:58:46–12:59:49 EST checkpoint; exact per-source retrieval instant not captured",
-      "last_review": "2026-12-03T12:59:49-05:00",
-      "publication_ref": null,
-      "foreign_warfare_attribution": "none established"
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "foreign_warfare_attribution": "none established",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Add readiness only, stable candidate ID; propose US26-RDY-REDSKY-TT1116628 for production; no incident denominator change.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-RDY-REDSKY-TT1116628",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "candidate_id": "US-CAND-20261201-CT-HOME-MARKET-AMMONIA",
@@ -3675,8 +4001,20 @@
       "decision": "Retain in private checkpoint; no public release until gates pass",
       "register_eligibility": "In-window Dec 2 onset",
       "first_discovery_time": "December 3 targeted recovery review, individual timestamp not captured",
-      "last_review": "2026-12-03T13:04:40-05:00",
-      "publication_ref": null
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "qualified_unpublished",
+          "prior_decision": "Retain in private checkpoint; no public release until gates pass",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0109",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
     },
     {
       "register_class": "incident",
@@ -3841,16 +4179,16 @@
     {
       "register_class": "incident",
       "primary_mechanism": "15",
-      "proposed_class": "D2",
-      "provisional_severity": "NR",
+      "proposed_class": "D1",
+      "provisional_severity": "S3",
       "business_relevance": "R2",
       "evidence_grade": "E4",
-      "status": "verifying",
+      "status": "qualified_unpublished",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
-      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
-      "publication_ref": null,
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "additional_sources": [
         "https://foodsafetybrief.org/"
       ],
@@ -3863,14 +4201,292 @@
       "region": "National/multiregion and territories",
       "primary_sector": "12",
       "sector": "Food & agriculture",
-      "first_public_source": "https://dailyfoodrecalls.com/",
+      "first_public_source": "https://content.govdelivery.com/accounts/USFSIS/bulletins/434eae4",
       "first_public_report_timestamp": "2026-12-02 reported; exact original timestamp unavailable",
       "operational_status": "Recall reported; operator/regulator original not recovered",
-      "occurrence": "Secondary summaries report Class I recall of approximately 184,175 lb linked to ineligible ingredient; primary source not recovered.",
+      "occurrence": "USDA FSIS December 2 Class II recall of 184,175 lb chicken Vienna sausage; ineligible imported ingredient. No hostile attribution or quantified actual economic loss.",
       "root_cause": "Reported sourcing/regulatory issue; not verified.",
       "continuity_impact": "Potential inventory holds, reverse logistics and replacement supply; no loss quantified.",
       "review_status": "Secondary summaries reviewed; targeted FSIS search returned no original.",
-      "decision": "Verify FSIS and actual affected product lots before qualifying; no hostile attribution from ingredient origin."
+      "decision": "Included in 97 incident denominator; actual recall action documented.",
+      "review_history": [
+        {
+          "review_time": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "prior_status": "verifying",
+          "prior_decision": "Verify FSIS and actual affected product lots before qualifying; no hostile attribution from ingredient origin.",
+          "prior_publication_ref": null,
+          "review": "Reconciled into R4 structured register or separate nonadditive population; repository release prepared. Public verification remains a separate gate."
+        }
+      ],
+      "incident_id": "US26-0110",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
+      "publication_qualification": "R4 source-bounded release included; public deployment/readback pending at commit creation."
+    },
+    {
+      "candidate_id": "US26-0111",
+      "incident_id": "US26-0111",
+      "event_name": "Pennsylvania Turnpike statewide communications",
+      "event_date_local": "2026-10-30",
+      "register_class": "incident",
+      "primary_sector": "16",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "S2",
+      "first_public_source": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20103026.pdf",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0112",
+      "incident_id": "US26-0112",
+      "event_name": "Texas Commission on Environmental Quality",
+      "event_date_local": "2026-12-02",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "15",
+      "proposed_class": "H2",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0113",
+      "incident_id": "US26-0113",
+      "event_name": "Employees Retirement System of Texas",
+      "event_date_local": "2026-12-03",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "15",
+      "proposed_class": "H2",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0114",
+      "incident_id": "US26-0114",
+      "event_name": "Jackson-Madison County Schools",
+      "event_date_local": "2026-12-02",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.wbbjtv.com/2026/12/02/jmcss-cybersecurity-incident-disrupts-technology-third-day/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0115",
+      "incident_id": "US26-0115",
+      "event_name": "Cook County Clerk of the Circuit Court",
+      "event_date_local": "2026-11-26",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "provisional_severity": "S3",
+      "first_public_source": "https://news.wttw.com/2026/12/01/cyberattack-impacting-cook-county-court-system-was-ransomware-issue-clerk-says",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0116",
+      "incident_id": "US26-0116",
+      "event_name": "College Board national financial aid applications",
+      "event_date_local": "2026-11-27",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "provisional_severity": "S3",
+      "first_public_source": "https://newsroom.collegeboard.org/securityupdate?excmpid=SM068-PR-1-LI",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0117",
+      "incident_id": "US26-0117",
+      "event_name": "East Greenwich municipal services",
+      "event_date_local": "2026-11-25",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.aol.com/articles/east-greenwich-investigating-cybersecurity-incident-230606000.html",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0118",
+      "incident_id": "US26-0118",
+      "event_name": "Washington State DOT Good To Go toll accounts",
+      "event_date_local": "2026-11-22",
+      "register_class": "incident",
+      "primary_sector": "09",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.kiro7.com/news/local/washingtons-good-go-website-customer-service-taken-offline-due-cybersecurity-threat/FCNYQYED6NFIXIHEYRRJQAGGYY/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0119",
+      "incident_id": "US26-0119",
+      "event_name": "Waterbury public schools",
+      "event_date_local": "2026-11-25",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.ctpost.com/waterbury/article/waterbury-schools-cyber-security-incident-22558119.php",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0120",
+      "incident_id": "US26-0120",
+      "event_name": "State Bar of Texas website and member services",
+      "event_date_local": "2026-12-01",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "provisional_severity": "S3",
+      "first_public_source": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0121",
+      "incident_id": "US26-0121",
+      "event_name": "American Bar Association member services",
+      "event_date_local": "2026-11-24",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0122",
+      "incident_id": "US26-0122",
+      "event_name": "Retirement Systems of Alabama member portal",
+      "event_date_local": "2026-11-30",
+      "register_class": "incident",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "provisional_severity": "S3",
+      "first_public_source": "https://www.waff.com/2026/12/02/rsa-member-portal-back-online-after-cybersecurity-attack/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-0123",
+      "incident_id": "US26-0123",
+      "event_name": "State Bar of Texas CLE vendor",
+      "event_date_local": null,
+      "register_class": "date_limited",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "provisional_severity": "NR",
+      "first_public_source": "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Separate nonadditive population in R4",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
+    },
+    {
+      "candidate_id": "US26-RDY-FL-HILLSBOROUGH-2026-12-02",
+      "incident_id": "US26-RDY-FL-HILLSBOROUGH-2026-12-02",
+      "event_name": "Hillsborough dengue emergency extension",
+      "event_date_local": "2026-12-02",
+      "register_class": "readiness",
+      "primary_sector": null,
+      "primary_mechanism": null,
+      "proposed_class": null,
+      "provisional_severity": null,
+      "first_public_source": "https://hcfl.gov/newsroom/2026/12/02/dengue-fever-prompts-hillsborough-to-extend-state-of-local-emergency---december-2-2026",
+      "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
+      "status": "qualified_unpublished",
+      "decision": "Separate nonadditive population in R4",
+      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
+      "publication_qualification": "Repository release prepared; live verification pending",
+      "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view"
     }
   ],
   "scan_log": [
@@ -4662,7 +5278,13 @@
       },
       "publication_gap": "December 4 not in repository manifest at review. December 3 public homepage still shows 39 pages/81 vs repository corrected 52/87; dated page and PDF direct retrieval failed. Cannot distinguish cache vs deployment inconsistency. No release authorized.",
       "next_action": "Reconcile public archive and latest corrected PDF; recover Dec 4 morning cutoff/register; recheck pending sources and eligibility before next master. Enforce Section 12 map gate at release; no map certification in queue scan."
+    },
+    {
+      "date": "2026-12-04",
+      "review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "disposition": "R4 reconciled publication preparation; 97 provisional incidents; 10 date-limited; 14 readiness; 2 strategic. Unverified watches retained nonadditive; independent public deployment remains separate.",
+      "updated_existing": 36
     }
   ],
-  "latest_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)"
+  "latest_review": "October 6 through December 4: 97 provisional incident records (93 dated operational references and four older overlaps), H1 15 / H2 14 / D1 38 / D2 30. Ten date-limited disclosures, 14 readiness and two strategic records separate. Bridge: 81 source-bounded prior audited records + three requalified existing records + 13 retrospective discoveries. Collection NC; not a comprehensive census, a new-onset frequency comparison or independent certification of every historical detail."
 }

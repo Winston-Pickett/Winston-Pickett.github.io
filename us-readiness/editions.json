@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-04",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-04/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-04_FULL.pdf",
+      "status": "published-review",
+      "revision": "R4 source-bounded evidence-reconciled release",
+      "pages": 59,
+      "bytes": 1518950,
+      "sha256": "9c2beb5d09d5d8355e330e0e7f08e35894650b936a39d820a18ae012856c23cc",
+      "format_certified": false,
+      "research_cutoff": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "note": "October 6 through December 4: 97 provisional incident records (93 dated operational references and four older overlaps), H1 15 / H2 14 / D1 38 / D2 30. Ten date-limited disclosures, 14 readiness and two strategic records separate. Bridge: 81 source-bounded prior audited records + three requalified existing records + 13 retrospective discoveries. Collection NC; not a comprehensive census, a new-onset frequency comparison or independent certification of every historical detail. Visual review at contact-sheet scale across both editions and selected full-size pages; automated page bounds and pagination pass. Full-size inspection of every page not claimed."
+    },
+    {
       "date": "2026-12-03",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-03/",
