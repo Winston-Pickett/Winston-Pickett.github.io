@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T13:13:00-05:00",
+  "updated_at": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1332,14 +1332,33 @@
       "root_cause": "Technical track-circuit issue; exact initiating mechanism unresolved.",
       "continuity_impact": "Extended regional passenger-service substitution; no quantified passenger losses; projected service resumption not verified.",
       "duplicate_check": "Actual Nov26 master checked; distinct segment, date and mechanism from 0077.",
-      "decision": "Added as 0078 D2, retrospective Oct17 operational onset; scheduled mitigation not a planned initiating event.",
-      "review_status": "Reviewed in Nov27 research",
+      "decision": "Retain US26-0078 D2/S3; extend planned mitigation horizon; verify itineraries and actual rail restart.",
+      "review_status": "Direct operator advisory opened December 4; extension confirmed, exact change-posting time unavailable.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
-      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-04",
+          "review_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+          "review": "Four-day extension relative to Dec 3 full register; not new onset.",
+          "previous": {
+            "operational_status": null,
+            "review_status": "Reviewed in Nov27 research",
+            "decision": "Added as 0078 D2, retrospective Oct17 operational onset; scheduled mitigation not a planned initiating event."
+          },
+          "sources": [
+            "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+          ]
+        }
+      ],
+      "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
+      "additional_sources": [
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261126-MD-WSSC-CONSERVATION",
@@ -2449,7 +2468,8 @@
       "first_public_report_timestamp": "November 29, 2026; exact first publication time unverified",
       "first_discovery_time": "December 1 morning review; exact individual retrieval time uninstrumented",
       "additional_sources": [
-        "https://www.kctv5.com/2026/11/29/excelsior-springs-asks-residents-conserve-water-after-treatment-plant-power-outage/"
+        "https://www.kctv5.com/2026/11/29/excelsior-springs-asks-residents-conserve-water-after-treatment-plant-power-outage/",
+        "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
       ],
       "occurrence": "City reported electrical interruption disabled treatment plant pumping, tower reserves declined; conservation request and localized precautionary boil advisory. November 30 municipal update did not establish all-clear.",
       "continuity_impact": "Verify potable water availability for affected establishments, sanitation, staffing and inventory. Actual financial losses unknown.",
@@ -2457,9 +2477,9 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "Unknown; no evidence established",
       "duplicate_check": "No matching candidate or Nov30 master event; distinct from WSSC, Spartanburg and prior storm-related localized water notices",
-      "review_status": "City notice reopened: testing and conditional lifting, not an actual rescission. No newer official confirmation located.",
-      "decision": "Include retrospective incident, not a December 1 onset; retain advisory until verified rescission.",
-      "last_review": "2026-12-02T12:58:00-05:00",
+      "review_status": "Official municipal notice reopened; restoration clarification already included in Dec 3 corrected full register, queue synchronized.",
+      "decision": "Retain US26-0092 and historical severity; no new incident, no fresh restoration claim.",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
       "publication_ref": null,
       "finalization_recheck_20261201": {
         "date_et": "2026-12-01",
@@ -2502,13 +2522,26 @@
               "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
             ]
           }
+        },
+        {
+          "review_date": "2026-12-04",
+          "review_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+          "review": "Queue lag versus latest full register.",
+          "previous": {
+            "operational_status": "unknown/stale; local advisory last verified Nov 30",
+            "review_status": "City notice reopened: testing and conditional lifting, not an actual rescission. No newer official confirmation located.",
+            "decision": "Include retrospective incident, not a December 1 onset; retain advisory until verified rescission."
+          },
+          "sources": [
+            "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
+          ]
         }
       ],
       "primary_sector": "02",
       "primary_mechanism": "15",
       "register_class": "incident",
       "proposed_class": "D2",
-      "operational_status": "unknown/stale; local advisory last verified Nov 30",
+      "operational_status": "December 1 city notice clears specified local boil-water advisory; full plant engineering recovery not established.",
       "latest_review_sources": [
         "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
       ]
@@ -2823,7 +2856,7 @@
       "provisional_severity": "S3 provisional; reconcile existing rating",
       "business_relevance": "R3",
       "evidence_grade": "E3 current follow-up quoting hospital",
-      "operational_status": "unknown/stale after Nov 30; full restoration not verified",
+      "operational_status": "Degraded as of Dec 2 Wednesday afternoon, not verified live Dec 4; ambulance diversion and lab/radiology/selected surgery restrictions persist at latest evidenced date.",
       "investigation_status": "open",
       "status": "published",
       "first_public_source": "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
@@ -2831,17 +2864,19 @@
       "additional_sources": [
         "https://www.wmur.com/article/monadnock-hospital-cyber-investigation-11302026/74562585",
         "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-extends-service-cancellations-amid-cyber-outage/",
-        "https://www.ally.security/incidents/monadnock-community-hospital-cyberincident-2026"
+        "https://www.ally.security/incidents/monadnock-community-hospital-cyberincident-2026",
+        "https://monadnockcommunityhospital.com/",
+        "https://www.nhpr.org/nh-news/2026-12-03/monadnock-hospital-ambulance-diversion-cheshire-medical-peterborough-keene-newhampshire"
       ],
       "occurrence": "Nov30 regional reporting says outpatient lab, radiology and major elective surgery postponements continued; phone and online billing restored; Nov29 secondary summary reports fax restored and ambulance diversion continued. No Dec1 restoration notice retrieved.",
       "continuity_impact": "Care referral capacity, postponed procedures, cash collection timing and rescheduling costs; actual loss unknown.",
       "root_cause": "Hospital-confirmed cyber incident; hostile mechanism not independently proven; retain H2 pending evidence.",
-      "review_status": "Search returned Nov 23–24 reports and no newer official all-clear. Investigation and clinical restoration separate.",
-      "decision": "Refresh 0034, verify hospital's latest direct service advisory before declaring recovery, no new ID.",
+      "review_status": "Hospital December 1 16:38 EST original and NHPR December 3 reporting quoting both hospitals; regional referral demand documented; no new attack or confirmed full recovery.",
+      "decision": "Retain US26-0034 H2/S4. Verify actual referral capacity and schedule, reconcile reimbursement timing; distinguish ongoing investigation from dated clinical restrictions.",
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-02T12:58:00-05:00",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -2859,6 +2894,20 @@
               "https://www.nhpr.org/nh-news/2026-11-23/cyber-incident-monadnock-community-hospital-peterborough-newhampshire"
             ]
           }
+        },
+        {
+          "review_date": "2026-12-04",
+          "review_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+          "review": "December 3 report extends clinical impact evidence beyond Dec 1 source in Dec 3 full register.",
+          "previous": {
+            "operational_status": "unknown/stale after Nov 30; full restoration not verified",
+            "review_status": "Search returned Nov 23–24 reports and no newer official all-clear. Investigation and clinical restoration separate.",
+            "decision": "Refresh 0034, verify hospital's latest direct service advisory before declaring recovery, no new ID."
+          },
+          "sources": [
+            "https://monadnockcommunityhospital.com/",
+            "https://www.nhpr.org/nh-news/2026-12-03/monadnock-hospital-ambulance-diversion-cheshire-medical-peterborough-keene-newhampshire"
+          ]
         }
       ],
       "latest_review_sources": [
@@ -3138,7 +3187,7 @@
       "publication_ref": null
     },
     {
-      "last_review": "2026-12-03T12:59:49-05:00",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": null,
       "malicious_evidence": "none reported",
@@ -3156,7 +3205,7 @@
       "provisional_severity": "S4",
       "business_relevance": "R4",
       "evidence_grade": "E1",
-      "operational_status": "GPA confirms load shedding continued into Dec 3 local; additional rotations conditional; final restoration unverified.",
+      "operational_status": "Recovering: GPA December 4 ChST confirms all feeders restored at morning statement, no active load shedding then; generation reserve remains constrained and future peak rotations possible.",
       "status": "qualified_unpublished",
       "proposed_incident_id": "US26-0104",
       "first_public_source": "https://guamnewsnetwork.com/news/gpa-implements-rotating-outages-as-generation-capacity",
@@ -3165,14 +3214,16 @@
         "https://www.kuam.com/story/370533099/emergency-power-outages-hit-guam-as-power-plants-break-down",
         "https://guamnewsnetwork.com/news/gpa-cites-human-error-in-ukudu-unit-trip-warns-of",
         "https://www.kuam.com/story/370533187/could-loadshedding-continue",
-        "https://www.guampowerauthority.com/news-and-media"
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://kuam.com/story/370533498/gpa-generation-capacity-restored-at-ukudu-minimal-loadshedding-expected",
+        "https://guamnewsnetwork.com/news/375m-gpa-bond-bill-advanced-to-third-reading-file-amid"
       ],
       "occurrence": "Actual rotating outages as generation capacity fell; multiple operator-quoted reports.",
       "root_cause": "Generating units unavailable; operator subsequently attributed one trip to human error; underlying technical findings not independently verified.",
       "continuity_impact": "Island power interruptions; verify backup fuel, site service and actual operating losses.",
-      "review_status": "Official GPA news index opened, corroborated by local operator-quoted reports. 176 MW available reported Dec 3; peak shortfall persists. Exact current service not verified.",
+      "review_status": "GPA official news index and KUAM/GNN operator-quoted reports opened; GT2 returned at 04:16 ChST December 4 (13:16 EST Dec 3), full 66 MW; approximate 240 MW available per GNN quoting GPA. Other repairs remain; no continuous current all-clear.",
       "duplicate_check": "Distinct territory and date; no matching Dec 2 baseline or queue record.",
-      "decision": "Include as single qualifying disruption in next validated issue; no three separate counts.",
+      "decision": "Retain US26-0104 D1/S4 historical severity; verify premises and peak reliability before standing down backup generation.",
       "register_eligibility": "In-window occurrence Dec 2",
       "exception_revision_history": [
         {
@@ -3187,6 +3238,21 @@
           "sources": [
             "https://www.guampowerauthority.com/news-and-media",
             "https://guamnewsnetwork.com/news/gpa-cites-human-error-in-ukudu-unit-trip-warns-of"
+          ]
+        },
+        {
+          "review_date": "2026-12-04",
+          "review_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+          "review": "Material restoration update since Dec 3 full review; not a new incident.",
+          "previous": {
+            "operational_status": "GPA confirms load shedding continued into Dec 3 local; additional rotations conditional; final restoration unverified.",
+            "review_status": "Official GPA news index opened, corroborated by local operator-quoted reports. 176 MW available reported Dec 3; peak shortfall persists. Exact current service not verified.",
+            "decision": "Include as single qualifying disruption in next validated issue; no three separate counts."
+          },
+          "sources": [
+            "https://www.guampowerauthority.com/news-and-media",
+            "https://kuam.com/story/370533498/gpa-generation-capacity-restored-at-ukudu-minimal-loadshedding-expected",
+            "https://guamnewsnetwork.com/news/375m-gpa-bond-bill-advanced-to-third-reading-file-amid"
           ]
         }
       ]
@@ -3611,6 +3677,200 @@
       "first_discovery_time": "December 3 targeted recovery review, individual timestamp not captured",
       "last_review": "2026-12-03T13:04:40-05:00",
       "publication_ref": null
+    },
+    {
+      "register_class": "incident",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "status": "watch_only",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "publication_ref": null,
+      "additional_sources": [],
+      "register_eligibility": "Within October 6–December 4 window; excluded pending materiality and duplicate review against December 4 morning register (unavailable).",
+      "duplicate_check": "No matching candidate ID or source URL in existing queue; no matching event in recovered December 3 full baseline; December 4 morning master not available.",
+      "candidate_id": "US-CAND-20261204-BW-LV-LOCAL",
+      "event_name": "Bandwidth local market impairment: Las Vegas, Nevada",
+      "event_date_local": "2026-12-04 EST",
+      "location": "Las Vegas, Nevada",
+      "region": "West",
+      "primary_sector": "04",
+      "sector": "Telecommunications",
+      "first_public_source": "https://status.bandwidth.com/incidents/xpdv8bfv563w",
+      "first_public_report_timestamp": "2026-12-04T02:33:00-05:00",
+      "operational_status": "Resolved 2026-12-04 08:36 EST per provider",
+      "occurrence": "Operator confirmed local network impairment potentially affecting a portion of calls; actual failed-call and 911 counts unreported.",
+      "root_cause": "Carrier identified cause and completed repairs; mechanism undisclosed.",
+      "continuity_impact": "Potential call-center reachability; reconcile actual failed contacts and service credits.",
+      "review_status": "Operator original opened; no downstream material impact established.",
+      "decision": "Uncounted watch; do not merge distinct market notices or infer a common cause."
+    },
+    {
+      "register_class": "incident",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "status": "watch_only",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "publication_ref": null,
+      "additional_sources": [],
+      "register_eligibility": "Within October 6–December 4 window; excluded pending materiality and duplicate review against December 4 morning register (unavailable).",
+      "duplicate_check": "No matching candidate ID or source URL in existing queue; no matching event in recovered December 3 full baseline; December 4 morning master not available.",
+      "candidate_id": "US-CAND-20261204-BW-OKC-LOCAL",
+      "event_name": "Bandwidth local market impairment: Oklahoma City, Oklahoma",
+      "event_date_local": "2026-12-04 EST",
+      "location": "Oklahoma City, Oklahoma",
+      "region": "South/Central",
+      "primary_sector": "04",
+      "sector": "Telecommunications",
+      "first_public_source": "https://status.bandwidth.com/incidents/h8n0kfw7q0zc",
+      "first_public_report_timestamp": "2026-12-04T00:06:00-05:00",
+      "operational_status": "Resolved 2026-12-04 08:26 EST per provider",
+      "occurrence": "Operator confirmed local network impairment potentially affecting a portion of calls; actual failed-call and 911 counts unreported.",
+      "root_cause": "Carrier identified cause and completed repairs; mechanism undisclosed.",
+      "continuity_impact": "Potential call-center reachability; reconcile actual failed contacts and service credits.",
+      "review_status": "Operator original opened; no downstream material impact established.",
+      "decision": "Uncounted watch; do not merge distinct market notices or infer a common cause."
+    },
+    {
+      "register_class": "incident",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "status": "watch_only",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "publication_ref": null,
+      "additional_sources": [],
+      "register_eligibility": "Within October 6–December 4 window; excluded pending materiality and duplicate review against December 4 morning register (unavailable).",
+      "duplicate_check": "No matching candidate ID or source URL in existing queue; no matching event in recovered December 3 full baseline; December 4 morning master not available.",
+      "candidate_id": "US-CAND-20261203-BW-DC-LOCAL",
+      "event_name": "Bandwidth local market impairment: Washington, DC",
+      "event_date_local": "2026-12-03 EST",
+      "location": "Washington, DC",
+      "region": "Northeast",
+      "primary_sector": "04",
+      "sector": "Telecommunications",
+      "first_public_source": "https://status.bandwidth.com/incidents/3pzj5cm6fxgh",
+      "first_public_report_timestamp": "2026-12-03T12:41:00-05:00",
+      "operational_status": "Resolved 2026-12-03 20:56 EST per provider",
+      "occurrence": "Operator confirmed local network impairment potentially affecting a portion of calls; actual failed-call and 911 counts unreported.",
+      "root_cause": "Carrier identified cause and completed repairs; mechanism undisclosed.",
+      "continuity_impact": "Potential call-center reachability; reconcile actual failed contacts and service credits.",
+      "review_status": "Operator original opened; no downstream material impact established.",
+      "decision": "Uncounted watch; do not merge distinct market notices or infer a common cause."
+    },
+    {
+      "register_class": "incident",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "status": "watch_only",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "publication_ref": null,
+      "additional_sources": [],
+      "register_eligibility": "Within October 6–December 4 window; excluded pending materiality and duplicate review against December 4 morning register (unavailable).",
+      "duplicate_check": "No matching candidate ID or source URL in existing queue; no matching event in recovered December 3 full baseline; December 4 morning master not available.",
+      "candidate_id": "US-CAND-20261203-US-BW-VOICE-API",
+      "event_name": "Bandwidth programmable voice call-create API failures",
+      "event_date_local": "2026-12-03 EST; exact onset unknown",
+      "location": "United States / scope not specified",
+      "region": "National/multiregion",
+      "primary_sector": "04",
+      "sector": "Telecommunications",
+      "first_public_source": "https://status.bandwidth.com/incidents/lgqhgfr5ys2b",
+      "first_public_report_timestamp": "2026-12-03T22:44:00-05:00",
+      "operational_status": "Resolved per Dec 3 22:44 EST notice",
+      "occurrence": "Some call-create API requests actually failed for brief interval; exact duration and geography not specified.",
+      "root_cause": "Undisclosed",
+      "continuity_impact": "Potential failed customer-contact workflows; retry and reconcile actual failed requests.",
+      "review_status": "Direct operator notice opened; US-specific scope and material impact unverified.",
+      "decision": "Uncounted verification watch; do not presume 911 outage."
+    },
+    {
+      "register_class": "incident",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "status": "watch_only",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "publication_ref": null,
+      "additional_sources": [],
+      "register_eligibility": "Within October 6–December 4 window; excluded pending materiality and duplicate review against December 4 morning register (unavailable).",
+      "duplicate_check": "No matching candidate ID or source URL in existing queue; no matching event in recovered December 3 full baseline; December 4 morning master not available.",
+      "candidate_id": "US-CAND-20261203-VA-VT-GAS",
+      "event_name": "Virginia Tech campus gas line rupture and temporary evacuation",
+      "event_date_local": "2026-12-03 EST; exact onset unknown",
+      "location": "Blacksburg, Virginia",
+      "region": "Southeast",
+      "primary_sector": "01",
+      "sector": "Energy, electricity & fuel",
+      "first_public_source": "https://news.vt.edu/articles/2026/12/situational-awareness-gas-leak-12-03-2026.html",
+      "first_public_report_timestamp": "2026-12-03T15:26:00-05:00 (earliest recovered update)",
+      "operational_status": "Area safe, buildings reopening at 15:40 EST; repair continuing at that time",
+      "occurrence": "University confirmed ruptured gas line and evacuation of three buildings; leak contained.",
+      "root_cause": "Construction area; initiating cause unverified.",
+      "continuity_impact": "Temporary access disruption; duration and broader utility or business impact unverified.",
+      "review_status": "Primary university notice opened; no verified material wider operating disruption.",
+      "decision": "Monitor materiality; exclude from incident denominator pending evidence."
+    },
+    {
+      "register_class": "incident",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "provisional_severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E4",
+      "status": "verifying",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "first_discovery_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "publication_ref": null,
+      "additional_sources": [
+        "https://foodsafetybrief.org/"
+      ],
+      "register_eligibility": "Within October 6–December 4 window; excluded pending materiality and duplicate review against December 4 morning register (unavailable).",
+      "duplicate_check": "No matching candidate ID or source URL in existing queue; no matching event in recovered December 3 full baseline; December 4 morning master not available.",
+      "candidate_id": "US-CAND-20261202-PR-CENTURY-RECALL",
+      "event_name": "Century Packing reported chicken Vienna sausage recall",
+      "event_date_local": "Recall reported 2026-12-02; underlying distribution dates not established",
+      "location": "Las Piedras, Puerto Rico; reported distribution MD/MO/TX",
+      "region": "National/multiregion and territories",
+      "primary_sector": "12",
+      "sector": "Food & agriculture",
+      "first_public_source": "https://dailyfoodrecalls.com/",
+      "first_public_report_timestamp": "2026-12-02 reported; exact original timestamp unavailable",
+      "operational_status": "Recall reported; operator/regulator original not recovered",
+      "occurrence": "Secondary summaries report Class I recall of approximately 184,175 lb linked to ineligible ingredient; primary source not recovered.",
+      "root_cause": "Reported sourcing/regulatory issue; not verified.",
+      "continuity_impact": "Potential inventory holds, reverse logistics and replacement supply; no loss quantified.",
+      "review_status": "Secondary summaries reviewed; targeted FSIS search returned no original.",
+      "decision": "Verify FSIS and actual affected product lots before qualifying; no hostile attribution from ingredient origin."
     }
   ],
   "scan_log": [
@@ -4350,7 +4610,59 @@
       ],
       "publication_gap": "No Dec 3 release: inherited historical source/onset/severity audit and comprehensive operator/source coverage incomplete; selected source access limitations. Word/PDF rendered and page numbering/internal links checked. Dec 2 public experience verified by publisher and homepage recheck.",
       "next_action": "Finish remaining historical evidence and external source-link audit, full-size visual review and authorized release verification; preserve frozen layout and Europe unchanged."
+    },
+    {
+      "scan_date": "2026-12-04",
+      "scan_time": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "baseline": "Dec 3 repository manifest: corrected 52-page review, 87 provisional incidents, 9 date-limited, 13 readiness, 2 strategic. Matching named private restored PDF text recovered and compared for material cases; public homepage instead shows 39 pages/81 incidents. Dec 4 morning cutoff/full register not recovered. No new certified count.",
+      "window": "2026-10-06 through 2026-12-04 inclusive; older overlap requires actual documented effect; no age-offs adjudicated in this partial scan.",
+      "new_candidates": [
+        "US-CAND-20261204-BW-LV-LOCAL",
+        "US-CAND-20261204-BW-OKC-LOCAL",
+        "US-CAND-20261203-BW-DC-LOCAL",
+        "US-CAND-20261203-US-BW-VOICE-API",
+        "US-CAND-20261203-VA-VT-GAS",
+        "US-CAND-20261202-PR-CENTURY-RECALL"
+      ],
+      "updates": [
+        "US-CAND-20261202-GU-GPA-LOADSHED",
+        "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+        "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
+        "US-CAND-20261201-MO-EXCELSIOR-WATER"
+      ],
+      "collection_status": "NC all sectors and regions; 72-hour current and selective Nov 28–Dec 4 retrospective queries, not exhaustive",
+      "sector_coverage": {
+        "10": "Partial Monadnock and NHPR, HHS press room",
+        "11": "NC broad industrial query only",
+        "12": "Partial secondary recall sources; FSIS original not recovered",
+        "13": "Partial university gas release and broad hazmat query; NRC feed unavailable",
+        "14": "NC broad disruption queries; no retail operator-specific source",
+        "15": "Partial municipal/university reports and state emergency query; no state-wide comprehensive sweep",
+        "16": "Partial RedSky/official campus notice; FEMA inaccessible",
+        "17": "NC broad defense query only",
+        "18": "Partial weather/region queries; no comprehensive storm case audit",
+        "01": "Partial GPA, WAPA index, SNG list, PHMSA newsroom; notice detail unavailable",
+        "02": "Partial Excelsior Springs municipal notice; broader queries",
+        "03": "NC NRC nuclear event index inaccessible",
+        "04": "Partial Bandwidth and RedSky originals and displayed recent history; other providers incomplete",
+        "05": "Partial Google Cloud snapshot; AWS blank; CISA inaccessible",
+        "06": "Partial Marqeta landing; Stripe history inaccessible; other payments incomplete",
+        "07": "Partial FAA JS shell and secondary tracker; no direct signed advisories reviewed",
+        "08": "NC USCG newsroom inaccessible; targeted query returned no case evidence",
+        "09": "Partial Pacific Surfliner direct; Brightline help center; BNSF inaccessible"
+      },
+      "region_coverage": {
+        "Northeast": "Partial NH hospital, DC telecom, PA category leads",
+        "Southeast": "Partial VA campus, Alabama pipeline, Florida rail help center",
+        "Midwest": "Partial MO municipal water; broad regional queries",
+        "South/Central": "Partial Oklahoma telecom and broad Texas queries",
+        "West": "Partial California rail, Nevada telecom, AK/HI search without verified local result",
+        "National/multiregion": "Partial telecom/cloud/payment/regulator category review",
+        "Territories": "Partial Guam operator, WAPA index, PR food recall lead; CNMI/American Samoa not independently assessed"
+      },
+      "publication_gap": "December 4 not in repository manifest at review. December 3 public homepage still shows 39 pages/81 vs repository corrected 52/87; dated page and PDF direct retrieval failed. Cannot distinguish cache vs deployment inconsistency. No release authorized.",
+      "next_action": "Reconcile public archive and latest corrected PDF; recover Dec 4 morning cutoff/register; recheck pending sources and eligibility before next master. Enforce Section 12 map gate at release; no map certification in queue scan."
     }
   ],
-  "latest_review": "2026-12-03T13:04:40-05:00"
+  "latest_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)"
 }
