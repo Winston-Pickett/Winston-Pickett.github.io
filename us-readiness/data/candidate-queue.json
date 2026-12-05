@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T08:34:25-05:00",
+  "updated_at": "2026-12-05T09:37:31-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -4845,7 +4845,7 @@
       "proposed_class": "D1",
       "severity": "S3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.ksla.com/2026/12/03/storm-damage-outages-reported-across-arklatex/",
       "source_urls": [
         "https://www.ksla.com/2026/12/03/storm-damage-outages-reported-across-arklatex/",
@@ -4859,8 +4859,10 @@
       "continuity_impact": "Weather-related actual local outages, including northwest Louisiana/southwest Arkansas; total footprint and full restoration not established.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0125",
@@ -4875,7 +4877,7 @@
       "proposed_class": "D1",
       "severity": "S2",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.fly.faa.gov/adv/adv_spt_prev",
       "source_urls": [
         "https://www.fly.faa.gov/adv/adv_spt_prev",
@@ -4890,8 +4892,10 @@
       "continuity_impact": "Indexed FAA and historical mirrors support actual ground stop; exact duration differs; permanent FAA advisory not retrieved.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0126",
@@ -4906,7 +4910,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/cyber-outage-disrupts-prescriptions-refills-at-california-hospital/?origin=PharmacyE",
       "source_urls": [
         "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/cyber-outage-disrupts-prescriptions-refills-at-california-hospital/?origin=PharmacyE",
@@ -4920,8 +4924,10 @@
       "continuity_impact": "Hospital-attributed reporting confirms prescription/refill, payment and other workflow restrictions; phones later restored, clinics continued; cause/actor and complete recovery unverified.",
       "malicious_evidence": "suspected; technical mechanism unresolved",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0127",
@@ -4936,7 +4942,7 @@
       "proposed_class": "D1",
       "severity": "S4",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/10/22/wapa-continues-troubleshooting-generation-issues-following-overnight-service-disruptions",
       "source_urls": [
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/10/22/wapa-continues-troubleshooting-generation-issues-following-overnight-service-disruptions",
@@ -4950,8 +4956,10 @@
       "continuity_impact": "Operator documents October 21/22 interruption and October 24 feeder restoration, distinct from US26-0082 November 18 acute event. Continuing rotations not new counts.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0128",
@@ -4966,7 +4974,7 @@
       "proposed_class": "D1",
       "severity": "S3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.n-able.com/blog/n-able-vulnerability-remediation-update",
       "source_urls": [
         "https://www.n-able.com/blog/n-able-vulnerability-remediation-update",
@@ -4981,8 +4989,10 @@
       "continuity_impact": "Actual U.S. downstream interruption and recovery documented. Protective shutdown for vulnerability remediation, not established exploit; measured total impact unknown.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0129",
@@ -4997,7 +5007,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.journaltech.com/blog/public-portal-availability-statement?hs_amp=true",
       "source_urls": [
         "https://www.journaltech.com/blog/public-portal-availability-statement?hs_amp=true",
@@ -5013,8 +5023,10 @@
       "continuity_impact": "Supplier-origin protective portal restrictions confirmed in CA/WA; one incident. Vendor Dec 2 reports staged recovery, no evidence CJI exposure; attack mechanism unverified.",
       "malicious_evidence": "suspected; technical mechanism unresolved",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0130",
@@ -5029,7 +5041,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.npschools.us/apps/news/article/2254438?categoryId=18269",
       "source_urls": [
         "https://www.npschools.us/apps/news/article/2254438?categoryId=18269",
@@ -5043,8 +5055,10 @@
       "continuity_impact": "November 10/11 official notices document network restrictions and Nov 11/12 class cancellation; detection date conflict and no established data compromise.",
       "malicious_evidence": "suspected; technical mechanism unresolved",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US26-0131",
@@ -5059,7 +5073,7 @@
       "proposed_class": "H1",
       "severity": "S3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/",
       "source_urls": [
         "https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/"
@@ -5072,8 +5086,10 @@
       "continuity_impact": "University confirms cyberattack and compromised devices, cloud service restrictions and staged recovery. No clinical hospital outage or foreign actor inferred.",
       "malicious_evidence": "operator-confirmed attack",
       "foreign_warfare_attribution": "not established",
-      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
-      "last_review": "2026-12-05T08:34:25-05:00"
+      "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
+      "last_review": "2026-12-05T09:37:31-05:00",
+      "published_date": "2026-12-05",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
     },
     {
       "candidate_id": "US-CAND-20261108-FOXO-CYBER",
@@ -5919,5 +5935,15 @@
       "next_action": "Complete page-level/derivative and deployment gates; retain all records and do not release partial."
     }
   ],
-  "latest_review": "December 5: 105 provisional incidents after eight supported discoveries and no verified age-offs. Current working population, not published or certified. Preserve prior published population 97 and source/evidence history."
+  "latest_review": "December 5: 105 provisional incidents after eight supported discoveries and no verified age-offs. Current working population, not published or certified. Preserve prior published population 97 and source/evidence history.",
+  "latest_release": {
+    "date": "2026-12-05",
+    "status": "published-publicly-verified-source-bounded",
+    "commit": "6c6255da90270b6324cdf43e7bfcb41e786ebd25",
+    "pages_deploy_run": 47531526584,
+    "https_verification_run": 47531574586,
+    "verified_at": "2026-12-05T09:37:31-05:00",
+    "provisional_incidents": 105,
+    "qualified_unpublished_resolved": 8
+  }
 }
