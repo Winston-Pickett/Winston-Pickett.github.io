@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-05",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-05/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-05_FULL.pdf",
+      "status": "published-review",
+      "revision": "Source-bounded evidence-reconciled edition",
+      "pages": 68,
+      "bytes": 1710021,
+      "sha256": "151f567b1d0aed1b152378573839ac8bec13807ded3e0bfa7f6c410bf7472735",
+      "format_certified": false,
+      "research_cutoff": "December 5, 2026, 8:34:25 a.m. EST",
+      "note": "October 7 through December 5: 105 provisional incident records (101 dated operational references and four evidenced older overlaps), H1 16 / H2 17 / D1 42 / D2 30. Ten date-limited disclosures, 14 readiness and two strategic records separate. Bridge: 97 prior incidents + eight newly identified eligible records − zero verified age-offs. One December 4 late event and seven earlier discoveries, no December 5 onset established. WAPA November 18 severity revised from NR to S4 on districtwide outage evidence. Collection NC; not a comprehensive census, a new-onset frequency comparison or independent certification of every historical detail. All rendered page bodies inspected at readable size, continuous pagination and matrix parity checked."
+    },
+    {
       "date": "2026-12-04",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-04/",
