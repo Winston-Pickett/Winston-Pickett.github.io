@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T09:37:31-05:00",
+  "updated_at": "2026-12-05T12:57:57-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -29,7 +29,7 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
       "decision": "Preserve US26-0063; verify operator nomination/capacity and force majeure status before stand-down.",
-      "last_review": "2026-12-02T12:58:00-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -163,6 +163,12 @@
             ],
             "operational_status": "unknown/stale"
           }
+        },
+        {
+          "review_date": "2026-12-05",
+          "review_checkpoint": "2026-12-05T12:57:57-05:00",
+          "review": "Dec 5 conditions notice 712708 listed, detailed capacity/restoration not verified; York November 23 force majeure update retained, no all-clear.",
+          "source": "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C"
         }
       ],
       "primary_sector": "01",
@@ -170,7 +176,10 @@
       "register_class": "incident",
       "proposed_class": "D2",
       "operational_status": "unknown/stale",
-      "investigation_status": "open/last known"
+      "investigation_status": "open/last known",
+      "source_urls": [
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261118-SC-WATER",
@@ -1335,7 +1344,7 @@
       "decision": "Retain US26-0078 D2/S3; extend planned mitigation horizon; verify itineraries and actual rail restart.",
       "review_status": "Direct operator advisory opened December 4; extension confirmed, exact change-posting time unavailable.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-05T08:34:25-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1353,6 +1362,12 @@
           "sources": [
             "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
           ]
+        },
+        {
+          "review_date": "2026-12-05",
+          "review_checkpoint": "2026-12-05T12:57:57-05:00",
+          "review": "Operator confirms Oct 17–Dec 11 bus bridge; morning register already reflects extension. Not a restoration or new incident.",
+          "source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
         }
       ],
       "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
@@ -1365,6 +1380,9 @@
           "prior_status": "published",
           "review": "Operator advisory retains Dec 11 substitute-bus horizon, not verified recovery."
         }
+      ],
+      "source_urls": [
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
       ]
     },
     {
@@ -2663,7 +2681,7 @@
       "duplicate_check": "No matching candidate or Nov30 master event; distinct from WSSC, Spartanburg and prior storm-related localized water notices",
       "review_status": "Official municipal notice reopened; restoration clarification already included in Dec 3 corrected full register, queue synchronized.",
       "decision": "Retain US26-0092 and historical severity; no new incident, no fresh restoration claim.",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-05T12:57:57-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "finalization_recheck_20261201": {
         "date_et": "2026-12-01",
@@ -2719,6 +2737,12 @@
           "sources": [
             "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
           ]
+        },
+        {
+          "review_date": "2026-12-05",
+          "review_checkpoint": "2026-12-05T12:57:57-05:00",
+          "review": "Dec 1 notice confirms no further boiling needed for listed blocks unless city says otherwise; morning register already resolved advisory. No new incident.",
+          "source": "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
         }
       ],
       "primary_sector": "02",
@@ -2745,7 +2769,10 @@
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "source_urls": [
+        "https://cityofesmo.com/index.php/boil-advisory-notice-2/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261201-LA-AMTRAK-LAFAYETTE",
@@ -3213,7 +3240,7 @@
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-05T08:34:25-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3245,6 +3272,12 @@
             "https://monadnockcommunityhospital.com/",
             "https://www.nhpr.org/nh-news/2026-12-03/monadnock-hospital-ambulance-diversion-cheshire-medical-peterborough-keene-newhampshire"
           ]
+        },
+        {
+          "review_date": "2026-12-05",
+          "review_checkpoint": "2026-12-05T12:57:57-05:00",
+          "review": "Dec 4 16:07 EST hospital primary update: additional internal programs restored; ambulance diversion and outpatient lab/radiology and some elective surgery restrictions continue; ED, clinician visits, bill pay and portal messages/refills available. Morning register already dated degraded H2/S4; confirmation not new incident.",
+          "source": "https://monadnockcommunityhospital.com/"
         }
       ],
       "latest_review_sources": [
@@ -3257,6 +3290,9 @@
           "prior_status": "published",
           "review": "Hospital Dec 4 ambulance diversion continuing; ED open and partial administrative restoration."
         }
+      ],
+      "source_urls": [
+        "https://monadnockcommunityhospital.com/"
       ]
     },
     {
@@ -3478,7 +3514,7 @@
       "decision": "Included in private December 2 review as proposed US26-0103; retain qualified_unpublished status pending release, actual onset Dec 1, distinct wastewater dependency linked to US26-0102. Reopening unverified.",
       "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
       "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-05T12:57:57-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "proposed_incident_id": "US26-0103",
       "private_master_incident_id": "US26-0103",
@@ -3496,6 +3532,12 @@
         {
           "review_date": "2026-12-02",
           "review": "Publisher-directed review release committed; Pages deployment 46968618708 succeeded. Independent public retrieval inconclusive; full historical and visual certification pending. Retain qualified_unpublished workflow status pending independent live verification."
+        },
+        {
+          "review_date": "2026-12-05",
+          "review_checkpoint": "2026-12-05T12:57:57-05:00",
+          "review": "Dec 1 notice reopened: Dec 7 resampling planned, no verified reopening; do not infer current closure solely from older notice.",
+          "source": "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/"
         }
       ],
       "incident_id": "US26-0103",
@@ -3514,6 +3556,9 @@
           "prior_status": "qualified_unpublished",
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
+      ],
+      "source_urls": [
+        "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/"
       ]
     },
     {
@@ -3579,7 +3624,7 @@
       "publication_ref": null
     },
     {
-      "last_review": "2026-12-05T08:34:25-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
@@ -3646,6 +3691,12 @@
             "https://kuam.com/story/370533498/gpa-generation-capacity-restored-at-ukudu-minimal-loadshedding-expected",
             "https://guamnewsnetwork.com/news/375m-gpa-bond-bill-advanced-to-third-reading-file-amid"
           ]
+        },
+        {
+          "review_date": "2026-12-05",
+          "review_checkpoint": "2026-12-05T12:57:57-05:00",
+          "review": "Operator states all feeders restored and no active load shedding at dated recovery announcement; potential future rotation schedule is contingency. Morning recovering status retained, no new outage inferred.",
+          "source": "https://www.guampowerauthority.com/news-and-media"
         }
       ],
       "review_history": [
@@ -3670,7 +3721,10 @@
       "incident_id": "US26-0104",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "source_urls": [
+        "https://www.guampowerauthority.com/news-and-media"
+      ]
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -5102,6 +5156,116 @@
       "first_discovery_time": null,
       "last_review": "2026-12-05T08:34:25-05:00",
       "decision": "Nonadditive pending specific materially consequential domestic workflow impact; issuer confirms temporary service restrictions but specific footprint unavailable."
+    },
+    {
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
+      "review_checkpoint": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "dated",
+      "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
+      "candidate_id": "US-CAND-20261110-DONORPERFECT-CYBER",
+      "event_name": "SofterWare DonorPerfect cybersecurity-related fundraising platform interruption",
+      "event_date_local": "2026-11-10",
+      "location": "Pennsylvania-based provider; U.S. nonprofit customer dependency",
+      "region": "National",
+      "primary_sector": "05",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "proposed_class": "H1",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R4",
+      "status": "qualified_unpublished",
+      "operational_status": "degraded",
+      "first_public_source": "https://status.donorperfect.com/",
+      "source_date": "November 10, 2026, 20:16 EST operator platform shutdown notice; earlier reporting issues November 2 and 6 not proven part of same security incident",
+      "earliest_public_timestamp": "2026-11-10T20:16:00-05:00",
+      "earliest_public_timestamp_qualifier": "Earliest recovered unequivocal platform-wide shutdown notice, not necessarily first public security report",
+      "source_urls": [
+        "https://status.donorperfect.com/",
+        "https://www.donorperfect.com/message-from-our-president/",
+        "https://uptimus.app/status/service/donorperfect/outage-history"
+      ],
+      "occurrence": "Operator documents full protective shutdown during unauthorized activity investigation; core restored November 25 18:01 EST. API/mobile and crowdfunding remain impaired in current operator component display, with December 3 unresolved API notice. Some donation routes and SafeSave operational; no universal payment outage.",
+      "continuity_impact": "Year-end nonprofit fundraising, donor data synchronization, CRM and accounting reconciliation. CFO/CIO reconcile donations and settlement, confirm secure reconnection before stand-down; separate delayed data transfer from lost gifts. No quantified loss established.",
+      "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
+      "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
+      "decision": "Historical discovery predating December 5 morning cutoff; include once in next reviewed master. Confirm precise first security notice and current integrations; no separate component incidents."
+    },
+    {
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
+      "review_checkpoint": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "dated",
+      "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
+      "candidate_id": "US-CAND-20261102-MYRIAD-GENETICS-CYBER",
+      "event_name": "Myriad Genetics unauthorized access and testing/order suspension",
+      "event_date_local": "2026-11-02",
+      "location": "Salt Lake City, Utah; U.S. clinical testing customer dependency",
+      "region": "West",
+      "primary_sector": "10",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "proposed_class": "H1",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "operational_status": "recovering (Nov 5); current full restoration unknown",
+      "first_public_source": "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/mygn-20261102.htm",
+      "source_date": "SEC filing November 5, 2026; detection and containment November 2",
+      "earliest_public_timestamp": "2026-11-05T09:04:54-05:00",
+      "earliest_public_timestamp_qualifier": "SEC acceptance timestamp; earliest recovered disclosure",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/mygn-20261102.htm",
+        "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/0001628280-26-070659-index.htm"
+      ],
+      "occurrence": "Issuer confirms unauthorized access November 2 and temporary suspension of testing and order-management systems. Most systems normal by November 5; patient record access under investigation. Issuer did not expect material adverse business effect; no audited losses or complete restoration established.",
+      "continuity_impact": "Clinical orders and test turnaround; lab and clinic owners verify outstanding orders and result delivery; CFO reconcile delayed billing and actual costs. Do not infer ongoing outage or data theft.",
+      "cause": "Unauthorized access and precautionary operational suspension confirmed; initiating technique unknown",
+      "malicious_evidence": "Issuer confirmed unauthorized access; no attributed attacker.",
+      "decision": "Historical omission before morning cutoff; include once in next validated register after confirming full eligibility and ID assignment. No current outage claimed."
+    },
+    {
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
+      "review_checkpoint": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-05T12:57:57-05:00",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "dated",
+      "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
+      "candidate_id": "US-CAND-20261205-MO-AMWATER-LOCAL-MAINBREAKS",
+      "event_name": "Missouri American Water localized main-break notices",
+      "event_date_local": "2026-12-05",
+      "location": "St. Louis County and other Missouri service areas",
+      "region": "Midwest",
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "operational_status": "unknown/stale",
+      "first_public_source": "https://amwater.com/moaw/alerts",
+      "source_date": "December 5 notices; postings have date only; repair start examples 07:00 and 08:00 local",
+      "earliest_public_timestamp": null,
+      "source_urls": [
+        "https://amwater.com/moaw/alerts"
+      ],
+      "occurrence": "Several local emergency main-break repair notices; overlapping locations may duplicate, exact affected premises and extent not recovered",
+      "continuity_impact": "Potential local pressure/service restrictions; site-specific check required; material regional impact unestablished",
+      "cause": "Main break; initiating causes unknown",
+      "malicious_evidence": "none established",
+      "decision": "Nonadditive cluster watch, not one verified distinct incident. Separate only if independently material and deduplicated; expiration not restoration."
     }
   ],
   "scan_log": [
@@ -5933,6 +6097,58 @@
       "working_bridge": "97+8−0=105; 101 dated and 4 older overlap; H1 16/H2 17/D1 42/D2 30; S5 1/S4 17/S3 68/S2 14/S1 1/NR4; 10 date-limited/14 readiness/2 strategic",
       "publication_gap": "December 5 working master rendered; visual and release gates not yet certified. Eight candidates qualified_unpublished. Prior Dec4 public release remains canonical per repository; independent external web retrieval returned stale page and dated page unavailable.",
       "next_action": "Complete page-level/derivative and deployment gates; retain all records and do not release partial."
+    },
+    {
+      "scan_date": "2026-12-05",
+      "scan_time": "2026-12-05T12:57:57-05:00",
+      "baseline": "December 5 final published 68-page source-bounded review, cutoff 08:34:25 EST, 105 provisional incidents, 10 date-limited, 14 readiness, 2 strategic. Actual private cumulative register retrieved and compared. Release commit 6c6255da90270b6324cdf43e7bfcb41e786ebd25; recorded independent HTTPS verification PASS 09:37:31 EST.",
+      "window": "2026-10-07 through 2026-12-05 inclusive; targeted prior 72h and seven-calendar-date Nov 29–Dec 5 retrospective plus deeper historical discoveries",
+      "new_candidates": [
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261102-MYRIAD-GENETICS-CYBER",
+        "US-CAND-20261205-MO-AMWATER-LOCAL-MAINBREAKS"
+      ],
+      "updates": [
+        "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+        "US-CAND-20261201-MO-EXCELSIOR-WATER",
+        "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
+        "US-CAND-20261202-GU-GPA-LOADSHED",
+        "US-CAND-20261201-CA-VENTURA-WASTEWATER",
+        "US-CAND-20261122-AL-PIPELINE"
+      ],
+      "sector_coverage": {
+        "10": "Partial: Monadnock, Myriad issuer filing, HHS press room; no complete hospital history",
+        "11": "NC: category searches only; no current facility-specific original recovered",
+        "12": "Partial: USDA recall page unavailable, HHS food announcements; recall category search incomplete",
+        "13": "NC: National Response Center initial-report homepage only; no case feed",
+        "14": "NC: category searches only; no retailer-specific sweep",
+        "15": "Partial: California emergency proclamation index, broad regional searches; no comprehensive jurisdiction review",
+        "16": "Partial: emergency declaration and evacuation search, RedSky shell; FEMA declarations inaccessible",
+        "17": "NC: category search only, no facility-specific verified material development",
+        "18": "Partial: California storm and regional searches; no comprehensive national review",
+        "01": "Partial: PHMSA newsroom, SNG Dec 5 list, GPA, USVI secondary feed; detailed capacity, comprehensive pipeline and DOE/utility history incomplete",
+        "02": "Partial: Excelsior Springs, Ventura, Missouri American Water/PWSD; other states incomplete",
+        "03": "NC: NRC nuclear event index inaccessible",
+        "04": "Partial: Bandwidth/RedSky history shells, Twilio page; incident histories incomplete",
+        "05": "Partial: DonorPerfect originals, SEC and cyber registry; CISA unavailable, AWS blank, Google dashboard timestamp 09:55 PST",
+        "06": "NC: Stripe inaccessible; donor payment channel evidence not a general payment provider sweep",
+        "07": "Partial: FAA status JS shell; regional search, permanent history not recovered",
+        "08": "NC: USCG news inaccessible, National Response Center homepage only",
+        "09": "Partial: Surfliner, Brightline help center, Hawaii planned roads; BNSF unavailable and CSX not directly reviewed"
+      },
+      "region_coverage": {
+        "Northeast": "Partial: Monadnock primary, DonorPerfect national provider, broad searches",
+        "Southeast": "Partial: Alabama SNG, Florida DOE and Brightline; broad emergency searches",
+        "Midwest": "Partial: Missouri water notices, regional searches; other local operators incomplete",
+        "South/Central": "NC: Texas/Louisiana/Oklahoma category searches, no new primary incident evidence recovered",
+        "West": "Partial: Ventura, Surfliner, Myriad, Hawaii roadwork; Alaska category only",
+        "National": "Partial: vendor/regulator status and broad emergency searches, histories incomplete",
+        "Territories": "Partial: GPA and USVI secondary feed; PR/CNMI/American Samoa searches inconclusive, not independently verified"
+      },
+      "collection_status": "NC all sectors and regions; no complete 72h or 7-day source history claim. Individual first-discovery instants unavailable; actual bounded checkpoint recorded.",
+      "publication_gap": "Two verified historical material candidates not in Dec 5 master. Repository manifest and recorded 09:37 live verification establish morning release; cached search homepage from yesterday showed Dec 3, not evidence of deployment failure.",
+      "working_bridge": "105 published provisional unchanged; two qualified-unpublished historical candidates pending next complete reconciliation, one nonadditive local water watch. No certified revised count or new-onset frequency.",
+      "next_action": "Reconcile both historical candidates, assign stable numeric IDs only after cross-edition check; confirm current status and complete normal V2/map/visual gates before any authorized release. No publication, email or Europe changes."
     }
   ],
   "latest_review": "December 5: 105 provisional incidents after eight supported discoveries and no verified age-offs. Current working population, not published or certified. Preserve prior published population 97 and source/evidence history.",
