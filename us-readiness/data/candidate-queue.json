@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05T08:34:25-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1335,7 +1335,7 @@
       "decision": "Retain US26-0078 D2/S3; extend planned mitigation horizon; verify itineraries and actual rail restart.",
       "review_status": "Direct operator advisory opened December 4; extension confirmed, exact change-posting time unavailable.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-05T08:34:25-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1358,6 +1358,13 @@
       "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
       "additional_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+      ],
+      "review_history": [
+        {
+          "review_time": "2026-12-05T08:34:25-05:00",
+          "prior_status": "published",
+          "review": "Operator advisory retains Dec 11 substitute-bus horizon, not verified recovery."
+        }
       ]
     },
     {
@@ -1654,7 +1661,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-05T08:34:25-05:00",
       "decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -1698,6 +1705,11 @@
           "review_time": "2026-12-04T15:17:07-05:00",
           "prior_status": "qualified_unpublished",
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        },
+        {
+          "review_time": "2026-12-05T08:34:25-05:00",
+          "prior_status": "published",
+          "review": "WAPA Nov 19 districtwide event supports S4 rather than NR; December 3 temporary-generation tests/repairs not commissioned capacity."
         }
       ],
       "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
@@ -1756,7 +1768,8 @@
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "degraded at Dec 2 07:51 AST secondary tracker snapshot; direct operator verification unavailable"
+      "operational_status": "degraded at Dec 2 07:51 AST secondary tracker snapshot; direct operator verification unavailable",
+      "severity": "S4"
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -3200,7 +3213,7 @@
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-04 afternoon exception scan (13:00 EST start; individual retrieval timestamps not captured)",
+      "last_review": "2026-12-05T08:34:25-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3237,6 +3250,13 @@
       "latest_review_sources": [
         "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-extends-service-cancellations-amid-cyber-outage/",
         "https://www.nhpr.org/nh-news/2026-11-23/cyber-incident-monadnock-community-hospital-peterborough-newhampshire"
+      ],
+      "review_history": [
+        {
+          "review_time": "2026-12-05T08:34:25-05:00",
+          "prior_status": "published",
+          "review": "Hospital Dec 4 ambulance diversion continuing; ED open and partial administrative restoration."
+        }
       ]
     },
     {
@@ -3559,7 +3579,7 @@
       "publication_ref": null
     },
     {
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-05T08:34:25-05:00",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
@@ -3640,6 +3660,11 @@
           "review_time": "2026-12-04T15:17:07-05:00",
           "prior_status": "qualified_unpublished",
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        },
+        {
+          "review_time": "2026-12-05T08:34:25-05:00",
+          "prior_status": "published",
+          "review": "GPA Dec 4 feeder restoration retained; residual generation risk."
         }
       ],
       "incident_id": "US26-0104",
@@ -4519,7 +4544,7 @@
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
       "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-05T08:34:25-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
@@ -4528,6 +4553,11 @@
           "review_time": "2026-12-04T15:17:07-05:00",
           "prior_status": "qualified_unpublished",
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        },
+        {
+          "review_time": "2026-12-05T08:34:25-05:00",
+          "prior_status": "published",
+          "review": "December 5 local report attributes ransom description to board chair Dec 4, not independently authenticated. H2 remains."
         }
       ],
       "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
@@ -4801,6 +4831,261 @@
         }
       ],
       "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+    },
+    {
+      "candidate_id": "US26-0124",
+      "incident_id": "US26-0124",
+      "proposed_incident_id": "US26-0124",
+      "event_name": "ArkLaTex storm power disruptions",
+      "event_date_local": "2026-12-03",
+      "region": "South/Central",
+      "location": "ArkLaTex storm power disruptions",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.ksla.com/2026/12/03/storm-damage-outages-reported-across-arklatex/",
+      "source_urls": [
+        "https://www.ksla.com/2026/12/03/storm-damage-outages-reported-across-arklatex/",
+        "https://www.ksla.com/2026/12/03/power-outages-reported-across-arklatex/?outputType=amp"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-12-03",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "Weather-related actual local outages, including northwest Louisiana/southwest Arkansas; total footprint and full restoration not established.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0125",
+      "incident_id": "US26-0125",
+      "proposed_incident_id": "US26-0125",
+      "event_name": "Milwaukee airfield lighting ground stop",
+      "event_date_local": "2026-12-04",
+      "region": "Midwest",
+      "location": "Milwaukee airfield lighting ground stop",
+      "primary_sector": "07",
+      "primary_mechanism": "08",
+      "proposed_class": "D1",
+      "severity": "S2",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.fly.faa.gov/adv/adv_spt_prev",
+      "source_urls": [
+        "https://www.fly.faa.gov/adv/adv_spt_prev",
+        "https://www.groundstop.app/ground-stops/mke-2026-12-04-2216z",
+        "https://infrastructuresentinel.com/incident/01M91JDQKCT2K72DDSHXCMT17F"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-12-04",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "Indexed FAA and historical mirrors support actual ground stop; exact duration differs; permanent FAA advisory not retrieved.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0126",
+      "incident_id": "US26-0126",
+      "proposed_incident_id": "US26-0126",
+      "event_name": "Ridgecrest Regional Hospital cyber-related interruption",
+      "event_date_local": "2026-11-09",
+      "region": "West",
+      "location": "Ridgecrest Regional Hospital cyber-related interruption",
+      "primary_sector": "10",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/cyber-outage-disrupts-prescriptions-refills-at-california-hospital/?origin=PharmacyE",
+      "source_urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/cyber-outage-disrupts-prescriptions-refills-at-california-hospital/?origin=PharmacyE",
+        "https://dysruptionhub.com/incidents/profiles/ridgecrest-regional-hospital-2026-01/"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-11-09",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "Hospital-attributed reporting confirms prescription/refill, payment and other workflow restrictions; phones later restored, clinics continued; cause/actor and complete recovery unverified.",
+      "malicious_evidence": "suspected; technical mechanism unresolved",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0127",
+      "incident_id": "US26-0127",
+      "proposed_incident_id": "US26-0127",
+      "event_name": "WAPA St. Thomas/St. John October acute outage",
+      "event_date_local": "2026-10-21",
+      "region": "Territories",
+      "location": "WAPA St. Thomas/St. John October acute outage",
+      "primary_sector": "01",
+      "primary_mechanism": "08",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/10/22/wapa-continues-troubleshooting-generation-issues-following-overnight-service-disruptions",
+      "source_urls": [
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/10/22/wapa-continues-troubleshooting-generation-issues-following-overnight-service-disruptions",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/10/26/unit-27-returns-to-service-as-wapa-advances-other-repairs-long-term-power-plan"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-10-21",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "Operator documents October 21/22 interruption and October 24 feeder restoration, distinct from US26-0082 November 18 acute event. Continuing rotations not new counts.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0128",
+      "incident_id": "US26-0128",
+      "proposed_incident_id": "US26-0128",
+      "event_name": "N-central protective remediation / U.S. downstream managed IT service",
+      "event_date_local": "2026-11-09",
+      "region": "National",
+      "location": "N-central protective remediation / U.S. downstream managed IT service",
+      "primary_sector": "05",
+      "primary_mechanism": "09",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.n-able.com/blog/n-able-vulnerability-remediation-update",
+      "source_urls": [
+        "https://www.n-able.com/blog/n-able-vulnerability-remediation-update",
+        "https://statuspage.omegapa.com/notices/mpdvi8mxrxf1pe64-n-central-servers-being-shutdown-communication-from-n-central",
+        "https://ipregistry.co/AS6343"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-11-09",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "Actual U.S. downstream interruption and recovery documented. Protective shutdown for vulnerability remediation, not established exploit; measured total impact unknown.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0129",
+      "incident_id": "US26-0129",
+      "proposed_incident_id": "US26-0129",
+      "event_name": "Journal Technologies court public portals, CA and WA",
+      "event_date_local": "2026-11-13",
+      "region": "National",
+      "location": "Journal Technologies court public portals, CA and WA",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.journaltech.com/blog/public-portal-availability-statement?hs_amp=true",
+      "source_urls": [
+        "https://www.journaltech.com/blog/public-portal-availability-statement?hs_amp=true",
+        "https://amador.courts.ca.gov/news/public-portal-offline-until-further-notice",
+        "https://www.journaltech.com/blog/update-on-portal-restoration-and-security-validation",
+        "https://cdn.kingcounty.gov/-/media/king-county/courts/district-court/gao/emerg-admin-orders/emergency-administrative-order-no-2026-01.pdf?rev=982d103e282c41c38850456f7c34d42c"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-11-13",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "Supplier-origin protective portal restrictions confirmed in CA/WA; one incident. Vendor Dec 2 reports staged recovery, no evidence CJI exposure; attack mechanism unverified.",
+      "malicious_evidence": "suspected; technical mechanism unresolved",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0130",
+      "incident_id": "US26-0130",
+      "proposed_incident_id": "US26-0130",
+      "event_name": "New Plymouth Idaho district cyber-related school closure",
+      "event_date_local": "2026-11-10",
+      "region": "West",
+      "location": "New Plymouth Idaho district cyber-related school closure",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.npschools.us/apps/news/article/2254438?categoryId=18269",
+      "source_urls": [
+        "https://www.npschools.us/apps/news/article/2254438?categoryId=18269",
+        "https://www.npschools.us/apps/news/article/2254949?categoryId=18269"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-11-10",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "November 10/11 official notices document network restrictions and Nov 11/12 class cancellation; detection date conflict and no established data compromise.",
+      "malicious_evidence": "suspected; technical mechanism unresolved",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US26-0131",
+      "incident_id": "US26-0131",
+      "proposed_incident_id": "US26-0131",
+      "event_name": "Vanderbilt University cyberattack",
+      "event_date_local": "2026-11-09",
+      "region": "Southeast",
+      "location": "Vanderbilt University cyberattack",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "proposed_class": "H1",
+      "severity": "S3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/",
+      "source_urls": [
+        "https://news.vanderbilt.edu/2026/11/09/nov-9-active-cybersecurity-incident-updates/"
+      ],
+      "source_date": "See linked original/updated notices; operational reference 2026-11-09",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-05T08:34:25-05:00",
+      "occurrence": "Evidence-bounded working eligibility supported; final release QA pending",
+      "continuity_impact": "University confirms cyberattack and compromised devices, cloud service restrictions and staged recovery. No clinical hospital outage or foreign actor inferred.",
+      "malicious_evidence": "operator-confirmed attack",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Retain stable ID in December 5 working register; publish only following release gates.",
+      "last_review": "2026-12-05T08:34:25-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261108-FOXO-CYBER",
+      "event_name": "FOXO issuer November 8 cyber incident",
+      "event_date_local": "2026-11-08",
+      "region": "National",
+      "status": "needs_recheck",
+      "first_public_source": "https://www.sec.gov/Archives/edgar/data/1812360/000149315226052167/form10-q.htm",
+      "first_discovery_date": "2026-12-05",
+      "first_discovery_time": null,
+      "last_review": "2026-12-05T08:34:25-05:00",
+      "decision": "Nonadditive pending specific materially consequential domestic workflow impact; issuer confirms temporary service restrictions but specific footprint unavailable."
     }
   ],
   "scan_log": [
@@ -5604,7 +5889,35 @@
       "review": "Public release independently verified at 15:17:07 EST",
       "disposition": "R4 public release verified via Actions HTTPS job 47416997638; 97 provisional incidents, 10 date-limited, 14 readiness, 2 strategic. Mark only included/disclosed queue records published; unresolved watches retained. Corrected queue mechanism/severity fields to match R4 register.",
       "updated_existing": 50
+    },
+    {
+      "scan_date": "2026-12-05",
+      "scan_time": "2026-12-05T08:34:25-05:00",
+      "baseline": "December 4 R4 published-review 97 working incidents; private cumulative register and full Word recovered",
+      "window": "2026-10-07 through 2026-12-05 inclusive",
+      "new_candidates": [
+        "US26-0124",
+        "US26-0125",
+        "US26-0126",
+        "US26-0127",
+        "US26-0128",
+        "US26-0129",
+        "US26-0130",
+        "US26-0131",
+        "US-CAND-20261108-FOXO-CYBER"
+      ],
+      "updates": [
+        "US26-0082",
+        "US26-0034",
+        "US26-0114",
+        "US26-0104",
+        "US26-0078"
+      ],
+      "collection_status": "NC; targeted direct and regional/retrospective searches, incomplete 72h histories and seven-day broad sweep",
+      "working_bridge": "97+8−0=105; 101 dated and 4 older overlap; H1 16/H2 17/D1 42/D2 30; S5 1/S4 17/S3 68/S2 14/S1 1/NR4; 10 date-limited/14 readiness/2 strategic",
+      "publication_gap": "December 5 working master rendered; visual and release gates not yet certified. Eight candidates qualified_unpublished. Prior Dec4 public release remains canonical per repository; independent external web retrieval returned stale page and dated page unavailable.",
+      "next_action": "Complete page-level/derivative and deployment gates; retain all records and do not release partial."
     }
   ],
-  "latest_review": "October 6 through December 4: 97 provisional incident records (93 dated operational references and four older overlaps), H1 15 / H2 14 / D1 38 / D2 30. Ten date-limited disclosures, 14 readiness and two strategic records separate. Bridge: 81 source-bounded prior audited records + three requalified existing records + 13 retrospective discoveries. Collection NC; not a comprehensive census, a new-onset frequency comparison or independent certification of every historical detail."
+  "latest_review": "December 5: 105 provisional incidents after eight supported discoveries and no verified age-offs. Current working population, not published or certified. Preserve prior published population 97 and source/evidence history."
 }
