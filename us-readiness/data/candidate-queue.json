@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T12:57:57-05:00",
+  "updated_at": "2026-12-06T18:01:04.648Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1344,7 +1344,7 @@
       "decision": "Retain US26-0078 D2/S3; extend planned mitigation horizon; verify itineraries and actual rail restart.",
       "review_status": "Direct operator advisory opened December 4; extension confirmed, exact change-posting time unavailable.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-06T18:01:04.648Z",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1368,6 +1368,13 @@
           "review_checkpoint": "2026-12-05T12:57:57-05:00",
           "review": "Operator confirms Oct 17–Dec 11 bus bridge; morning register already reflects extension. Not a restoration or new incident.",
           "source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+        },
+        {
+          "review_date": "2026-12-06",
+          "review_checkpoint": "2026-12-06T18:01:04.648Z",
+          "review": "Dec 6 operator listing reconfirms bus bridge through Dec 11; not actual restoration.",
+          "source_url": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+          "prior_operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown."
         }
       ],
       "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
@@ -1679,7 +1686,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-05T08:34:25-05:00",
+      "last_review": "2026-12-06T18:01:04.648Z",
       "decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -1781,13 +1788,23 @@
             ],
             "decision": "Preserve US26-0082; retain snapshot as contextual follow-up only, no new counted incident until primary confirmation and causal deduplication."
           }
+        },
+        {
+          "review_date": "2026-12-06",
+          "review_checkpoint": "2026-12-06T18:01:04.648Z",
+          "review": "Secondary collection of operator viewer reports 7,350 accounts without power on St Thomas across four active records at Dec 6 10:35 AST (09:35 EST); older stale records excluded by tracker. No direct primary viewer read or causal link to individual new incident established; retain US26-0082, no new ID.",
+          "source_url": "https://usvinetwork.com/power",
+          "prior_operational_status": "degraded at Dec 2 07:51 AST secondary tracker snapshot; direct operator verification unavailable"
         }
       ],
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "degraded at Dec 2 07:51 AST secondary tracker snapshot; direct operator verification unavailable",
-      "severity": "S4"
+      "operational_status": "degraded at Dec 6 secondary tracker snapshot; direct confirmation pending",
+      "severity": "S4",
+      "source_urls": [
+        "https://usvinetwork.com/power"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -3240,7 +3257,7 @@
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-06T18:01:04.648Z",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3278,6 +3295,13 @@
           "review_checkpoint": "2026-12-05T12:57:57-05:00",
           "review": "Dec 4 16:07 EST hospital primary update: additional internal programs restored; ambulance diversion and outpatient lab/radiology and some elective surgery restrictions continue; ED, clinician visits, bill pay and portal messages/refills available. Morning register already dated degraded H2/S4; confirmation not new incident.",
           "source": "https://monadnockcommunityhospital.com/"
+        },
+        {
+          "review_date": "2026-12-06",
+          "review_checkpoint": "2026-12-06T18:01:04.648Z",
+          "review": "Dec 4 operator update rechecked; continued ambulance diversion and partial internal program restoration. No newer notice recovered.",
+          "source_url": "https://monadnockcommunityhospital.com/",
+          "prior_operational_status": "Degraded as of Dec 2 Wednesday afternoon, not verified live Dec 4; ambulance diversion and lab/radiology/selected surgery restrictions persist at latest evidenced date."
         }
       ],
       "latest_review_sources": [
@@ -3514,7 +3538,7 @@
       "decision": "Included in private December 2 review as proposed US26-0103; retain qualified_unpublished status pending release, actual onset Dec 1, distinct wastewater dependency linked to US26-0102. Reopening unverified.",
       "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
       "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
-      "last_review": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-06T18:01:04.648Z",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "proposed_incident_id": "US26-0103",
       "private_master_incident_id": "US26-0103",
@@ -3538,6 +3562,13 @@
           "review_checkpoint": "2026-12-05T12:57:57-05:00",
           "review": "Dec 1 notice reopened: Dec 7 resampling planned, no verified reopening; do not infer current closure solely from older notice.",
           "source": "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/"
+        },
+        {
+          "review_date": "2026-12-06",
+          "review_checkpoint": "2026-12-06T18:01:04.648Z",
+          "review": "Dec 1 county notice remains accessible; Dec 7 planned sampling not clearance. Current reopening not independently established.",
+          "source_url": "https://rma.venturacounty.gov/ocean-water-quality-monitoring-report-beach-closures/",
+          "prior_operational_status": "degraded; beach closure in force at Dec 1 notice, reopening unverified"
         }
       ],
       "incident_id": "US26-0103",
@@ -5162,7 +5193,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
       "review_checkpoint": "2026-12-05T12:57:57-05:00",
-      "last_review": "2026-12-05T12:57:57-05:00",
+      "last_review": "2026-12-06T18:01:04.648Z",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5179,7 +5210,7 @@
       "occurrence_evidence": "E2",
       "business_relevance": "R4",
       "status": "qualified_unpublished",
-      "operational_status": "degraded",
+      "operational_status": "recovering; partial integrations restored Dec 3; full restoration unverified",
       "first_public_source": "https://status.donorperfect.com/",
       "source_date": "November 10, 2026, 20:16 EST operator platform shutdown notice; earlier reporting issues November 2 and 6 not proven part of same security incident",
       "earliest_public_timestamp": "2026-11-10T20:16:00-05:00",
@@ -5187,13 +5218,23 @@
       "source_urls": [
         "https://status.donorperfect.com/",
         "https://www.donorperfect.com/message-from-our-president/",
-        "https://uptimus.app/status/service/donorperfect/outage-history"
+        "https://uptimus.app/status/service/donorperfect/outage-history",
+        "https://status.donorperfect.com/incidents/c918qb09fpnf"
       ],
       "occurrence": "Operator documents full protective shutdown during unauthorized activity investigation; core restored November 25 18:01 EST. API/mobile and crowdfunding remain impaired in current operator component display, with December 3 unresolved API notice. Some donation routes and SafeSave operational; no universal payment outage.",
       "continuity_impact": "Year-end nonprofit fundraising, donor data synchronization, CRM and accounting reconciliation. CFO/CIO reconcile donations and settlement, confirm secure reconnection before stand-down; separate delayed data transfer from lost gifts. No quantified loss established.",
       "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
       "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
-      "decision": "Historical discovery predating December 5 morning cutoff; include once in next reviewed master. Confirm precise first security notice and current integrations; no separate component incidents."
+      "decision": "Historical discovery predating December 5 morning cutoff; include once in next reviewed master. Confirm precise first security notice and current integrations; no separate component incidents.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-06",
+          "review_checkpoint": "2026-12-06T18:01:04.648Z",
+          "review": "Dec 3 16:15 EST operator update confirms AppealMaker, Raisin, Levitate restored in addition to Givecloud and Agile Ticketing. Mobile, Sage Intacct and other integrations still under restoration as of that notice. Correction to yesterday's Raisin restriction; retain original event and H1/S3.",
+          "source_url": "https://status.donorperfect.com/incidents/c918qb09fpnf",
+          "prior_operational_status": "degraded"
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-05",
@@ -5266,6 +5307,254 @@
       "cause": "Main break; initiating causes unknown",
       "malicious_evidence": "none established",
       "decision": "Nonadditive cluster watch, not one verified distinct incident. Separate only if independently material and deduplicated; expiration not restoration."
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261204-REDSKY-PORTAL-API",
+      "event_name": "RedSky portal and most API functions interrupted during maintenance",
+      "event_date_local": "2026-12-04 21:55 CST to 23:05 CST (22:55 EST Dec 4 to 00:05 EST Dec 5)",
+      "region": "National",
+      "location": "U.S. emergency communications vendor; geographic footprint unspecified",
+      "primary_sector": "16",
+      "primary_mechanism": "09",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S2",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "operational_status": "resolved",
+      "first_public_source": "https://redskytechnologies.statuspage.io/",
+      "earliest_public_timestamp": "2026-12-04T21:55:00-06:00",
+      "source_date": "Dec 4 operator initial notice 21:55 CST; resolved 23:05 CST",
+      "occurrence": "Operator confirms actual portal and most API unavailability during maintenance, and call relay fallback; rollback restored stability. No missed 911 call volume or PSAP-level impact established.",
+      "cause": "Operator reported maintenance update failure and successful rollback; component-level cause unavailable.",
+      "continuity_impact": "Emergency communications/IT administrators verify restored provisioning and call-handling workflows; reconcile actual delayed work, not presumed missed emergency calls.",
+      "decision": "Include once as provisional limited actual service disruption subject to morning register reconciliation and severity review. Do not count planned update or relay fallback separately.",
+      "source_urls": [
+        "https://redskytechnologies.statuspage.io/"
+      ]
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261204-BW-LATA358-INBOUND",
+      "event_name": "Bandwidth LATA 358 inbound Verizon calling impairment",
+      "event_date_local": "2026-12-04 14:29–17:27 EST",
+      "region": "National",
+      "location": "LATA 358 market; geography not independently established",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "needs_recheck",
+      "operational_status": "resolved",
+      "first_public_source": "https://status.bandwidth.com/",
+      "earliest_public_timestamp": "2026-12-04T14:29:00-05:00",
+      "source_date": "Dec 4 operator notices",
+      "occurrence": "Inbound Verizon calling incident reported and resolved by carrier; failed call volume and downstream business effects not stated.",
+      "cause": "Unspecified carrier issue.",
+      "continuity_impact": "Test affected inbound lines and reconcile actual missed customer contacts.",
+      "decision": "Nonadditive until geography, materiality and distinct event confirmed; not the November Dallas case on current evidence.",
+      "source_urls": [
+        "https://status.bandwidth.com/"
+      ]
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261129-NJ-BAYWAY-RELEASE",
+      "event_name": "Phillips 66 Bayway refinery hydrocarbon release and reported reduced throughput",
+      "event_date_local": "2026-11-29 evening release; reduced rates reported Dec 2",
+      "region": "Northeast",
+      "location": "Linden, New Jersey",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R3",
+      "status": "needs_recheck",
+      "operational_status": "unknown/stale",
+      "first_public_source": "https://www.stockopedia.com/share-prices/phillips-66-NYQ%3APSX/news/phillips-66-bayway-refinery-runs-at-minimum-rates-after-hydrocarbon-release-source-says-updated-01a23813-3ce2-7bde-888e-579b93051aef/",
+      "source_urls": [
+        "https://www.stockopedia.com/share-prices/phillips-66-NYQ%3APSX/news/phillips-66-bayway-refinery-runs-at-minimum-rates-after-hydrocarbon-release-source-says-updated-01a23813-3ce2-7bde-888e-579b93051aef/",
+        "https://www.boursorama.com/bourse/actualites/la-raffinerie-phillips-66-de-bayway-fonctionne-a-capacite-reduite-suite-a-un-deversement-d-hydrocarbures-provenant-d-un-reservoir-c1060ebdc4d5393c05b7781d1cfd8bc7"
+      ],
+      "earliest_public_timestamp": null,
+      "source_date": "Reuters syndicated Dec 2; earliest report time not established",
+      "occurrence": "Company spokesperson confirmed release, no injuries or community impact; unnamed source reported minimum refinery rates, operator declined confirmation. No independently verified output loss.",
+      "cause": "Release under investigation.",
+      "continuity_impact": "Fuel/feedstock procurement check allocations and actual throughput before changing supply assumptions.",
+      "decision": "Retain as unresolved material lead; obtain operator throughput confirmation, release chronology and restoration before additive classification."
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261205-HI-HHS-PHE-RENEWAL",
+      "event_name": "Hawaii public health emergency renewal",
+      "event_date_local": "2026-12-04 signed; effective 2026-12-05",
+      "region": "West",
+      "location": "Hawaii",
+      "primary_sector": "10",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "operational_status": "planned/preventive",
+      "first_public_source": "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/2026-12-hawaii",
+      "earliest_public_timestamp": null,
+      "source_date": "Signed Dec 4; precise posting time unavailable",
+      "occurrence": "HHS renewed public health emergency effective Dec 5 for continuing consequences of March 10–24 storms.",
+      "cause": "Protective administrative action following historical severe weather; no newly established outage.",
+      "continuity_impact": "Healthcare compliance and finance verify applicable flexibilities and actual eligibility; no new December disaster loss presumed.",
+      "decision": "Separate readiness renewal, link earlier declaration if found; do not add March storm to dated incident denominator.",
+      "source_urls": [
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/2026-12-hawaii"
+      ]
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261204-TX-PORTARTHUR-REFINERY",
+      "event_name": "Unconfirmed Port Arthur refinery shutdown report",
+      "event_date_local": "2026-12-04 (claimed)",
+      "region": "South/Central",
+      "location": "Port Arthur, Texas",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E5",
+      "business_relevance": "R2",
+      "status": "needs_recheck",
+      "operational_status": "unknown/stale",
+      "first_public_source": "https://refinerytracker.com/outages/2026-12",
+      "source_urls": [
+        "https://refinerytracker.com/outages/2026-12",
+        "https://refinerytracker.com/refineries/eia-tx-port-arthur-premcor"
+      ],
+      "earliest_public_timestamp": null,
+      "source_date": "Tracker Dec 4 listing; original posting time unknown",
+      "occurrence": "Unverified aggregation lists shutdown; separate facility page displays normal as of Dec 4. No current operator/credible independent confirmation recovered. March shutdown is not current evidence.",
+      "cause": "Unknown.",
+      "continuity_impact": "Check actual supplier commitments; do not assume lost refining capacity.",
+      "decision": "Nonadditive; reconcile conflicting tracker records and obtain primary evidence."
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261204-NE-OPPD-FIRE",
+      "event_name": "North Omaha power plant fire with generation maintained",
+      "event_date_local": "2026-12-04",
+      "region": "Midwest",
+      "location": "Omaha, Nebraska",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "operational_status": "resolved",
+      "first_public_source": "https://www.wowt.com/2026/12/04/fire-reported-oppd-plant-north-omaha/",
+      "earliest_public_timestamp": "2026-12-04T14:24:00-06:00",
+      "source_date": "Dec 4 local reporting quoting utility spokesperson",
+      "occurrence": "Fire extinguished, no injuries, utility said units remained online.",
+      "cause": "Not disclosed.",
+      "continuity_impact": "No established power service or generation interruption; check operator follow-up if materially exposed.",
+      "decision": "Nonadditive watch, no outage or material supply impact established.",
+      "source_urls": [
+        "https://www.wowt.com/2026/12/04/fire-reported-oppd-plant-north-omaha/"
+      ]
+    },
+    {
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
+      "review_checkpoint": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-06T18:01:04.648Z",
+      "window_status": "dated",
+      "foreign_warfare_attribution": "not established",
+      "malicious_evidence": "none reported or established",
+      "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
+      "candidate_id": "US-CAND-20261202-NC-MOORESVILLE-FIRE-STATION",
+      "event_name": "Mooresville fire station precautionary relocation",
+      "event_date_local": "2026-12-02 (town announcement)",
+      "region": "Southeast",
+      "location": "Mooresville, North Carolina",
+      "primary_sector": "16",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "operational_status": "planned/preventive",
+      "first_public_source": "https://www.iredellfreenews.com/news-features/2026/mooresville-fire-rescue-temporarily-vacates-station-5-due-to-hvac-issues/",
+      "source_urls": [
+        "https://www.iredellfreenews.com/news-features/2026/mooresville-fire-rescue-temporarily-vacates-station-5-due-to-hvac-issues/",
+        "https://www.wbtv.com/2026/12/03/mooresville-fire-station-temporarily-shut-down-heres-why/"
+      ],
+      "earliest_public_timestamp": null,
+      "source_date": "Dec 2 town statement reproduced; exact timestamp unknown",
+      "occurrence": "HVAC failures caused water intrusion/microbial growth; personnel relocated; town said fire protection maintained.",
+      "cause": "Reported HVAC failure; remediation details unknown.",
+      "continuity_impact": "Facility remediation and staffing relocation; no verified reduction in emergency service.",
+      "decision": "Nonadditive readiness watch until materiality established."
     }
   ],
   "scan_log": [
@@ -6149,6 +6438,60 @@
       "publication_gap": "Two verified historical material candidates not in Dec 5 master. Repository manifest and recorded 09:37 live verification establish morning release; cached search homepage from yesterday showed Dec 3, not evidence of deployment failure.",
       "working_bridge": "105 published provisional unchanged; two qualified-unpublished historical candidates pending next complete reconciliation, one nonadditive local water watch. No certified revised count or new-onset frequency.",
       "next_action": "Reconcile both historical candidates, assign stable numeric IDs only after cross-edition check; confirm current status and complete normal V2/map/visual gates before any authorized release. No publication, email or Europe changes."
+    },
+    {
+      "scan_date": "2026-12-06",
+      "scan_time": "2026-12-06T18:01:04.648Z",
+      "baseline": "Dec 5 manifest and actual 68-page full PDF text recovered (105 provisional incidents, 10 date-limited, 14 readiness, 2 strategic; cutoff 08:34:25 EST); no Dec 6 manifest entry; targeted Drive search did not recover Dec 6 master/cutoff. Dec 5 verified publication preserved. Public homepage search crawl dated Dec 4 is stale, not proof of failure.",
+      "window": "2026-10-08 through 2026-12-06 inclusive; selective prior 72h and seven calendar dates Nov 30–Dec 6; earlier Bayway occurrence disclosed in range. No full age-off certification.",
+      "new_candidates": [
+        "US-CAND-20261204-REDSKY-PORTAL-API",
+        "US-CAND-20261204-BW-LATA358-INBOUND",
+        "US-CAND-20261129-NJ-BAYWAY-RELEASE",
+        "US-CAND-20261205-HI-HHS-PHE-RENEWAL",
+        "US-CAND-20261204-TX-PORTARTHUR-REFINERY",
+        "US-CAND-20261204-NE-OPPD-FIRE",
+        "US-CAND-20261202-NC-MOORESVILLE-FIRE-STATION"
+      ],
+      "updates": [
+        "US-CAND-20261118-VI-STT-STJ",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+        "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
+        "US-CAND-20261201-CA-VENTURA-WASTEWATER"
+      ],
+      "sector_coverage": {
+        "10": "Partial: Monadnock original, HHS Hawaii renewal, broad healthcare search; no complete hospital coverage.",
+        "11": "Partial: broad industrial/fire search, no comprehensive industrial operator sweep.",
+        "12": "Partial: secondary recall index confirms already-listed Century Packing; no primary recall recheck.",
+        "13": "Partial: National Response Center homepage and attributed Bayway release; detailed case data unavailable.",
+        "14": "NC: broad category search only; retailer-specific history unassessed.",
+        "15": "Partial: broad regional closure/emergency searches; no comprehensive municipal review.",
+        "16": "Partial: RedSky indexed history, Mooresville town statement via reporting, federal/state emergency category; FEMA original inaccessible.",
+        "17": "NC: no dedicated facility-level defense review completed.",
+        "18": "Partial: storm and emergency category searches; no comprehensive national sweep.",
+        "01": "Partial: PHMSA newsroom, SNG listing, GPA archive, ERCOT notices, USVI secondary tracker, refinery leads; comprehensive operator data incomplete.",
+        "02": "Partial: Ventura county original and Missouri American Water advisories; national coverage incomplete.",
+        "03": "NC: Nuclear Regulatory Commission event index inaccessible; secondary daily report only.",
+        "04": "Partial: Bandwidth indexed operator history; LATA 358 lead, other carriers incomplete.",
+        "05": "Partial: Google dashboard, DonorPerfect original; AWS blank, CISA unavailable; no full cloud history.",
+        "06": "NC: Stripe history inaccessible; other payment providers unassessed.",
+        "07": "Partial: FAA JS shell and broad transport search; signed history not recovered.",
+        "08": "NC: USCG press releases inaccessible, National Response Center homepage only; case-level feed not reviewed.",
+        "09": "Partial: Amtrak notices, Surfliner and Brightline help shell; BNSF/CSX histories not directly recovered."
+      },
+      "region_coverage": {
+        "Northeast": "Partial: Bayway Reuters syndication, NH hospital original, NJ disaster lead not verified.",
+        "Southeast": "Partial: Mooresville, Kentucky storm power reports, Brightline help shell; other states incomplete.",
+        "Midwest": "Partial: Omaha utility statement via news, Missouri water, regional emergency categories.",
+        "South/Central": "Partial: ERCOT, Texas refinery lead, Arkansas/Oklahoma warning leads, Louisiana category; no full local sweep.",
+        "West": "Partial: California rail/wastewater, Hawaii HHS original, AK broad warning category only.",
+        "National": "Partial: telecom, cloud, regulators and broad category sources; FEMA/CISA/AWS/Stripe gaps.",
+        "Territories": "Partial: Guam archive, USVI secondary tracker, PR recall secondary; CNMI/American Samoa not assessed."
+      },
+      "collection_status": "NC all sectors/regions; primary and indexed source access distinguished; no comprehensive national sweep. Discovery interval recorded; exact per-source instants unknown.",
+      "publication_gap": "No Dec 6 edition in manifest at initial review; morning cutoff unavailable. Dec 5 two qualified historical candidates remain unpublished; RedSky and Hawaii readiness new candidates require reconciliation. No new certified denominator.",
+      "next_action": "Reconcile today’s morning checkpoint when available, verify source and map gates before any separately authorized release. No publication/email/Europe changes."
     }
   ],
   "latest_review": "December 5: 105 provisional incidents after eight supported discoveries and no verified age-offs. Current working population, not published or certified. Preserve prior published population 97 and source/evidence history.",
