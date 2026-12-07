@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T09:23:16-05:00",
+  "updated_at": "2026-12-07T09:39:30-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -5193,7 +5193,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5209,7 +5209,7 @@
       "severity": "S3",
       "occurrence_evidence": "E2",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "recovering; partial integrations restored Dec 3; full restoration unverified",
       "first_public_source": "https://status.donorperfect.com/",
       "source_date": "November 10, 2026, 20:16 EST operator platform shutdown notice; earlier reporting issues November 2 and 6 not proven part of same security incident",
@@ -5225,7 +5225,7 @@
       "continuity_impact": "Year-end nonprofit fundraising, donor data synchronization, CRM and accounting reconciliation. CFO/CIO reconcile donations and settlement, confirm secure reconnection before stand-down; separate delayed data transfer from lost gifts. No quantified loss established.",
       "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
       "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
       "exception_revision_history": [
         {
           "review_date": "2026-12-06",
@@ -5242,14 +5242,21 @@
         }
       ],
       "incident_id": "US26-0135",
-      "proposed_incident_id": "US26-0135"
+      "proposed_incident_id": "US26-0135",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "first_discovery_date": "2026-12-05",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5265,7 +5272,7 @@
       "severity": "S3",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "recovering (Nov 5); current full restoration unknown",
       "first_public_source": "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/mygn-20261102.htm",
       "source_date": "SEC filing November 5, 2026; detection and containment November 2",
@@ -5279,7 +5286,7 @@
       "continuity_impact": "Clinical orders and test turnaround; lab and clinic owners verify outstanding orders and result delivery; CFO reconcile delayed billing and actual costs. Do not infer ongoing outage or data theft.",
       "cause": "Unauthorized access and precautionary operational suspension confirmed; initiating technique unknown",
       "malicious_evidence": "Issuer confirmed unauthorized access; no attributed attacker.",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
       "exception_revision_history": [
         {
           "date": "2026-12-07T09:04:00-05:00",
@@ -5289,7 +5296,14 @@
         }
       ],
       "incident_id": "US26-0136",
-      "proposed_incident_id": "US26-0136"
+      "proposed_incident_id": "US26-0136",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "first_discovery_date": "2026-12-05",
@@ -5331,7 +5345,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "window_status": "dated",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "none reported or established",
@@ -5348,7 +5362,7 @@
       "severity": "S2",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "resolved",
       "first_public_source": "https://redskytechnologies.statuspage.io/",
       "earliest_public_timestamp": "2026-12-04T21:55:00-06:00",
@@ -5356,7 +5370,7 @@
       "occurrence": "Actual unexpected portal/API impairment during maintenance; rollback restored functionality; no verified missed 911 calls.",
       "cause": "Operator reported maintenance update failure and successful rollback; component-level cause unavailable.",
       "continuity_impact": "Emergency communications/IT administrators verify restored provisioning and call-handling workflows; reconcile actual delayed work, not presumed missed emergency calls.",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
       "source_urls": [
         "https://redskytechnologies.statuspage.io/",
         "https://redskytechnologies.statuspage.io/incidents/19npt1htpmgq"
@@ -5370,14 +5384,21 @@
         }
       ],
       "incident_id": "US26-0137",
-      "proposed_incident_id": "US26-0137"
+      "proposed_incident_id": "US26-0137",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "first_discovery_date": "2026-12-06",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "window_status": "dated",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "none reported or established",
@@ -5394,7 +5415,7 @@
       "severity": "S3",
       "occurrence_evidence": "E2",
       "business_relevance": "R2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "resolved",
       "first_public_source": "https://status.bandwidth.com/",
       "earliest_public_timestamp": "2026-12-04T14:29:00-05:00",
@@ -5402,7 +5423,7 @@
       "occurrence": "Dec7 postmortem confirms actual call-completion impairment Dec4 14:08–21:46 UTC, distinct from Dallas; volume and root cause unknown.",
       "cause": "Unspecified carrier issue.",
       "continuity_impact": "Test affected inbound lines and reconcile actual missed customer contacts.",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
       "source_urls": [
         "https://status.bandwidth.com/",
         "https://status.bandwidth.com/incidents/xh6s820pgtkj"
@@ -5416,7 +5437,14 @@
         }
       ],
       "incident_id": "US26-0138",
-      "proposed_incident_id": "US26-0138"
+      "proposed_incident_id": "US26-0138",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "first_discovery_date": "2026-12-06",
@@ -5459,7 +5487,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
       "review_checkpoint": "2026-12-06T18:01:04.648Z",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "window_status": "dated",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "none reported or established",
@@ -5476,7 +5504,7 @@
       "severity": "NA",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "planned/preventive",
       "first_public_source": "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/2026-12-hawaii",
       "earliest_public_timestamp": null,
@@ -5484,11 +5512,18 @@
       "occurrence": "HHS renewed public health emergency effective Dec 5 for continuing consequences of March 10–24 storms.",
       "cause": "Protective administrative action following historical severe weather; no newly established outage.",
       "continuity_impact": "Healthcare compliance and finance verify applicable flexibilities and actual eligibility; no new December disaster loss presumed.",
-      "decision": "Integrated separately as readiness only; March storm not counted as new incident. No publication yet.",
+      "decision": "Published once in separate readiness register; excluded from both incident matrices.",
       "source_urls": [
         "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/2026-12-hawaii"
       ],
-      "incident_id": "US26-RDY-HHS-HI-2026-12-05"
+      "incident_id": "US26-RDY-HHS-HI-2026-12-05",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated separately as readiness only; March storm not counted as new incident. No publication yet.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "first_discovery_date": "2026-12-06",
@@ -5614,14 +5649,21 @@
       "severity": "S3",
       "occurrence_evidence": "E2",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=MOB&product=PNS&site=LWX&version=1"
       ],
       "occurrence": "NWS December 5 survey documents commercial damage and downed poles/lines; no verified customer outage total or restoration.",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261205-VA-HOPEWELL-CHEM",
@@ -5640,14 +5682,21 @@
       "severity": "S3",
       "occurrence_evidence": "E3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://www.wtvr.com/news/local-news/tri-cities/chemical-release-advansix-plant-e-randolph-road-hopewell-dec-5-2026"
       ],
       "occurrence": "City fire/EMS-attributed reporting describes contained release and one hospitalization; process cause and production status unverified.",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261205-CT-MANCHESTER-POWER",
@@ -5666,14 +5715,21 @@
       "severity": "S3",
       "occurrence_evidence": "E3",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://www.newstimes.com/news/article/connecticut-power-outages-saturday-22565866.php"
       ],
       "occurrence": "Utility-attributed 2,603 earlier; 199 near 11:30 EST; estimated restoration not confirmation.",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261206-CO-DENVER-GS",
@@ -5692,14 +5748,21 @@
       "severity": "S2",
       "occurrence_evidence": "E2",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12062026&gdp=-1&gstop=196202&number=051"
       ],
       "occurrence": "Official advisory confirms snow/ice restriction; exact end-to-end delay and loss unverified.",
-      "last_review": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261206-AL-SEVERE-WX",
@@ -5707,7 +5770,7 @@
       "event_date_local": "2026-12-06",
       "region": "Southeast",
       "register_class": "incident",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.wvtm13.com/article/live-updates-damage-reports-alabama-severe-weather/74623070",
       "source_urls": [
         "https://www.wbrc.com/2026/12/07/more-than-6000-without-power-severe-storms-move-across-alabama/",
@@ -5717,12 +5780,12 @@
       "first_discovery_date": "2026-12-07",
       "first_discovery_time": null,
       "occurrence": "Regional power loss and airport-confirmed screening backlog; third-party peak 21,884 at 14:00 CST Dec 6, not current count. Distinct from Dec 4 Baldwin tornado. One bounded regional storm episode; airport impact secondary.",
-      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
-      "last_review": "2026-12-07T09:23:16-05:00",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "previous_disposition": {
-        "status": "needs_recheck",
-        "decision": "Nonadditive pending materiality and duplicate review",
-        "last_review": "2026-12-07T09:04:00-05:00"
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+        "last_review": "2026-12-07T09:23:16-05:00"
       },
       "incident_id": "US26-0140",
       "proposed_incident_id": "US26-0140",
@@ -5732,7 +5795,9 @@
       "severity": "S4",
       "operational_status": "unknown/stale",
       "malicious_evidence": "none established",
-      "foreign_warfare_attribution": "none established"
+      "foreign_warfare_attribution": "none established",
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261207-POWER-SNAPSHOTS",
@@ -5793,11 +5858,11 @@
       "first_discovery_date": "2026-12-07",
       "first_discovery_time": null,
       "previous_disposition": {
-        "status": "new",
-        "decision": "Recovered from aggregate watch",
-        "last_review": null
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+        "last_review": "2026-12-07T09:23:16-05:00"
       },
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0141",
       "proposed_incident_id": "US26-0141",
       "register_class": "incident",
@@ -5811,11 +5876,13 @@
         "https://outagebulletin.com/pennsylvania/outage/west-penn-power-62090ce0-ca5b-0552-e063-0ae80640e91c/west-penn-power-westmoreland-county-2026-12-07/"
       ],
       "occurrence": "Local reporting documents regional actual service loss, nearly 5,500 Duquesne Light at 06:30 EST and more than 5,000 West Penn accounts; figures may differ by snapshot, do not sum into precise total. One regional exposure, not one physical fault.",
-      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
-      "last_review": "2026-12-07T09:23:16-05:00",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "operational_status": "unknown/stale",
       "malicious_evidence": "none established",
-      "foreign_warfare_attribution": "none established"
+      "foreign_warfare_attribution": "none established",
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261207-NC-WEST-DURHAM-POWER",
@@ -5826,11 +5893,11 @@
       "first_discovery_date": "2026-12-07",
       "first_discovery_time": null,
       "previous_disposition": {
-        "status": "new",
-        "decision": "Recovered from aggregate watch",
-        "last_review": null
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+        "last_review": "2026-12-07T09:23:16-05:00"
       },
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0142",
       "proposed_incident_id": "US26-0142",
       "register_class": "incident",
@@ -5843,11 +5910,13 @@
         "https://massoutage.com/north-carolina/durham-county"
       ],
       "occurrence": "Dated local account attributes equipment damage to fallen tree/limbs; more than 3,000 accounts reported affected. Utility-map original unavailable; restoration and final engineering cause unverified; no later midday updates used.",
-      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
-      "last_review": "2026-12-07T09:23:16-05:00",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "operational_status": "unknown/stale",
       "malicious_evidence": "none established",
-      "foreign_warfare_attribution": "none established"
+      "foreign_warfare_attribution": "none established",
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     },
     {
       "candidate_id": "US-CAND-20261206-NY-NORTH-COUNTRY-POWER",
@@ -5858,11 +5927,11 @@
       "first_discovery_date": "2026-12-07",
       "first_discovery_time": null,
       "previous_disposition": {
-        "status": "new",
-        "decision": "Recovered from aggregate watch",
-        "last_review": null
+        "status": "qualified_unpublished",
+        "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+        "last_review": "2026-12-07T09:23:16-05:00"
       },
-      "status": "qualified_unpublished",
+      "status": "published",
       "incident_id": "US26-0143",
       "proposed_incident_id": "US26-0143",
       "register_class": "incident",
@@ -5877,11 +5946,13 @@
         "https://518news.com/st-lawrence-county/high-wind-warning-gusts-up-to-65-mph-expected-in-parts-of-north-country"
       ],
       "occurrence": "Regional National Grid service loss began Dec 6–7; 8,271 across seven counties at 05:47 EST; Franklin/Essex subsets nonadditive. High wind warning supports competing weather explanation, not engineering cause of all interruptions; retain D2. One bounded regional service-loss episode, not a single physical outage.",
-      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
-      "last_review": "2026-12-07T09:23:16-05:00",
+      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "last_review": "2026-12-07T09:39:30-05:00",
       "operational_status": "unknown/stale",
       "malicious_evidence": "none established",
-      "foreign_warfare_attribution": "none established"
+      "foreign_warfare_attribution": "none established",
+      "publication_ref": "/us-readiness/2026-12-07/",
+      "release_verified_at": "2026-12-07T09:39:30-05:00"
     }
   ],
   "scan_log": [
@@ -6861,22 +6932,24 @@
   "latest_review": {
     "date": "2026-12-07",
     "cutoff": "2026-12-07T09:23:16-05:00",
-    "status": "QA_PENDING_NOT_RELEASED",
+    "status": "published-publicly-verified-source-bounded",
     "baseline": "December 5 verified edition and December 7 earlier checkpoint",
     "bridge": "105 + 12 - 1 = 116 provisional incidents",
     "readiness": 15,
     "strategic": 2,
     "date_limited": 10,
-    "collection": "NC"
+    "collection": "NC",
+    "release_verified_at": "2026-12-07T09:39:30-05:00"
   },
   "latest_release": {
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "status": "published-publicly-verified-source-bounded",
-    "commit": "6c6255da90270b6324cdf43e7bfcb41e786ebd25",
-    "pages_deploy_run": 47531526584,
-    "https_verification_run": 47531574586,
-    "verified_at": "2026-12-05T09:37:31-05:00",
-    "provisional_incidents": 105,
-    "qualified_unpublished_resolved": 8
+    "commit": "99f9dbe0903a72a6e911ea864be890b40afaaaa9",
+    "pages_deploy_run": 47844317975,
+    "https_verification_run": 47844492817,
+    "verified_at": "2026-12-07T09:39:30-05:00",
+    "provisional_incidents": 116,
+    "qualified_unpublished_resolved": 12,
+    "readiness_additions": 1
   }
 }
