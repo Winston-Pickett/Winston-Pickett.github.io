@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T09:04:00-05:00",
+  "updated_at": "2026-12-07T09:23:16-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -5707,16 +5707,32 @@
       "event_date_local": "2026-12-06",
       "region": "Southeast",
       "register_class": "incident",
-      "status": "needs_recheck",
+      "status": "qualified_unpublished",
       "first_public_source": "https://www.wvtm13.com/article/live-updates-damage-reports-alabama-severe-weather/74623070",
       "source_urls": [
-        "https://www.wvtm13.com/article/live-updates-damage-reports-alabama-severe-weather/74623070"
+        "https://www.wbrc.com/2026/12/07/more-than-6000-without-power-severe-storms-move-across-alabama/",
+        "https://theoutagedesk.com/storms/alabama-2026-12-06/",
+        "https://www.wbrc.com/2026/12/06/travel-impacted-due-severe-weather-birmingham-airport-officials-say/"
       ],
       "first_discovery_date": "2026-12-07",
       "first_discovery_time": null,
-      "occurrence": "NWS/local road and commercial damage evidence; material realized service or business impact requires more specific corroboration.",
-      "decision": "Nonadditive pending materiality and duplicate review",
-      "last_review": "2026-12-07T09:04:00-05:00"
+      "occurrence": "Regional power loss and airport-confirmed screening backlog; third-party peak 21,884 at 14:00 CST Dec 6, not current count. Distinct from Dec 4 Baldwin tornado. One bounded regional storm episode; airport impact secondary.",
+      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+      "last_review": "2026-12-07T09:23:16-05:00",
+      "previous_disposition": {
+        "status": "needs_recheck",
+        "decision": "Nonadditive pending materiality and duplicate review",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "incident_id": "US26-0140",
+      "proposed_incident_id": "US26-0140",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "operational_status": "unknown/stale",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
     },
     {
       "candidate_id": "US-CAND-20261207-POWER-SNAPSHOTS",
@@ -5738,8 +5754,18 @@
       "first_discovery_date": "2026-12-07",
       "first_discovery_time": null,
       "occurrence": "Additional bounded source recovery: utility-map aggregation reports Franklin County NY National Grid 6,000 peak at 01:40 EST, 1,574 at 08:51; Westmoreland PA FirstEnergy 3,953 peak 06:30, 1,380 at 06:54; Durham NC Duke Energy 3,740 peak 03:30, 3,595 at 08:51. Multiple underlying interruptions and cause links unverified; no statewide or cross-state sums. NY and PA official outage maps returned JavaScript shells; Duke original unavailable. Preserve county/utility leads for materiality and distinct-event adjudication rather than count an aggregate as a single incident.",
-      "decision": "Pending direct utility source recovery or independently corroborated dated accounts and incident-boundary reconciliation. Reviewed after 09:04 checkpoint; no final addition assigned.",
-      "last_review": "2026-12-07T09:04:00-05:00"
+      "decision": "PA, NC and NY bounded cases qualified individually as US26-0141 through 0143; other aggregate/Ohio leads remain nonadditive pending materiality, geography and distinct-event proof. Do not double count component snapshots.",
+      "last_review": "2026-12-07T09:23:16-05:00",
+      "previous_disposition": {
+        "status": "needs_recheck",
+        "decision": "Pending direct utility source recovery or independently corroborated dated accounts and incident-boundary reconciliation. Reviewed after 09:04 checkpoint; no final addition assigned.",
+        "last_review": "2026-12-07T09:04:00-05:00"
+      },
+      "linked_incident_ids": [
+        "US26-0141",
+        "US26-0142",
+        "US26-0143"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261204-BW-VOICE-API",
@@ -5757,6 +5783,105 @@
       "occurrence": "Postmortem confirms brief impairment; materiality/geographic scope not established. Separate from Chicago calls.",
       "decision": "Nonadditive pending materiality and duplicate review",
       "last_review": "2026-12-07T09:04:00-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261207-PA-WESTERN-STORM-POWER",
+      "event_name": "Western Pennsylvania storm-associated electricity interruption",
+      "event_date_local": "2026-12-07",
+      "region": "Northeast",
+      "first_public_source": "https://www.wpxi.com/news/local/nearly-10k-without-power-western-pennsylvania-following-early-morning-storms/HWDYJK7ZT5G5LJ2HUI3BETGQLY/",
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "previous_disposition": {
+        "status": "new",
+        "decision": "Recovered from aggregate watch",
+        "last_review": null
+      },
+      "status": "qualified_unpublished",
+      "incident_id": "US26-0141",
+      "proposed_incident_id": "US26-0141",
+      "register_class": "incident",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "source_urls": [
+        "https://www.wpxi.com/news/local/nearly-10k-without-power-western-pennsylvania-following-early-morning-storms/HWDYJK7ZT5G5LJ2HUI3BETGQLY/",
+        "https://poweroutage.com/area/utility/122",
+        "https://outagebulletin.com/pennsylvania/outage/west-penn-power-62090ce0-ca5b-0552-e063-0ae80640e91c/west-penn-power-westmoreland-county-2026-12-07/"
+      ],
+      "occurrence": "Local reporting documents regional actual service loss, nearly 5,500 Duquesne Light at 06:30 EST and more than 5,000 West Penn accounts; figures may differ by snapshot, do not sum into precise total. One regional exposure, not one physical fault.",
+      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+      "last_review": "2026-12-07T09:23:16-05:00",
+      "operational_status": "unknown/stale",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261207-NC-WEST-DURHAM-POWER",
+      "event_name": "West Durham Duke Energy interruption",
+      "event_date_local": "2026-12-07",
+      "region": "Southeast",
+      "first_public_source": "https://trianglelocalnc.com/news/2026/12/durham-raleigh-duke-energy-outage-dec-7/",
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "previous_disposition": {
+        "status": "new",
+        "decision": "Recovered from aggregate watch",
+        "last_review": null
+      },
+      "status": "qualified_unpublished",
+      "incident_id": "US26-0142",
+      "proposed_incident_id": "US26-0142",
+      "register_class": "incident",
+      "primary_sector": "01",
+      "primary_mechanism": "08",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "source_urls": [
+        "https://trianglelocalnc.com/news/2026/12/durham-raleigh-duke-energy-outage-dec-7/",
+        "https://massoutage.com/north-carolina/durham-county"
+      ],
+      "occurrence": "Dated local account attributes equipment damage to fallen tree/limbs; more than 3,000 accounts reported affected. Utility-map original unavailable; restoration and final engineering cause unverified; no later midday updates used.",
+      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+      "last_review": "2026-12-07T09:23:16-05:00",
+      "operational_status": "unknown/stale",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261206-NY-NORTH-COUNTRY-POWER",
+      "event_name": "National Grid North Country regional service loss",
+      "event_date_local": "2026-12-06",
+      "region": "Northeast",
+      "first_public_source": "https://watertownpost.com/northern-new-york-daily-brief-december-7-2026/",
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "previous_disposition": {
+        "status": "new",
+        "decision": "Recovered from aggregate watch",
+        "last_review": null
+      },
+      "status": "qualified_unpublished",
+      "incident_id": "US26-0143",
+      "proposed_incident_id": "US26-0143",
+      "register_class": "incident",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "severity": "S4",
+      "source_urls": [
+        "https://watertownpost.com/northern-new-york-daily-brief-december-7-2026/",
+        "https://watertownpost.com/outage-control-room/",
+        "https://theoutagedesk.com/live/national-grid-niagara-mohawk-outage-franklin-ny-2026-12-06/",
+        "https://518news.com/st-lawrence-county/high-wind-warning-gusts-up-to-65-mph-expected-in-parts-of-north-country"
+      ],
+      "occurrence": "Regional National Grid service loss began Dec 6–7; 8,271 across seven counties at 05:47 EST; Franklin/Essex subsets nonadditive. High wind warning supports competing weather explanation, not engineering cause of all interruptions; retain D2. One bounded regional service-loss episode, not a single physical outage.",
+      "decision": "Integrated once in December 7 R2 private working register; public release not verified. Await remaining mandatory gates.",
+      "last_review": "2026-12-07T09:23:16-05:00",
+      "operational_status": "unknown/stale",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
     }
   ],
   "scan_log": [
@@ -6716,14 +6841,29 @@
       "publication_gap": "Private working register and full Word assembled. No December 7 release; candidates qualified-unpublished.",
       "next_action": "Complete all-page visual, derivative and release gates before public changes.",
       "followup": "Specific Franklin NY, Westmoreland PA and Durham NC operator/aggregator leads recovered. Direct utility maps unavailable or JavaScript-only; source/incident-boundary gate remains open."
+    },
+    {
+      "scan_date": "2026-12-07",
+      "scan_time": "2026-12-07T09:23:16-05:00",
+      "baseline": "Recovered Dec 7 09:04 QA_PENDING register and Dec 5 verified release; Dec 6 unpublished research retained",
+      "window": "2026-10-09 through 2026-12-07 inclusive",
+      "updates": [
+        "US-CAND-20261206-AL-SEVERE-WX",
+        "US-CAND-20261207-PA-WESTERN-STORM-POWER",
+        "US-CAND-20261207-NC-WEST-DURHAM-POWER",
+        "US-CAND-20261206-NY-NORTH-COUNTRY-POWER"
+      ],
+      "coverage": "Targeted local source recovery and bounded operator-feed comparisons; utility original maps inaccessible/JS-only; no comprehensive national sweep. Later-dated updates excluded from morning checkpoint.",
+      "working_bridge": "105 + 12 - 1 = 116 provisional incidents; 113 dated references and 3 overlaps; 15 readiness, 2 strategic, 10 date-limited; NC",
+      "publication_gap": "R2 working Word, full Word-exported PDF and private abbreviated derivative rendered; not released. Mandatory full-page QA and derivative/release controls outstanding."
     }
   ],
   "latest_review": {
     "date": "2026-12-07",
-    "cutoff": "2026-12-07T09:04:00-05:00",
+    "cutoff": "2026-12-07T09:23:16-05:00",
     "status": "QA_PENDING_NOT_RELEASED",
-    "baseline": "December 5 validated publication; December 6 candidate research carried forward",
-    "bridge": "105 + 8 - 1 WSSC age-off = 112 provisional incidents",
+    "baseline": "December 5 verified edition and December 7 earlier checkpoint",
+    "bridge": "105 + 12 - 1 = 116 provisional incidents",
     "readiness": 15,
     "strategic": 2,
     "date_limited": 10,
