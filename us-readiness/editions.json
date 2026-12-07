@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-07",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-07/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-07_FULL.pdf",
+      "status": "published-review",
+      "revision": "Source-bounded evidence-reconciled edition",
+      "pages": 80,
+      "bytes": 1798440,
+      "sha256": "4113dec30857080990cf520180cbbb74c0f77db3e557ba932d49fdb67f0fbdd5",
+      "format_certified": false,
+      "research_cutoff": "December 7, 2026, 9:23:16 a.m. EST",
+      "note": "October 9 through December 7: 116 provisional incident records (113 dated operational references and three evidenced older overlaps), H1 18 / H2 17 / D1 48 / D2 33; S5 1, S4 20, S3 75, S2 15, S1 1, NR 4. Ten date-limited disclosures, 15 readiness and two strategic records separate. Bridge from December 5: 105 + 12 eligible discoveries − one verified age-off (WSSC restoration October 7) = 116. December 6 was not released; its qualifying evidence is integrated here. Regional outage snapshots are not additive and discovery does not equal occurrence. Collection NC; not a comprehensive census, new-onset frequency comparison or independent certification of every historical detail. All rendered page bodies inspected at readable size; continuous pagination and matrix parity checked."
+    },
+    {
       "date": "2026-12-05",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-05/",
