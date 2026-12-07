@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-07",
   "themes": [
     {
       "id": "planning",
@@ -4008,6 +4008,292 @@
       },
       "addedOn": "2026-11-30",
       "updatedOn": "2026-11-30",
+      "status": "active"
+    },
+    {
+      "id": "P-22",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "35% / 31% / 21% / 13%",
+      "title": "Macroeconomic factors expected to affect 2027 financial plans",
+      "finding": "Thirty-five percent selected energy and commodity price shocks as the macroeconomic factor expected to have the greatest impact on 2027 financial plans, followed by interest rates and central-bank divergence at 31%, foreign-exchange volatility at 21% and inflation at 13%.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking financial-planning factor selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "P-23",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "60% / 30% / 11%",
+      "title": "Investment plans under higher interest rates",
+      "finding": "For 2027, 60% said they would proceed cautiously with new investment, 30% planned to continue investing despite higher costs and 11% planned to pause or scale back major spending.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking investment-plan response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "O-32",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "34% / 25% / 25% / 15%",
+      "title": "Corporate priorities for 2027",
+      "finding": "Revenue growth was selected as the top 2027 priority by 34%, followed by cost and margin control at 25%, AI and digital transformation at 25%, and supply-chain and operational resilience at 15%.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking corporate-priority selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "A-50",
+      "theme": "ai",
+      "themeLabel": "AI in finance",
+      "metric": "56% / 31% / 14%",
+      "title": "Expected AI effect on finance-team headcount",
+      "finding": "For 2027, 56% expected to keep finance-team headcount steady while reskilling employees, 31% expected headcount reductions as AI automates tasks and 14% expected headcount expansion as AI creates new roles.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking workforce expectation",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "R-41",
+      "theme": "risk",
+      "themeLabel": "Risk & resilience",
+      "metric": "47% / 32% / 5%",
+      "title": "Greatest business risks for 2027",
+      "finding": "Geopolitical conflict was selected as the greatest business risk for 2027 by 47%, followed by U.S. political uncertainty at 32%; 5% selected tariffs and trade policy.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking business-risk selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "R-42",
+      "theme": "risk",
+      "themeLabel": "Risk & resilience",
+      "metric": "42% / 29%",
+      "title": "Treasury-operation risks for 2027",
+      "finding": "Forty-two percent identified interest-rate and refinancing risk as the largest threat to treasury operations, while 29% selected liquidity and cash-flow visibility.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking treasury-risk selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "C-18",
+      "theme": "cash",
+      "themeLabel": "Cash & working capital",
+      "metric": "33% / 33% / 19% / 16%",
+      "title": "Treasury innovations expected to have the greatest impact",
+      "finding": "Real-time and cross-border payments and AI-driven payments and forecasting were each cited by 33% as innovations expected to have the greatest treasury impact in 2027, followed by embedded finance and API-based payments at 19% and blockchain, tokenization and digital assets at 16%.",
+      "coverage": "More than 240 CFOs and treasurers at over 200 leading corporations across 11 Asia-Pacific markets, spanning technology, energy and commodities, consumer and retail, healthcare, and transportation and logistics; the population included subsidiaries of multinationals headquartered in Europe and North America and represented an estimated collective market capitalization above US$12 trillion; the public source does not state field dates",
+      "period": "2026 survey; outlook for 2027; public source does not state field dates",
+      "published": "December 2, 2026",
+      "type": "Forward-looking treasury-innovation expectation",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "J.P. Morgan",
+        "title": "The CFO View: Asia Pacific outlook 2027",
+        "url": "https://www.jpmorgan.com/insights/banking/cfo-outlook-asia-pacific",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "D-24",
+      "theme": "data",
+      "themeLabel": "Data & systems",
+      "metric": "#1 / #2 / #3",
+      "title": "Highest-ranked corporate performance management trends",
+      "finding": "Respondents ranked data security, privacy, governance and sovereignty as the most important CPM trend for 2027, finance self-sufficiency as second, and simulation and scenario planning as third.",
+      "coverage": "1,192 responses drawn from the BARC Planning Survey 26, BARC Financial Consolidation & Group Accounting Survey 26 and BPM Partners 2026 BPM Pulse study; the public release does not state field dates, respondent-role mix, geography, company-size distribution or the rating scale",
+      "period": "2026 source surveys; priorities for 2027; public release does not state field dates",
+      "published": "December 4, 2026",
+      "type": "Ranked current-priority assessment",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "BARC and BPM Partners",
+        "title": "CPM Trend Monitor 2027",
+        "url": "https://barc.com/news/cfo-trends-2027/",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "P-24",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "78% / 61% / 32% / 34%",
+      "title": "Dutch CFO expectations for revenue, margins, capital spending and headcount",
+      "finding": "Over the coming year, 78% of Dutch CFOs expected revenue to rise and 61% expected operating margins to improve; 32% expected capital expenditure to increase and 34% expected headcount to increase.",
+      "coverage": "Dutch CFO respondents to Deloitte's Autumn 2026 European CFO Survey; the public Dutch release and report do not state the Dutch subgroup count or field dates",
+      "period": "Autumn 2026 survey; expectations for the following 12 months; public source does not state field dates",
+      "published": "December 4, 2026",
+      "type": "Forward-looking financial and workforce expectation",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Deloitte Netherlands",
+        "title": "CFOs invest in AI, but do not know what it delivers",
+        "url": "https://www.deloitte.com/nl/en/about/press-room/CFO-survey-najaar-2026.html",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "R-43",
+      "theme": "risk",
+      "themeLabel": "Risk & resilience",
+      "metric": "71% / 85% / 27% / 18% / 15% / 14%",
+      "title": "Dutch CFO uncertainty, risk appetite and leading external risks",
+      "finding": "Seventy-one percent rated financial and economic uncertainty as high or very high, and 85% said it was not a good time to take greater balance-sheet risk. Geopolitical risk was the most frequently cited significant risk for the next year at 27%, followed by the economic outlook at 18%, increasing regulation at 15% and cyber risk at 14%.",
+      "coverage": "Dutch CFO respondents to Deloitte's Autumn 2026 European CFO Survey; the public Dutch release and report do not state the Dutch subgroup count or field dates",
+      "period": "Autumn 2026 survey; risk outlook for the following 12 months; public source does not state field dates",
+      "published": "December 4, 2026",
+      "type": "Current uncertainty assessment and forward-looking risk selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Deloitte Netherlands",
+        "title": "CFOs invest in AI, but do not know what it delivers",
+        "url": "https://www.deloitte.com/nl/en/about/press-room/CFO-survey-najaar-2026.html",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "O-33",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "70% / 67% / 52%",
+      "title": "Dutch CFO business priorities",
+      "finding": "Digitalization was the most frequently cited priority among Dutch CFOs at 70%, followed by organic growth at 67% and cost reduction at 52%.",
+      "coverage": "Dutch CFO respondents to Deloitte's Autumn 2026 European CFO Survey; the public Dutch release and report do not state the Dutch subgroup count or field dates",
+      "period": "Autumn 2026 survey; public source does not state field dates",
+      "published": "December 4, 2026",
+      "type": "Current reported priority selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Deloitte Netherlands",
+        "title": "CFOs invest in AI, but do not know what it delivers",
+        "url": "https://www.deloitte.com/nl/en/about/press-room/CFO-survey-najaar-2026.html",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "A-51",
+      "theme": "ai",
+      "themeLabel": "AI in finance",
+      "metric": "45% / 24% / 21% / 10%; 30%",
+      "title": "Finance AI deployment approach and return-measurement framework",
+      "finding": "Forty-five percent of Dutch CFO respondents reported targeted finance AI use cases, 24% an enterprise-wide program, 21% no defined deployment process and 10% a finance-led roadmap. Thirty percent reported no formal framework for assessing AI returns.",
+      "coverage": "Dutch CFO respondents to Deloitte's Autumn 2026 European CFO Survey; the public Dutch release and report do not state the Dutch subgroup count or field dates",
+      "period": "Autumn 2026 survey; current reported approach; public source does not state field dates",
+      "published": "December 4, 2026",
+      "type": "Current finance-AI deployment and measurement response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Deloitte Netherlands",
+        "title": "CFOs invest in AI, but do not know what it delivers",
+        "url": "https://www.deloitte.com/nl/en/about/press-room/CFO-survey-najaar-2026.html",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "id": "A-52",
+      "theme": "ai",
+      "themeLabel": "AI in finance",
+      "metric": "45% / 25% / 19% / 6% / 3% / 1%",
+      "title": "Constraints on scaling AI in finance",
+      "finding": "Data and technology infrastructure was the most frequently cited constraint on scaling AI in finance at 45%, followed by finance-team culture and change readiness at 25%, leadership alignment at 19%, regulatory uncertainty at 6%, insufficient confidence in the business case at 3%, and labor-law or works-council obligations at 1%.",
+      "coverage": "Dutch CFO respondents to Deloitte's Autumn 2026 European CFO Survey; the public Dutch release and report do not state the Dutch subgroup count or field dates",
+      "period": "Autumn 2026 survey; current reported constraint; public source does not state field dates",
+      "published": "December 4, 2026",
+      "type": "Current AI-scaling constraint selection",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Deloitte Netherlands",
+        "title": "CFOs invest in AI, but do not know what it delivers",
+        "url": "https://www.deloitte.com/nl/en/about/press-room/CFO-survey-najaar-2026.html",
+        "accessedOn": "2026-12-07"
+      },
+      "addedOn": "2026-12-07",
+      "updatedOn": "2026-12-07",
       "status": "active"
     }
   ]

@@ -854,6 +854,73 @@
       ],
       "resultingRecordCount": 181,
       "note": "Added exact findings published November 23-26, 2026. Records preserve field periods, respondent populations, subgroup-count omissions, historical-versus-current-versus-forward-looking status, company-size and geography qualifiers, and units; advice, implementation guidance, secondary coverage, duplicate evidence and uncertain publication dates were excluded."
+    },
+    {
+      "date": "2026-12-07",
+      "action": "weekly-research-update",
+      "recordsAdded": 13,
+      "recordsUpdated": 0,
+      "recordsArchived": 0,
+      "recordIdsAdded": [
+        "P-22",
+        "P-23",
+        "O-32",
+        "A-50",
+        "R-41",
+        "R-42",
+        "C-18",
+        "D-24",
+        "P-24",
+        "R-43",
+        "O-33",
+        "A-51",
+        "A-52"
+      ],
+      "categoriesAffected": [
+        "Planning & forecasting",
+        "Data & systems",
+        "AI in finance",
+        "Operating model",
+        "Risk & resilience",
+        "Cash & working capital"
+      ],
+      "sourcesUsed": [
+        "J.P. Morgan, The CFO View: Asia Pacific outlook 2027",
+        "BARC and BPM Partners, CPM Trend Monitor 2027",
+        "Deloitte Netherlands, CFOs invest in AI, but do not know what it delivers"
+      ],
+      "candidatesRejected": [
+        {
+          "source": "IQ-EQ CFO Survey 2026, Chapters 1 and 2",
+          "reason": "The original pages display only 'December 2026' rather than an exact publication date, so release within the December 1-6 research window could not be verified."
+        },
+        {
+          "source": "Wolters Kluwer CCH Tagetik, Future Ready CFO 2026",
+          "reason": "The study was already publicly available before the current research window; regional pages and related commentary were published in prior months."
+        },
+        {
+          "source": "AFP, 2026 FP&A Benchmarking Survey: Integrated Planning",
+          "reason": "The original report and press release were published January 20, 2026, outside the current research window."
+        },
+        {
+          "source": "Deloitte EMEA, European CFO Survey Autumn 2026 overview",
+          "reason": "The overview page provides methodology and metrics but no publication date; the separately dated Dutch release was used only for its clearly identified Dutch findings."
+        },
+        {
+          "source": "FIS Cash Management Report",
+          "reason": "The original report was published in November 2026, outside the current research window."
+        },
+        {
+          "source": "EY, How can reporting clarity bring value into focus?",
+          "reason": "The December 1 article is analytical guidance and does not present a newly fielded finance-function benchmark population."
+        },
+        {
+          "source": "Secondary coverage of the J.P. Morgan, BARC and Deloitte findings",
+          "reason": "Excluded because original publisher sources were publicly accessible."
+        }
+      ],
+      "resultingRecordCount": 194,
+      "note": "Added exact findings published December 2-4, 2026. Records preserve respondent populations, unavailable field dates and subgroup counts, current-versus-forward-looking status, geography, forecast horizons, priority and risk-selection qualifiers, and units; advice, implementation guidance, secondary coverage, older studies and uncertain publication dates were excluded."
     }
   ]
 }
