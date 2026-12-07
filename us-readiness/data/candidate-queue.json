@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-06T18:01:04.648Z",
+  "updated_at": "2026-12-07T09:04:00-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -5192,18 +5192,18 @@
       "first_discovery_date": "2026-12-05",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
-      "review_checkpoint": "2026-12-05T12:57:57-05:00",
-      "last_review": "2026-12-06T18:01:04.648Z",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:04:00-05:00",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
       "candidate_id": "US-CAND-20261110-DONORPERFECT-CYBER",
-      "event_name": "SofterWare DonorPerfect cybersecurity-related fundraising platform interruption",
+      "event_name": "DonorPerfect platform interruption",
       "event_date_local": "2026-11-10",
-      "location": "Pennsylvania-based provider; U.S. nonprofit customer dependency",
+      "location": "National",
       "region": "National",
       "primary_sector": "05",
-      "primary_mechanism": "04",
+      "primary_mechanism": 4,
       "register_class": "incident",
       "proposed_class": "H1",
       "severity": "S3",
@@ -5221,11 +5221,11 @@
         "https://uptimus.app/status/service/donorperfect/outage-history",
         "https://status.donorperfect.com/incidents/c918qb09fpnf"
       ],
-      "occurrence": "Operator documents full protective shutdown during unauthorized activity investigation; core restored November 25 18:01 EST. API/mobile and crowdfunding remain impaired in current operator component display, with December 3 unresolved API notice. Some donation routes and SafeSave operational; no universal payment outage.",
+      "occurrence": "Unauthorized activity investigation and protective shutdown; Nov25 core restoration and Dec3 API notice; precise intrusion onset unverified.",
       "continuity_impact": "Year-end nonprofit fundraising, donor data synchronization, CRM and accounting reconciliation. CFO/CIO reconcile donations and settlement, confirm secure reconnection before stand-down; separate delayed data transfer from lost gifts. No quantified loss established.",
       "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
       "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
-      "decision": "Historical discovery predating December 5 morning cutoff; include once in next reviewed master. Confirm precise first security notice and current integrations; no separate component incidents.",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
       "exception_revision_history": [
         {
           "review_date": "2026-12-06",
@@ -5233,25 +5233,33 @@
           "review": "Dec 3 16:15 EST operator update confirms AppealMaker, Raisin, Levitate restored in addition to Givecloud and Agile Ticketing. Mobile, Sage Intacct and other integrations still under restoration as of that notice. Correction to yesterday's Raisin restriction; retain original event and H1/S3.",
           "source_url": "https://status.donorperfect.com/incidents/c918qb09fpnf",
           "prior_operational_status": "degraded"
+        },
+        {
+          "date": "2026-12-07T09:04:00-05:00",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Historical discovery predating December 5 morning cutoff; include once in next reviewed master. Confirm precise first security notice and current integrations; no separate component incidents.",
+          "previous_occurrence": "Operator documents full protective shutdown during unauthorized activity investigation; core restored November 25 18:01 EST. API/mobile and crowdfunding remain impaired in current operator component display, with December 3 unresolved API notice. Some donation routes and SafeSave operational; no universal payment outage."
         }
-      ]
+      ],
+      "incident_id": "US26-0135",
+      "proposed_incident_id": "US26-0135"
     },
     {
       "first_discovery_date": "2026-12-05",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
-      "review_checkpoint": "2026-12-05T12:57:57-05:00",
-      "last_review": "2026-12-05T12:57:57-05:00",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:04:00-05:00",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
       "candidate_id": "US-CAND-20261102-MYRIAD-GENETICS-CYBER",
-      "event_name": "Myriad Genetics unauthorized access and testing/order suspension",
+      "event_name": "Myriad Genetics unauthorized access",
       "event_date_local": "2026-11-02",
-      "location": "Salt Lake City, Utah; U.S. clinical testing customer dependency",
+      "location": "Utah / issuer-reported operations",
       "region": "West",
       "primary_sector": "10",
-      "primary_mechanism": "04",
+      "primary_mechanism": 4,
       "register_class": "incident",
       "proposed_class": "H1",
       "severity": "S3",
@@ -5267,11 +5275,21 @@
         "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/mygn-20261102.htm",
         "https://www.sec.gov/Archives/edgar/data/899923/000162828026070659/0001628280-26-070659-index.htm"
       ],
-      "occurrence": "Issuer confirms unauthorized access November 2 and temporary suspension of testing and order-management systems. Most systems normal by November 5; patient record access under investigation. Issuer did not expect material adverse business effect; no audited losses or complete restoration established.",
+      "occurrence": "Issuer confirms access and testing/order-management suspension; most restored Nov5, loss and full recovery unverified.",
       "continuity_impact": "Clinical orders and test turnaround; lab and clinic owners verify outstanding orders and result delivery; CFO reconcile delayed billing and actual costs. Do not infer ongoing outage or data theft.",
       "cause": "Unauthorized access and precautionary operational suspension confirmed; initiating technique unknown",
       "malicious_evidence": "Issuer confirmed unauthorized access; no attributed attacker.",
-      "decision": "Historical omission before morning cutoff; include once in next validated register after confirming full eligibility and ID assignment. No current outage claimed."
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
+      "exception_revision_history": [
+        {
+          "date": "2026-12-07T09:04:00-05:00",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Historical omission before morning cutoff; include once in next validated register after confirming full eligibility and ID assignment. No current outage claimed.",
+          "previous_occurrence": "Issuer confirms unauthorized access November 2 and temporary suspension of testing and order-management systems. Most systems normal by November 5; patient record access under investigation. Issuer did not expect material adverse business effect; no audited losses or complete restoration established."
+        }
+      ],
+      "incident_id": "US26-0136",
+      "proposed_incident_id": "US26-0136"
     },
     {
       "first_discovery_date": "2026-12-05",
@@ -5312,19 +5330,19 @@
       "first_discovery_date": "2026-12-06",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
-      "review_checkpoint": "2026-12-06T18:01:04.648Z",
-      "last_review": "2026-12-06T18:01:04.648Z",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:04:00-05:00",
       "window_status": "dated",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "none reported or established",
       "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
       "candidate_id": "US-CAND-20261204-REDSKY-PORTAL-API",
-      "event_name": "RedSky portal and most API functions interrupted during maintenance",
-      "event_date_local": "2026-12-04 21:55 CST to 23:05 CST (22:55 EST Dec 4 to 00:05 EST Dec 5)",
+      "event_name": "RedSky portal/API impairment",
+      "event_date_local": "2026-12-04",
       "region": "National",
-      "location": "U.S. emergency communications vendor; geographic footprint unspecified",
+      "location": "National",
       "primary_sector": "16",
-      "primary_mechanism": "09",
+      "primary_mechanism": 9,
       "register_class": "incident",
       "proposed_class": "D1",
       "severity": "S2",
@@ -5335,48 +5353,70 @@
       "first_public_source": "https://redskytechnologies.statuspage.io/",
       "earliest_public_timestamp": "2026-12-04T21:55:00-06:00",
       "source_date": "Dec 4 operator initial notice 21:55 CST; resolved 23:05 CST",
-      "occurrence": "Operator confirms actual portal and most API unavailability during maintenance, and call relay fallback; rollback restored stability. No missed 911 call volume or PSAP-level impact established.",
+      "occurrence": "Actual unexpected portal/API impairment during maintenance; rollback restored functionality; no verified missed 911 calls.",
       "cause": "Operator reported maintenance update failure and successful rollback; component-level cause unavailable.",
       "continuity_impact": "Emergency communications/IT administrators verify restored provisioning and call-handling workflows; reconcile actual delayed work, not presumed missed emergency calls.",
-      "decision": "Include once as provisional limited actual service disruption subject to morning register reconciliation and severity review. Do not count planned update or relay fallback separately.",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
       "source_urls": [
-        "https://redskytechnologies.statuspage.io/"
-      ]
+        "https://redskytechnologies.statuspage.io/",
+        "https://redskytechnologies.statuspage.io/incidents/19npt1htpmgq"
+      ],
+      "exception_revision_history": [
+        {
+          "date": "2026-12-07T09:04:00-05:00",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Include once as provisional limited actual service disruption subject to morning register reconciliation and severity review. Do not count planned update or relay fallback separately.",
+          "previous_occurrence": "Operator confirms actual portal and most API unavailability during maintenance, and call relay fallback; rollback restored stability. No missed 911 call volume or PSAP-level impact established."
+        }
+      ],
+      "incident_id": "US26-0137",
+      "proposed_incident_id": "US26-0137"
     },
     {
       "first_discovery_date": "2026-12-06",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
-      "review_checkpoint": "2026-12-06T18:01:04.648Z",
-      "last_review": "2026-12-06T18:01:04.648Z",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "last_review": "2026-12-07T09:04:00-05:00",
       "window_status": "dated",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "none reported or established",
       "duplicate_check": "Compared event names, operator, timing and scope against Dec 5 full PDF extracted text and current queue. No exact corresponding record identified; Dec 6 morning register unavailable; numeric incident ID deferred to cross-edition reconciliation.",
       "candidate_id": "US-CAND-20261204-BW-LATA358-INBOUND",
-      "event_name": "Bandwidth LATA 358 inbound Verizon calling impairment",
-      "event_date_local": "2026-12-04 14:29–17:27 EST",
-      "region": "National",
-      "location": "LATA 358 market; geography not independently established",
+      "event_name": "Chicago LATA 358 inbound call failures",
+      "event_date_local": "2026-12-04",
+      "region": "Midwest",
+      "location": "Chicago, Illinois",
       "primary_sector": "04",
-      "primary_mechanism": "15",
+      "primary_mechanism": 15,
       "register_class": "incident",
       "proposed_class": "D2",
-      "severity": "NR",
+      "severity": "S3",
       "occurrence_evidence": "E2",
       "business_relevance": "R2",
-      "status": "needs_recheck",
+      "status": "qualified_unpublished",
       "operational_status": "resolved",
       "first_public_source": "https://status.bandwidth.com/",
       "earliest_public_timestamp": "2026-12-04T14:29:00-05:00",
       "source_date": "Dec 4 operator notices",
-      "occurrence": "Inbound Verizon calling incident reported and resolved by carrier; failed call volume and downstream business effects not stated.",
+      "occurrence": "Dec7 postmortem confirms actual call-completion impairment Dec4 14:08–21:46 UTC, distinct from Dallas; volume and root cause unknown.",
       "cause": "Unspecified carrier issue.",
       "continuity_impact": "Test affected inbound lines and reconcile actual missed customer contacts.",
-      "decision": "Nonadditive until geography, materiality and distinct event confirmed; not the November Dallas case on current evidence.",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published.",
       "source_urls": [
-        "https://status.bandwidth.com/"
-      ]
+        "https://status.bandwidth.com/",
+        "https://status.bandwidth.com/incidents/xh6s820pgtkj"
+      ],
+      "exception_revision_history": [
+        {
+          "date": "2026-12-07T09:04:00-05:00",
+          "previous_status": "needs_recheck",
+          "previous_decision": "Nonadditive until geography, materiality and distinct event confirmed; not the November Dallas case on current evidence.",
+          "previous_occurrence": "Inbound Verizon calling incident reported and resolved by carrier; failed call volume and downstream business effects not stated."
+        }
+      ],
+      "incident_id": "US26-0138",
+      "proposed_incident_id": "US26-0138"
     },
     {
       "first_discovery_date": "2026-12-06",
@@ -5419,7 +5459,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-06T12:58:34-05:00 through 2026-12-06T18:01:04.648Z (scan interval, exact source retrieval instant unavailable)",
       "review_checkpoint": "2026-12-06T18:01:04.648Z",
-      "last_review": "2026-12-06T18:01:04.648Z",
+      "last_review": "2026-12-07T09:04:00-05:00",
       "window_status": "dated",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "none reported or established",
@@ -5444,10 +5484,11 @@
       "occurrence": "HHS renewed public health emergency effective Dec 5 for continuing consequences of March 10–24 storms.",
       "cause": "Protective administrative action following historical severe weather; no newly established outage.",
       "continuity_impact": "Healthcare compliance and finance verify applicable flexibilities and actual eligibility; no new December disaster loss presumed.",
-      "decision": "Separate readiness renewal, link earlier declaration if found; do not add March storm to dated incident denominator.",
+      "decision": "Integrated separately as readiness only; March storm not counted as new incident. No publication yet.",
       "source_urls": [
         "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/2026-12-hawaii"
-      ]
+      ],
+      "incident_id": "US26-RDY-HHS-HI-2026-12-05"
     },
     {
       "first_discovery_date": "2026-12-06",
@@ -5555,6 +5596,161 @@
       "cause": "Reported HVAC failure; remediation details unknown.",
       "continuity_impact": "Facility remediation and staffing relocation; no verified reduction in emergency service.",
       "decision": "Nonadditive readiness watch until materiality established."
+    },
+    {
+      "candidate_id": "US-CAND-20261204-AL-BALDWIN-TORNADO",
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_public_source": "https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=MOB&product=PNS&site=LWX&version=1",
+      "incident_id": "US26-0132",
+      "proposed_incident_id": "US26-0132",
+      "event_name": "Baldwin County EF2 commercial/electrical damage",
+      "event_date_local": "2026-12-04",
+      "region": "Southeast",
+      "location": "Silverhill, Alabama",
+      "primary_sector": "18",
+      "primary_mechanism": 11,
+      "proposed_class": "D1",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=MOB&product=PNS&site=LWX&version=1"
+      ],
+      "occurrence": "NWS December 5 survey documents commercial damage and downed poles/lines; no verified customer outage total or restoration.",
+      "last_review": "2026-12-07T09:04:00-05:00",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+    },
+    {
+      "candidate_id": "US-CAND-20261205-VA-HOPEWELL-CHEM",
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_public_source": "https://www.wtvr.com/news/local-news/tri-cities/chemical-release-advansix-plant-e-randolph-road-hopewell-dec-5-2026",
+      "incident_id": "US26-0133",
+      "proposed_incident_id": "US26-0133",
+      "event_name": "AdvanSix chemical release",
+      "event_date_local": "2026-12-05",
+      "region": "Southeast",
+      "location": "Hopewell, Virginia",
+      "primary_sector": "13",
+      "primary_mechanism": 15,
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://www.wtvr.com/news/local-news/tri-cities/chemical-release-advansix-plant-e-randolph-road-hopewell-dec-5-2026"
+      ],
+      "occurrence": "City fire/EMS-attributed reporting describes contained release and one hospitalization; process cause and production status unverified.",
+      "last_review": "2026-12-07T09:04:00-05:00",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+    },
+    {
+      "candidate_id": "US-CAND-20261205-CT-MANCHESTER-POWER",
+      "first_discovery_date": "2026-12-06",
+      "first_discovery_time": null,
+      "first_public_source": "https://www.newstimes.com/news/article/connecticut-power-outages-saturday-22565866.php",
+      "incident_id": "US26-0134",
+      "proposed_incident_id": "US26-0134",
+      "event_name": "Manchester electricity disruption",
+      "event_date_local": "2026-12-05",
+      "region": "Northeast",
+      "location": "Manchester, Connecticut",
+      "primary_sector": "01",
+      "primary_mechanism": 8,
+      "proposed_class": "D1",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://www.newstimes.com/news/article/connecticut-power-outages-saturday-22565866.php"
+      ],
+      "occurrence": "Utility-attributed 2,603 earlier; 199 near 11:30 EST; estimated restoration not confirmation.",
+      "last_review": "2026-12-07T09:04:00-05:00",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+    },
+    {
+      "candidate_id": "US-CAND-20261206-CO-DENVER-GS",
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "first_public_source": "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12062026&gdp=-1&gstop=196202&number=051",
+      "incident_id": "US26-0139",
+      "proposed_incident_id": "US26-0139",
+      "event_name": "Denver snow/ice ground stop",
+      "event_date_local": "2026-12-06",
+      "region": "West",
+      "location": "Denver, Colorado",
+      "primary_sector": "07",
+      "primary_mechanism": 11,
+      "proposed_class": "D1",
+      "severity": "S2",
+      "occurrence_evidence": "E2",
+      "register_class": "incident",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12062026&gdp=-1&gstop=196202&number=051"
+      ],
+      "occurrence": "Official advisory confirms snow/ice restriction; exact end-to-end delay and loss unverified.",
+      "last_review": "2026-12-07T09:04:00-05:00",
+      "review_checkpoint": "2026-12-07T09:04:00-05:00",
+      "decision": "Integrated once in December 7 private working register. Await complete release gate; not published."
+    },
+    {
+      "candidate_id": "US-CAND-20261206-AL-SEVERE-WX",
+      "event_name": "December 6 Alabama separate severe weather",
+      "event_date_local": "2026-12-06",
+      "region": "Southeast",
+      "register_class": "incident",
+      "status": "needs_recheck",
+      "first_public_source": "https://www.wvtm13.com/article/live-updates-damage-reports-alabama-severe-weather/74623070",
+      "source_urls": [
+        "https://www.wvtm13.com/article/live-updates-damage-reports-alabama-severe-weather/74623070"
+      ],
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "occurrence": "NWS/local road and commercial damage evidence; material realized service or business impact requires more specific corroboration.",
+      "decision": "Nonadditive pending materiality and duplicate review",
+      "last_review": "2026-12-07T09:04:00-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261207-POWER-SNAPSHOTS",
+      "event_name": "PA/NY/OH reported outage snapshots",
+      "event_date_local": "2026-12-07",
+      "region": "National",
+      "register_class": "incident",
+      "status": "needs_recheck",
+      "first_public_source": "https://theoutagedesk.com/press/",
+      "source_urls": [
+        "https://theoutagedesk.com/press/"
+      ],
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "occurrence": "Aggregator snapshots reviewed; operators, overlap, initiating causes and local materiality unverified.",
+      "decision": "Nonadditive pending materiality and duplicate review",
+      "last_review": "2026-12-07T09:04:00-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261204-BW-VOICE-API",
+      "event_name": "Bandwidth brief voice API impairment",
+      "event_date_local": "2026-12-04",
+      "region": "National",
+      "register_class": "incident",
+      "status": "needs_recheck",
+      "first_public_source": "https://status.bandwidth.com/incidents/v5cy5nkq24gw",
+      "source_urls": [
+        "https://status.bandwidth.com/incidents/v5cy5nkq24gw"
+      ],
+      "first_discovery_date": "2026-12-07",
+      "first_discovery_time": null,
+      "occurrence": "Postmortem confirms brief impairment; materiality/geographic scope not established. Separate from Chicago calls.",
+      "decision": "Nonadditive pending materiality and duplicate review",
+      "last_review": "2026-12-07T09:04:00-05:00"
     }
   ],
   "scan_log": [
@@ -6492,9 +6688,40 @@
       "collection_status": "NC all sectors/regions; primary and indexed source access distinguished; no comprehensive national sweep. Discovery interval recorded; exact per-source instants unknown.",
       "publication_gap": "No Dec 6 edition in manifest at initial review; morning cutoff unavailable. Dec 5 two qualified historical candidates remain unpublished; RedSky and Hawaii readiness new candidates require reconciliation. No new certified denominator.",
       "next_action": "Reconcile today’s morning checkpoint when available, verify source and map gates before any separately authorized release. No publication/email/Europe changes."
+    },
+    {
+      "scan_date": "2026-12-07",
+      "scan_time": "2026-12-07T09:04:00-05:00",
+      "baseline": "December 5 105-incident cumulative register and 68-page Word baseline recovered; December 6 unpublished candidates carried forward.",
+      "window": "2026-10-09 through 2026-12-07",
+      "updates": [
+        "US-CAND-20261204-AL-BALDWIN-TORNADO",
+        "US-CAND-20261205-VA-HOPEWELL-CHEM",
+        "US-CAND-20261205-CT-MANCHESTER-POWER",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261102-MYRIAD-GENETICS-CYBER",
+        "US-CAND-20261204-REDSKY-PORTAL-API",
+        "US-CAND-20261204-BW-LATA358-INBOUND",
+        "US-CAND-20261206-CO-DENVER-GS"
+      ],
+      "readiness_addition": "US26-RDY-HHS-HI-2026-12-05",
+      "age_off": "US26-0081, WSSC official October 7 restoration",
+      "collection_status": "NC; direct WSSC, Luminis, WAPA, NWS, SEC, DonorPerfect, RedSky, Bandwidth, FAA and HHS reviewed; local utility and city-attributed reports; incomplete full operator histories and local sweeps.",
+      "publication_gap": "Private working register and full Word assembled. No December 7 release; candidates qualified-unpublished.",
+      "next_action": "Complete all-page visual, derivative and release gates before public changes."
     }
   ],
-  "latest_review": "December 5: 105 provisional incidents after eight supported discoveries and no verified age-offs. Current working population, not published or certified. Preserve prior published population 97 and source/evidence history.",
+  "latest_review": {
+    "date": "2026-12-07",
+    "cutoff": "2026-12-07T09:04:00-05:00",
+    "status": "QA_PENDING_NOT_RELEASED",
+    "baseline": "December 5 validated publication; December 6 candidate research carried forward",
+    "bridge": "105 + 8 - 1 WSSC age-off = 112 provisional incidents",
+    "readiness": 15,
+    "strategic": 2,
+    "date_limited": 10,
+    "collection": "NC"
+  },
   "latest_release": {
     "date": "2026-12-05",
     "status": "published-publicly-verified-source-bounded",
