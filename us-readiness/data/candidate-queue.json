@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T18:03:44.375Z",
+  "updated_at": "2026-12-08T08:27:41-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1713,7 +1713,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-07T18:03:44.375Z",
+      "last_review": "2026-12-08T08:27:41-05:00",
       "decision": "Retain US26-0082; verify site-specific power and commissioned capacity, do not add a new event or retire backup plans from disappearance of records.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -1852,7 +1852,12 @@
         "https://outage-pro.com/",
         "https://www.viwapa.vi/news-information/press-releases",
         "https://www.vislandguide.com/wapa-power-outages"
-      ]
+      ],
+      "dec8_review": {
+        "checkpoint": "2026-12-08T08:27:41-05:00",
+        "note": "Dec 7 WAPA continuing interruptions; proposed extra generation contingent, no confirmed new outage boundary.",
+        "source_url": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/07/wapa-shares-updated-status-of-generation-restoration-efforts"
+      }
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -3305,7 +3310,7 @@
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-07T18:03:44.375Z",
+      "last_review": "2026-12-08T08:27:41-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3377,7 +3382,12 @@
       ],
       "source_urls": [
         "https://monadnockcommunityhospital.com/"
-      ]
+      ],
+      "dec8_review": {
+        "checkpoint": "2026-12-08T08:27:41-05:00",
+        "note": "Dec 6 hospital notice: ED paper workflows, labs/radiology impaired, ambulance diversion continues.",
+        "source_url": "https://monadnockcommunityhospital.com/"
+      }
     },
     {
       "candidate_id": "US-CAND-20261130-BW-CALL-REPORTING",
@@ -3598,7 +3608,7 @@
       "decision": "Update existing US26-0103 D1/S3; assess S4 only after verified material consequence review. Facilities/EHS verify plant service and coastal clearance; CFO quantify actual remediation, access and site interruption costs. No new count; source dated before morning cutoff.",
       "first_discovery_time": "2026-12-02 afternoon scan, first observed during 12:56:53–12:58:00 EST (17:56:53–17:58:00 UTC); exact per-source instant not captured",
       "register_eligibility": "dated in-window Oct 4–Dec 2; historical discovery, not Dec 2 onset",
-      "last_review": "2026-12-07T18:03:44.375Z",
+      "last_review": "2026-12-08T08:27:41-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "proposed_incident_id": "US26-0103",
       "private_master_incident_id": "US26-0103",
@@ -3670,7 +3680,12 @@
       "latest_review_sources": [
         "https://rma.venturacounty.gov/sewage-releases-and-ocean-water-quality-monitoring-report-beach-closures-updated/",
         "https://rma.venturacounty.gov/divisions/environmental-health/ocean-water-quality-sampling-results/"
-      ]
+      ],
+      "dec8_review": {
+        "checkpoint": "2026-12-08T08:27:41-05:00",
+        "note": "Dec 4 county and Dec 7 LA County updates: discharges stopped, treatment partial; two LA stretches reopened, remaining closures, not Ventura-wide clearance.",
+        "source_url": "https://rma.venturacounty.gov/sewage-releases-and-ocean-water-quality-monitoring-report-beach-closures-updated/"
+      }
     },
     {
       "candidate_id": "US-CAND-20261202-OK-TULSA-BANDWIDTH",
@@ -6030,7 +6045,7 @@
       ],
       "occurrence": "Dated local account attributes equipment damage to fallen tree/limbs; more than 3,000 accounts reported affected. Utility-map original unavailable; restoration and final engineering cause unverified; no later midday updates used.",
       "decision": "US26-0142 retained; record competing cause evidence and recheck operator before next edition. No duplicate or unverified restoration.",
-      "last_review": "2026-12-07T18:03:44.375Z",
+      "last_review": "2026-12-08T08:27:41-05:00",
       "operational_status": "unknown/stale",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
@@ -6052,7 +6067,12 @@
       ],
       "latest_review_sources": [
         "https://www.wral.com/news/local/durham-power-outage-three-thousand-affected-december-2026/"
-      ]
+      ],
+      "dec8_review": {
+        "checkpoint": "2026-12-08T08:27:41-05:00",
+        "note": "Dec 7 updated WRAL quotes Duke falling trees; over 3500 early, about 900 later; no final restoration.",
+        "source_url": "https://www.wral.com/news/local/durham-power-outage-three-thousand-affected-december-2026/"
+      }
     },
     {
       "candidate_id": "US-CAND-20261206-NY-NORTH-COUNTRY-POWER",
@@ -6127,7 +6147,11 @@
       "window_status": "dated",
       "foreign_warfare_attribution": "none established",
       "malicious_evidence": "none established",
-      "status": "needs_recheck"
+      "status": "needs_recheck",
+      "dec8_review": {
+        "checkpoint": "2026-12-08T08:27:41-05:00",
+        "note": "Conflicting tracker totals, direct operator unavailable; still uncounted."
+      }
     },
     {
       "candidate_id": "US-CAND-20261202-BW-DTMF",
@@ -6163,6 +6187,96 @@
       "foreign_warfare_attribution": "none established",
       "malicious_evidence": "none established",
       "status": "needs_recheck"
+    },
+    {
+      "candidate_id": "US-CAND-20261206-LA-JEFFERSON-RAIL",
+      "event_name": "Jefferson Parish rail derailment and road interruption",
+      "incident_id": "US26-0144",
+      "status": "qualified_unpublished",
+      "first_discovery_date": "2026-12-08",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-08T08:27:41-05:00",
+      "last_review": "2026-12-08T08:27:41-05:00",
+      "event_date_local": "2026-12-06",
+      "region": "South/Central",
+      "primary_sector": "09",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "source_urls": [
+        "https://www.kplctv.com/2026/12/07/train-derails-near-airline-highway-jefferson-parish-no-injuries-reported-officials-say/",
+        "https://www.wdsu.com/article/jefferson-parish-leaders-look-at-possible-derailment-blocking-central-crossing/74625139"
+      ],
+      "decision": "Road crossing reopened Dec 7; rail repairs/final restoration unverified. Private differential register; not published."
+    },
+    {
+      "candidate_id": "US-CAND-20261206-TN-MEMPHIS-POWER",
+      "event_name": "MLGW Memphis power interruption",
+      "incident_id": "US26-0145",
+      "status": "qualified_unpublished",
+      "first_discovery_date": "2026-12-08",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-08T08:27:41-05:00",
+      "last_review": "2026-12-08T08:27:41-05:00",
+      "event_date_local": "2026-12-06",
+      "region": "Southeast",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "source_urls": [
+        "https://www.aol.com/articles/2000-mlgw-customers-without-power-162356000.html"
+      ],
+      "decision": "Syndicated local report approximately 2400 early, 669 later; weather-associated, direct utility notice unavailable. Private register, not published."
+    },
+    {
+      "candidate_id": "US-CAND-20261203-CA-HOAG-DISCLOSURE",
+      "event_name": "Hoag hospital data-security disclosure",
+      "incident_id": "US26-0146",
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-08",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-08T08:27:41-05:00",
+      "last_review": "2026-12-08T08:27:41-05:00",
+      "region": "West",
+      "primary_sector": "10",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "window_status": "date_limited",
+      "source_urls": [
+        "https://assets.ctfassets.net/7e97e9tvtfv3/2D39vU0xAVsf26henWMqEb/b5fd9da0483035a0431fb1a88f42b91e/Hoag_Hospital_-_Website_Substitute_Notice_15605213.1_-66-_AH.pdf"
+      ],
+      "decision": "Oct 8 detection; Dec 3 disclosure; initiating date and in-window service disruption not established. Outside incident totals."
+    },
+    {
+      "candidate_id": "US-CAND-20261207-BW-PORTING",
+      "event_name": "Bandwidth number porting impairment",
+      "incident_id": null,
+      "status": "needs_recheck",
+      "first_discovery_date": "2026-12-08",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-08T08:27:41-05:00",
+      "last_review": "2026-12-08T08:27:41-05:00",
+      "source_urls": [
+        "https://status.bandwidth.com/incidents/wr2w36qb9l5w"
+      ],
+      "decision": "Geography and material downstream impact unverified. Not confirmed failed emergency calls."
+    },
+    {
+      "candidate_id": "US-CAND-20261205-MARQETA-DISPUTES",
+      "event_name": "Marqeta disputes API degradation",
+      "incident_id": null,
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-08",
+      "first_discovery_time": null,
+      "review_checkpoint": "2026-12-08T08:27:41-05:00",
+      "last_review": "2026-12-08T08:27:41-05:00",
+      "source_urls": [
+        "https://status.marqeta.com/"
+      ],
+      "decision": "No verified material US payment processing outage."
     }
   ],
   "scan_log": [
@@ -7190,18 +7304,30 @@
       },
       "source_access_limitations": "Individual retrieval instants unavailable; scan interval logged. NRC nuclear index, USCG press releases, CISA, FEMA, FSIS, Stripe, Brightline, BNSF and direct SNG detail unavailable; AWS blank; FAA JS shell; PHMSA newsroom latest Nov 3; NRC USCG home only. Source dated after actual scan time excluded from inference. No total certification or new age-off claimed.",
       "publication_gap": "Material pre-cutoff status evidence missing from morning narrative: Ventura Dec 4 and Monadnock Dec 6. Both existing IDs; no separate publication or delivery authorized. No new qualified incident count."
+    },
+    {
+      "scan_date": "2026-12-08",
+      "scan_time": "2026-12-08T08:27:41-05:00",
+      "window": "2026-10-10 through 2026-12-08 inclusive",
+      "baseline": "Dec 7 validated release 116 incidents",
+      "coverage": "NC across 18 sectors and seven geographic groups. Targeted local/operator and federal searches, incomplete 72h and 7d sweep; FAA JS, RedSky/Bandwidth histories partial, CISA/FEMA/NRC/USCG/BNSF/Stripe inaccessible, PHMSA stale.",
+      "bridge": "116+2-1=117 (110 dated, 7 overlaps); Marqeta US26-0013 age-off, 4 Oct9 records retained as documented overlaps; Hoag separate date-limited.",
+      "publication_gap": "Structured private recovery completed; Word integration, render QA, parity, deployment and public readback pending.",
+      "additions": [
+        "US26-0144",
+        "US26-0145",
+        "US26-0146"
+      ]
     }
   ],
   "latest_review": {
-    "date": "2026-12-07",
-    "checkpoint": "2026-12-07T18:03:44.375Z",
-    "window": "2026-10-09 through 2026-12-07 inclusive",
-    "baseline": "December 7 published source-bounded edition",
-    "queue_count": 143,
-    "additions": 2,
-    "existing_updates": 8,
-    "coverage": "NC all 18 sectors and 7 geographic groups; partial review only",
-    "status": "afternoon exception scan; no publication"
+    "date": "2026-12-08",
+    "checkpoint": "2026-12-08T08:27:41-05:00",
+    "window": "2026-10-10 through 2026-12-08 inclusive",
+    "baseline": "December 7 verified source-bounded edition",
+    "queue_count": 148,
+    "status": "QA_PENDING; no December 8 release",
+    "coverage": "NC"
   },
   "latest_release": {
     "date": "2026-12-07",
