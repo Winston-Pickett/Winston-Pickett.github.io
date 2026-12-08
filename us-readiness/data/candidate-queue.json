@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T08:27:41-05:00",
+  "updated_at": "2026-12-08T09:00:11.9541945-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -6192,7 +6192,7 @@
       "candidate_id": "US-CAND-20261206-LA-JEFFERSON-RAIL",
       "event_name": "Jefferson Parish rail derailment and road interruption",
       "incident_id": "US26-0144",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_discovery_date": "2026-12-08",
       "first_discovery_time": null,
       "review_checkpoint": "2026-12-08T08:27:41-05:00",
@@ -6208,13 +6208,16 @@
         "https://www.kplctv.com/2026/12/07/train-derails-near-airline-highway-jefferson-parish-no-injuries-reported-officials-say/",
         "https://www.wdsu.com/article/jefferson-parish-leaders-look-at-possible-derailment-blocking-central-crossing/74625139"
       ],
-      "decision": "Road crossing reopened Dec 7; rail repairs/final restoration unverified. Private differential register; not published."
+      "decision": "Road crossing reopened Dec 7; rail repairs/final restoration unverified. Published in December 8 source-bounded edition; independent HTTPS verification passed.",
+      "published_edition": "2026-12-08",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-08/",
+      "published_at": "2026-12-08T09:00:11.9541945-05:00"
     },
     {
       "candidate_id": "US-CAND-20261206-TN-MEMPHIS-POWER",
       "event_name": "MLGW Memphis power interruption",
       "incident_id": "US26-0145",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_discovery_date": "2026-12-08",
       "first_discovery_time": null,
       "review_checkpoint": "2026-12-08T08:27:41-05:00",
@@ -6229,7 +6232,10 @@
       "source_urls": [
         "https://www.aol.com/articles/2000-mlgw-customers-without-power-162356000.html"
       ],
-      "decision": "Syndicated local report approximately 2400 early, 669 later; weather-associated, direct utility notice unavailable. Private register, not published."
+      "decision": "Syndicated local report approximately 2400 early, 669 later; weather-associated, direct utility notice unavailable. Published in December 8 source-bounded edition; independent HTTPS verification passed.",
+      "published_edition": "2026-12-08",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-08/",
+      "published_at": "2026-12-08T09:00:11.9541945-05:00"
     },
     {
       "candidate_id": "US-CAND-20261203-CA-HOAG-DISCLOSURE",
@@ -7327,17 +7333,24 @@
     "baseline": "December 7 verified source-bounded edition",
     "queue_count": 148,
     "status": "QA_PENDING; no December 8 release",
-    "coverage": "NC"
+    "coverage": "NC",
+    "release_status": "published_source_bounded",
+    "release_verification": "2026-12-08T09:00:11.9541945-05:00"
   },
   "latest_release": {
-    "date": "2026-12-07",
-    "status": "published-publicly-verified-source-bounded",
-    "commit": "99f9dbe0903a72a6e911ea864be890b40afaaaa9",
-    "pages_deploy_run": 47844317975,
-    "https_verification_run": 47844492817,
-    "verified_at": "2026-12-07T09:39:30-05:00",
-    "provisional_incidents": 116,
-    "qualified_unpublished_resolved": 12,
-    "readiness_additions": 1
+    "issue_date": "2026-12-08",
+    "verified_at": "2026-12-08T09:00:11.9541945-05:00",
+    "publication_commit": "2b839f22913d9af0b0dfdb256d56b3e70b90df5a",
+    "pages_deploy_run": 48076124945,
+    "site_standard_run": 48076125065,
+    "public_verification_run": 48076290948,
+    "incident_count": 117,
+    "source_coverage": "NC",
+    "pdf_sha256": "cce4d796e95a659405f2a59d5ea0d8686c2d98604bf0452b2e4eab3ab054b97f",
+    "published_incident_ids": [
+      "US26-0144",
+      "US26-0145"
+    ],
+    "note": "Source-bounded release; current differential review retained. Prior archive verified, Hoag disclosure remains nonadditive."
   }
 }
