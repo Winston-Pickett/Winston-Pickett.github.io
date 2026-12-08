@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-08",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-08/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-08_FULL.pdf",
+      "status": "published-review",
+      "revision": "Source-bounded evidence-reconciled edition",
+      "pages": 84,
+      "bytes": 1893789,
+      "sha256": "cce4d796e95a659405f2a59d5ea0d8686c2d98604bf0452b2e4eab3ab054b97f",
+      "format_certified": false,
+      "research_cutoff": "December 8, 2026, 8:27:41 a.m. EST",
+      "note": "October 10 through December 8: 117 provisional incident records (110 dated operational references and seven evidenced older overlaps), H1 18 / H2 17 / D1 48 / D2 34; S5 1, S4 20, S3 77, S2 14, S1 1, NR 4. Eleven date-limited disclosures, 15 readiness and two strategic records separate. Bridge: 116 + two historical discoveries − one verified age-off (Marqeta October 9 recovery) = 117. Four October 9 records remain as evidenced operational overlaps. No December 8 onset established in reviewed evidence. Collection NC; not an exhaustive national census, new-onset frequency comparison or independent certification of every historical detail. All rendered page bodies inspected at readable size; continuous pagination and matrix parity checked."
+    },
+    {
       "date": "2026-12-07",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-07/",
