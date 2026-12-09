@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-09",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-09/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-09_FULL.pdf",
+      "status": "published-review",
+      "revision": "Source-bounded evidence-reconciled edition",
+      "pages": 91,
+      "bytes": 1895864,
+      "sha256": "de025c49799ffbec687b877a465c1393a69d759cc70512d4224e81d7c0877b41",
+      "format_certified": false,
+      "research_cutoff": "December 9, 2026, 8:27:46 a.m. EST",
+      "note": "October 11 through December 9: 123 provisional incident records (116 dated operational references and seven evidenced older overlaps), H1 19 / H2 17 / D1 51 / D2 36; S5 1, S4 22, S3 79, S2 16, S1 1, NR 4. Eleven date-limited disclosures, 15 readiness and four strategic records separate. Bridge: 117 + seven historical discoveries − one older-overlap eligibility hold (Vicksburg) = 123. Bernalillo reclassified as evidenced overlap. No December 9 initiating onset established in bounded review. Collection NC; not an exhaustive national census, new-onset frequency comparison or independent certification of every historical detail. All rendered page bodies inspected or exact raster matched; continuous pagination and matrix parity checked."
+    },
+    {
       "date": "2026-12-08",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-08/",
