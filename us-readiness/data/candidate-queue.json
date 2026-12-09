@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T08:27:46-05:00",
+  "updated_at": "2026-12-09T09:01:32.5966908-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -6451,7 +6451,7 @@
       "severity": "S4",
       "occurrence_evidence": "E2",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "recovering at Dec 8 dated reporting; site-specific restoration unverified",
       "first_public_source": "https://www.nyseg.com/w/nyseg-and-rg-e-responding-to-outages-caused-by-high-winds",
       "first_public_report_timestamp": "2026-12-07T08:30:00-05:00 (earliest located)",
@@ -6464,14 +6464,21 @@
       "continuity_impact": "Significant regional utility interruption; verify premises power, cold chain, safe access and restoration; quantify actual lost contribution, generator and idle-labor expense.",
       "root_cause": "Operator confirms wind damage to lines and other distribution assets; specific asset-level causes not adjudicated.",
       "review_status": "Primary operator dated notices and regional corroboration recovered; pre-morning-cutoff omission. Not a Dec 8 onset.",
-      "duplicate_check": "Dec 8 full master text and 148-record queue checked for NYSEG/RG&E and related storm records. Related to US26-0143 National Grid North Country and aggregate watch; different utility scope. Final determination whether to extend parent storm or assign separate ID remains production reconciliation; no double counting.",
-      "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished.",
+      "duplicate_check": "Dec 8 full master text and 148-record queue checked for NYSEG/RG&E and related storm records. Related to US26-0143 National Grid North Country and aggregate watch; different utility scope. Final determination whether to extend parent storm or assign separate ID remains production reconciliation; no double counting. Final disposition: distinct NYSEG/RG&E operator service episode linked to National Grid US26-0143 same wind event; no additive operator snapshots.",
+      "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
       "previous_disposition": {
         "status": "qualified_unpublished",
         "decision": "Qualify material operator evidence; reconcile incident boundary with US26-0143 before assigning permanent ID or increasing national denominator; retain linked parent storm.",
         "last_review": "2026-12-08T13:04:31-05:00"
       },
-      "proposed_incident_id": "US26-0147"
+      "proposed_incident_id": "US26-0147",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "incident_id": "US26-0148",
@@ -6495,7 +6502,7 @@
       "severity": "S3 provisional",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "fire knockdown documented Dec 7 23:31 PST; premises reopening unknown",
       "first_public_source": "https://lafd.org/alert/structure-fire-12072026-inc1897",
       "first_public_report_timestamp": "December 7 initial LAFD alert identifies 20:44 PST response; exact publication minute not independently established",
@@ -6510,13 +6517,20 @@
       "continuity_impact": "Premises access and inventory/business interruption exposure; verify inspection clearance and tenant continuity; document actual property and interruption claims.",
       "duplicate_check": "Full Dec 8 master text checked for Ceres/incident number; queue checked for same operator/location/date; distinct from November LA storm. Check alternate names before numeric ID allocation.",
       "review_status": "Primary agency incident and recovery notices recovered; pre-cutoff historical omission, no Dec 8 onset.",
-      "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished.",
+      "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
       "previous_disposition": {
         "status": "qualified_unpublished",
         "decision": "Provisional localized material incident candidate, subject to final business footprint and register deduplication.",
         "last_review": "2026-12-08T13:04:31-05:00"
       },
-      "proposed_incident_id": "US26-0148"
+      "proposed_incident_id": "US26-0148",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "incident_id": null,
@@ -6575,10 +6589,17 @@
         "https://abc13.com/post/la-porte-fire-department-responding-hydrogen-tank-industrial-facility-emergency-officials-say/20131488/"
       ],
       "occurrence": "Actual fire and temporary local shelter guidance; fire suppressed, production status unverified.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "incident",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "candidate_id": "US-CAND-20261208-TX-ELSA-CHLORINE",
@@ -6599,10 +6620,17 @@
         "https://www.krgv.com/news/evacuation-lifted-following-chlorine-leak-at-elsa-wastewater-plant/"
       ],
       "occurrence": "Protective evacuation lifted; local officials attribute corrosion. No verified wastewater service outage.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "incident",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "candidate_id": "US-CAND-20261208-WA-ALASKA-FLIGHT",
@@ -6623,10 +6651,17 @@
         "https://mynorthwest.com/chokepoints/alaska-airlines-flight/4309576"
       ],
       "occurrence": "Flight returned safely; limited travel disruption, no network shutdown.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "incident",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "candidate_id": "US-CAND-20261208-HI-WAIANAE-CYBER",
@@ -6647,10 +6682,17 @@
         "https://www.hawaiinewsnow.com/2026/12/09/cyberattack-disrupts-services-waianae-coast-comprehensive-health-center/"
       ],
       "occurrence": "Provider-attributed cyberattack; unable to issue new prescriptions, clinics open, exact loss and data impact unverified.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "incident",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "candidate_id": "US-CAND-20261206-LG-BATTERY-CYBER",
@@ -6671,10 +6713,17 @@
         "https://en.yna.co.kr/view/AEN20261207004055320"
       ],
       "occurrence": "Company-attributed global stoppage and resumed U.S. facilities; individual U.S. downtime, actor and loss unverified.",
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "incident",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding. Published in December 9 source-bounded edition; independent HTTPS verification passed. Company-attributed December 9 update reports all 15 global plants restarted; measured U.S. output, backlog and loss not established.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "candidate_id": "US-CAND-20261208-MARQETA-REPORTING",
@@ -6724,14 +6773,21 @@
       "event_name": "FBI December 5 AI-enabled cyber warning",
       "first_discovery_date": "2026-12-09",
       "first_discovery_time": null,
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "strategic",
       "source_urls": [
         "https://www.ic3.gov/PSA/2026/PSA261205"
       ],
       "first_public_source": "https://www.ic3.gov/PSA/2026/PSA261205",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Strategic register only; no additive incident. Integrated in private master; release pending."
+      "decision": "Strategic register only; no additive incident. Integrated in private master; release pending. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Strategic register only; no additive incident. Integrated in private master; release pending."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
       "candidate_id": "US-CAND-20261203-DOJ-HISTORIC-POWER",
@@ -6739,14 +6795,21 @@
       "event_name": "DOJ December 3 historical power infrastructure case guilty plea",
       "first_discovery_date": "2026-12-09",
       "first_discovery_time": null,
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "strategic",
       "source_urls": [
         "https://www.justice.gov/usao-wdwa/pr/washington-state-man-pleads-guilty-series-attacks-power-substations"
       ],
       "first_public_source": "https://www.justice.gov/usao-wdwa/pr/washington-state-man-pleads-guilty-series-attacks-power-substations",
       "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Strategic register only; no additive incident. Integrated in private master; release pending."
+      "decision": "Strategic register only; no additive incident. Integrated in private master; release pending. Published in December 9 source-bounded edition; independent HTTPS verification passed.",
+      "release_disposition_before": {
+        "status": "qualified_unpublished",
+        "decision": "Strategic register only; no additive incident. Integrated in private master; release pending."
+      },
+      "published_edition": "2026-12-09",
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-09/",
+      "published_at": "2026-12-09T09:01:32.5966908-05:00"
     }
   ],
   "scan_log": [
@@ -7856,24 +7919,33 @@
     "queue_records": 161,
     "baseline_incidents": 117,
     "working_incidents": 123,
-    "qualified_unpublished_incident_additions": 7,
+    "qualified_unpublished_incident_additions": 0,
     "coverage": "NC",
-    "source": "morning differential review; final publication pending"
+    "source": "morning differential review; final source-bounded release verified"
   },
   "latest_release": {
-    "issue_date": "2026-12-08",
-    "verified_at": "2026-12-08T09:00:11.9541945-05:00",
-    "publication_commit": "2b839f22913d9af0b0dfdb256d56b3e70b90df5a",
-    "pages_deploy_run": 48076124945,
-    "site_standard_run": 48076125065,
-    "public_verification_run": 48076290948,
-    "incident_count": 117,
+    "issue_date": "2026-12-09",
+    "verified_at": "2026-12-09T09:01:32.5966908-05:00",
+    "publication_commit": "c0935291e4f961642b0fb32473578e9045e8f1e2",
+    "pages_deploy_run": 48318470886,
+    "site_standard_run": 48318470801,
+    "public_verification_run": 48318875444,
+    "incident_count": 123,
     "source_coverage": "NC",
-    "pdf_sha256": "cce4d796e95a659405f2a59d5ea0d8686c2d98604bf0452b2e4eab3ab054b97f",
+    "pdf_sha256": "de025c49799ffbec687b877a465c1393a69d759cc70512d4224e81d7c0877b41",
     "published_incident_ids": [
-      "US26-0144",
-      "US26-0145"
+      "US26-0147",
+      "US26-0148",
+      "US26-0149",
+      "US26-0150",
+      "US26-0151",
+      "US26-0152",
+      "US26-0153"
     ],
-    "note": "Source-bounded release; current differential review retained. Prior archive verified, Hoag disclosure remains nonadditive."
+    "published_strategic_ids": [
+      "US26-STR-FBI-2026-12-05",
+      "US26-STR-DOJ-2026-12-03"
+    ],
+    "note": "Source-bounded release; prior archive and exact public PDF checksum verified. Vicksburg remains nonadditive pending in-window overlap evidence."
   }
 }
