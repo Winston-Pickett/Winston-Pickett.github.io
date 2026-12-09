@@ -11,21 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Verify December 8 public release over HTTPS
+      - name: Verify December 9 public release over HTTPS
         shell: bash
         run: |
           set -euo pipefail
           base='https://winston-pickett.github.io/us-readiness'
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
             if curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/" -o home.html &&
-              curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/2026-12-08/" -o edition.html &&
+              curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/2026-12-09/" -o edition.html &&
               curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/editions.json" -o editions.json &&
-              curl -fsSL --max-time 30 -H 'Cache-Control: no-cache' "$base/editions/US_Domestic_Readiness_Daily_2026-12-08_FULL.pdf" -o issue.pdf &&
+              curl -fsSL --max-time 30 -H 'Cache-Control: no-cache' "$base/editions/US_Domestic_Readiness_Daily_2026-12-09_FULL.pdf" -o issue.pdf &&
+              grep -Fq '91 pages · 123 provisional dated/overlap incidents' home.html &&
               grep -Fq '84 pages · 117 provisional dated/overlap incidents' home.html &&
-              grep -Fq '80 pages · 116 provisional dated/overlap incidents' home.html &&
-              grep -Fq '84 pages · 117 provisional dated/overlap incidents' edition.html &&
-              python -c 'import json; a=json.load(open("editions.json"))["editions"][0]; assert a["date"]=="2026-12-08" and a["pages"]==84 and a["bytes"]==1893789 and a["sha256"]=="cce4d796e95a659405f2a59d5ea0d8686c2d98604bf0452b2e4eab3ab054b97f"' &&
-              echo 'cce4d796e95a659405f2a59d5ea0d8686c2d98604bf0452b2e4eab3ab054b97f  issue.pdf' | sha256sum --check; then
+              grep -Fq '91 pages · 123 provisional dated/overlap incidents' edition.html &&
+              python -c 'import json; a=json.load(open("editions.json"))["editions"][0]; assert a["date"]=="2026-12-09" and a["pages"]==91 and a["bytes"]==1895864 and a["sha256"]=="de025c49799ffbec687b877a465c1393a69d759cc70512d4224e81d7c0877b41"' &&
+              echo 'de025c49799ffbec687b877a465c1393a69d759cc70512d4224e81d7c0877b41  issue.pdf' | sha256sum --check; then
               echo 'PASS: Public homepage, archive, dated page, manifest and PDF all verified over HTTPS.'
               exit 0
             fi
