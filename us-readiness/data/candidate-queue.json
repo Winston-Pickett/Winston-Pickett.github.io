@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T13:04:31-05:00",
+  "updated_at": "2026-12-09T08:27:46-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -6362,11 +6362,11 @@
       "first_discovery_date": "2026-12-08",
       "first_discovery_time": null,
       "review_checkpoint": "2026-12-08T08:27:41-05:00",
-      "last_review": "2026-12-08T13:04:31-05:00",
+      "last_review": "2026-12-09T08:27:46-05:00",
       "source_urls": [
         "https://status.bandwidth.com/incidents/wr2w36qb9l5w"
       ],
-      "decision": "Resolved after morning cutoff; retain nonadditive pending material downstream evidence.",
+      "decision": "Resolved porting notice, material downstream impact unquantified.",
       "exception_revision_history": [
         {
           "review_date": "2026-12-08",
@@ -6422,19 +6422,20 @@
       "first_discovery_date": "2026-12-08",
       "first_discovery_time": null,
       "review_checkpoint": "2026-12-08T08:27:41-05:00",
-      "last_review": "2026-12-08T08:27:41-05:00",
+      "last_review": "2026-12-09T08:27:46-05:00",
       "source_urls": [
-        "https://status.marqeta.com/"
+        "https://status.marqeta.com/",
+        "https://status.marqeta.com/incidents/vt6bplcmfdsr"
       ],
-      "decision": "No verified material US payment processing outage."
+      "decision": "Resolved dispute API errors; no verified domestic payment-processing outage."
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0147",
       "first_discovery_date": "2026-12-08",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-08 13:03:14–13:04:31 EST (scan start to observed checkpoint; exact individual retrieval instants unavailable)",
       "review_checkpoint": "2026-12-08T13:04:31-05:00",
-      "last_review": "2026-12-08T13:04:31-05:00",
+      "last_review": "2026-12-09T08:27:46-05:00",
       "window_status": "dated",
       "register_class": "incident",
       "malicious_evidence": "none established",
@@ -6464,15 +6465,21 @@
       "root_cause": "Operator confirms wind damage to lines and other distribution assets; specific asset-level causes not adjudicated.",
       "review_status": "Primary operator dated notices and regional corroboration recovered; pre-morning-cutoff omission. Not a Dec 8 onset.",
       "duplicate_check": "Dec 8 full master text and 148-record queue checked for NYSEG/RG&E and related storm records. Related to US26-0143 National Grid North Country and aggregate watch; different utility scope. Final determination whether to extend parent storm or assign separate ID remains production reconciliation; no double counting.",
-      "decision": "Qualify material operator evidence; reconcile incident boundary with US26-0143 before assigning permanent ID or increasing national denominator; retain linked parent storm."
+      "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished.",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Qualify material operator evidence; reconcile incident boundary with US26-0143 before assigning permanent ID or increasing national denominator; retain linked parent storm.",
+        "last_review": "2026-12-08T13:04:31-05:00"
+      },
+      "proposed_incident_id": "US26-0147"
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0148",
       "first_discovery_date": "2026-12-08",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-08 13:03:14–13:04:31 EST (scan start to observed checkpoint; exact individual retrieval instants unavailable)",
       "review_checkpoint": "2026-12-08T13:04:31-05:00",
-      "last_review": "2026-12-08T13:04:31-05:00",
+      "last_review": "2026-12-09T08:27:46-05:00",
       "window_status": "dated",
       "register_class": "incident",
       "malicious_evidence": "none established",
@@ -6503,7 +6510,13 @@
       "continuity_impact": "Premises access and inventory/business interruption exposure; verify inspection clearance and tenant continuity; document actual property and interruption claims.",
       "duplicate_check": "Full Dec 8 master text checked for Ceres/incident number; queue checked for same operator/location/date; distinct from November LA storm. Check alternate names before numeric ID allocation.",
       "review_status": "Primary agency incident and recovery notices recovered; pre-cutoff historical omission, no Dec 8 onset.",
-      "decision": "Provisional localized material incident candidate, subject to final business footprint and register deduplication."
+      "decision": "Integrated once into December 9 private QA_PENDING full register; final production and live publication gates not passed. Remains qualified_unpublished.",
+      "previous_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Provisional localized material incident candidate, subject to final business footprint and register deduplication.",
+        "last_review": "2026-12-08T13:04:31-05:00"
+      },
+      "proposed_incident_id": "US26-0148"
     },
     {
       "incident_id": null,
@@ -6511,7 +6524,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-08 13:03:14–13:04:31 EST (scan start to observed checkpoint; exact individual retrieval instants unavailable)",
       "review_checkpoint": "2026-12-08T13:04:31-05:00",
-      "last_review": "2026-12-08T13:04:31-05:00",
+      "last_review": "2026-12-09T08:27:46-05:00",
       "window_status": "dated",
       "register_class": "incident",
       "malicious_evidence": "none established",
@@ -6533,14 +6546,207 @@
       "first_public_report_timestamp": "2026-12-07T13:13:00-05:00",
       "source_urls": [
         "https://bandwidth.statuspage.io/",
-        "https://pingoru.io/providers/bandwidth/incidents/12524267"
+        "https://pingoru.io/providers/bandwidth/incidents/12524267",
+        "https://status.bandwidth.com/incidents/lgwwkkjk4cxw"
       ],
       "occurrence": "Limited inbound SIP subset potentially affected; resolved operator notice 14:15 EST.",
       "root_cause": "Undisclosed",
       "continuity_impact": "Check affected call logs and service credits; actual failed calls, emergency calls and downstream materiality unverified.",
       "duplicate_check": "Separate date and scope from Dallas US26-0100 and other call-create and porting candidates; Dec 8 PDF shared-IP text check false",
       "review_status": "Operator history and secondary mirror; limited materiality",
-      "decision": "Nonadditive watch; no new incident count."
+      "decision": "Postmortem reports no identified completed-call loss; retain watch."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-TX-AIRGAS-FIRE",
+      "incident_id": "US26-0149",
+      "proposed_incident_id": "US26-0149",
+      "event_name": "La Porte Airgas industrial hydrogen fire",
+      "region": "South/Central",
+      "primary_sector": "13",
+      "primary_mechanism": 15,
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "event_date_local": "2026-12-08",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "first_public_source": "https://abc13.com/post/la-porte-fire-department-responding-hydrogen-tank-industrial-facility-emergency-officials-say/20131488/",
+      "source_urls": [
+        "https://abc13.com/post/la-porte-fire-department-responding-hydrogen-tank-industrial-facility-emergency-officials-say/20131488/"
+      ],
+      "occurrence": "Actual fire and temporary local shelter guidance; fire suppressed, production status unverified.",
+      "status": "qualified_unpublished",
+      "register_class": "incident",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-TX-ELSA-CHLORINE",
+      "incident_id": "US26-0150",
+      "proposed_incident_id": "US26-0150",
+      "event_name": "Elsa wastewater plant chlorine release",
+      "region": "South/Central",
+      "primary_sector": "13",
+      "primary_mechanism": 8,
+      "proposed_class": "D1",
+      "severity": "S2",
+      "occurrence_evidence": "E3",
+      "event_date_local": "2026-12-08",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "first_public_source": "https://www.krgv.com/news/evacuation-lifted-following-chlorine-leak-at-elsa-wastewater-plant/",
+      "source_urls": [
+        "https://www.krgv.com/news/evacuation-lifted-following-chlorine-leak-at-elsa-wastewater-plant/"
+      ],
+      "occurrence": "Protective evacuation lifted; local officials attribute corrosion. No verified wastewater service outage.",
+      "status": "qualified_unpublished",
+      "register_class": "incident",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-WA-ALASKA-FLIGHT",
+      "incident_id": "US26-0151",
+      "proposed_incident_id": "US26-0151",
+      "event_name": "Seattle Alaska Airlines reported weather-related return",
+      "region": "West",
+      "primary_sector": "07",
+      "primary_mechanism": 11,
+      "proposed_class": "D1",
+      "severity": "S2",
+      "occurrence_evidence": "E1",
+      "event_date_local": "2026-12-08",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "first_public_source": "https://mynorthwest.com/chokepoints/alaska-airlines-flight/4309576",
+      "source_urls": [
+        "https://mynorthwest.com/chokepoints/alaska-airlines-flight/4309576"
+      ],
+      "occurrence": "Flight returned safely; limited travel disruption, no network shutdown.",
+      "status": "qualified_unpublished",
+      "register_class": "incident",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-HI-WAIANAE-CYBER",
+      "incident_id": "US26-0152",
+      "proposed_incident_id": "US26-0152",
+      "event_name": "Waianae health center cyberattack and clinical workflow disruption",
+      "region": "West",
+      "primary_sector": "10",
+      "primary_mechanism": 4,
+      "proposed_class": "H1",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "event_date_local": "2026-12-08",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "first_public_source": "https://www.hawaiinewsnow.com/2026/12/09/cyberattack-disrupts-services-waianae-coast-comprehensive-health-center/",
+      "source_urls": [
+        "https://www.hawaiinewsnow.com/2026/12/09/cyberattack-disrupts-services-waianae-coast-comprehensive-health-center/"
+      ],
+      "occurrence": "Provider-attributed cyberattack; unable to issue new prescriptions, clinics open, exact loss and data impact unverified.",
+      "status": "qualified_unpublished",
+      "register_class": "incident",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+    },
+    {
+      "candidate_id": "US-CAND-20261206-LG-BATTERY-CYBER",
+      "incident_id": "US26-0153",
+      "proposed_incident_id": "US26-0153",
+      "event_name": "LG Energy Solution U.S. manufacturing stoppage after cyberattack",
+      "region": "National",
+      "primary_sector": "11",
+      "primary_mechanism": 4,
+      "proposed_class": "H1",
+      "severity": "S4",
+      "occurrence_evidence": "E3",
+      "event_date_local": "2026-12-06",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "first_public_source": "https://en.yna.co.kr/view/AEN20261207004055320",
+      "source_urls": [
+        "https://en.yna.co.kr/view/AEN20261207004055320"
+      ],
+      "occurrence": "Company-attributed global stoppage and resumed U.S. facilities; individual U.S. downtime, actor and loss unverified.",
+      "status": "qualified_unpublished",
+      "register_class": "incident",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Integrated in December 9 private working master and register; publication gates outstanding."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-MARQETA-REPORTING",
+      "event_name": "Marqeta login and reporting degradation",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "status": "watch_only",
+      "register_class": "context",
+      "source_urls": [
+        "https://status.marqeta.com/incidents/36p47jr2c12g"
+      ],
+      "first_public_source": "https://status.marqeta.com/incidents/36p47jr2c12g",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Resolved; no verified domestic payment processing impairment."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-BANDWIDTH-AKRON",
+      "event_name": "Akron localized carrier notice",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "status": "watch_only",
+      "register_class": "context",
+      "source_urls": [
+        "https://status.bandwidth.com/incidents/sndpmpyy9s58"
+      ],
+      "first_public_source": "https://status.bandwidth.com/incidents/sndpmpyy9s58",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Resolved; material downstream service impact not demonstrated."
+    },
+    {
+      "candidate_id": "US-CAND-20261207-STATE-SHIFTS",
+      "event_name": "State Department overseas vendor payment system breach",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "status": "watch_only",
+      "register_class": "context",
+      "source_urls": [
+        "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/"
+      ],
+      "first_public_source": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Agency confirms breach and workaround; concrete domestic business impact and exact onset unverified. Context only."
+    },
+    {
+      "candidate_id": "US-CAND-20261205-FBI-AI-CYBER",
+      "incident_id": "US26-STR-FBI-2026-12-05",
+      "event_name": "FBI December 5 AI-enabled cyber warning",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "status": "qualified_unpublished",
+      "register_class": "strategic",
+      "source_urls": [
+        "https://www.ic3.gov/PSA/2026/PSA261205"
+      ],
+      "first_public_source": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Strategic register only; no additive incident. Integrated in private master; release pending."
+    },
+    {
+      "candidate_id": "US-CAND-20261203-DOJ-HISTORIC-POWER",
+      "incident_id": "US26-STR-DOJ-2026-12-03",
+      "event_name": "DOJ December 3 historical power infrastructure case guilty plea",
+      "first_discovery_date": "2026-12-09",
+      "first_discovery_time": null,
+      "status": "qualified_unpublished",
+      "register_class": "strategic",
+      "source_urls": [
+        "https://www.justice.gov/usao-wdwa/pr/washington-state-man-pleads-guilty-series-attacks-power-substations"
+      ],
+      "first_public_source": "https://www.justice.gov/usao-wdwa/pr/washington-state-man-pleads-guilty-series-attacks-power-substations",
+      "last_review": "2026-12-09T08:27:46-05:00",
+      "decision": "Strategic register only; no additive incident. Integrated in private master; release pending."
     }
   ],
   "scan_log": [
@@ -7633,21 +7839,26 @@
         "dfw": false
       },
       "decision": "Preserve all earlier IDs and history. No certified revised incident count. No publication/email/Europe changes; mandatory map and other release gates remain controlling."
+    },
+    {
+      "scan_date": "2026-12-09",
+      "scan_time": "2026-12-09T08:27:46-05:00",
+      "window": "October 11–December 9 inclusive",
+      "baseline": "December 8 validated 117 provisional incidents",
+      "bridge": "117+7-1 older overlap pending=123 provisional; 116 dated, 7 older overlaps; Bernalillo reclassified overlap, Vicksburg retained outside denominator pending post-Oct10 evidence. 15 readiness, 4 strategic, 11 date-limited.",
+      "coverage": "NC; limited 72h and 7d regional/sector/operator searches. Selected NYSEG/RG&E, LAFD, CAER, FAA, WAPA, Ventura, FPL, Florida governor, FBI, DOJ, Bandwidth, Marqeta, local HI and LG reporting. Full histories and state/territory coverage incomplete; CISA/NRC/USCG/FSIS/BNSF/SNG/Stripe inaccessible or partial; AWS blank, RedSky dynamic.",
+      "publication_gap": "Private full Word and register integrated, preliminary 91-page Word export and map inspected, remaining visual, derivative and live release gates outstanding."
     }
   ],
   "latest_review": {
-    "review_checkpoint": "2026-12-08T13:04:31-05:00",
-    "scan_date": "2026-12-08",
-    "queue_records": 151,
-    "prior_queue_records": 148,
-    "added": 3,
-    "qualified_unpublished_additions": 2,
-    "watch_additions": 1,
-    "updated_existing": 8,
-    "coverage": "NC",
-    "window": "2026-10-10 through 2026-12-08",
+    "review_checkpoint": "2026-12-09T08:27:46-05:00",
+    "scan_date": "2026-12-09",
+    "queue_records": 161,
     "baseline_incidents": 117,
-    "source": "afternoon exception scan"
+    "working_incidents": 123,
+    "qualified_unpublished_incident_additions": 7,
+    "coverage": "NC",
+    "source": "morning differential review; final publication pending"
   },
   "latest_release": {
     "issue_date": "2026-12-08",
