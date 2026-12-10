@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T13:02:10-05:00",
+  "updated_at": "2026-12-10T08:08:40-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -6946,12 +6946,12 @@
       "published_at": "2026-12-09T09:01:32.5966908-05:00"
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0154",
       "first_discovery_date": "2026-12-09",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-09 13:00:42–13:02:10 EST (18:00:42–18:02:10 UTC; actual scan interval, exact individual source retrieval instants not captured)",
       "review_checkpoint": "2026-12-09T13:02:10-05:00",
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "last_review": "2026-12-10T08:08:40-05:00",
       "malicious_evidence": "none established in reviewed evidence",
       "foreign_warfare_attribution": "none established",
       "window_status": "dated operational reference within October 11–December 9",
@@ -6968,29 +6968,31 @@
       "occurrence_evidence": "E3",
       "business_relevance": "R4",
       "status": "qualified_unpublished",
-      "operational_status": "Substantial restoration reported around 10:00 PST Dec 8; individual premises and exact final residual count unverified",
+      "operational_status": "Substantial restoration; complete restoration not established",
       "first_public_report_timestamp": "PUD report approximately 2026-12-08 08:45 PST per Dec 9 local account; original timestamp not independently retrieved. Earliest directly located dated article 2026-12-08T10:13:00-08:00 (13:13 EST).",
       "source_urls": [
         "https://www.kiro7.com/news/local/county-wide-power-outages-clallam-jefferson-counties/E7U5QK2ZNJALZHPC7STAEZFHVY/",
         "https://www.therealolympicherald.com/coverage/power-restored-after-north-olympic-peninsula-wide-outage/",
         "https://theoutagedesk.com/storms/washington-2026-12-08/",
-        "https://www.clallampud.net/alerts_category/outages/"
+        "https://www.clallampud.net/alerts_category/outages/",
+        "https://therealolympicherald.com/coverage/downed-bpa-line-causes-widespread-power-outage-across-clallam-county/"
       ],
-      "occurrence": "Regional interruption; KIRO cites tracker peak just under 29,000 customer accounts and PUD expectation of restoration by 10am. Dec 9 local account quotes PUD and confirms restoration progression; its approximately 34,000 service-population figure is not equivalent to audited peak. Do not sum tracker or utility populations.",
-      "root_cause": "Transmission interruption reported by PUD via local reporting; initiating cause not confirmed. Weather attribution not established for this specific episode.",
+      "occurrence": "December 8 outage: local reporting quotes Clallam PUD manager, approximately 34,000 customers interrupted around 08:30 PST, most restored after roughly 30 minutes, about 300 remained at 11:00 PST. KIRO separately reported tracker peak just under 29,000; different scopes/times, do not sum. Jefferson PUD reported brief interruption.",
+      "root_cause": "Transmission failure attributed to operator spokesperson; initiating cause unknown; no verified hostile intent.",
       "continuity_impact": "Regional premises availability, refrigeration, connectivity and production interruption; COO/facilities verify restored service and restart, CFO reconcile actual downtime, spoilage and restart costs; no inferred aggregate losses.",
       "duplicate_check": "December 9 full 91-page text searched for Clallam/Olympic Peninsula/Jefferson County Washington; no matches; no matching queue candidate. Separate from Seattle aviation US26-0151 and prior WA watches. Reconcile any statewide aggregate before permanent incident ID.",
-      "review_status": "Two credible dated reports quoting PUD and tracker evidence; PUD index accessed but dated original not recovered. Pre-cutoff omission.",
+      "review_status": "December 10: opened KIRO and December 9 local operator-attributed reporting; previous candidate retained, no double counting.",
       "decision": "Include one material provisional incident next validated master after numeric ID reconciliation; no additional count for associated utility snapshots.",
-      "first_public_source": "https://www.kiro7.com/news/local/county-wide-power-outages-clallam-jefferson-counties/E7U5QK2ZNJALZHPC7STAEZFHVY/"
+      "first_public_source": "https://www.kiro7.com/news/local/county-wide-power-outages-clallam-jefferson-counties/E7U5QK2ZNJALZHPC7STAEZFHVY/",
+      "proposed_incident_id": "US26-0154"
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-RDY-REDSKY-TT1118072",
       "first_discovery_date": "2026-12-09",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-09 13:00:42–13:02:10 EST (18:00:42–18:02:10 UTC; actual scan interval, exact individual source retrieval instants not captured)",
       "review_checkpoint": "2026-12-09T13:02:10-05:00",
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "last_review": "2026-12-10T08:08:40-05:00",
       "malicious_evidence": "none established in reviewed evidence",
       "foreign_warfare_attribution": "none established",
       "window_status": "dated operational reference within October 11–December 9",
@@ -7018,17 +7020,18 @@
       "root_cause": "Operator reports carrier fiber cut; initiating cause/intent unknown. Readiness record, no causal incident classification.",
       "continuity_impact": "Emergency communications continuity; verify approved backup routes and actual dispatch continuity before retiring controls.",
       "duplicate_check": "TT1118072 and Hawkinsville absent in full master and queue; distinct from December 2 California TT1116628 and previous WV/OH cases.",
-      "review_status": "Original operator indexed history and current status plus reproduced initial notice reviewed. Direct history shell lacks incident text, indexed original contains it. Pre-cutoff historical discovery.",
+      "review_status": "Retained December 10 as readiness only; original indexed notice and reproduced notice support fallback; no realized failed call evidence.",
       "decision": "Add separate readiness record only, propose stable US26-RDY-REDSKY-TT1118072 for morning reconciliation; no incident denominator change.",
-      "first_public_source": "https://redskytechnologies.statuspage.io/"
+      "first_public_source": "https://redskytechnologies.statuspage.io/",
+      "proposed_incident_id": "US26-RDY-REDSKY-TT1118072"
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0155",
       "first_discovery_date": "2026-12-09",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-09 13:00:42–13:02:10 EST (18:00:42–18:02:10 UTC; actual scan interval, exact individual source retrieval instants not captured)",
       "review_checkpoint": "2026-12-09T13:02:10-05:00",
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "last_review": "2026-12-10T08:08:40-05:00",
       "malicious_evidence": "none established in reviewed evidence",
       "foreign_warfare_attribution": "none established",
       "window_status": "dated operational reference within October 11–December 9",
@@ -7056,9 +7059,10 @@
       "root_cause": "Main water line under repair; initiating defect or external cause not stated. D2.",
       "continuity_impact": "Multi-area water availability and sanitation; facility/food-service leaders verify pressure and safe water before use; record actual alternate water and downtime costs.",
       "duplicate_check": "Full morning PDF and queue searched for Chalan Pago/Pago Bay/Yona; absent. Three updates treated as one linked episode provisionally; separate from Guam generation case US26-0104 and scheduled Piti/Yigo maintenance.",
-      "review_status": "Original GWA December archive opened, source-local timestamp visible; pre-cutoff historical discovery.",
+      "review_status": "December 10 reopened original GWA public information office December archive: three related immediate and extended emergency outage notices. No actual restoration or affected account count established.",
       "decision": "Provisionally qualify one incident subject to materiality and numeric ID reconciliation in next master; confirm actual reopening and affected business scope.",
-      "first_public_source": "https://bloggwapio.blogspot.com/2026_12_01_archive.html"
+      "first_public_source": "https://bloggwapio.blogspot.com/2026_12_01_archive.html",
+      "proposed_incident_id": "US26-0155"
     },
     {
       "incident_id": null,
@@ -7239,6 +7243,135 @@
       "review_status": "Dated source reviewed; broader business materiality and full recovery not established.",
       "decision": "Retain nonadditive monitoring candidate; do not allocate permanent incident ID unless qualifying materiality established.",
       "first_public_source": "https://grandstranddispatch.com/brunswick-county/2026/12/boil-water-advisory-six-pence-drive-supply/"
+    },
+    {
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
+      "last_review": "2026-12-10T08:08:40-05:00",
+      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "foreign_warfare_attribution": "not established",
+      "candidate_id": "US-CAND-20261209-MULTISTATE-UI",
+      "incident_id": "US26-0156",
+      "proposed_incident_id": "US26-0156",
+      "event_name": "Multistate unemployment insurance portal interruptions",
+      "location": "Multiple U.S. states",
+      "region": "National",
+      "primary_sector": "15",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S4 provisional",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R4",
+      "status": "qualified_unpublished",
+      "event_date_local": "December 9 operational reference; common initiating onset unverified; reported earlier activity not assigned as onset",
+      "source_urls": [
+        "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+        "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+        "https://www.dllr.state.md.us/unemployment-insurance/"
+      ],
+      "occurrence": "AP and Reuters report protective portal shutdowns; AP attributes 17 targeted and seven taken offline to unnamed official; AP observed nine unavailable and Reuters observed eight, at different times. Maryland indexed official notice describes suspension of new claims and employer account access; directly opened version does not reproduce banner. Wisconsin spokesperson reports ongoing claims processing. Do not infer statewide or national payment stoppage.",
+      "root_cause": "Suspected cyber activity; common mechanism, use of AI, initiating date and perpetrator not independently established.",
+      "malicious_evidence": "suspected",
+      "operational_status": "degraded at reporting times; individual states and restoration need verification",
+      "continuity_impact": "HR/payroll verify filing instructions, alternative channels and deadlines; CFO track actual compliance administration and backlog costs; no quantified benefit or fraud loss.",
+      "duplicate_check": "No previous candidate matching unemployment system or prior published register name; one grouped provisional incident; no multiplication by state until distinct occurrences verified.",
+      "decision": "Integrate in full next validated master; not marked published."
+    },
+    {
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
+      "last_review": "2026-12-10T08:08:40-05:00",
+      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "foreign_warfare_attribution": "not established",
+      "candidate_id": "US-CAND-20261209-TX-REDSKY-TT1118948",
+      "incident_id": "US26-RDY-REDSKY-TT1118948",
+      "event_name": "Kyle Texas emergency calling continuity notice",
+      "location": "Kyle, Hays County, TX",
+      "region": "South/Central",
+      "primary_sector": "16",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "event_date_local": "Operator posts December 9 18:26 and 21:11 CST; listed start November 18 13:46 CST, unverified",
+      "source_urls": [
+        "https://redskytechnologies.statuspage.io/incidents/26b1lrhprjd3"
+      ],
+      "occurrence": "Operator confirms fallback routing for potential VoIP emergency call impairment. No demonstrated failed calls.",
+      "root_cause": "Unknown; operator initial and follow-up wording inconsistent. No inference of hostile action.",
+      "operational_status": "Fallback reported; restoration unknown",
+      "continuity_impact": "Verify approved emergency calling continuity and restoration with providers.",
+      "decision": "Separate readiness record; no addition to incident denominator."
+    },
+    {
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
+      "last_review": "2026-12-10T08:08:40-05:00",
+      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "foreign_warfare_attribution": "not established",
+      "candidate_id": "US-CAND-20261209-EPNG-PLAINS-CAPACITY",
+      "event_name": "Reported EPNG Plains compressor force majeure",
+      "location": "EPNG pipeline system",
+      "region": "South/Central",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "source_urls": [
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=EPNG&notc_nbr=630500"
+      ],
+      "occurrence": "Secondary notice suggests incremental capacity constraint; direct original not accessible; material operational impact not independently confirmed.",
+      "decision": "Recheck operator posting; no count pending primary confirmation.",
+      "status": "needs_recheck",
+      "register_class": "candidate",
+      "incident_id": null
+    },
+    {
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
+      "last_review": "2026-12-10T08:08:40-05:00",
+      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "foreign_warfare_attribution": "not established",
+      "candidate_id": "US-CAND-20261209-NJ-TEB-GROUNDSTOP",
+      "event_name": "Reported Teterboro volume-related ground stop",
+      "location": "Teterboro NJ",
+      "region": "Northeast",
+      "primary_sector": "07",
+      "primary_mechanism": "13",
+      "source_urls": [
+        "https://www.fly.faa.gov/adv/adv_otherdis.jsp"
+      ],
+      "occurrence": "Indexed FAA advisory and secondary archive surfaced; live dynamic page did not reproduce dated notice. Duration and material impact unverified.",
+      "decision": "Hold nonadditive until actual operational impact verified.",
+      "status": "needs_recheck",
+      "register_class": "candidate",
+      "incident_id": null
+    },
+    {
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
+      "last_review": "2026-12-10T08:08:40-05:00",
+      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "foreign_warfare_attribution": "not established",
+      "candidate_id": "US-CAND-20261203-TN-EASTMAN-TEST",
+      "event_name": "Eastman reported water line testing rupture",
+      "location": "Kingsport TN",
+      "region": "Southeast",
+      "primary_sector": "11",
+      "primary_mechanism": "15",
+      "source_urls": [],
+      "occurrence": "Local retrospective lead describes repaired water line during testing. No demonstrated material operating disruption; original article shell incomplete.",
+      "decision": "Watch only; seek original dated source if impact emerges.",
+      "status": "watch_only",
+      "register_class": "candidate",
+      "incident_id": null
     }
   ],
   "scan_log": [
@@ -8400,18 +8533,44 @@
       "source_review_checkpoint": "2026-12-09T13:02:10-05:00",
       "comparison_checks": "Full text and queue name/location search for WA Clallam/Olympic, GA TT1118072/Hawkinsville, Guam Chalan Pago/Yona, five local watch items: absent; GPA 262 MW/22 MW update absent. Existing NYSEG/Ventura/MCH/Surfliner already covered. Highest full-text numeric ID 0153; leave proposed IDs unassigned until production reconciliation.",
       "decision": "2 qualified incident candidates, 1 readiness candidate, 5 nonadditive watches; 7 existing records reviewed including Guam restoration. Preserve 123 published population; no new release, email or European change. Map gate remains required for any separately authorized reissue."
+    },
+    {
+      "date": "2026-12-10",
+      "scan_checkpoint": "2026-12-10T08:08:40-05:00",
+      "window": "2026-10-12 through 2026-12-10 inclusive",
+      "status": "partial; no publication",
+      "sources_checked": [
+        "AP",
+        "Reuters",
+        "Maryland labor website/index",
+        "GWA public information archive",
+        "KIRO",
+        "Real Olympic Herald",
+        "RedSky status notice",
+        "FPL operator report",
+        "WBRC",
+        "Luminis health update"
+      ],
+      "limitations": [
+        "CISA/FEMA inaccessible or incomplete",
+        "FAA and Bandwidth dynamic histories incomplete",
+        "EPNG operator original inaccessible",
+        "coverage incomplete across regional and sector sweeps; not a national all-clear"
+      ],
+      "qualified_unpublished": [
+        "US-CAND-20261208-WA-OLYMPIC-POWER",
+        "US-CAND-20261207-GA-REDSKY-TT1118072",
+        "US-CAND-20261208-GU-CHALAN-PAGO-YONA-WATER",
+        "US-CAND-20261209-MULTISTATE-UI",
+        "US-CAND-20261209-TX-REDSKY-TT1118948"
+      ]
     }
   ],
   "latest_review": {
-    "date": "2026-12-09",
-    "checkpoint": "2026-12-09T13:02:10-05:00",
-    "scope": "Afternoon exception scan",
-    "new_candidates": 8,
-    "existing_updated": 7,
-    "qualified_incidents": 2,
-    "qualified_readiness": 1,
-    "coverage": "NC",
-    "publication": "No release authorized; morning verified workflow but afternoon independent access inconclusive"
+    "date": "2026-12-10",
+    "checkpoint": "2026-12-10T08:08:40-05:00",
+    "qualified_unpublished": 5,
+    "status": "working evidence; release not validated"
   },
   "latest_release": {
     "issue_date": "2026-12-09",
