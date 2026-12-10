@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-10T08:08:40-05:00",
+  "updated_at": "2026-12-10T08:28:26-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -6967,7 +6967,7 @@
       "severity": "S4 provisional",
       "occurrence_evidence": "E3",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "Substantial restoration; complete restoration not established",
       "first_public_report_timestamp": "PUD report approximately 2026-12-08 08:45 PST per Dec 9 local account; original timestamp not independently retrieved. Earliest directly located dated article 2026-12-08T10:13:00-08:00 (13:13 EST).",
       "source_urls": [
@@ -6984,7 +6984,16 @@
       "review_status": "December 10: opened KIRO and December 9 local operator-attributed reporting; previous candidate retained, no double counting.",
       "decision": "Include one material provisional incident next validated master after numeric ID reconciliation; no additional count for associated utility snapshots.",
       "first_public_source": "https://www.kiro7.com/news/local/county-wide-power-outages-clallam-jefferson-counties/E7U5QK2ZNJALZHPC7STAEZFHVY/",
-      "proposed_incident_id": "US26-0154"
+      "proposed_incident_id": "US26-0154",
+      "previous_release_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Include one material provisional incident next validated master after numeric ID reconciliation; no additional count for associated utility snapshots.",
+        "last_review": "2026-12-10T08:08:40-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-10/",
+      "release_verified_at": "2026-12-10T08:28:26-05:00",
+      "release_verification_run": 48556538386,
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
     },
     {
       "incident_id": "US26-RDY-REDSKY-TT1118072",
@@ -7008,7 +7017,7 @@
       "severity": "NA",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "resolved 2026-12-07 13:54 CST per operator",
       "first_public_report_timestamp": "2026-12-07T15:11:00-06:00 (16:11 EST; initial public operator notice)",
       "source_urls": [
@@ -7023,7 +7032,16 @@
       "review_status": "Retained December 10 as readiness only; original indexed notice and reproduced notice support fallback; no realized failed call evidence.",
       "decision": "Add separate readiness record only, propose stable US26-RDY-REDSKY-TT1118072 for morning reconciliation; no incident denominator change.",
       "first_public_source": "https://redskytechnologies.statuspage.io/",
-      "proposed_incident_id": "US26-RDY-REDSKY-TT1118072"
+      "proposed_incident_id": "US26-RDY-REDSKY-TT1118072",
+      "previous_release_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Add separate readiness record only, propose stable US26-RDY-REDSKY-TT1118072 for morning reconciliation; no incident denominator change.",
+        "last_review": "2026-12-10T08:08:40-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-10/",
+      "release_verified_at": "2026-12-10T08:28:26-05:00",
+      "release_verification_run": 48556538386,
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
     },
     {
       "incident_id": "US26-0155",
@@ -7047,7 +7065,7 @@
       "severity": "S3 provisional",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "unknown/stale; projected repair deadline is not confirmation of restoration",
       "first_public_report_timestamp": "2026-12-08T13:39:00+10:00 (2026-12-07T22:39:00-05:00; earliest located GWA notice)",
       "source_urls": [
@@ -7062,7 +7080,16 @@
       "review_status": "December 10 reopened original GWA public information office December archive: three related immediate and extended emergency outage notices. No actual restoration or affected account count established.",
       "decision": "Provisionally qualify one incident subject to materiality and numeric ID reconciliation in next master; confirm actual reopening and affected business scope.",
       "first_public_source": "https://bloggwapio.blogspot.com/2026_12_01_archive.html",
-      "proposed_incident_id": "US26-0155"
+      "proposed_incident_id": "US26-0155",
+      "previous_release_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Provisionally qualify one incident subject to materiality and numeric ID reconciliation in next master; confirm actual reopening and affected business scope.",
+        "last_review": "2026-12-10T08:08:40-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-10/",
+      "release_verified_at": "2026-12-10T08:28:26-05:00",
+      "release_verification_run": 48556538386,
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
     },
     {
       "incident_id": null,
@@ -7264,7 +7291,7 @@
       "severity": "S4 provisional",
       "occurrence_evidence": "E3",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "event_date_local": "December 9 operational reference; common initiating onset unverified; reported earlier activity not assigned as onset",
       "source_urls": [
         "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
@@ -7277,7 +7304,16 @@
       "operational_status": "degraded at reporting times; individual states and restoration need verification",
       "continuity_impact": "HR/payroll verify filing instructions, alternative channels and deadlines; CFO track actual compliance administration and backlog costs; no quantified benefit or fraud loss.",
       "duplicate_check": "No previous candidate matching unemployment system or prior published register name; one grouped provisional incident; no multiplication by state until distinct occurrences verified.",
-      "decision": "Integrate in full next validated master; not marked published."
+      "decision": "Integrate in full next validated master; not marked published.",
+      "previous_release_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Integrate in full next validated master; not marked published.",
+        "last_review": "2026-12-10T08:08:40-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-10/",
+      "release_verified_at": "2026-12-10T08:28:26-05:00",
+      "release_verification_run": 48556538386,
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -7298,7 +7334,7 @@
       "severity": "NA",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "event_date_local": "Operator posts December 9 18:26 and 21:11 CST; listed start November 18 13:46 CST, unverified",
       "source_urls": [
         "https://redskytechnologies.statuspage.io/incidents/26b1lrhprjd3"
@@ -7307,7 +7343,16 @@
       "root_cause": "Unknown; operator initial and follow-up wording inconsistent. No inference of hostile action.",
       "operational_status": "Fallback reported; restoration unknown",
       "continuity_impact": "Verify approved emergency calling continuity and restoration with providers.",
-      "decision": "Separate readiness record; no addition to incident denominator."
+      "decision": "Separate readiness record; no addition to incident denominator.",
+      "previous_release_disposition": {
+        "status": "qualified_unpublished",
+        "decision": "Separate readiness record; no addition to incident denominator.",
+        "last_review": "2026-12-10T08:08:40-05:00"
+      },
+      "publication_ref": "/us-readiness/2026-12-10/",
+      "release_verified_at": "2026-12-10T08:28:26-05:00",
+      "release_verification_run": 48556538386,
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -8569,32 +8614,28 @@
   "latest_review": {
     "date": "2026-12-10",
     "checkpoint": "2026-12-10T08:08:40-05:00",
-    "qualified_unpublished": 5,
-    "status": "working evidence; release not validated"
+    "qualified_unpublished": 0,
+    "status": "source-bounded release verified; underlying evidence limitations retained"
   },
   "latest_release": {
-    "issue_date": "2026-12-09",
-    "verified_at": "2026-12-09T09:01:32.5966908-05:00",
-    "publication_commit": "c0935291e4f961642b0fb32473578e9045e8f1e2",
-    "pages_deploy_run": 48318470886,
-    "site_standard_run": 48318470801,
-    "public_verification_run": 48318875444,
-    "incident_count": 123,
+    "issue_date": "2026-12-10",
+    "verified_at": "2026-12-10T08:28:26-05:00",
+    "publication_commit": "6a7505755eca8f758b83c4f399c1aef9dcb46ae8",
+    "pages_deploy_run": 48556538426,
+    "site_standard_run": 48556538552,
+    "public_verification_run": 48556538386,
+    "incident_count": 126,
     "source_coverage": "NC",
-    "pdf_sha256": "de025c49799ffbec687b877a465c1393a69d759cc70512d4224e81d7c0877b41",
+    "pdf_sha256": "18ba8315e3f9952c89f0310741f288e58fa35a371e5f63c84e7a13f8dde48b7d",
     "published_incident_ids": [
-      "US26-0147",
-      "US26-0148",
-      "US26-0149",
-      "US26-0150",
-      "US26-0151",
-      "US26-0152",
-      "US26-0153"
+      "US26-0154",
+      "US26-0155",
+      "US26-0156"
     ],
-    "published_strategic_ids": [
-      "US26-STR-FBI-2026-12-05",
-      "US26-STR-DOJ-2026-12-03"
+    "published_readiness_ids": [
+      "US26-RDY-REDSKY-TT1118072",
+      "US26-RDY-REDSKY-TT1118948"
     ],
-    "note": "Source-bounded release; prior archive and exact public PDF checksum verified. Vicksburg remains nonadditive pending in-window overlap evidence."
+    "note": "Source-bounded release; prior archive, manifest and exact public PDF checksum verified. Readiness candidates excluded from incident denominators."
   }
 }
