@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-10T08:28:26-05:00",
+  "updated_at": "2026-12-10T13:02:46-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1768,7 +1768,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-08T13:04:31-05:00",
+      "last_review": "2026-12-10T13:02:46-05:00",
       "decision": "Retain US26-0082; operator December 7 restoration statement recovered, already included in morning PDF. Commissioning and complete restoration not confirmed.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -1819,7 +1819,7 @@
           "review": "WAPA Nov 19 districtwide event supports S4 rather than NR; December 3 temporary-generation tests/repairs not commissioned capacity."
         }
       ],
-      "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
+      "review_status": "WAPA page body dated Dec 8 estimates 15 MW shortfall (URL dated Dec 9); AP Dec 9 reports ongoing commercial and school closures, generator-dependent healthcare, water effects and earlier/larger shortfall up to 29 MW. Figures not simultaneous; proposed new generation not verified commissioned. Morning register already includes WAPA notice; AP corroboration adds realized business impacts.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
@@ -1904,24 +1904,43 @@
             "decision": "Retain US26-0082; verify site-specific power and commissioned capacity, do not add a new event or retire backup plans from disappearance of records."
           },
           "prior_last_review": "2026-12-08T08:27:41-05:00"
+        },
+        {
+          "review_checkpoint": "2026-12-10T13:02:46-05:00",
+          "previous": {
+            "source_urls": [
+              "https://usvinetwork.com/power",
+              "https://outage-pro.com/",
+              "https://www.viwapa.vi/news-information/press-releases",
+              "https://www.vislandguide.com/wapa-power-outages"
+            ],
+            "operational_status": "unknown/stale as of Dec 7; inconsistent secondary snapshots, no verified district-wide restoration",
+            "review_status": "Independent USVI Network WAPA-feed tracker showed 4,136 customers across territory at 07:51 AST, including 2,971 St Thomas; no demonstrated linkage of all individual outages to existing generation incident. No official new emergency declaration or new causal event established; editorial recommendation is not a declaration.",
+            "continuity_impact": null
+          },
+          "review": "WAPA page body dated Dec 8 estimates 15 MW shortfall (URL dated Dec 9); AP Dec 9 reports ongoing commercial and school closures, generator-dependent healthcare, water effects and earlier/larger shortfall up to 29 MW. Figures not simultaneous; proposed new generation not verified commissioned. Morning register already includes WAPA notice; AP corroboration adds realized business impacts."
         }
       ],
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "unknown/stale as of Dec 7; inconsistent secondary snapshots, no verified district-wide restoration",
+      "operational_status": "Degraded at last dated WAPA/AP reporting; no verified end to rotations.",
       "severity": "S4",
       "source_urls": [
         "https://usvinetwork.com/power",
         "https://outage-pro.com/",
         "https://www.viwapa.vi/news-information/press-releases",
-        "https://www.vislandguide.com/wapa-power-outages"
+        "https://www.vislandguide.com/wapa-power-outages",
+        "https://apnews.com/article/dba8cbbf923bcaed565bd2753e04b3a5",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/09/wapa-reports-on-next-steps-to-generation-restoration-standby-power-and-advanced-metering-initiatives"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
         "note": "Dec 7 WAPA continuing interruptions; proposed extra generation contingent, no confirmed new outage boundary.",
         "source_url": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/07/wapa-shares-updated-status-of-generation-restoration-efforts"
-      }
+      },
+      "continuity_impact": "Confirm backup power/fuel, water service and actual operational interruption; reconcile losses and refrigeration exposure. No new incident.",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00"
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -3559,7 +3578,7 @@
       "provisional_severity": "S4",
       "business_relevance": "R4",
       "evidence_grade": "E1",
-      "operational_status": "degraded at last reports; Dec 2 full recovery unverified",
+      "operational_status": "Recovering; Dec 3 county confirms all evacuation orders, warnings and advisories lifted; site-level reopening unverified.",
       "status": "published",
       "first_public_source": "https://lacounty.gov/emergency/",
       "first_public_report_timestamp": "Nov 30 official announcement; Reuters Nov 30 20:30 EST",
@@ -3574,7 +3593,7 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 user-raised omission; exact initial time not captured",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-10T13:02:46-05:00",
       "decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs.",
       "duplicate_check": "No LA storm-closure identity in prior queue; US26-0101 distinct actual rail suspension; US26-0091 Oregon distinct geography",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
@@ -3598,9 +3617,18 @@
             ],
             "decision": "Retain D1/S4 existing ID; actual merchant/delivery and access restrictions support existing storm record, not a duplicate new storm. COO verify site/route access and service restart; CFO assess actual lost sales and labor costs."
           }
+        },
+        {
+          "review_checkpoint": "2026-12-10T13:02:46-05:00",
+          "previous": {
+            "operational_status": "degraded at last reports; Dec 2 full recovery unverified",
+            "source_urls": null,
+            "review_status": "Dec 1 city report confirms evacuation orders increased from approximately 215 to 217 properties; Dec 2 reporting confirms realized storm impacts. DoorDash reopening not verified. Ventura wastewater release separately queued by distinct affected dependency."
+          },
+          "review": "Queue stale versus Dec 10 full register, which already records lifting Dec 2. Dec 3 county release corroborates clearance; no new incident or current universal reopening."
         }
       ],
-      "review_status": "Dec 1 city report confirms evacuation orders increased from approximately 215 to 217 properties; Dec 2 reporting confirms realized storm impacts. DoorDash reopening not verified. Ventura wastewater release separately queued by distinct affected dependency.",
+      "review_status": "Queue stale versus Dec 10 full register, which already records lifting Dec 2. Dec 3 county release corroborates clearance; no new incident or current universal reopening.",
       "latest_review_sources": [
         "https://mayor.lacity.gov/news/tuesday-morning-storm-update-city-crews-respond-storm-impacts-across-los-angeles",
         "https://www.the-independent.com/news/world/americas/doordash-los-angeles-storm-suspension-b3094780.html",
@@ -3623,7 +3651,11 @@
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "source_urls": [
+        "https://lacounty.gov/2026/12/03/la-county-officials-remind-public-to-remain-vigilant-in-and-around-flood-prone-areas/"
+      ],
+      "review_checkpoint": "2026-12-10T13:02:46-05:00"
     },
     {
       "candidate_id": "US26-RDY-LA-2026-11-30",
@@ -6833,11 +6865,33 @@
       "status": "watch_only",
       "register_class": "context",
       "source_urls": [
-        "https://status.marqeta.com/incidents/36p47jr2c12g"
+        "https://status.marqeta.com/incidents/36p47jr2c12g",
+        "https://status.marqeta.com/history",
+        "https://status.marqeta.com/"
       ],
       "first_public_source": "https://status.marqeta.com/incidents/36p47jr2c12g",
-      "last_review": "2026-12-09T08:27:46-05:00",
-      "decision": "Resolved; no verified domestic payment processing impairment."
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "decision": "Resolved; no verified domestic payment processing impairment.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-10T13:02:46-05:00",
+          "previous": {
+            "event_date_local": null,
+            "first_public_report_timestamp": null,
+            "source_urls": [
+              "https://status.marqeta.com/incidents/36p47jr2c12g"
+            ],
+            "operational_status": null,
+            "review_status": null
+          },
+          "review": "Operator history rechecked; rollback restored login/reporting; no evidence of card processing outage. Keep existing watch only."
+        }
+      ],
+      "event_date_local": "2026-12-08 09:54 PST (17:54 UTC)",
+      "first_public_report_timestamp": "2026-12-08 10:01 PST (18:01 UTC)",
+      "operational_status": "Resolved Dec 8 13:04 PST per operator.",
+      "review_status": "Operator history rechecked; rollback restored login/reporting; no evidence of card processing outage. Keep existing watch only.",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00"
     },
     {
       "candidate_id": "US-CAND-20261208-BANDWIDTH-AKRON",
@@ -6950,8 +7004,8 @@
       "first_discovery_date": "2026-12-09",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-09 13:00:42–13:02:10 EST (18:00:42–18:02:10 UTC; actual scan interval, exact individual source retrieval instants not captured)",
-      "review_checkpoint": "2026-12-09T13:02:10-05:00",
-      "last_review": "2026-12-10T08:08:40-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
+      "last_review": "2026-12-10T13:02:46-05:00",
       "malicious_evidence": "none established in reviewed evidence",
       "foreign_warfare_attribution": "none established",
       "window_status": "dated operational reference within October 11–December 9",
@@ -6981,7 +7035,7 @@
       "root_cause": "Transmission failure attributed to operator spokesperson; initiating cause unknown; no verified hostile intent.",
       "continuity_impact": "Regional premises availability, refrigeration, connectivity and production interruption; COO/facilities verify restored service and restart, CFO reconcile actual downtime, spoilage and restart costs; no inferred aggregate losses.",
       "duplicate_check": "December 9 full 91-page text searched for Clallam/Olympic Peninsula/Jefferson County Washington; no matches; no matching queue candidate. Separate from Seattle aviation US26-0151 and prior WA watches. Reconcile any statewide aggregate before permanent incident ID.",
-      "review_status": "December 10: opened KIRO and December 9 local operator-attributed reporting; previous candidate retained, no double counting.",
+      "review_status": "Secondary renewed Washington outage reports cannot establish same cause or distinct event; linked nonadditive candidate US-CAND-20261209-WA-POWER-RENEWED. Morning documented restoration remains preserved; final resolution not established.",
       "decision": "Include one material provisional incident next validated master after numeric ID reconciliation; no additional count for associated utility snapshots.",
       "first_public_source": "https://www.kiro7.com/news/local/county-wide-power-outages-clallam-jefferson-counties/E7U5QK2ZNJALZHPC7STAEZFHVY/",
       "proposed_incident_id": "US26-0154",
@@ -6993,7 +7047,16 @@
       "publication_ref": "/us-readiness/2026-12-10/",
       "release_verified_at": "2026-12-10T08:28:26-05:00",
       "release_verification_run": 48556538386,
-      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-10T13:02:46-05:00",
+          "previous": {
+            "review_status": "December 10: opened KIRO and December 9 local operator-attributed reporting; previous candidate retained, no double counting."
+          },
+          "review": "Secondary renewed Washington outage reports cannot establish same cause or distinct event; linked nonadditive candidate US-CAND-20261209-WA-POWER-RENEWED. Morning documented restoration remains preserved; final resolution not established."
+        }
+      ]
     },
     {
       "incident_id": "US26-RDY-REDSKY-TT1118072",
@@ -7275,8 +7338,8 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-10T08:08:40-05:00",
-      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-MULTISTATE-UI",
       "incident_id": "US26-0156",
@@ -7296,13 +7359,15 @@
       "source_urls": [
         "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
         "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
-        "https://www.dllr.state.md.us/unemployment-insurance/"
+        "https://www.dllr.state.md.us/unemployment-insurance/",
+        "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
+        "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
       ],
       "occurrence": "AP and Reuters report protective portal shutdowns; AP attributes 17 targeted and seven taken offline to unnamed official; AP observed nine unavailable and Reuters observed eight, at different times. Maryland indexed official notice describes suspension of new claims and employer account access; directly opened version does not reproduce banner. Wisconsin spokesperson reports ongoing claims processing. Do not infer statewide or national payment stoppage.",
       "root_cause": "Suspected cyber activity; common mechanism, use of AI, initiating date and perpetrator not independently established.",
       "malicious_evidence": "suspected",
-      "operational_status": "degraded at reporting times; individual states and restoration need verification",
-      "continuity_impact": "HR/payroll verify filing instructions, alternative channels and deadlines; CFO track actual compliance administration and backlog costs; no quantified benefit or fraud loss.",
+      "operational_status": "ABC News December 10 09:26 EST observed seven named states with unavailable or maintenance-limited portals; Texas and Wisconsin benefit processing reported continuing. No state-by-state all-clear.",
+      "continuity_impact": "HR/payroll verify state-specific claimant and employer deadlines, alternate channels and account changes; CFO track backlog and administration, not assumed payments loss.",
       "duplicate_check": "No previous candidate matching unemployment system or prior published register name; one grouped provisional incident; no multiplication by state until distinct occurrences verified.",
       "decision": "Integrate in full next validated master; not marked published.",
       "previous_release_disposition": {
@@ -7313,7 +7378,26 @@
       "publication_ref": "/us-readiness/2026-12-10/",
       "release_verified_at": "2026-12-10T08:28:26-05:00",
       "release_verification_run": 48556538386,
-      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-10T13:02:46-05:00",
+          "previous": {
+            "source_urls": [
+              "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+              "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+              "https://www.dllr.state.md.us/unemployment-insurance/"
+            ],
+            "first_public_report_timestamp": null,
+            "operational_status": "degraded at reporting times; individual states and restoration need verification",
+            "review_status": null,
+            "continuity_impact": "HR/payroll verify filing instructions, alternative channels and deadlines; CFO track actual compliance administration and backlog costs; no quantified benefit or fraud loss."
+          },
+          "review": "Post-cutoff ABC report and DOL OIG attributed statement confirm ongoing multi-state disruption; retain grouped H2/S4, no proven common onset or actor."
+        }
+      ],
+      "first_public_report_timestamp": "2026-12-09 18:50 EST earliest recovered Washington Post report; earlier state notices not resolved",
+      "review_status": "Post-cutoff ABC report and DOL OIG attributed statement confirm ongoing multi-state disruption; retain grouped H2/S4, no proven common onset or actor."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -7358,23 +7442,67 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-10T08:08:40-05:00",
-      "review_checkpoint": "2026-12-10T08:08:40-05:00",
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-EPNG-PLAINS-CAPACITY",
       "event_name": "Reported EPNG Plains compressor force majeure",
       "location": "EPNG pipeline system",
       "region": "South/Central",
       "primary_sector": "01",
-      "primary_mechanism": "15",
+      "primary_mechanism": "08",
       "source_urls": [
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=EPNG&notc_nbr=630500"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=EPNG&notc_nbr=630500",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=EPNG&notc_nbr=630505",
+        "https://www.piperiv.com/feed/notice/el-paso/630500/57565",
+        "https://www.piperiv.com/feed/notice/el-paso/630505/57589"
       ],
-      "occurrence": "Secondary notice suggests incremental capacity constraint; direct original not accessible; material operational impact not independently confirmed.",
-      "decision": "Recheck operator posting; no count pending primary confirmation.",
+      "occurrence": "Third-party reproductions of notices 630500 and 630505 state initial additional 337,287 Dth/day reduction, then partial unit restoration and increased capacity Dec 9; exact remaining reduction not recovered.",
+      "decision": "Prioritize original operator notice and current capacity; no new incident count yet.",
       "status": "needs_recheck",
-      "register_class": "candidate",
-      "incident_id": null
+      "register_class": "incident",
+      "incident_id": null,
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-10T13:02:46-05:00",
+          "previous": {
+            "event_date_local": null,
+            "first_public_report_timestamp": null,
+            "first_public_source": null,
+            "source_urls": [
+              "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=EPNG&notc_nbr=630500"
+            ],
+            "register_class": "candidate",
+            "proposed_class": null,
+            "primary_mechanism": "15",
+            "severity": null,
+            "occurrence_evidence": null,
+            "business_relevance": null,
+            "occurrence": "Secondary notice suggests incremental capacity constraint; direct original not accessible; material operational impact not independently confirmed.",
+            "root_cause": null,
+            "malicious_evidence": null,
+            "operational_status": null,
+            "continuity_impact": null,
+            "duplicate_check": null,
+            "review_status": null,
+            "decision": "Recheck operator posting; no count pending primary confirmation."
+          },
+          "review": "Secondary mirror detailed update recovered; primary original failed. Keep status needs_recheck, not counted."
+        }
+      ],
+      "event_date_local": "2026-12-08 notice; Dec 9 effective capacity restriction",
+      "first_public_report_timestamp": "2026-12-08 17:17:20 operator notice as reproduced; timezone unspecified",
+      "first_public_source": "https://www.piperiv.com/feed/notice/el-paso/630500/57565",
+      "proposed_class": "D1",
+      "severity": "NR",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R3",
+      "root_cause": "Reported equipment issues; direct operator original inaccessible; provisional mechanism 08.",
+      "malicious_evidence": "none established",
+      "operational_status": "Partial restoration in reproduced December 9 update; current capacity and customer deliveries unverified.",
+      "continuity_impact": "Procurement verify firm gas nominations and actual deliveries; CFO model replacement fuel only if exposed.",
+      "duplicate_check": "Same Plains station notices supersede one another; not separate from morning candidate; distinct from Alabama SNG.",
+      "review_status": "Secondary mirror detailed update recovered; primary original failed. Keep status needs_recheck, not counted."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -7417,6 +7545,155 @@
       "status": "watch_only",
       "register_class": "candidate",
       "incident_id": null
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
+      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
+      "malicious_evidence": "none established in reviewed evidence",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261209-IN-CSP-FIRE",
+      "event_name": "CSP Huntington manufacturing plant fire and production suspension",
+      "event_date_local": "2026-12-09 approximately 10:30 EST (15:30 UTC)",
+      "first_public_report_timestamp": "2026-12-09 18:13 EST (23:13 UTC), earliest recovered issuer release; earlier local reports not established",
+      "first_public_source": "https://www.prnewswire.com/news-releases/statement-regarding-the-fire-at-the-csp-facility-in-huntington-indiana-302962587.html",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/statement-regarding-the-fire-at-the-csp-facility-in-huntington-indiana-302962587.html",
+        "https://finance.yahoo.com/technology/articles/statement-regarding-fire-csp-facility-231300535.html"
+      ],
+      "region": "Midwest",
+      "location": "Huntington, Indiana",
+      "primary_sector": "11",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "occurrence": "Manufacturer confirms fire, evacuation, extinguishment and suspension of production until damage evaluation and safety inspections completed; no reported injuries. Yahoo republication is same issuer, not independent corroboration.",
+      "root_cause": "Under investigation; initiating cause unverified.",
+      "operational_status": "Production suspended at December 9 issuer statement; restart unverified.",
+      "continuity_impact": "Procurement/COO verify order coverage, inventory and approved alternate supply; CFO quantify actual expediting, idle time and interruption exposure. Stand down on supplier-confirmed restart and shipment validation.",
+      "duplicate_check": "No Huntington CSP fire matched in 174-record queue or recovered Dec 10 full structured register; distinct from other industrial fire cases.",
+      "review_status": "Issuer release reviewed; historical pre-cutoff omission. S3 provisional based on explicit production suspension.",
+      "decision": "Integrate into next validated master; allocate permanent ID after reconciliation; do not publish."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
+      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
+      "malicious_evidence": "none established in reviewed evidence",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261209-CA-SANJOSE-WAREHOUSE",
+      "event_name": "San Jose multi-tenant warehouse fire and road closures",
+      "event_date_local": "2026-12-09 about 11:49 PST (14:49 EST; 19:49 UTC)",
+      "first_public_report_timestamp": "2026-12-09 (earliest recovered date; CBS page updated 14:29 PST; initial posting time unverified)",
+      "first_public_source": "https://www.cbsnews.com/sanfrancisco/news/san-jose-structure-fire-south-10th-street/",
+      "source_urls": [
+        "https://www.cbsnews.com/sanfrancisco/news/san-jose-structure-fire-south-10th-street/",
+        "https://www.sfgate.com/news/bayarea/article/sj-update-5-alarm-warehouse-fire-under-control-22573507.php",
+        "https://www.sfchronicle.com/bayarea/article/fire-erupts-in-san-jose-warehouse-22573400.php"
+      ],
+      "region": "West",
+      "location": "San Jose, California",
+      "primary_sector": "14",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "occurrence": "Multiple local reports quote fire department: woodworking occupancy fire spread to adjoining tenant units in same warehouse, road closures and smoke precautions. Fire under control approximately 15:30 PST December 9; no reported injuries.",
+      "root_cause": "Initiating cause unknown; no verified malicious evidence.",
+      "operational_status": "Fire controlled; tenant occupancy, road reopening and business restart unverified.",
+      "continuity_impact": "Facilities and risk verify safe access, inventory and property coverage; quantify actual business interruption and temporary relocation; no audited losses.",
+      "duplicate_check": "No matching San Jose warehouse occurrence in queue or December 10 full structured register; distinct from Los Angeles commercial fire US26-0148 and other warehouse events.",
+      "review_status": "Corroborating local reports quoting authorities; direct original incident bulletin not recovered. Historical pre-cutoff omission.",
+      "decision": "Integrate after morning reconciliation; no permanent ID until cross-edition check."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
+      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
+      "malicious_evidence": "none established in reviewed evidence",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261209-WA-POWER-RENEWED",
+      "event_name": "Washington renewed electricity outage snapshots",
+      "event_date_local": "December 9 evening through December 10 PST; separate onset not confirmed",
+      "first_public_report_timestamp": "2026-12-10 tracker page; exact initial posting unknown",
+      "first_public_source": "https://theoutagedesk.com/storms/washington-2026-12-10/",
+      "source_urls": [
+        "https://theoutagedesk.com/storms/washington-2026-12-10/",
+        "https://massoutage.com/washington/jefferson-county"
+      ],
+      "region": "West",
+      "location": "Washington",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E5",
+      "business_relevance": "R2",
+      "status": "needs_recheck",
+      "occurrence": "Secondary tracker reports 14,509 accounts at 01:48 PST Dec 10 in its tracked subset; another tracker has conflicting coverage. Direct utility attribution and distinct event boundaries unverified.",
+      "root_cause": "Unknown; weather and utility equipment reported by tracker only.",
+      "operational_status": "Secondary snapshots suggest outages; no operator confirmation of current footprint.",
+      "continuity_impact": "Verify actual facility power, utility restoration and backup arrangements; no additive count.",
+      "duplicate_check": "Potential overlap US26-0154 and prior Washington weather records; keep uncounted pending causal and operator reconciliation.",
+      "review_status": "Secondary source only; scope not validated.",
+      "decision": "Hold nonadditive; seek primary notice."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-10",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
+      "last_review": "2026-12-10T13:02:46-05:00",
+      "review_checkpoint": "2026-12-10T13:02:46-05:00",
+      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
+      "malicious_evidence": "none established in reviewed evidence",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261204-FL-EO26260",
+      "event_name": "Florida reported emergency declaration extension EO 26-260",
+      "event_date_local": "2026-12-04 signature; reported posting December 7",
+      "first_public_report_timestamp": "2026-12-07 08:37 EST reported posting, not independently verified",
+      "first_public_source": "https://orlandocitizen.com/florida-isaias-emergency-extended-executive-order-26-260/",
+      "source_urls": [
+        "https://orlandocitizen.com/florida-isaias-emergency-extended-executive-order-26-260/",
+        "https://flvoad.org/status/2026-hurricane-isaias/"
+      ],
+      "region": "Southeast",
+      "location": "Florida",
+      "primary_sector": "16",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R2",
+      "status": "needs_recheck",
+      "occurrence": "Two sources report 60-day extension signed December 4; reported county counts conflict and original order not opened.",
+      "root_cause": "NA protective action",
+      "operational_status": "Reported extension; official scope verification pending.",
+      "continuity_impact": "Confirm official eligibility and emergency procurement/relief rules; no new outage implied.",
+      "duplicate_check": "No matching EO 26-260 in queue or released readiness additions; linked to existing Isaias history.",
+      "review_status": "Retrospective lead; primary order and county scope pending.",
+      "decision": "Hold nonadditive readiness candidate pending original."
     }
   ],
   "scan_log": [
@@ -8609,13 +8886,74 @@
         "US-CAND-20261209-MULTISTATE-UI",
         "US-CAND-20261209-TX-REDSKY-TT1118948"
       ]
+    },
+    {
+      "scan_date": "2026-12-10",
+      "scan_time": "2026-12-10T13:02:46-05:00",
+      "discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
+      "window": "2026-10-12 through 2026-12-10 inclusive",
+      "baseline": "Dec 10 released full structured register, morning cutoff 08:11:02 EST; 126 provisional incidents, 17 readiness, 4 strategic, 11 date-limited; 95 pages. No revised denominator certified. Seven-day retrospective and 72-hour search attempted, not comprehensive.",
+      "coverage": "NC all sectors and groups; actual sources as described",
+      "sector_coverage": {
+        "10": "Partial: Monadnock operator last update Dec 6; HHS source inaccessible.",
+        "11": "Partial: CSP issuer and San Jose fire local reports; CSB older incident final report outside onset window.",
+        "12": "NC: FSIS inaccessible; broad food/agriculture query insufficient.",
+        "13": "NC: NRC reporting spreadsheet inaccessible; PHMSA newsroom only, category search incomplete.",
+        "14": "Partial: San Jose commercial warehouse impact.",
+        "15": "Partial: multi-state UI reporting and LA county notice.",
+        "16": "Partial: RedSky fallback, Florida VOAD and LA county; FEMA inaccessible.",
+        "17": "NC: broad defense search insufficient; no verified current source.",
+        "18": "Partial: weather/region category queries and Florida/California notices; no exhaustive survey.",
+        "01": "Partial: WAPA operator, EPNG mirror, Washington trackers; PHMSA newsroom stale; gas details incomplete.",
+        "02": "Partial: Guam emergency notice summary, WAPA water dependency; no national utility sweep.",
+        "03": "NC: Nuclear Regulatory Commission event index inaccessible.",
+        "04": "Partial: Bandwidth history shell; RedSky operator history opened.",
+        "05": "Partial: Google Cloud history accessible but complete dated item assessment incomplete; AWS blank; CISA inaccessible.",
+        "06": "Partial: Marqeta history opened; Stripe inaccessible.",
+        "07": "NC: FAA archive inaccessible, no new case-level verification.",
+        "08": "NC: USCG release archive inaccessible.",
+        "09": "Partial: Pacific Surfliner advisory, Brightline weather category; BNSF/CSX not directly checked."
+      },
+      "region_coverage": {
+        "Northeast": "Partial: UI, Monadnock, regional category search; other jurisdictions incomplete.",
+        "Southeast": "Partial: Florida VOAD/Isaias and regional search; primary order missing.",
+        "Midwest": "Partial: Indiana CSP, CSB and regional search.",
+        "South/Central": "Partial: EPNG and Texas UI; other regional results insufficient.",
+        "West": "Partial: San Jose, Washington, California county and Surfliner; AK/HI individual review incomplete.",
+        "National": "Partial: UI, telecom, cloud and finance status; federal agency gaps.",
+        "Territories": "Partial: WAPA/Guam; PR, CNMI and American Samoa insufficient."
+      },
+      "publication_gap": "Morning verification workflow 48556538386 completed success; independent afternoon homepage still displays Dec 9 and dated Dec 10 page inaccessible. May be retrieval caching, not established deployment failure.",
+      "additions": [
+        "US-CAND-20261209-IN-CSP-FIRE",
+        "US-CAND-20261209-CA-SANJOSE-WAREHOUSE",
+        "US-CAND-20261209-WA-POWER-RENEWED",
+        "US-CAND-20261204-FL-EO26260"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261209-EPNG-PLAINS-CAPACITY",
+        "US-CAND-20261209-MULTISTATE-UI",
+        "US-CAND-20261118-VI-STT-STJ",
+        "US26-0102",
+        "US-CAND-20261208-MARQETA-REPORTING",
+        "US-CAND-20261208-WA-OLYMPIC-POWER"
+      ],
+      "decision": "Two qualified incident candidates, two nonadditive new leads; six existing records updated; no public reissue, email or Europe changes. Map gate remains controlling for next release; no map certification performed."
     }
   ],
   "latest_review": {
     "date": "2026-12-10",
-    "checkpoint": "2026-12-10T08:08:40-05:00",
-    "qualified_unpublished": 0,
-    "status": "source-bounded release verified; underlying evidence limitations retained"
+    "checkpoint": "2026-12-10T13:02:46-05:00",
+    "qualified_unpublished": 2,
+    "status": "afternoon partial exception scan; no publication",
+    "prior_review": {
+      "date": "2026-12-10",
+      "checkpoint": "2026-12-10T08:08:40-05:00",
+      "qualified_unpublished": 0,
+      "status": "source-bounded release verified; underlying evidence limitations retained"
+    },
+    "additions": 4,
+    "updates": 6
   },
   "latest_release": {
     "issue_date": "2026-12-10",
