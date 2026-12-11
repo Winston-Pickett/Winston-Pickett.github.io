@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T08:49:46-05:00",
+  "updated_at": "2026-12-11T12:58:24-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1768,7 +1768,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-10T13:02:46-05:00",
+      "last_review": "2026-12-11T12:58:24-05:00",
       "decision": "Retain US26-0082; operator December 7 restoration statement recovered, already included in morning PDF. Commissioning and complete restoration not confirmed.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -1819,7 +1819,7 @@
           "review": "WAPA Nov 19 districtwide event supports S4 rather than NR; December 3 temporary-generation tests/repairs not commissioned capacity."
         }
       ],
-      "review_status": "WAPA page body dated Dec 8 estimates 15 MW shortfall (URL dated Dec 9); AP Dec 9 reports ongoing commercial and school closures, generator-dependent healthcare, water effects and earlier/larger shortfall up to 29 MW. Figures not simultaneous; proposed new generation not verified commissioned. Morning register already includes WAPA notice; AP corroboration adds realized business impacts.",
+      "review_status": "Dec 10 update: two Wärtsilä units in testing, Cummins wiring/testing, power ship preparation; about 15% receive estimated bills; no new incident.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
@@ -1919,12 +1919,34 @@
             "continuity_impact": null
           },
           "review": "WAPA page body dated Dec 8 estimates 15 MW shortfall (URL dated Dec 9); AP Dec 9 reports ongoing commercial and school closures, generator-dependent healthcare, water effects and earlier/larger shortfall up to 29 MW. Figures not simultaneous; proposed new generation not verified commissioned. Morning register already includes WAPA notice; AP corroboration adds realized business impacts."
+        },
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "operational_status": "Degraded at last dated WAPA/AP reporting; no verified end to rotations.",
+            "continuity_impact": "Confirm backup power/fuel, water service and actual operational interruption; reconcile losses and refrigeration exposure. No new incident.",
+            "source_urls": [
+              "https://usvinetwork.com/power",
+              "https://outage-pro.com/",
+              "https://www.viwapa.vi/news-information/press-releases",
+              "https://www.vislandguide.com/wapa-power-outages",
+              "https://apnews.com/article/dba8cbbf923bcaed565bd2753e04b3a5",
+              "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/09/wapa-reports-on-next-steps-to-generation-restoration-standby-power-and-advanced-metering-initiatives"
+            ],
+            "last_review": "2026-12-10T13:02:46-05:00",
+            "review_checkpoint": "2026-12-10T13:02:46-05:00",
+            "review_status": "WAPA page body dated Dec 8 estimates 15 MW shortfall (URL dated Dec 9); AP Dec 9 reports ongoing commercial and school closures, generator-dependent healthcare, water effects and earlier/larger shortfall up to 29 MW. Figures not simultaneous; proposed new generation not verified commissioned. Morning register already includes WAPA notice; AP corroboration adds realized business impacts."
+          },
+          "review": "Dec 10 update: two Wärtsilä units in testing, Cummins wiring/testing, power ship preparation; about 15% receive estimated bills; no new incident.",
+          "source_urls": [
+            "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives"
+          ]
         }
       ],
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "Degraded at last dated WAPA/AP reporting; no verified end to rotations.",
+      "operational_status": "Degraded/recovery work continues per Dec 10 WAPA; no confirmed additional commissioned capacity or end of rotations.",
       "severity": "S4",
       "source_urls": [
         "https://usvinetwork.com/power",
@@ -1932,15 +1954,17 @@
         "https://www.viwapa.vi/news-information/press-releases",
         "https://www.vislandguide.com/wapa-power-outages",
         "https://apnews.com/article/dba8cbbf923bcaed565bd2753e04b3a5",
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/09/wapa-reports-on-next-steps-to-generation-restoration-standby-power-and-advanced-metering-initiatives"
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/09/wapa-reports-on-next-steps-to-generation-restoration-standby-power-and-advanced-metering-initiatives",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
         "note": "Dec 7 WAPA continuing interruptions; proposed extra generation contingent, no confirmed new outage boundary.",
         "source_url": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/07/wapa-shares-updated-status-of-generation-restoration-efforts"
       },
-      "continuity_impact": "Confirm backup power/fuel, water service and actual operational interruption; reconcile losses and refrigeration exposure. No new incident.",
-      "review_checkpoint": "2026-12-10T13:02:46-05:00"
+      "continuity_impact": "Maintain site-tested backup generation and fuel; reconcile estimated bills against actual meter records.",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00"
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -3373,7 +3397,7 @@
       "provisional_severity": "S3 provisional; reconcile existing rating",
       "business_relevance": "R3",
       "evidence_grade": "E3 current follow-up quoting hospital",
-      "operational_status": "degraded as of Dec 6 16:26 EST operator notice; not a live Dec 7 all-clear",
+      "operational_status": "Degraded at Dec 9 evening operator update quoted Dec 10; outpatient radiology/labs and some elective procedures unavailable; full restoration unverified.",
       "investigation_status": "open",
       "status": "published",
       "first_public_source": "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
@@ -3388,12 +3412,12 @@
       "occurrence": "Nov30 regional reporting says outpatient lab, radiology and major elective surgery postponements continued; phone and online billing restored; Nov29 secondary summary reports fax restored and ambulance diversion continued. No Dec1 restoration notice retrieved.",
       "continuity_impact": "Care referral capacity, postponed procedures, cash collection timing and rescheduling costs; actual loss unknown.",
       "root_cause": "Hospital-confirmed cyber incident; hostile mechanism not independently proven; retain H2 pending evidence.",
-      "review_status": "Hospital December 1 16:38 EST original and NHPR December 3 reporting quoting both hospitals; regional referral demand documented; no new attack or confirmed full recovery.",
+      "review_status": "Dec 10 reporting; no new full recovery.",
       "decision": "Retain US26-0034 H2/S4; December 7 reporting reiterates December 6 clinical restrictions. Registration, lab and radiology validation precede lifting diversion; no new full recovery notice.",
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "last_review": "2026-12-11T12:58:24-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3479,6 +3503,22 @@
             "operational_status": "degraded as of Dec 6 16:26 EST operator notice; not a live Dec 7 all-clear",
             "decision": "Retain US26-0034 H2/S4; December 7 reporting reiterates December 6 clinical restrictions. Registration, lab and radiology validation precede lifting diversion; no new full recovery notice."
           }
+        },
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "operational_status": "degraded as of Dec 6 16:26 EST operator notice; not a live Dec 7 all-clear",
+            "source_urls": [
+              "https://monadnockcommunityhospital.com/"
+            ],
+            "last_review": "2026-12-09T13:02:10-05:00",
+            "review_checkpoint": null,
+            "review_status": "Hospital December 1 16:38 EST original and NHPR December 3 reporting quoting both hospitals; regional referral demand documented; no new attack or confirmed full recovery."
+          },
+          "review": "Dec 10 reporting; no new full recovery.",
+          "source_urls": [
+            "https://mykeenenow.com/news/219912-monadnock-community-hospital-continues-cyber-recovery-several-services-still-limited/"
+          ]
         }
       ],
       "latest_review_sources": [
@@ -3493,13 +3533,16 @@
         }
       ],
       "source_urls": [
-        "https://monadnockcommunityhospital.com/"
+        "https://monadnockcommunityhospital.com/",
+        "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
+        "https://mykeenenow.com/news/219912-monadnock-community-hospital-continues-cyber-recovery-several-services-still-limited/"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
         "note": "Dec 6 hospital notice: ED paper workflows, labs/radiology impaired, ambulance diversion continues.",
         "source_url": "https://monadnockcommunityhospital.com/"
-      }
+      },
+      "review_checkpoint": "2026-12-11T12:58:24-05:00"
     },
     {
       "candidate_id": "US-CAND-20261130-BW-CALL-REPORTING",
@@ -4928,7 +4971,7 @@
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
       "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-11T12:58:24-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
@@ -4939,7 +4982,44 @@
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
         }
       ],
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "region": null,
+            "location": null,
+            "operational_status": null,
+            "continuity_impact": null,
+            "duplicate_check": null,
+            "malicious_evidence": null,
+            "foreign_warfare_attribution": null,
+            "source_urls": null,
+            "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+            "review_checkpoint": null,
+            "review_status": null
+          },
+          "review": "Dec 11 09:52 CST reports phased restoration, continuing e-filing restrictions; no new onset.",
+          "source_urls": [
+            "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
+            "https://www.cookcountyclerkofcourt.org/sites/g/files/ywwepo221/files/document/file/2026-12/Clerk%20of%20the%20Circuit%20Court%20of%20Cook%20Countys%20Enterprise%20Justice%20%28Odyssey%29%20to%20Resume%20Court%20Operations%20Saturday%20Morning%5B47%5D.pdf"
+          ]
+        }
+      ],
+      "region": "Midwest",
+      "location": "Cook County, Illinois",
+      "operational_status": "Recovering: Odyssey functioning; court portal and e-filing unavailable per Dec 11 report.",
+      "continuity_impact": "Legal/treasury verify paper filing requirements and deadlines, retain proof of filing and reconcile backlog.",
+      "duplicate_check": "Existing US26-0115, not CGI.",
+      "malicious_evidence": "Cybersecurity incident acknowledged; specific forensic findings unverified.",
+      "foreign_warfare_attribution": "None established.",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "review_status": "Dec 11 09:52 CST reports phased restoration, continuing e-filing restrictions; no new onset.",
+      "source_urls": [
+        "https://news.wttw.com/2026/12/01/cyberattack-impacting-cook-county-court-system-was-ransomware-issue-clerk-says",
+        "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
+        "https://www.cookcountyclerkofcourt.org/sites/g/files/ywwepo221/files/document/file/2026-12/Clerk%20of%20the%20Circuit%20Court%20of%20Cook%20Countys%20Enterprise%20Justice%20%28Odyssey%29%20to%20Resume%20Court%20Operations%20Saturday%20Morning%5B47%5D.pdf"
+      ]
     },
     {
       "candidate_id": "US26-0116",
@@ -5459,8 +5539,8 @@
       "first_discovery_date": "2026-12-05",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
-      "review_checkpoint": "2026-12-07T09:04:00-05:00",
-      "last_review": "2026-12-07T18:03:44.375Z",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-11T12:58:24-05:00",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5477,7 +5557,7 @@
       "occurrence_evidence": "E2",
       "business_relevance": "R4",
       "status": "published",
-      "operational_status": "recovering; partial integrations restored Dec 3; full restoration unverified",
+      "operational_status": "Recovering: Dec 8 14:11 EST operator notice confirms Sage Intacct, VolunteerMatrix and DP Address Updater restored; Classic Crowdfunding listed operational; mobile and remaining integrations impaired.",
       "first_public_source": "https://status.donorperfect.com/",
       "source_date": "November 10, 2026, 20:16 EST operator platform shutdown notice; earlier reporting issues November 2 and 6 not proven part of same security incident",
       "earliest_public_timestamp": "2026-11-10T20:16:00-05:00",
@@ -5489,7 +5569,7 @@
         "https://status.donorperfect.com/incidents/c918qb09fpnf"
       ],
       "occurrence": "Unauthorized activity investigation and protective shutdown; Nov25 core restoration and Dec3 API notice; precise intrusion onset unverified.",
-      "continuity_impact": "Year-end nonprofit fundraising, donor data synchronization, CRM and accounting reconciliation. CFO/CIO reconcile donations and settlement, confirm secure reconnection before stand-down; separate delayed data transfer from lost gifts. No quantified loss established.",
+      "continuity_impact": "Nonprofits validate integration reconnection, gift-to-ledger completeness and year-end reconciliation.",
       "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
       "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
       "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
@@ -5516,6 +5596,26 @@
           ],
           "prior_fields": {},
           "prior_last_review": "2026-12-07T09:39:30-05:00"
+        },
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "operational_status": "recovering; partial integrations restored Dec 3; full restoration unverified",
+            "continuity_impact": "Year-end nonprofit fundraising, donor data synchronization, CRM and accounting reconciliation. CFO/CIO reconcile donations and settlement, confirm secure reconnection before stand-down; separate delayed data transfer from lost gifts. No quantified loss established.",
+            "source_urls": [
+              "https://status.donorperfect.com/",
+              "https://www.donorperfect.com/message-from-our-president/",
+              "https://uptimus.app/status/service/donorperfect/outage-history",
+              "https://status.donorperfect.com/incidents/c918qb09fpnf"
+            ],
+            "last_review": "2026-12-07T18:03:44.375Z",
+            "review_checkpoint": "2026-12-07T09:04:00-05:00",
+            "review_status": null
+          },
+          "review": "Historical restoration Dec 8, not new attack; crowdfunding resolution timestamp inconsistent, not assigned.",
+          "source_urls": [
+            "https://status.donorperfect.com/"
+          ]
         }
       ],
       "incident_id": "US26-0135",
@@ -5529,7 +5629,8 @@
       "release_verified_at": "2026-12-07T09:39:30-05:00",
       "latest_review_sources": [
         "https://status.donorperfect.com/"
-      ]
+      ],
+      "review_status": "Historical restoration Dec 8, not new attack; crowdfunding resolution timestamp inconsistent, not assigned."
     },
     {
       "first_discovery_date": "2026-12-05",
@@ -7705,19 +7806,20 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-10T13:02:46-05:00",
-      "review_checkpoint": "2026-12-10T13:02:46-05:00",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
       "malicious_evidence": "none established in reviewed evidence",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261204-FL-EO26260",
       "event_name": "Florida reported emergency declaration extension EO 26-260",
       "event_date_local": "2026-12-04 signature; reported posting December 7",
-      "first_public_report_timestamp": "2026-12-07 08:37 EST reported posting, not independently verified",
+      "first_public_report_timestamp": "Filed December 4 11:01 EST; first public availability unknown; prior Dec 7 secondary posting retained.",
       "first_public_source": "https://orlandocitizen.com/florida-isaias-emergency-extended-executive-order-26-260/",
       "source_urls": [
         "https://orlandocitizen.com/florida-isaias-emergency-extended-executive-order-26-260/",
-        "https://flvoad.org/status/2026-hurricane-isaias/"
+        "https://flvoad.org/status/2026-hurricane-isaias/",
+        "https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-260.pdf"
       ],
       "region": "Southeast",
       "location": "Florida",
@@ -7726,16 +7828,42 @@
       "register_class": "readiness",
       "proposed_class": "NA",
       "severity": "NA",
-      "occurrence_evidence": "E3",
+      "occurrence_evidence": "E2",
       "business_relevance": "R2",
-      "status": "needs_recheck",
-      "occurrence": "Two sources report 60-day extension signed December 4; reported county counts conflict and original order not opened.",
+      "status": "qualified_unpublished",
+      "occurrence": "Signed EO 26-260 dated Dec 4 immediately renews EO 26-202 as amended by 26-211, 26-212, 26-233 for 60 days. Filing stamp Dec 4 11:01 local; public posting time unknown.",
       "root_cause": "NA protective action",
-      "operational_status": "Reported extension; official scope verification pending.",
-      "continuity_impact": "Confirm official eligibility and emergency procurement/relief rules; no new outage implied.",
-      "duplicate_check": "No matching EO 26-260 in queue or released readiness additions; linked to existing Isaias history.",
-      "review_status": "Retrospective lead; primary order and county scope pending.",
-      "decision": "Hold nonadditive readiness candidate pending original."
+      "operational_status": "Protective recovery authority renewed; not actual outage.",
+      "continuity_impact": "Verify emergency relief and administrative authority; no new operational loss implied.",
+      "duplicate_check": "Promoted in place; reconcile against morning readiness register and prior hurricane records.",
+      "review_status": "Original signed two-page order visually inspected; existence verified. Scope defined by incorporated amendments.",
+      "decision": "Qualify separate readiness candidate subject to duplicate reconciliation with complete private Dec 11 register; no incident count or permanent ID assignment.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "status": "needs_recheck",
+            "occurrence": "Two sources report 60-day extension signed December 4; reported county counts conflict and original order not opened.",
+            "occurrence_evidence": "E3",
+            "operational_status": "Reported extension; official scope verification pending.",
+            "first_public_report_timestamp": "2026-12-07 08:37 EST reported posting, not independently verified",
+            "decision": "Hold nonadditive readiness candidate pending original.",
+            "duplicate_check": "No matching EO 26-260 in queue or released readiness additions; linked to existing Isaias history.",
+            "continuity_impact": "Confirm official eligibility and emergency procurement/relief rules; no new outage implied.",
+            "source_urls": [
+              "https://orlandocitizen.com/florida-isaias-emergency-extended-executive-order-26-260/",
+              "https://flvoad.org/status/2026-hurricane-isaias/"
+            ],
+            "last_review": "2026-12-10T13:02:46-05:00",
+            "review_checkpoint": "2026-12-10T13:02:46-05:00",
+            "review_status": "Retrospective lead; primary order and county scope pending."
+          },
+          "review": "Original signed two-page order visually inspected; existence verified. Scope defined by incorporated amendments.",
+          "source_urls": [
+            "https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-260.pdf"
+          ]
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261208-CGI-ADVANTAGE",
@@ -7756,16 +7884,54 @@
       "source_urls": [
         "https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern",
         "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway",
-        "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
+        "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution",
+        "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time",
+        "https://www.kwqc.com/2026/12/11/iowa-payment-system-restored-payroll-processed-gov-reynolds-shares/",
+        "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
+        "https://illinoiscomptroller.gov/state-agencies/agency-support-hub"
       ],
-      "last_review": "2026-12-11T08:49:46-05:00",
-      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "suspected",
       "foreign_warfare_attribution": "none established",
       "status": "qualified_unpublished",
       "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
-      "review_status": "source-bounded; no universal certification"
+      "review_status": "Iowa official restoration corroborated 09:07 CST; Illinois still restricted at 09:52 CST. H2/S4 and unpublished disposition retained.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "operational_status": null,
+            "continuity_impact": null,
+            "root_cause": null,
+            "first_public_report_timestamp": null,
+            "business_relevance": null,
+            "duplicate_check": null,
+            "source_urls": [
+              "https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern",
+              "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway",
+              "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
+            ],
+            "last_review": "2026-12-11T08:49:46-05:00",
+            "review_checkpoint": "2026-12-11T08:49:46-05:00",
+            "review_status": "source-bounded; no universal certification"
+          },
+          "review": "Iowa official restoration corroborated 09:07 CST; Illinois still restricted at 09:52 CST. H2/S4 and unpublished disposition retained.",
+          "source_urls": [
+            "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time",
+            "https://www.kwqc.com/2026/12/11/iowa-payment-system-restored-payroll-processed-gov-reynolds-shares/",
+            "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
+            "https://illinoiscomptroller.gov/state-agencies/agency-support-hub"
+          ]
+        }
+      ],
+      "operational_status": "Recovering: Iowa restored and payroll submitted Dec 11 morning; Illinois SAMS still unavailable at Dec 11 09:52 CST reporting; no national all-clear.",
+      "continuity_impact": "Treasury validate payroll and vendor settlement by state and reconcile delayed disbursements. Iowa payroll submission is not bank posting.",
+      "root_cause": "CGI precautionary shutdown following suspicious activity; initiating access mechanism and final forensic results unresolved.",
+      "first_public_report_timestamp": "December 10 Iowa release; earlier Illinois disclosure chronology retained; earliest exact public time unverified",
+      "business_relevance": "R4",
+      "duplicate_check": "Existing US26-0159, distinct from US26-0156."
     },
     {
       "candidate_id": "US-CAND-20261206-GRANICUS",
@@ -7815,16 +7981,49 @@
       "occurrence": "Operator confirmed unauthorized access and service suspension; no published release compromise evidence; self-hosted out of scope. Dec 5 CI detection not counted as separate incident.",
       "source_urls": [
         "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
-        "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+        "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+        "https://status.hashicorp.com/",
+        "https://status.hashicorp.com/history"
       ],
-      "last_review": "2026-12-11T08:49:46-05:00",
-      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "confirmed",
       "foreign_warfare_attribution": "none established",
       "status": "qualified_unpublished",
       "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
-      "review_status": "source-bounded; no universal certification"
+      "review_status": "Operator recheck; retain H1/S4 and unpublished disposition.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-11T12:58:24-05:00",
+          "previous": {
+            "operational_status": null,
+            "continuity_impact": null,
+            "root_cause": null,
+            "first_public_report_timestamp": null,
+            "business_relevance": null,
+            "duplicate_check": null,
+            "source_urls": [
+              "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
+              "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+            ],
+            "last_review": "2026-12-11T08:49:46-05:00",
+            "review_checkpoint": "2026-12-11T08:49:46-05:00",
+            "review_status": "source-bounded; no universal certification"
+          },
+          "review": "Operator recheck; retain H1/S4 and unpublished disposition.",
+          "source_urls": [
+            "https://status.hashicorp.com/",
+            "https://status.hashicorp.com/history"
+          ]
+        }
+      ],
+      "operational_status": "Provider lists HCP Terraform suspended and HCP Waypoint affected; full restoration not established.",
+      "continuity_impact": "CIO validate deployment/change-management alternatives; published releases and self-hosted products not reported compromised.",
+      "root_cause": "Provider-confirmed unauthorized access; initiating mechanism unresolved.",
+      "first_public_report_timestamp": "Dec 9 11:13 displayed operator history; timezone not explicit; earliest exact timestamp unverified",
+      "business_relevance": "R4",
+      "duplicate_check": "Existing US26-0161; related product and CI investigation not separate."
     },
     {
       "candidate_id": "US-CAND-20261209-EXAMSOFT",
@@ -7926,6 +8125,154 @@
       ],
       "last_review": "2026-12-11T08:49:46-05:00",
       "decision": "Separate readiness record in private checkpoint; nonadditive to incidents; no publication."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "window_status": "dated within 2026-10-13 to 2026-12-11",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/",
+      "source_urls": [
+        "https://status.bandwidth.com/",
+        "https://status.bandwidth.com/history"
+      ],
+      "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
+      "review_status": "Operator notice reviewed; nonadditive.",
+      "decision": "Monitor; reconcile against full morning register before qualification.",
+      "candidate_id": "US-CAND-20261211-BW-DETROIT-340",
+      "event_name": "Bandwidth Detroit/Southfield MI local market impairment",
+      "event_date_local": "2026-12-11 00:53 EST",
+      "first_public_report_timestamp": "2026-12-11 00:53 EST first operator notice",
+      "region": "Midwest",
+      "location": "Detroit/Southfield, Michigan",
+      "occurrence": "Potential call impact; observed recovery 05:08 EST; carrier finishing repairs.",
+      "operational_status": "Recovering at 05:08 EST; formal resolution unverified.",
+      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "window_status": "dated within 2026-10-13 to 2026-12-11",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/",
+      "source_urls": [
+        "https://status.bandwidth.com/",
+        "https://status.bandwidth.com/history"
+      ],
+      "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
+      "review_status": "Operator notice reviewed; nonadditive.",
+      "decision": "Monitor; reconcile against full morning register before qualification.",
+      "candidate_id": "US-CAND-20261210-BW-ROCKYMOUNT-951",
+      "event_name": "Bandwidth Rocky Mount NC local market impairment",
+      "event_date_local": "2026-12-10 13:46 EST",
+      "first_public_report_timestamp": "2026-12-10 13:46 EST first operator notice",
+      "region": "Southeast",
+      "location": "Rocky Mount, North Carolina",
+      "occurrence": "Potential call impairment; cause identified; repair continuing Dec 11 04:55 EST.",
+      "operational_status": "Degraded at last dated notice; current status unverified.",
+      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "window_status": "dated within 2026-10-13 to 2026-12-11",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/",
+      "source_urls": [
+        "https://status.bandwidth.com/",
+        "https://status.bandwidth.com/history"
+      ],
+      "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
+      "review_status": "Operator notice reviewed; nonadditive.",
+      "decision": "Monitor; reconcile against full morning register before qualification.",
+      "candidate_id": "US-CAND-20261211-BW-RICHMOND-248",
+      "event_name": "Bandwidth Richmond VA local market impairment",
+      "event_date_local": "2026-12-11 01:34 EST",
+      "first_public_report_timestamp": "2026-12-11 01:34 EST first operator notice",
+      "region": "Southeast",
+      "location": "Richmond, Virginia",
+      "occurrence": "Provider confirms repair and restoration 02:25 EST.",
+      "operational_status": "Resolved Dec 11 02:25 EST.",
+      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
+      "last_review": "2026-12-11T12:58:24-05:00",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "window_status": "dated within 2026-10-13 to 2026-12-11",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/",
+      "source_urls": [
+        "https://status.bandwidth.com/",
+        "https://status.bandwidth.com/history"
+      ],
+      "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
+      "review_status": "Operator notice reviewed; nonadditive.",
+      "decision": "Monitor; reconcile against full morning register before qualification.",
+      "candidate_id": "US-CAND-20261210-BW-OKC-536",
+      "event_name": "Bandwidth Oklahoma City OK local market impairment (Dec 10)",
+      "event_date_local": "2026-12-10 01:38 EST",
+      "first_public_report_timestamp": "2026-12-10 01:38 EST first operator notice",
+      "region": "South/Central",
+      "location": "Oklahoma City, Oklahoma",
+      "occurrence": "Carrier repair confirmed Dec 10 09:09 EST.",
+      "operational_status": "Resolved Dec 10 09:09 EST.",
+      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
     }
   ],
   "scan_log": [
@@ -9191,28 +9538,95 @@
       "eligibility_hold": "US26-0094: October 12 residual recovery; October 16 retrospective security confirmation insufficient to certify Oct 13+ operational overlap. Retained nonadditively, not verified age-off.",
       "reconciliation": "126 + 8 qualifying historical/post-cutoff discoveries - 1 eligibility hold = 133 provisional incidents; 127 dated operational references, 6 older overlaps; 12 date-limited, 18 readiness, 4 strategic. Both structured matrices sum 133.",
       "decision": "Private checkpoint saved; no current issue publication; prior release and European files untouched."
+    },
+    {
+      "scan_date": "2026-12-11",
+      "scan_time": "2026-12-11T12:58:24-05:00",
+      "discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
+      "window": "2026-10-13 through 2026-12-11 inclusive; no queue age-offs",
+      "baseline": "Dec 10 published 95-page PDF recovered via private Drive and screened; manifest/homepage agree 126 incidents, 08:11:02 EST cutoff. Dec 11 08:49:46 EST private checkpoint 133 provisional, eight qualified unpublished additions, one eligibility hold. Complete private register not recovered; no revised certified total.",
+      "lookback": "Prior 72-hour and seven-day operator/category retrospective queries attempted; bounded; individual source timestamps not captured.",
+      "coverage": "NC all 18 sectors and seven regions",
+      "sector_coverage": {
+        "10": "Partial Monadnock reporting and HHS press room.",
+        "11": "NC broad industrial queries; no new independent case verification.",
+        "12": "NC FSIS inaccessible; recall searches incomplete.",
+        "13": "NC NRC landing page and PHMSA newsroom; no case-level releases.",
+        "14": "NC broad fire/closure queries; no new verified case.",
+        "15": "Partial Iowa, Illinois, Cook County; other jurisdictions incomplete.",
+        "16": "Partial signed Florida order, emergency queries; FEMA inaccessible, RedSky shell.",
+        "17": "NC no direct defense-specific source review.",
+        "18": "Partial regional emergency/weather queries; no exhaustive sweep.",
+        "01": "Partial WAPA Dec 8/10, Guam Dec 9, SNG listings Dec 8–11, PHMSA newsroom; case details and utility histories incomplete.",
+        "02": "Partial secondary advisory and dispatch searches; individual utility verification incomplete.",
+        "03": "NC nuclear event index inaccessible.",
+        "04": "Partial Bandwidth current/past Dec 4–11; Twilio and RedSky history shells; incomplete PSAP coverage.",
+        "05": "Partial HashiCorp, DonorPerfect, CGI, Google Cloud; CISA inaccessible; AWS refresh after checkpoint not used as current evidence.",
+        "06": "Partial public payment processing; Stripe loading shell; private provider histories incomplete.",
+        "07": "NC FAA dynamic shell; broad query; signed advisories not recovered.",
+        "08": "NC Coast Guard archive inaccessible; NRC homepage only, spreadsheet not examined.",
+        "09": "Partial Surfliner and Brightline; BNSF archive inaccessible; CSX history not examined."
+      },
+      "region_coverage": {
+        "Northeast": "Partial NH, NY and PA searches; other states incomplete.",
+        "Southeast": "Partial Florida signed order, NC/VA telecom, GA secondary lead.",
+        "Midwest": "Partial Iowa, Illinois, Cook County, Detroit.",
+        "South/Central": "Partial OKC, Texas water leads; utility/pipeline coverage incomplete.",
+        "West": "Partial Surfliner, WA flood lead; AK/HI not independently reviewed.",
+        "National": "Partial cloud/telecom/federal searches; inaccessible histories.",
+        "Territories": "Partial WAPA and Guam; PR inconclusive, CNMI and American Samoa unassessed."
+      },
+      "updated_candidates": [
+        "US-CAND-20261208-CGI-ADVANTAGE",
+        "US26-0115",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261118-VI-STT-STJ",
+        "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+        "US-CAND-20261209-HASHICORP",
+        "US-CAND-20261204-FL-EO26260"
+      ],
+      "new_candidates": [
+        "US-CAND-20261211-BW-DETROIT-340",
+        "US-CAND-20261210-BW-ROCKYMOUNT-951",
+        "US-CAND-20261211-BW-RICHMOND-248",
+        "US-CAND-20261210-BW-OKC-536"
+      ],
+      "historical_discoveries": "Florida primary order and DonorPerfect Dec 8 restoration recovered; no new qualifying incident established.",
+      "publication_gap": "Dec 11 absent from manifest and public homepage; 133 private checkpoint vs Dec 10 published 126; map/Word/PDF/visual/release gates unverified.",
+      "decision": "No publication, email, manifest, map or Europe changes. Carry forward material restorations and Florida readiness verification; monitor telecom watches."
     }
   ],
   "latest_review": {
     "date": "2026-12-11",
-    "checkpoint": "2026-12-11T08:49:46-05:00",
-    "qualified_unpublished": 8,
-    "status": "private structured reconciliation QA_PENDING; not published",
+    "checkpoint": "2026-12-11T12:58:24-05:00",
     "prior_review": {
-      "date": "2026-12-10",
-      "checkpoint": "2026-12-10T13:02:46-05:00",
-      "qualified_unpublished": 2,
-      "status": "afternoon partial exception scan; no publication",
+      "date": "2026-12-11",
+      "checkpoint": "2026-12-11T08:49:46-05:00",
+      "qualified_unpublished": 8,
+      "status": "private structured reconciliation QA_PENDING; not published",
       "prior_review": {
         "date": "2026-12-10",
-        "checkpoint": "2026-12-10T08:08:40-05:00",
-        "qualified_unpublished": 0,
-        "status": "source-bounded release verified; underlying evidence limitations retained"
+        "checkpoint": "2026-12-10T13:02:46-05:00",
+        "qualified_unpublished": 2,
+        "status": "afternoon partial exception scan; no publication",
+        "prior_review": {
+          "date": "2026-12-10",
+          "checkpoint": "2026-12-10T08:08:40-05:00",
+          "qualified_unpublished": 0,
+          "status": "source-bounded release verified; underlying evidence limitations retained"
+        },
+        "additions": 4,
+        "updates": 6
       },
-      "additions": 4,
-      "updates": 6
+      "working_incident_count": 133
     },
-    "working_incident_count": 133
+    "status": "afternoon bounded exception scan; publication gap remains; no release",
+    "additions": 4,
+    "updates": 7,
+    "qualified_unpublished": 8,
+    "qualified_readiness_pending": 1,
+    "working_incident_count": 133,
+    "working_count_qualification": "morning checkpoint only; not recertified"
   },
   "latest_release": {
     "issue_date": "2026-12-10",
