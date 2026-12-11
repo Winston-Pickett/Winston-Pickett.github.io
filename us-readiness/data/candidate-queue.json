@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-10T13:02:46-05:00",
+  "updated_at": "2026-12-11T08:49:46-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -7547,18 +7547,18 @@
       "incident_id": null
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0157",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-10T13:02:46-05:00",
-      "review_checkpoint": "2026-12-10T13:02:46-05:00",
-      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
-      "malicious_evidence": "none established in reviewed evidence",
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261209-IN-CSP-FIRE",
-      "event_name": "CSP Huntington manufacturing plant fire and production suspension",
-      "event_date_local": "2026-12-09 approximately 10:30 EST (15:30 UTC)",
+      "event_name": "CSP Huntington manufacturing plant fire",
+      "event_date_local": "2026-12-09",
       "first_public_report_timestamp": "2026-12-09 18:13 EST (23:13 UTC), earliest recovered issuer release; earlier local reports not established",
       "first_public_source": "https://www.prnewswire.com/news-releases/statement-regarding-the-fire-at-the-csp-facility-in-huntington-indiana-302962587.html",
       "source_urls": [
@@ -7575,27 +7575,40 @@
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
       "status": "qualified_unpublished",
-      "occurrence": "Manufacturer confirms fire, evacuation, extinguishment and suspension of production until damage evaluation and safety inspections completed; no reported injuries. Yahoo republication is same issuer, not independent corroboration.",
+      "occurrence": "Issuer confirms suspended production pending safety inspections; cause unresolved and restart unverified.",
       "root_cause": "Under investigation; initiating cause unverified.",
       "operational_status": "Production suspended at December 9 issuer statement; restart unverified.",
       "continuity_impact": "Procurement/COO verify order coverage, inventory and approved alternate supply; CFO quantify actual expediting, idle time and interruption exposure. Stand down on supplier-confirmed restart and shipment validation.",
       "duplicate_check": "No Huntington CSP fire matched in 174-record queue or recovered Dec 10 full structured register; distinct from other industrial fire cases.",
-      "review_status": "Issuer release reviewed; historical pre-cutoff omission. S3 provisional based on explicit production suspension.",
-      "decision": "Integrate into next validated master; allocate permanent ID after reconciliation; do not publish."
+      "review_status": "source-bounded; no universal certification",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "prior_review_history": [
+        {
+          "last_review": "2026-12-10T13:02:46-05:00",
+          "status": "qualified_unpublished",
+          "occurrence": "Manufacturer confirms fire, evacuation, extinguishment and suspension of production until damage evaluation and safety inspections completed; no reported injuries. Yahoo republication is same issuer, not independent corroboration.",
+          "decision": "Integrate into next validated master; allocate permanent ID after reconciliation; do not publish.",
+          "source_urls": [
+            "https://www.prnewswire.com/news-releases/statement-regarding-the-fire-at-the-csp-facility-in-huntington-indiana-302962587.html",
+            "https://finance.yahoo.com/technology/articles/statement-regarding-fire-csp-facility-231300535.html"
+          ],
+          "incident_id": null
+        }
+      ]
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0158",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-10T13:02:46-05:00",
-      "review_checkpoint": "2026-12-10T13:02:46-05:00",
-      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
-      "malicious_evidence": "none established in reviewed evidence",
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261209-CA-SANJOSE-WAREHOUSE",
-      "event_name": "San Jose multi-tenant warehouse fire and road closures",
-      "event_date_local": "2026-12-09 about 11:49 PST (14:49 EST; 19:49 UTC)",
+      "event_name": "San Jose multitenant warehouse fire",
+      "event_date_local": "2026-12-09",
       "first_public_report_timestamp": "2026-12-09 (earliest recovered date; CBS page updated 14:29 PST; initial posting time unverified)",
       "first_public_source": "https://www.cbsnews.com/sanfrancisco/news/san-jose-structure-fire-south-10th-street/",
       "source_urls": [
@@ -7613,50 +7626,79 @@
       "occurrence_evidence": "E3",
       "business_relevance": "R3",
       "status": "qualified_unpublished",
-      "occurrence": "Multiple local reports quote fire department: woodworking occupancy fire spread to adjoining tenant units in same warehouse, road closures and smoke precautions. Fire under control approximately 15:30 PST December 9; no reported injuries.",
+      "occurrence": "Fire department-attributed coverage reports affected adjacent units, roads restricted; fire controlled; tenant restart unknown.",
       "root_cause": "Initiating cause unknown; no verified malicious evidence.",
       "operational_status": "Fire controlled; tenant occupancy, road reopening and business restart unverified.",
       "continuity_impact": "Facilities and risk verify safe access, inventory and property coverage; quantify actual business interruption and temporary relocation; no audited losses.",
       "duplicate_check": "No matching San Jose warehouse occurrence in queue or December 10 full structured register; distinct from Los Angeles commercial fire US26-0148 and other warehouse events.",
-      "review_status": "Corroborating local reports quoting authorities; direct original incident bulletin not recovered. Historical pre-cutoff omission.",
-      "decision": "Integrate after morning reconciliation; no permanent ID until cross-edition check."
+      "review_status": "source-bounded; no universal certification",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "prior_review_history": [
+        {
+          "last_review": "2026-12-10T13:02:46-05:00",
+          "status": "qualified_unpublished",
+          "occurrence": "Multiple local reports quote fire department: woodworking occupancy fire spread to adjoining tenant units in same warehouse, road closures and smoke precautions. Fire under control approximately 15:30 PST December 9; no reported injuries.",
+          "decision": "Integrate after morning reconciliation; no permanent ID until cross-edition check.",
+          "source_urls": [
+            "https://www.cbsnews.com/sanfrancisco/news/san-jose-structure-fire-south-10th-street/",
+            "https://www.sfgate.com/news/bayarea/article/sj-update-5-alarm-warehouse-fire-under-control-22573507.php",
+            "https://www.sfchronicle.com/bayarea/article/fire-erupts-in-san-jose-warehouse-22573400.php"
+          ],
+          "incident_id": null
+        }
+      ]
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-0163",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-10T13:02:46-05:00",
-      "review_checkpoint": "2026-12-10T13:02:46-05:00",
-      "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
-      "malicious_evidence": "none established in reviewed evidence",
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261209-WA-POWER-RENEWED",
-      "event_name": "Washington renewed electricity outage snapshots",
-      "event_date_local": "December 9 evening through December 10 PST; separate onset not confirmed",
+      "event_name": "Western Washington windstorm power interruption",
+      "event_date_local": "2026-12-10",
       "first_public_report_timestamp": "2026-12-10 tracker page; exact initial posting unknown",
       "first_public_source": "https://theoutagedesk.com/storms/washington-2026-12-10/",
       "source_urls": [
         "https://theoutagedesk.com/storms/washington-2026-12-10/",
-        "https://massoutage.com/washington/jefferson-county"
+        "https://massoutage.com/washington/jefferson-county",
+        "https://www.pse.com/en/outage/alerts-and-advisories",
+        "https://mynorthwest.com/pacific-northwest-weather/wa-power-outage/4310544"
       ],
       "region": "West",
-      "location": "Washington",
+      "location": "Puget Sound Energy service area",
       "primary_sector": "01",
-      "primary_mechanism": "15",
+      "primary_mechanism": "11",
       "register_class": "incident",
-      "proposed_class": "D2",
-      "severity": "NR",
-      "occurrence_evidence": "E5",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "occurrence_evidence": "E2",
       "business_relevance": "R2",
-      "status": "needs_recheck",
-      "occurrence": "Secondary tracker reports 14,509 accounts at 01:48 PST Dec 10 in its tracked subset; another tracker has conflicting coverage. Direct utility attribution and distinct event boundaries unverified.",
+      "status": "qualified_unpublished",
+      "occurrence": "PSE storm notice and local operator interview support Dec 10 wind-related outage and recovery. Separate service episode from US26-0154; no addition of tracker aggregates.",
       "root_cause": "Unknown; weather and utility equipment reported by tracker only.",
       "operational_status": "Secondary snapshots suggest outages; no operator confirmation of current footprint.",
       "continuity_impact": "Verify actual facility power, utility restoration and backup arrangements; no additive count.",
       "duplicate_check": "Potential overlap US26-0154 and prior Washington weather records; keep uncounted pending causal and operator reconciliation.",
-      "review_status": "Secondary source only; scope not validated.",
-      "decision": "Hold nonadditive; seek primary notice."
+      "review_status": "source-bounded; no universal certification",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "prior_review_history": [
+        {
+          "last_review": "2026-12-10T13:02:46-05:00",
+          "status": "needs_recheck",
+          "occurrence": "Secondary tracker reports 14,509 accounts at 01:48 PST Dec 10 in its tracked subset; another tracker has conflicting coverage. Direct utility attribution and distinct event boundaries unverified.",
+          "decision": "Hold nonadditive; seek primary notice.",
+          "source_urls": [
+            "https://theoutagedesk.com/storms/washington-2026-12-10/",
+            "https://massoutage.com/washington/jefferson-county"
+          ],
+          "incident_id": null
+        }
+      ]
     },
     {
       "incident_id": null,
@@ -7694,6 +7736,196 @@
       "duplicate_check": "No matching EO 26-260 in queue or released readiness additions; linked to existing Isaias history.",
       "review_status": "Retrospective lead; primary order and county scope pending.",
       "decision": "Hold nonadditive readiness candidate pending original."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-CGI-ADVANTAGE",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "incident_id": "US26-0159",
+      "event_name": "CGI hosted state accounting and payroll interruption",
+      "event_date_local": "2026-12-08",
+      "region": "National",
+      "location": "Illinois, Iowa and other states",
+      "primary_sector": "05",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S4",
+      "occurrence_evidence": "E2",
+      "occurrence": "Government notices confirm protective shutdown, restoration underway, no data leak evidence; payroll delay estimate is conditional. Separate from US26-0156 on available evidence.",
+      "source_urls": [
+        "https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern",
+        "https://illinoiscomptroller.gov/newsroom/press-releases/sams-restoration-underway",
+        "https://governor.iowa.gov/press-release/2026-12-10/state-iowa-payment-processing-system-taken-offline-cgi-out-abundance-caution"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "suspected",
+      "foreign_warfare_attribution": "none established",
+      "status": "qualified_unpublished",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "review_status": "source-bounded; no universal certification"
+    },
+    {
+      "candidate_id": "US-CAND-20261206-GRANICUS",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "incident_id": "US26-0160",
+      "event_name": "Granicus Legistar/InSite disruption",
+      "event_date_local": "2026-12-06",
+      "region": "National",
+      "location": "U.S. municipal customers",
+      "primary_sector": "05",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "occurrence": "Municipal agenda outage, operator restored both platforms Dec 8; suspected malicious nature preliminary; subsequent product degradation not double counted.",
+      "source_urls": [
+        "https://www.corpuschristitx.gov/news/posts/city-of-corpus-christi-advises-residents-of-temporary-outage-affecting-online-meeting-agendas/",
+        "https://status.granicus.com/incidents/xfs57xtv43jv",
+        "https://dysruptionhub.com/granicus-meeting-records-cyber-outage/"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "suspected",
+      "foreign_warfare_attribution": "none established",
+      "status": "qualified_unpublished",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "review_status": "source-bounded; no universal certification"
+    },
+    {
+      "candidate_id": "US-CAND-20261209-HASHICORP",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "incident_id": "US26-0161",
+      "event_name": "HashiCorp HCP Terraform cloud cyber incident",
+      "event_date_local": "2026-12-09",
+      "region": "National",
+      "location": "U.S. enterprise customers / hosted service",
+      "primary_sector": "05",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H1",
+      "severity": "S4",
+      "occurrence_evidence": "E2",
+      "occurrence": "Operator confirmed unauthorized access and service suspension; no published release compromise evidence; self-hosted out of scope. Dec 5 CI detection not counted as separate incident.",
+      "source_urls": [
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
+        "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "confirmed",
+      "foreign_warfare_attribution": "none established",
+      "status": "qualified_unpublished",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "review_status": "source-bounded; no universal certification"
+    },
+    {
+      "candidate_id": "US-CAND-20261209-EXAMSOFT",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "incident_id": "US26-0162",
+      "event_name": "ExamSoft exam portal interruption",
+      "event_date_local": "2026-12-09",
+      "region": "National",
+      "location": "U.S. examination users, including New York",
+      "primary_sector": "05",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "occurrence": "NY licensing authority documents deadline impact; secondary report describes investigation into unauthorized activity; actor and full restoration unverified.",
+      "source_urls": [
+        "https://www.nybarexam.org/",
+        "https://dysruptionhub.com/examsoft-cyber-incident-exam-outage/"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "suspected",
+      "foreign_warfare_attribution": "none established",
+      "status": "qualified_unpublished",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "review_status": "source-bounded; no universal certification"
+    },
+    {
+      "candidate_id": "US-CAND-20261210-CA-BART",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "incident_id": "US26-0164",
+      "event_name": "BART Colma-SFO service suspension",
+      "event_date_local": "2026-12-10",
+      "region": "West",
+      "location": "San Bruno, California",
+      "primary_sector": "09",
+      "primary_mechanism": "8",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "occurrence": "Agency-attributed coverage cites utility transformer issue; through service resumed, station bypassed at last report.",
+      "source_urls": [
+        "https://www.sfgate.com/news/bayarea/article/regional-update-bart-service-resumes-between-22575681.php"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "review_checkpoint": "2026-12-11T08:49:46-05:00",
+      "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "status": "qualified_unpublished",
+      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "review_status": "source-bounded; no universal certification"
+    },
+    {
+      "candidate_id": "US-CAND-20261130-ICAHN-DISCLOSURE",
+      "incident_id": "US26-0165",
+      "event_name": "Icahn research application cybersecurity disclosure",
+      "event_date_local": "unknown; November 30 discovery reference",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "region": "Northeast",
+      "location": "New York, New York",
+      "primary_sector": "10",
+      "primary_mechanism": "4",
+      "register_class": "date_limited",
+      "status": "needs_recheck",
+      "proposed_class": "H1",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "occurrence": "Institution disclosed unauthorized access to research application, possible file copying and application removal. No clinical system impact reported.",
+      "source_urls": [
+        "https://icahn.mssm.edu/about/data-privacy-notice"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "decision": "Nonadditive: no verified onset or material in-window operational effect. Preserve ID and evidence."
+    },
+    {
+      "candidate_id": "US-CAND-20261210-REDSKY-NATIONAL-RELAY",
+      "incident_id": "US26-RDY-REDSKY-2026-12-10-NRC",
+      "event_name": "RedSky National Relay Center fallback",
+      "event_date_local": "2026-12-10",
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "region": "National",
+      "location": "National relay routing",
+      "primary_sector": "16",
+      "register_class": "readiness",
+      "status": "watch_only",
+      "occurrence_evidence": "E2",
+      "occurrence": "Some calls routed to relay instead of normal route because of third-party service issue. Resolved Dec 11 01:07 EST per carrier; no failed calls confirmed.",
+      "source_urls": [
+        "https://redskytechnologies.statuspage.io/",
+        "https://redskytechnologies.statuspage.io/history"
+      ],
+      "last_review": "2026-12-11T08:49:46-05:00",
+      "decision": "Separate readiness record in private checkpoint; nonadditive to incidents; no publication."
     }
   ],
   "scan_log": [
@@ -8939,21 +9171,48 @@
         "US-CAND-20261208-WA-OLYMPIC-POWER"
       ],
       "decision": "Two qualified incident candidates, two nonadditive new leads; six existing records updated; no public reissue, email or Europe changes. Map gate remains controlling for next release; no map certification performed."
+    },
+    {
+      "scan_date": "2026-12-11",
+      "scan_time": "2026-12-11T08:49:46-05:00",
+      "window": "2026-10-13 through 2026-12-11 inclusive",
+      "baseline": "Dec 10 validated 126-incident register and 95-page publication; source-bounded checkpoint, all 150 prior record IDs preserved",
+      "coverage": "NC; primary government, operator and issuer notices and local reports opened; targeted DOE, PHMSA, HHS, NTSB; CISA/FEMA inaccessible; FAA, Bandwidth dynamic history and SEC/NRC/territory, emergency declaration and full 18-sector coverage incomplete. No national all-clear.",
+      "additions": [
+        "US26-0157",
+        "US26-0158",
+        "US26-0159",
+        "US26-0160",
+        "US26-0161",
+        "US26-0162",
+        "US26-0163",
+        "US26-0164"
+      ],
+      "eligibility_hold": "US26-0094: October 12 residual recovery; October 16 retrospective security confirmation insufficient to certify Oct 13+ operational overlap. Retained nonadditively, not verified age-off.",
+      "reconciliation": "126 + 8 qualifying historical/post-cutoff discoveries - 1 eligibility hold = 133 provisional incidents; 127 dated operational references, 6 older overlaps; 12 date-limited, 18 readiness, 4 strategic. Both structured matrices sum 133.",
+      "decision": "Private checkpoint saved; no current issue publication; prior release and European files untouched."
     }
   ],
   "latest_review": {
-    "date": "2026-12-10",
-    "checkpoint": "2026-12-10T13:02:46-05:00",
-    "qualified_unpublished": 2,
-    "status": "afternoon partial exception scan; no publication",
+    "date": "2026-12-11",
+    "checkpoint": "2026-12-11T08:49:46-05:00",
+    "qualified_unpublished": 8,
+    "status": "private structured reconciliation QA_PENDING; not published",
     "prior_review": {
       "date": "2026-12-10",
-      "checkpoint": "2026-12-10T08:08:40-05:00",
-      "qualified_unpublished": 0,
-      "status": "source-bounded release verified; underlying evidence limitations retained"
+      "checkpoint": "2026-12-10T13:02:46-05:00",
+      "qualified_unpublished": 2,
+      "status": "afternoon partial exception scan; no publication",
+      "prior_review": {
+        "date": "2026-12-10",
+        "checkpoint": "2026-12-10T08:08:40-05:00",
+        "qualified_unpublished": 0,
+        "status": "source-bounded release verified; underlying evidence limitations retained"
+      },
+      "additions": 4,
+      "updates": 6
     },
-    "additions": 4,
-    "updates": 6
+    "working_incident_count": 133
   },
   "latest_release": {
     "issue_date": "2026-12-10",
