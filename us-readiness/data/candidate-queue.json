@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T12:58:24-05:00",
+  "updated_at": "2026-12-12T08:17:52-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -4885,7 +4885,7 @@
       "first_discovery_time": "December 4 recovery; individual discovery timestamps unavailable",
       "status": "published",
       "decision": "Retrospective inclusion in R4; operational reference not necessarily onset",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-12T08:17:52-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
@@ -4894,9 +4894,19 @@
           "review_time": "2026-12-04T15:17:07-05:00",
           "prior_status": "qualified_unpublished",
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        },
+        {
+          "date": "2026-12-12T08:17:52-05:00",
+          "previous_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+          "review": "Dec 9 bulletin confirms outage, alternate comment procedures and certain deadline extensions.",
+          "source": "https://content.govdelivery.com/accounts/TXTCEQ/bulletins/435c781"
         }
       ],
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "source_urls": [
+        "https://content.govdelivery.com/accounts/TXTCEQ/bulletins/435c781"
+      ],
+      "latest_operational_review": "Dec 9 bulletin confirms outage, alternate comment procedures and certain deadline extensions."
     },
     {
       "candidate_id": "US26-0113",
@@ -5540,7 +5550,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-12T08:17:52-05:00",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5630,7 +5640,16 @@
       "latest_review_sources": [
         "https://status.donorperfect.com/"
       ],
-      "review_status": "Historical restoration Dec 8, not new attack; crowdfunding resolution timestamp inconsistent, not assigned."
+      "review_status": "Historical restoration Dec 8, not new attack; crowdfunding resolution timestamp inconsistent, not assigned.",
+      "review_history": [
+        {
+          "date": "2026-12-12T08:17:52-05:00",
+          "previous_review": "2026-12-11T12:58:24-05:00",
+          "review": "Dec 8 operator confirms additional integrations restored; mobile recovery not verified.",
+          "source": "https://status.donorperfect.com/"
+        }
+      ],
+      "latest_operational_review": "Dec 8 operator confirms additional integrations restored; mobile recovery not verified."
     },
     {
       "first_discovery_date": "2026-12-05",
@@ -7439,7 +7458,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-10T13:02:46-05:00",
+      "last_review": "2026-12-12T08:17:52-05:00",
       "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-MULTISTATE-UI",
@@ -7462,7 +7481,8 @@
         "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
         "https://www.dllr.state.md.us/unemployment-insurance/",
         "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
-        "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+        "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+        "https://governor.maryland.gov/media/1165"
       ],
       "occurrence": "AP and Reuters report protective portal shutdowns; AP attributes 17 targeted and seven taken offline to unnamed official; AP observed nine unavailable and Reuters observed eight, at different times. Maryland indexed official notice describes suspension of new claims and employer account access; directly opened version does not reproduce banner. Wisconsin spokesperson reports ongoing claims processing. Do not infer statewide or national payment stoppage.",
       "root_cause": "Suspected cyber activity; common mechanism, use of AI, initiating date and perpetrator not independently established.",
@@ -7498,7 +7518,16 @@
         }
       ],
       "first_public_report_timestamp": "2026-12-09 18:50 EST earliest recovered Washington Post report; earlier state notices not resolved",
-      "review_status": "Post-cutoff ABC report and DOL OIG attributed statement confirm ongoing multi-state disruption; retain grouped H2/S4, no proven common onset or actor."
+      "review_status": "Post-cutoff ABC report and DOL OIG attributed statement confirm ongoing multi-state disruption; retain grouped H2/S4, no proven common onset or actor.",
+      "review_history": [
+        {
+          "date": "2026-12-12T08:17:52-05:00",
+          "previous_review": "2026-12-10T13:02:46-05:00",
+          "review": "Maryland Dec 11 emergency declaration confirms continuing UI interruption; official characterization not independent attribution.",
+          "source": "https://governor.maryland.gov/media/1165"
+        }
+      ],
+      "latest_operational_review": "Maryland Dec 11 emergency declaration confirms continuing UI interruption; official characterization not independent attribution."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -7802,11 +7831,11 @@
       ]
     },
     {
-      "incident_id": null,
+      "incident_id": "US26-RDY-FL-EO26-260",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-12T08:17:52-05:00",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
       "malicious_evidence": "none established in reviewed evidence",
@@ -7837,7 +7866,7 @@
       "continuity_impact": "Verify emergency relief and administrative authority; no new operational loss implied.",
       "duplicate_check": "Promoted in place; reconcile against morning readiness register and prior hurricane records.",
       "review_status": "Original signed two-page order visually inspected; existence verified. Scope defined by incorporated amendments.",
-      "decision": "Qualify separate readiness candidate subject to duplicate reconciliation with complete private Dec 11 register; no incident count or permanent ID assignment.",
+      "decision": "Integrated privately as readiness; no incident or new storm onset.",
       "exception_revision_history": [
         {
           "review_checkpoint": "2026-12-11T12:58:24-05:00",
@@ -7890,7 +7919,7 @@
         "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
         "https://illinoiscomptroller.gov/state-agencies/agency-support-hub"
       ],
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-12T08:17:52-05:00",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "suspected",
@@ -7931,7 +7960,16 @@
       "root_cause": "CGI precautionary shutdown following suspicious activity; initiating access mechanism and final forensic results unresolved.",
       "first_public_report_timestamp": "December 10 Iowa release; earlier Illinois disclosure chronology retained; earliest exact public time unverified",
       "business_relevance": "R4",
-      "duplicate_check": "Existing US26-0159, distinct from US26-0156."
+      "duplicate_check": "Existing US26-0159, distinct from US26-0156.",
+      "review_history": [
+        {
+          "date": "2026-12-12T08:17:52-05:00",
+          "previous_review": "2026-12-11T12:58:24-05:00",
+          "review": "Iowa processing restored and payroll submitted Dec 11; Illinois restoration in progress at last report.",
+          "source": "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time"
+        }
+      ],
+      "latest_operational_review": "Iowa processing restored and payroll submitted Dec 11; Illinois restoration in progress at last report."
     },
     {
       "candidate_id": "US-CAND-20261206-GRANICUS",
@@ -8273,6 +8311,253 @@
       "occurrence": "Carrier repair confirmed Dec 10 09:09 EST.",
       "operational_status": "Resolved Dec 10 09:09 EST.",
       "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
+    },
+    {
+      "candidate_id": "US-CAND-20261203-PRINCIPAL",
+      "incident_id": "US26-0166",
+      "event_name": "Principal Financial retirement platform interruption",
+      "event_date_local": "Dec 2 suspicious activity; Dec 3 precautionary shutdown; Dec 11 filing",
+      "region": "National",
+      "location": "National",
+      "primary_sector": "06",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S4",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "occurrence": "Partial restoration; customer transaction restrictions independently reported. No confirmed actor or exfiltration; issuer does not expect material corporate impact.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
+        "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185"
+      ],
+      "first_public_source": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+    },
+    {
+      "candidate_id": "US-CAND-20261209-BEEBE",
+      "incident_id": "US26-0167",
+      "event_name": "Beebe Healthcare cybersecurity incident",
+      "event_date_local": "Dec 9 detection; Dec 11 clinical normal, limited disruption acknowledged",
+      "region": "Northeast",
+      "location": "Delaware",
+      "primary_sector": "10",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "occurrence": "Investigation continues; no confirmed data removal; precise initiating onset unknown.",
+      "source_urls": [
+        "https://www.beebehealthcare.org/news-release/beebe-healthcare-provides-community-update-cybersecurity-incident"
+      ],
+      "first_public_source": "https://www.beebehealthcare.org/news-release/beebe-healthcare-provides-community-update-cybersecurity-incident",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+    },
+    {
+      "candidate_id": "US-CAND-20261210-VIMO",
+      "incident_id": "US26-0168",
+      "event_name": "Vimo multistate health insurance marketplace disruption",
+      "event_date_local": "Dec 10 vendor notice; Dec 11 state reports",
+      "region": "National",
+      "location": "Illinois and Pennsylvania",
+      "primary_sector": "05",
+      "primary_mechanism": "4",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S4",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "occurrence": "Common vendor service impairment; deadline extensions confirmed. Restoration and attribution unresolved.",
+      "source_urls": [
+        "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
+        "https://agency.pennie.com/pennies-open-enrollment-deadline-has-been-extended-for-2027-coverage-until-december-22/",
+        "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292"
+      ],
+      "first_public_source": "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+    },
+    {
+      "candidate_id": "US-CAND-20261206-NBP-GARVIN",
+      "incident_id": null,
+      "event_name": "Northern Border pipeline equipment failure",
+      "event_date_local": "Dec 6 gas day; Dec 11 refiling",
+      "region": "Midwest",
+      "location": "Northern Border corridor",
+      "primary_sector": "01",
+      "primary_mechanism": "8",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "NR",
+      "occurrence_evidence": "E3",
+      "status": "needs_recheck",
+      "occurrence": "Republished operator notices indicate nomination restriction; original notice and material delivery impact not established.",
+      "source_urls": [
+        "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
+        "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26409008-r1.html"
+      ],
+      "first_public_source": "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Nonadditive pending qualification; no incident ID assigned."
+    },
+    {
+      "candidate_id": "US-CAND-20261211-MD-EO",
+      "incident_id": "US26-RDY-MD-EO-2026-12-11",
+      "event_name": "Maryland cyber emergency declaration",
+      "event_date_local": "Dec 11",
+      "region": "Northeast",
+      "location": "Maryland",
+      "primary_sector": "16",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "occurrence": "Emergency authority and National Guard assistance; separate readiness linked to existing UI disruption, no new incident.",
+      "source_urls": [
+        "https://governor.maryland.gov/media/1165"
+      ],
+      "first_public_source": "https://governor.maryland.gov/media/1165",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+    },
+    {
+      "candidate_id": "US-CAND-20261211-DOE-54",
+      "incident_id": "US26-RDY-DOE-202-26-54",
+      "event_name": "DOE Centralia generation availability order",
+      "event_date_local": "Dec 11; effective Dec 12",
+      "region": "West",
+      "location": "Washington",
+      "primary_sector": "01",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "occurrence": "Protective generation availability direction through Mar 11; not verified service interruption.",
+      "source_urls": [
+        "https://www.energy.gov/ceser/federal-power-act-section-202c-transalta-order-no-202-26-54"
+      ],
+      "first_public_source": "https://www.energy.gov/ceser/federal-power-act-section-202c-transalta-order-no-202-26-54",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+    },
+    {
+      "candidate_id": "US-CAND-20261211-NSPM19",
+      "incident_id": "US26-STR-NSPM19-2026-12-11",
+      "event_name": "Federal cyber inventory and risk assessment direction",
+      "event_date_local": "Dec 11",
+      "region": "National",
+      "location": "National",
+      "primary_sector": "15",
+      "primary_mechanism": "NA",
+      "register_class": "strategic",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "occurrence": "Policy direction; implementation not verified; nonincident.",
+      "source_urls": [
+        "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+      ],
+      "first_public_source": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+    },
+    {
+      "candidate_id": "US-CAND-20261211-SKOKOMISH",
+      "incident_id": null,
+      "event_name": "Skokomish minor flood",
+      "event_date_local": "Dec 11",
+      "region": "West",
+      "location": "Washington",
+      "primary_sector": "02",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "status": "watch_only",
+      "occurrence": "Material business impact not established.",
+      "source_urls": [
+        "https://forecast.weather.gov/product.php?format=CI&glossary=1&issuedby=SEW&product=FLS&site=PQR&version=1"
+      ],
+      "first_public_source": "https://forecast.weather.gov/product.php?format=CI&glossary=1&issuedby=SEW&product=FLS&site=PQR&version=1",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Nonadditive pending qualification; no incident ID assigned."
+    },
+    {
+      "candidate_id": "US-CAND-20261211-DCWATER",
+      "incident_id": null,
+      "event_name": "DC Water localized main break",
+      "event_date_local": "Dec 11",
+      "region": "Northeast",
+      "location": "DC",
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "status": "watch_only",
+      "occurrence": "Material continuity significance not established.",
+      "source_urls": [
+        "https://www.dcwater.com/node/41756"
+      ],
+      "first_public_source": "https://www.dcwater.com/node/41756",
+      "first_discovery_date": "2026-12-12",
+      "first_discovery_time": null,
+      "last_review": "2026-12-12T08:17:52-05:00",
+      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Nonadditive pending qualification; no incident ID assigned."
     }
   ],
   "scan_log": [
@@ -9594,39 +9879,55 @@
       "historical_discoveries": "Florida primary order and DonorPerfect Dec 8 restoration recovered; no new qualifying incident established.",
       "publication_gap": "Dec 11 absent from manifest and public homepage; 133 private checkpoint vs Dec 10 published 126; map/Word/PDF/visual/release gates unverified.",
       "decision": "No publication, email, manifest, map or Europe changes. Carry forward material restorations and Florida readiness verification; monitor telecom watches."
+    },
+    {
+      "scan_date": "2026-12-12",
+      "scan_time": "2026-12-12T08:17:52-05:00",
+      "window": "2026-10-14 to 2026-12-12",
+      "coverage": "NC; SEC, issuer, state, DOE, PSC, NWS, PHMSA, operator and regional sources; CISA/FEMA inaccessible; 18-sector, territory and geographic review incomplete",
+      "reconciliation": "133 + 3 = 136 provisional incident records; 130 dated operational references, 6 overlaps, 12 date-limited, 21 readiness, 5 strategic. No verified age-off in recovered working population. Florida PSC substantiates Isaias overlap.",
+      "decision": "Private structured checkpoint saved; Word integration, map and derivative visual validation outstanding; no release."
     }
   ],
   "latest_review": {
-    "date": "2026-12-11",
-    "checkpoint": "2026-12-11T12:58:24-05:00",
+    "date": "2026-12-12",
+    "checkpoint": "2026-12-12T08:17:52-05:00",
     "prior_review": {
       "date": "2026-12-11",
-      "checkpoint": "2026-12-11T08:49:46-05:00",
-      "qualified_unpublished": 8,
-      "status": "private structured reconciliation QA_PENDING; not published",
+      "checkpoint": "2026-12-11T12:58:24-05:00",
       "prior_review": {
-        "date": "2026-12-10",
-        "checkpoint": "2026-12-10T13:02:46-05:00",
-        "qualified_unpublished": 2,
-        "status": "afternoon partial exception scan; no publication",
+        "date": "2026-12-11",
+        "checkpoint": "2026-12-11T08:49:46-05:00",
+        "qualified_unpublished": 8,
+        "status": "private structured reconciliation QA_PENDING; not published",
         "prior_review": {
           "date": "2026-12-10",
-          "checkpoint": "2026-12-10T08:08:40-05:00",
-          "qualified_unpublished": 0,
-          "status": "source-bounded release verified; underlying evidence limitations retained"
+          "checkpoint": "2026-12-10T13:02:46-05:00",
+          "qualified_unpublished": 2,
+          "status": "afternoon partial exception scan; no publication",
+          "prior_review": {
+            "date": "2026-12-10",
+            "checkpoint": "2026-12-10T08:08:40-05:00",
+            "qualified_unpublished": 0,
+            "status": "source-bounded release verified; underlying evidence limitations retained"
+          },
+          "additions": 4,
+          "updates": 6
         },
-        "additions": 4,
-        "updates": 6
+        "working_incident_count": 133
       },
-      "working_incident_count": 133
+      "status": "afternoon bounded exception scan; publication gap remains; no release",
+      "additions": 4,
+      "updates": 7,
+      "qualified_unpublished": 8,
+      "qualified_readiness_pending": 1,
+      "working_incident_count": 133,
+      "working_count_qualification": "morning checkpoint only; not recertified"
     },
-    "status": "afternoon bounded exception scan; publication gap remains; no release",
-    "additions": 4,
-    "updates": 7,
-    "qualified_unpublished": 8,
-    "qualified_readiness_pending": 1,
-    "working_incident_count": 133,
-    "working_count_qualification": "morning checkpoint only; not recertified"
+    "status": "QA_PENDING_NOT_PUBLISHED",
+    "working_incident_count": 136,
+    "qualified_unpublished": 11,
+    "source_coverage": "NC"
   },
   "latest_release": {
     "issue_date": "2026-12-10",
