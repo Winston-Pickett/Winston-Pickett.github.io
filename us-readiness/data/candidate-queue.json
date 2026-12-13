@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T08:49:58-05:00",
+  "updated_at": "2026-12-13T18:02:16.981Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -28,8 +28,8 @@
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
-      "decision": "Retain US26-0063. Dec 7 gas-day detail confirms capacity-related transport restrictions, but original York force-majeure release or specific capacity recovery not established; Dec 8 detail inaccessible. Verify contracted deliveries.",
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "decision": "Retain historic incident and avoid attributing routine current conditions to November event without evidence.",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -57,7 +57,7 @@
       "first_public_report_timestamp": "2026-11-22 08:22 EST (earliest local report identified in historical test; not necessarily first anywhere)",
       "first_discovery_time": "2026-11-24 prior user referral / morning review; exact first timestamp unavailable",
       "duplicate_check": "November 23 published Word register absent; November 24 private draft already assigns US26-0063; do not create another ID.",
-      "review_status": "Dec 2 condition listing 712698 posted Dec 1 14:10:19 portal time; detail inaccessible. Nov 24 constraint is historical, not current flow. No verified restoration.",
+      "review_status": "Dec 12 gas-day conditions notice reviewed; operator reports capacity restrictions; causal linkage to November fire and restoration not independently established.",
       "incident_id": "US26-0063",
       "previous_disposition": {
         "status": "qualified_unpublished",
@@ -108,8 +108,7 @@
         }
       ],
       "latest_review_sources": [
-        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712721"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712736"
       ],
       "afternoon_reviews": [
         {
@@ -211,6 +210,18 @@
             "operational_status": "unknown/stale",
             "decision": "Retain US26-0063. Dec 7 gas-day detail confirms capacity-related transport restrictions, but original York force-majeure release or specific capacity recovery not established; Dec 8 detail inaccessible. Verify contracted deliveries."
           }
+        },
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "review_status": "Dec 2 condition listing 712698 posted Dec 1 14:10:19 portal time; detail inaccessible. Nov 24 constraint is historical, not current flow. No verified restoration.",
+            "decision": "Retain US26-0063. Dec 7 gas-day detail confirms capacity-related transport restrictions, but original York force-majeure release or specific capacity recovery not established; Dec 8 detail inaccessible. Verify contracted deliveries."
+          },
+          "review": "Current conditions only.",
+          "source_urls": [
+            "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712736"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
         }
       ],
       "primary_sector": "01",
@@ -221,7 +232,8 @@
       "investigation_status": "open/last known",
       "source_urls": [
         "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712710"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712710",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712736"
       ]
     },
     {
@@ -1396,10 +1408,10 @@
       "root_cause": "Technical track-circuit issue; exact initiating mechanism unresolved.",
       "continuity_impact": "Extended regional passenger-service substitution; no quantified passenger losses; projected service resumption not verified.",
       "duplicate_check": "Actual Nov26 master checked; distinct segment, date and mechanism from 0077.",
-      "decision": "Retain US26-0078; operator continues to list bus replacement through December 11. No verified actual rail restoration.",
-      "review_status": "Direct operator advisory opened December 4; extension confirmed, exact change-posting time unavailable.",
+      "decision": "Retain existing US26-0078, no additional count; update travel contingencies.",
+      "review_status": "Operator current travel advisory opened; extension previously reported Dec 12 but not persisted.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1466,9 +1478,22 @@
             "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
             "decision": "Retain US26-0078; operator continues to list bus replacement through December 11. No verified actual rail restoration."
           }
+        },
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
+            "review_status": "Direct operator advisory opened December 4; extension confirmed, exact change-posting time unavailable.",
+            "decision": "Retain US26-0078; operator continues to list bus replacement through December 11. No verified actual rail restoration."
+          },
+          "review": "Recover prior unpersisted exception finding.",
+          "source_urls": [
+            "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
         }
       ],
-      "operational_status": "Degraded; operator now lists bus substitution October 17–December 11, extended from December 7. Actual final restoration unknown.",
+      "operational_status": "Degraded; operator lists bus substitution through Dec 21; actual rail restoration unverified.",
       "additional_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
       ],
@@ -3409,7 +3434,7 @@
       "provisional_severity": "S3 provisional; reconcile existing rating",
       "business_relevance": "R3",
       "evidence_grade": "E3 current follow-up quoting hospital",
-      "operational_status": "Degraded at Dec 9 evening operator update quoted Dec 10; outpatient radiology/labs and some elective procedures unavailable; full restoration unverified.",
+      "operational_status": "Degraded at Dec 11 hospital update; ambulance diversion continues; ED and listed minor procedures, rehabilitation appointments and administrative services available.",
       "investigation_status": "open",
       "status": "published",
       "first_public_source": "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
@@ -3424,12 +3449,12 @@
       "occurrence": "Nov30 regional reporting says outpatient lab, radiology and major elective surgery postponements continued; phone and online billing restored; Nov29 secondary summary reports fax restored and ambulance diversion continued. No Dec1 restoration notice retrieved.",
       "continuity_impact": "Care referral capacity, postponed procedures, cash collection timing and rescheduling costs; actual loss unknown.",
       "root_cause": "Hospital-confirmed cyber incident; hostile mechanism not independently proven; retain H2 pending evidence.",
-      "review_status": "Dec 10 reporting; no new full recovery.",
-      "decision": "Retain US26-0034 H2/S4; December 7 reporting reiterates December 6 clinical restrictions. Registration, lab and radiology validation precede lifting diversion; no new full recovery notice.",
+      "review_status": "Direct Dec 11 hospital statement reviewed; full recovery not verified.",
+      "decision": "Retain existing H2/S4 historical classification; confirm referral and clinical capacity.",
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3531,11 +3556,23 @@
           "source_urls": [
             "https://mykeenenow.com/news/219912-monadnock-community-hospital-continues-cyber-recovery-several-services-still-limited/"
           ]
+        },
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "operational_status": "Degraded at Dec 9 evening operator update quoted Dec 10; outpatient radiology/labs and some elective procedures unavailable; full restoration unverified.",
+            "review_status": "Dec 10 reporting; no new full recovery.",
+            "decision": "Retain US26-0034 H2/S4; December 7 reporting reiterates December 6 clinical restrictions. Registration, lab and radiology validation precede lifting diversion; no new full recovery notice."
+          },
+          "review": "No new incident; dated clinical state.",
+          "source_urls": [
+            "https://monadnockcommunityhospital.com/"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
         }
       ],
       "latest_review_sources": [
-        "https://monadnockcommunityhospital.com/",
-        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-ties-end-of-ambulance-diversion-to-3-it-systems/"
+        "https://monadnockcommunityhospital.com/"
       ],
       "review_history": [
         {
@@ -3956,7 +3993,7 @@
       "publication_ref": null
     },
     {
-      "last_review": "2026-12-09T13:02:10-05:00",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
@@ -3974,7 +4011,7 @@
       "provisional_severity": "S4",
       "business_relevance": "R4",
       "evidence_grade": "E1",
-      "operational_status": "recovering; additional generation returned at limited capacity; no full resilience all-clear",
+      "operational_status": "Recovering: Dec 11 primary release states GT1 returned Dec 10 local; 336 MW available vs 235 MW forecast peak; no load shedding anticipated. Remaining unit repairs and weekend capacity forecast not verified actual.",
       "status": "published",
       "proposed_incident_id": "US26-0104",
       "first_public_source": "https://guamnewsnetwork.com/news/gpa-implements-rotating-outages-as-generation-capacity",
@@ -3990,9 +4027,9 @@
       "occurrence": "Actual rotating outages as generation capacity fell; multiple operator-quoted reports.",
       "root_cause": "Generating units unavailable; operator subsequently attributed one trip to human error; underlying technical findings not independently verified.",
       "continuity_impact": "Island power interruptions; verify backup fuel, site service and actual operating losses.",
-      "review_status": "GPA official news index and KUAM/GNN operator-quoted reports opened; GT2 returned at 04:16 ChST December 4 (13:16 EST Dec 3), full 66 MW; approximate 240 MW available per GNN quoting GPA. Other repairs remain; no continuous current all-clear.",
+      "review_status": "Primary one-page release opened and visually inspected; correct prior Dec 12 scan's Friday return date to Thursday Dec 10. Weekend 314 MW and post-repair 356 MW are projections.",
       "duplicate_check": "Distinct territory and date; no matching Dec 2 baseline or queue record.",
-      "decision": "Update existing US26-0104, preserve D1/S4 and existing historical evidence. Verify actual site service, reserve and GT1 return; no additional incident.",
+      "decision": "Preserve US26-0104 D1/S4 and historical occurrence; verify site service before stand-down; no new incident.",
       "register_eligibility": "In-window occurrence Dec 2",
       "exception_revision_history": [
         {
@@ -4045,6 +4082,20 @@
             "operational_status": "Recovering: GPA December 4 ChST confirms all feeders restored at morning statement, no active load shedding then; generation reserve remains constrained and future peak rotations possible.",
             "decision": "Retain US26-0104 D1/S4 historical severity; verify premises and peak reliability before standing down backup generation."
           }
+        },
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "operational_status": "recovering; additional generation returned at limited capacity; no full resilience all-clear",
+            "review_status": "GPA official news index and KUAM/GNN operator-quoted reports opened; GT2 returned at 04:16 ChST December 4 (13:16 EST Dec 3), full 66 MW; approximate 240 MW available per GNN quoting GPA. Other repairs remain; no continuous current all-clear.",
+            "decision": "Update existing US26-0104, preserve D1/S4 and existing historical evidence. Verify actual site service, reserve and GT1 return; no additional incident."
+          },
+          "review": "Recovered original, correct restoration chronology and distinguish forecasts.",
+          "source_urls": [
+            "https://www.guampowerauthority.com/news-and-media",
+            "https://fe40979c-838a-406f-a7ed-25d2b7816fd5.usrfiles.com/ugd/fe4097_1825370fe18346cf992ae6a7c055ebdc.pdf"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
         }
       ],
       "review_history": [
@@ -4071,12 +4122,12 @@
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
       "source_urls": [
-        "https://www.guampowerauthority.com/news-and-media"
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://fe40979c-838a-406f-a7ed-25d2b7816fd5.usrfiles.com/ugd/fe4097_1825370fe18346cf992ae6a7c055ebdc.pdf"
       ],
       "latest_review_sources": [
         "https://www.guampowerauthority.com/news-and-media",
-        "https://guamnewsnetwork.com/news/piti-unit-8-returns-to-service-at-limited-capacity-as-gpa",
-        "https://guamheadlines.com/outages"
+        "https://fe40979c-838a-406f-a7ed-25d2b7816fd5.usrfiles.com/ugd/fe4097_1825370fe18346cf992ae6a7c055ebdc.pdf"
       ]
     },
     {
@@ -7564,7 +7615,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-10T08:08:40-05:00",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "review_checkpoint": "2026-12-10T08:08:40-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-TX-REDSKY-TT1118948",
@@ -7582,13 +7633,14 @@
       "status": "published",
       "event_date_local": "Operator posts December 9 18:26 and 21:11 CST; listed start November 18 13:46 CST, unverified",
       "source_urls": [
-        "https://redskytechnologies.statuspage.io/incidents/26b1lrhprjd3"
+        "https://redskytechnologies.statuspage.io/incidents/26b1lrhprjd3",
+        "https://redskytechnologies.statuspage.io/history"
       ],
       "occurrence": "Operator confirms fallback routing for potential VoIP emergency call impairment. No demonstrated failed calls.",
-      "root_cause": "Unknown; operator initial and follow-up wording inconsistent. No inference of hostile action.",
-      "operational_status": "Fallback reported; restoration unknown",
+      "root_cause": "Operator identifies technical routing mismatch; fallback maintained; failed emergency calls not established.",
+      "operational_status": "resolved per operator Dec 10 14:07:08 CST; notice 14:28 CST; normal service reported",
       "continuity_impact": "Verify approved emergency calling continuity and restoration with providers.",
-      "decision": "Separate readiness record; no addition to incident denominator.",
+      "decision": "Retain published readiness ID, no incident addition.",
       "previous_release_disposition": {
         "status": "qualified_unpublished",
         "decision": "Separate readiness record; no addition to incident denominator.",
@@ -7597,7 +7649,29 @@
       "publication_ref": "/us-readiness/2026-12-10/",
       "release_verified_at": "2026-12-10T08:28:26-05:00",
       "release_verification_run": 48556538386,
-      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged."
+      "release_note": "Confirmed present in December 10 full PDF appendices; public HTTPS verification passed. Underlying evidence limitations remain unchanged.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "operational_status": "Fallback reported; restoration unknown",
+            "root_cause": "Unknown; operator initial and follow-up wording inconsistent. No inference of hostile action.",
+            "review_status": null,
+            "decision": "Separate readiness record; no addition to incident denominator."
+          },
+          "review": "Resolved readiness record.",
+          "source_urls": [
+            "https://redskytechnologies.statuspage.io/incidents/26b1lrhprjd3",
+            "https://redskytechnologies.statuspage.io/history"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        }
+      ],
+      "review_status": "Primary history recovered; prior unknown restoration superseded.",
+      "latest_review_sources": [
+        "https://redskytechnologies.statuspage.io/incidents/26b1lrhprjd3",
+        "https://redskytechnologies.statuspage.io/history"
+      ]
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -8192,8 +8266,42 @@
         "https://redskytechnologies.statuspage.io/",
         "https://redskytechnologies.statuspage.io/history"
       ],
-      "last_review": "2026-12-11T08:49:46-05:00",
-      "decision": "Separate readiness record in private checkpoint; nonadditive to incidents; no publication."
+      "last_review": "2026-12-13T18:02:16.981Z",
+      "decision": "Retain nonadditive readiness record; no failed emergency calls confirmed.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "operational_status": null,
+            "primary_mechanism": null,
+            "proposed_class": null,
+            "business_relevance": null,
+            "first_public_report_timestamp": null,
+            "root_cause": null,
+            "malicious_evidence": null,
+            "review_status": null,
+            "decision": "Separate readiness record in private checkpoint; nonadditive to incidents; no publication."
+          },
+          "review": "Confirm existing recovery.",
+          "source_urls": [
+            "https://redskytechnologies.statuspage.io/",
+            "https://redskytechnologies.statuspage.io/history"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        }
+      ],
+      "operational_status": "resolved Dec 11 00:07 CST (01:07 EST)",
+      "primary_mechanism": "NA",
+      "proposed_class": "NA",
+      "business_relevance": "R3",
+      "first_public_report_timestamp": "2026-12-10 11:03 CST (12:03 EST)",
+      "root_cause": "Third-party service issue per operator",
+      "malicious_evidence": "None established",
+      "review_status": "Direct operator history confirms restoration; current private R2 includes this readiness ID.",
+      "latest_review_sources": [
+        "https://redskytechnologies.statuspage.io/",
+        "https://redskytechnologies.statuspage.io/history"
+      ]
     },
     {
       "incident_id": null,
@@ -8237,7 +8345,7 @@
       "first_discovery_date": "2026-12-11",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated within 2026-10-13 to 2026-12-11",
       "primary_sector": "04",
@@ -8251,14 +8359,15 @@
       "first_public_source": "https://status.bandwidth.com/",
       "source_urls": [
         "https://status.bandwidth.com/",
-        "https://status.bandwidth.com/history"
+        "https://status.bandwidth.com/history",
+        "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr"
       ],
       "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
-      "review_status": "Operator notice reviewed; nonadditive.",
-      "decision": "Monitor; reconcile against full morning register before qualification.",
+      "review_status": "Direct post-cutoff operator update; downstream call impact not quantified.",
+      "decision": "Keep watch_only; verify downstream materiality and normal service.",
       "candidate_id": "US-CAND-20261210-BW-ROCKYMOUNT-951",
       "event_name": "Bandwidth Rocky Mount NC local market impairment",
       "event_date_local": "2026-12-10 13:46 EST",
@@ -8266,8 +8375,26 @@
       "region": "Southeast",
       "location": "Rocky Mount, North Carolina",
       "occurrence": "Potential call impairment; cause identified; repair continuing Dec 11 04:55 EST.",
-      "operational_status": "Degraded at last dated notice; current status unverified.",
-      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
+      "operational_status": "Degraded at Dec 13 12:02 EST operator notice; repairs continuing.",
+      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "operational_status": "Degraded at last dated notice; current status unverified.",
+            "review_status": "Operator notice reviewed; nonadditive.",
+            "decision": "Monitor; reconcile against full morning register before qualification."
+          },
+          "review": "Post-cutoff continuing carrier repair.",
+          "source_urls": [
+            "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        }
+      ],
+      "latest_review_sources": [
+        "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr"
+      ]
     },
     {
       "incident_id": null,
@@ -8456,25 +8583,70 @@
       "region": "Midwest",
       "location": "Northern Border corridor",
       "primary_sector": "01",
-      "primary_mechanism": "8",
+      "primary_mechanism": "08",
       "register_class": "incident",
       "proposed_class": "D1",
-      "severity": "NR",
+      "severity": "S3 provisional",
       "occurrence_evidence": "E3",
-      "status": "needs_recheck",
+      "status": "qualified_unpublished",
       "occurrence": "Republished operator notices indicate nomination restriction; original notice and material delivery impact not established.",
       "source_urls": [
         "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
-        "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26409008-r1.html"
+        "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26409008-r1.html",
+        "https://enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
+        "https://www.piperiv.com/feed/notice/northern-border/26409008/57676",
+        "https://www.piperiv.com/feed/notice/northern-border/26411015/57769",
+        "https://enercast.com/notices/"
       ],
       "first_public_source": "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-13T18:02:16.981Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Nonadditive pending qualification; no incident ID assigned."
+      "decision": "Provisional qualification based on material transport restriction; assign permanent incident ID only after morning reconciliation; no new onset or ongoing outage inferred.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-13T18:02:16.981Z",
+          "previous": {
+            "primary_mechanism": "8",
+            "severity": "NR",
+            "business_relevance": null,
+            "status": "needs_recheck",
+            "operational_status": null,
+            "first_public_report_timestamp": null,
+            "root_cause": null,
+            "malicious_evidence": null,
+            "continuity_impact": null,
+            "review_status": null,
+            "duplicate_check": null,
+            "decision": "Nonadditive pending qualification; no incident ID assigned."
+          },
+          "review": "Historical qualification and capacity restoration, same event.",
+          "source_urls": [
+            "https://enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
+            "https://www.piperiv.com/feed/notice/northern-border/26409008/57676",
+            "https://www.piperiv.com/feed/notice/northern-border/26411015/57769",
+            "https://enercast.com/notices/"
+          ],
+          "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        }
+      ],
+      "business_relevance": "R3",
+      "operational_status": "reported resolved effective ID1 gas day Dec 12; actual customer receipts not independently confirmed",
+      "first_public_report_timestamp": "2026-12-05 operator notice date reproduced by Enercast; exact timestamp/timezone not verified",
+      "root_cause": "Unplanned equipment failure per reproduced operator notice.",
+      "malicious_evidence": "None established",
+      "continuity_impact": "Documented nomination cap; shippers reconcile nominations and deliveries, CFO assess actual imbalance/procurement costs; no inferred end-user outage or realized loss.",
+      "review_status": "Reproduced operator notices establish restriction from Dec 6 and lifting Dec 12; original bulletin not independently retrieved; mirrors share same evidence origin.",
+      "duplicate_check": "Existing candidate retained; Dec 10 PDF and Dec 13 private R2 text no Garvin/Northern Border match. Dec 11 refiling and Dec 12 lift same event.",
+      "latest_review_sources": [
+        "https://enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
+        "https://www.piperiv.com/feed/notice/northern-border/26409008/57676",
+        "https://www.piperiv.com/feed/notice/northern-border/26411015/57769",
+        "https://enercast.com/notices/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261211-MD-EO",
@@ -8858,6 +9030,82 @@
       "first_discovery_time": null,
       "last_review": "2026-12-13T08:49:58-05:00",
       "decision": "Special-event restriction, material actual delay and hostile nature not established."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-CNMI-ROTA-WATER",
+      "incident_id": null,
+      "event_name": "Rota island water interruption and emergency supply response",
+      "event_date_local": "2026-12-08 ChST first dated operational evidence; exact onset unverified; majority loss reported Dec 10 evening ChST",
+      "region": "Territories",
+      "location": "Rota, Commonwealth of the Northern Mariana Islands",
+      "primary_sector": "02",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4 provisional",
+      "business_relevance": "R4",
+      "occurrence_evidence": "E1 for disruption; operator advisory title/date and two local reports quoting officials; primary advisory body image not extracted",
+      "status": "qualified_unpublished",
+      "operational_status": "degraded as of Dec 13 local report; full restoration not verified",
+      "first_public_source": "https://cucgov.org/news-and-events/public-advisories/2026-12-08-public-advisory-re-update-on-island-wide-low-to-no-water-pressure-on-rota-on-december-8-2026/",
+      "first_public_report_timestamp": "2026-12-08 19:36 displayed by CUC (site timezone assumed ChST, equivalent 04:36 EST if confirmed); earliest retrieved, not exhaustive",
+      "source_urls": [
+        "https://cucgov.org/news-and-events/public-advisories/2026-12-08-public-advisory-re-update-on-island-wide-low-to-no-water-pressure-on-rota-on-december-8-2026/",
+        "https://cucgov.org/news-and-events/public-advisories/2026-12-11-public-advisory-re-water-conservation-for-rota/",
+        "https://marianaspress.com/news/article/extensive-and-severe-engineers-detail-damage-to-rotas-main-water-line",
+        "https://www.islapublic.org/news/2026-12-13/emergency-aid-arrives-as-rota-faces-ongoing-water-shortages"
+      ],
+      "occurrence": "CUC dated advisory identifies island-wide low/no pressure; local reports quote utility and mayor on erosion damage, emergency water supply, school early dismissals and administrative leave. December 13 report confirms continuing limited access.",
+      "root_cause": "Erosion damage attributed by utility personnel and mayor; exact initiating conditions unverified.",
+      "malicious_evidence": "No hostile evidence in reviewed sources.",
+      "continuity_impact": "Sanitation, school/municipal operations, hospitality, emergency supply and business operating continuity; site operators verify safe water and service before resuming full operations; finance track actual emergency supply and interruption costs.",
+      "duplicate_check": "No Rota candidate in 209-row queue; Dec 10 full PDF no 'Rota water' match; Dec 13 private full R2 text no 'Rota ' match. Distinct territory from Guam water cases; reconcile before assigning permanent incident ID.",
+      "review_status": "Material pre-cutoff historical discovery; official dated notices and regional reports reviewed; no current all-clear.",
+      "decision": "Include one incident in next validated master after ID and severity reconciliation; emergency aid is linked response, not another incident.",
+      "first_discovery_date": "2026-12-13",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)",
+      "last_review": "2026-12-13T18:02:16.981Z",
+      "review_checkpoint": "2026-12-13T18:02:16.981Z",
+      "foreign_warfare_attribution": "None established",
+      "window_status": "In-window dated operational reference, October 15–December 13 inclusive"
+    },
+    {
+      "candidate_id": "US-CAND-20261211-GU-GPA-THEFT-DISCLOSURE",
+      "incident_id": null,
+      "event_name": "Guam utility equipment theft disclosure",
+      "event_date_local": "Actual occurrence dates unestablished; disclosure 2026-12-11 ChST",
+      "region": "Territories",
+      "location": "Guam (island-level only)",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2 pending dated occurrence and intent review",
+      "severity": "NR",
+      "business_relevance": "R3",
+      "occurrence_evidence": "E2 operator statement of theft; E3 reporting; no incident-specific date or actual resulting interruption confirmed",
+      "status": "needs_recheck",
+      "operational_status": "unknown/stale; no new service outage established",
+      "first_public_source": "https://kuam.com/story/370535502/thefts-of-gpa-materials-threaten-power-and-water-infrastructure",
+      "first_public_report_timestamp": "2026-12-11 ChST report date; time unverified",
+      "source_urls": [
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://kuam.com/story/370535502/thefts-of-gpa-materials-threaten-power-and-water-infrastructure",
+        "https://guamnewsnetwork.com/news/gpa-warns-thefts-at-substations-generators-threaten-power"
+      ],
+      "root_cause": "Operator describes theft; deliberate service sabotage not established.",
+      "malicious_evidence": "Reported criminal theft; no verified deliberate service disruption or coordinated campaign.",
+      "continuity_impact": "Utility resilience and replacement expense; verify continuity with operator, no quantified service impact.",
+      "duplicate_check": "No specific matching queue title; do not combine with US26-0104 load shedding or count separate thefts without dates.",
+      "review_status": "Date-limited disclosure; nonadditive pending date and materiality adjudication.",
+      "decision": "Retain as nonadditive; no precise location or vulnerability detail.",
+      "window_status": "Date-limited disclosure, underlying occurrence date unknown; exclude dated denominator.",
+      "first_discovery_date": "2026-12-13",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)",
+      "last_review": "2026-12-13T18:02:16.981Z",
+      "review_checkpoint": "2026-12-13T18:02:16.981Z",
+      "foreign_warfare_attribution": "None established"
     }
   ],
   "scan_log": [
@@ -10218,6 +10466,61 @@
       ],
       "reconciliation": "136 + 7 - 2 overlap holds = 141 (137 dated references, 4 overlaps); H1 19/H2 30/D1 52/D2 40; 12 date-limited, 21 readiness, 5 strategic. No verified age-off.",
       "decision": "Private cumulative register and working Word master integrated; all-page visual/parity, derivative and live release gates pending."
+    },
+    {
+      "scan_date": "2026-12-13",
+      "scan_time": "2026-12-13T18:02:16.981Z",
+      "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)",
+      "window": "2026-10-15 through 2026-12-13 inclusive; no queue age-offs",
+      "baseline": "Dec 10 public homepage, manifest and full 95-page PDF opened, cover visually inspected and targeted text searched; 126 at 08:11:02 EST. Dec 13 private full R2 Word text recovered via Drive, targeted search against 141 provisional records at 08:49:58 EST; private not released. Three editions Dec 11–13 outstanding.",
+      "lookback": "Bounded 72-hour and seven-day category and operator queries; not exhaustive; per-item timestamp unavailable.",
+      "coverage": "NC all sectors and regions",
+      "sector_coverage": {
+        "10": "Partial Monadnock original and HHS press room; other hospital coverage incomplete.",
+        "11": "NC broad industrial/fire search no usable new case verification.",
+        "12": "NC FSIS inaccessible; food/agriculture coverage incomplete.",
+        "13": "NC PHMSA newsroom only; National Response Center reports not recovered.",
+        "14": "NC broad fire and property disruption search; no new independently reviewed case.",
+        "15": "Partial Rota municipal service consequences; national/state searches, individual jurisdictions incomplete.",
+        "16": "Partial RedSky notices and Rota response; FEMA declarations inaccessible; regional emergency searches incomplete.",
+        "17": "NC no direct defence-specific sweep.",
+        "18": "Partial general regional and emergency/weather searches, no comprehensive review.",
+        "01": "Partial GPA original release, Northern Border reproduced notices, SNG direct conditions, WAPA index, PHMSA newsroom; complete pipeline/operator histories not examined.",
+        "02": "Partial Rota dated operator notices and two regional reports, Guam mirror; other water operators incomplete.",
+        "03": "NC NRC nuclear event index unavailable.",
+        "04": "Partial Bandwidth, RedSky histories opened; Twilio landing retrieved, other carriers/PSAPs incomplete.",
+        "05": "Partial HashiCorp and DonorPerfect current statuses reviewed; CISA unavailable; AWS unreadable.",
+        "06": "NC Stripe loading only; other payment histories incomplete.",
+        "07": "Partial FAA current advisory and secondary tracker; no comprehensive archived advisory review.",
+        "08": "NC USCG releases inaccessible; port histories unassessed.",
+        "09": "Partial Pacific Surfliner advisory; Brightline schedule only; BNSF/CSX not independently reviewed."
+      },
+      "region_coverage": {
+        "Northeast": "Partial Monadnock primary, aviation/weather searches; other states incomplete.",
+        "Southeast": "Partial Rocky Mount, SNG and Brightline schedules; emergency declaration coverage incomplete.",
+        "Midwest": "Partial Northern Border, FAA/weather searches; state utility/emergency sources incomplete.",
+        "South/Central": "Partial Kyle RedSky, pipeline searches; local industrial and water verification incomplete.",
+        "West": "Partial Pacific Surfliner and western power/weather search; AK/HI not independently reviewed.",
+        "National": "Partial cloud, telecom, federal agency and aviation sources; several direct sources inaccessible.",
+        "Territories": "Partial Guam, Rota, USVI; PR and American Samoa not independently reviewed."
+      },
+      "new_candidates": [
+        "US-CAND-20261208-CNMI-ROTA-WATER",
+        "US-CAND-20261211-GU-GPA-THEFT-DISCLOSURE"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261206-NBP-GARVIN",
+        "US-CAND-20261202-GU-GPA-LOADSHED",
+        "US-CAND-20261209-TX-REDSKY-TT1118948",
+        "US-CAND-20261210-REDSKY-NATIONAL-RELAY",
+        "US-CAND-20261210-BW-ROCKYMOUNT-951",
+        "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+        "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
+        "US-CAND-20261122-AL-PIPELINE"
+      ],
+      "historical_discoveries": "Rota material water interruption and Northern Border qualification/restoration; Guam theft date-limited, nonadditive. GPA chronology corrected from primary source.",
+      "publication_gap": "Dec 11–13 absent from manifest/homepage; Dec 13 private count 141 vs Dec 10 published 126; no new certified denominator.",
+      "decision": "No issue/reissue, email, manifest, Europe or schedule changes. Carry qualified candidates for next validated production. Map and all release gates retained."
     }
   ],
   "latest_review": {
