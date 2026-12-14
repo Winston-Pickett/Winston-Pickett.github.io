@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T18:00:19Z",
+  "updated_at": "2026-12-14T18:01:53Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -29,7 +29,7 @@
       "foreign_warfare_attribution": "none established",
       "continuity_impact": "Historical restrictions preserved in revision history; force majeure canceled, operator notice reproduction specifies restored capacity 2,449 MDth/day effective ID-1 gas day Dec14; actual customer delivery not independently verified.",
       "decision": "Retain US26-0063 historical D2; verify nomination confirmation, stand down event-specific contingencies after scheduled capacity restoration. No cause/attribution change.",
-      "last_review": "2026-12-14T18:00:19Z",
+      "last_review": "2026-12-14T18:01:53Z",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -243,7 +243,7 @@
             "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712744",
             "https://charlie.piperiv.com/feed/notice/southern/712744/57832"
           ],
-          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
           "prior_last_review": "2026-12-13T18:02:16.981Z"
         }
       ],
@@ -8337,7 +8337,7 @@
       "first_discovery_date": "2026-12-11",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
-      "last_review": "2026-12-14T18:00:19Z",
+      "last_review": "2026-12-14T18:01:53Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated within 2026-10-13 to 2026-12-11",
       "primary_sector": "04",
@@ -8386,7 +8386,7 @@
           "source_urls": [
             "https://bandwidth.statuspage.io/"
           ],
-          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
           "prior_last_review": "2026-12-11T12:58:24-05:00"
         }
       ]
@@ -8396,7 +8396,7 @@
       "first_discovery_date": "2026-12-11",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
-      "last_review": "2026-12-14T18:00:19Z",
+      "last_review": "2026-12-14T18:01:53Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated within 2026-10-13 to 2026-12-11",
       "primary_sector": "04",
@@ -8459,7 +8459,7 @@
           "source_urls": [
             "https://bandwidth.statuspage.io/"
           ],
-          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
           "prior_last_review": "2026-12-13T18:02:16.981Z"
         }
       ],
@@ -9327,7 +9327,7 @@
       "source_date": "2026-12-12 19:26 CST (displayed publication date; URL dated Dec 13)",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T18:00:19Z",
+      "last_review": "2026-12-14T18:01:53Z",
       "occurrence": "Regional outlet quotes provider confirming outage involving cable, internet and telephone service across multiple communities.",
       "root_cause": "State representative attributed equipment damage to a vehicle collision, reportedly relaying operator information. Provider's direct statement to outlet did not confirm cause. Preliminary reported cause only.",
       "operational_status": "unknown/stale",
@@ -9352,7 +9352,7 @@
           "source_urls": [
             "https://www.kalb.com/2026/12/13/optimum-outage-affects-cenla-customers-repairs-underway/"
           ],
-          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
           "prior_last_review": "2026-12-14"
         }
       ],
@@ -9372,7 +9372,7 @@
       "severity": "S4",
       "occurrence_evidence": "E1",
       "status": "qualified_unpublished",
-      "first_public_source": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "first_public_source": "https://health.atp.azure.com/en-us/status/",
       "first_public_report_timestamp": "2026-12-13 20:18 UTC operator status update (earliest timestamped public operator update retrieved; first posting may be earlier)",
       "source_urls": [
         "https://azure.status.microsoft/status/history/?eventId=11223",
@@ -9391,10 +9391,11 @@
       "decision": "Include in next validated register as one material incident; verify tenant-level restoration and map only source-supported broad US regional scope.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
-      "last_review": "2026-12-14T18:00:19Z",
+      "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
+      "last_review": "2026-12-14T18:01:53Z",
       "malicious_evidence": "none established",
-      "foreign_warfare_attribution": "none established"
+      "foreign_warfare_attribution": "none established",
+      "source_date": "2026-12-13 20:18 UTC (earliest timestamped operator update retrieved; earlier public posting possible)"
     },
     {
       "candidate_id": "US-CAND-20261214-FL-AVIATION-WX",
@@ -9427,8 +9428,8 @@
       "decision": "Include as one provisional aviation incident; verify subsequent cancellation and materiality before finalization.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
-      "last_review": "2026-12-14T18:00:19Z",
+      "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
+      "last_review": "2026-12-14T18:01:53Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established"
     },
@@ -9459,8 +9460,8 @@
       "decision": "Retain nonadditive pending materiality/duplicate review and advisory rescission.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
-      "last_review": "2026-12-14T18:00:19Z",
+      "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
+      "last_review": "2026-12-14T18:01:53Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established"
     },
@@ -9491,8 +9492,8 @@
       "decision": "Retain watch only; do not infer actual 911 failures.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
-      "last_review": "2026-12-14T18:00:19Z",
+      "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
+      "last_review": "2026-12-14T18:01:53Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established"
     }
@@ -10946,9 +10947,9 @@
     },
     {
       "scan_date": "2026-12-14",
-      "scan_time": "2026-12-14T18:00:19Z",
-      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
-      "window": "2026-10-16 through 2026-12-14 inclusive; actual cutoff after 13:00 EST",
+      "scan_time": "2026-12-14T18:01:53Z",
+      "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
+      "window": "2026-10-16 through 2026-12-14 inclusive; collection checkpoint 13:01:53 EST",
       "lookback": "prior 72 hours and calendar-date retrospective Dec8–14, with earlier source comparisons as needed",
       "baseline": "Dec10 published structured register recovered, 126 provisional; Dec14 private structured checkpoint 146, 08:11:29 EST cutoff, plus reserved Optimum not integrated. Public landing still Dec10.",
       "source_checks": {
@@ -11061,7 +11062,7 @@
       "status": "additional candidate not yet integrated; release withheld"
     },
     "afternoon_exception_20261214": {
-      "checkpoint": "2026-12-14T18:00:19Z",
+      "checkpoint": "2026-12-14T18:01:53Z",
       "new_candidates": [
         "US-CAND-20261213-AZURE-YG6T-SK8",
         "US-CAND-20261214-FL-AVIATION-WX",
