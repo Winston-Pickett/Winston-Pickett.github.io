@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T08:11:29-05:00",
+  "updated_at": "2026-12-14T18:00:19Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -27,9 +27,9 @@
       "root_cause": "under investigation; initiating mechanism not verified",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
-      "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text.",
-      "decision": "Retain historic incident and avoid attributing routine current conditions to November event without evidence.",
-      "last_review": "2026-12-13T18:02:16.981Z",
+      "continuity_impact": "Historical restrictions preserved in revision history; force majeure canceled, operator notice reproduction specifies restored capacity 2,449 MDth/day effective ID-1 gas day Dec14; actual customer delivery not independently verified.",
+      "decision": "Retain US26-0063 historical D2; verify nomination confirmation, stand down event-specific contingencies after scheduled capacity restoration. No cause/attribution change.",
+      "last_review": "2026-12-14T18:00:19Z",
       "publication_ref": "/us-readiness/2026-11-24/",
       "additional_sources": [
         {
@@ -57,7 +57,7 @@
       "first_public_report_timestamp": "2026-11-22 08:22 EST (earliest local report identified in historical test; not necessarily first anywhere)",
       "first_discovery_time": "2026-11-24 prior user referral / morning review; exact first timestamp unavailable",
       "duplicate_check": "November 23 published Word register absent; November 24 private draft already assigns US26-0063; do not create another ID.",
-      "review_status": "Dec 12 gas-day conditions notice reviewed; operator reports capacity restrictions; causal linkage to November fire and restoration not independently established.",
+      "review_status": "Operator critical list confirms lifted force majeure notice 712744, posted Dec14 08:57:24 portal time (zone not explicit); detail URL failed, matching PipeRiv reproduction explicitly cites prior 712681 and states remediation completed/full segment 2,449 MDth/day effective ID-1 gas day Dec14. Unrelated pipeline conditions may persist.",
       "incident_id": "US26-0063",
       "previous_disposition": {
         "status": "qualified_unpublished",
@@ -222,18 +222,43 @@
             "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712736"
           ],
           "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        },
+        {
+          "review_date": "2026-12-14",
+          "review_checkpoint": "2026-12-14T18:00:19Z",
+          "previous_fields": {
+            "operational_status": "unknown/stale",
+            "review_status": "Dec 12 gas-day conditions notice reviewed; operator reports capacity restrictions; causal linkage to November fire and restoration not independently established.",
+            "decision": "Retain historic incident and avoid attributing routine current conditions to November event without evidence.",
+            "continuity_impact": "Operator force majeure: initial 500,000 Dth/day reduction; update #1 posted Nov22 12:22:48 portal time reduced constraint to 270,000 Dth/day effective Nov23; update #2 posted Nov23 10:26:40 portal time reduced constraint to 100,000 Dth/day effective Nov24 (2,349,000 of normal 2,449,000 Dth/day). No anticipated nomination impact per operator; full restoration not verified. Posting timezone not explicit in retrieved text."
+          },
+          "changes": {
+            "operational_status": "resolved",
+            "review_status": "Operator critical list confirms lifted force majeure notice 712744, posted Dec14 08:57:24 portal time (zone not explicit); detail URL failed, matching PipeRiv reproduction explicitly cites prior 712681 and states remediation completed/full segment 2,449 MDth/day effective ID-1 gas day Dec14. Unrelated pipeline conditions may persist.",
+            "decision": "Retain US26-0063 historical D2; verify nomination confirmation, stand down event-specific contingencies after scheduled capacity restoration. No cause/attribution change.",
+            "continuity_impact": "Historical restrictions preserved in revision history; force majeure canceled, operator notice reproduction specifies restored capacity 2,449 MDth/day effective ID-1 gas day Dec14; actual customer delivery not independently verified."
+          },
+          "source_urls": [
+            "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+            "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712744",
+            "https://charlie.piperiv.com/feed/notice/southern/712744/57832"
+          ],
+          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "prior_last_review": "2026-12-13T18:02:16.981Z"
         }
       ],
       "primary_sector": "01",
       "primary_mechanism": "15",
       "register_class": "incident",
       "proposed_class": "D2",
-      "operational_status": "unknown/stale",
+      "operational_status": "resolved",
       "investigation_status": "open/last known",
       "source_urls": [
         "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
         "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712710",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712736"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712736",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712744",
+        "https://charlie.piperiv.com/feed/notice/southern/712744/57832"
       ]
     },
     {
@@ -8312,44 +8337,7 @@
       "first_discovery_date": "2026-12-11",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
-      "last_review": "2026-12-11T12:58:24-05:00",
-      "review_checkpoint": "2026-12-11T12:58:24-05:00",
-      "window_status": "dated within 2026-10-13 to 2026-12-11",
-      "primary_sector": "04",
-      "primary_mechanism": "15",
-      "register_class": "incident",
-      "proposed_class": "D2",
-      "severity": "NR",
-      "occurrence_evidence": "E2",
-      "business_relevance": "R2",
-      "status": "watch_only",
-      "first_public_source": "https://status.bandwidth.com/",
-      "source_urls": [
-        "https://status.bandwidth.com/",
-        "https://status.bandwidth.com/history"
-      ],
-      "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
-      "malicious_evidence": "None established",
-      "foreign_warfare_attribution": "None established",
-      "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
-      "review_status": "Operator notice reviewed; nonadditive.",
-      "decision": "Monitor; reconcile against full morning register before qualification.",
-      "candidate_id": "US-CAND-20261211-BW-DETROIT-340",
-      "event_name": "Bandwidth Detroit/Southfield MI local market impairment",
-      "event_date_local": "2026-12-11 00:53 EST",
-      "first_public_report_timestamp": "2026-12-11 00:53 EST first operator notice",
-      "region": "Midwest",
-      "location": "Detroit/Southfield, Michigan",
-      "occurrence": "Potential call impact; observed recovery 05:08 EST; carrier finishing repairs.",
-      "operational_status": "Recovering at 05:08 EST; formal resolution unverified.",
-      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive."
-    },
-    {
-      "incident_id": null,
-      "first_discovery_date": "2026-12-11",
-      "first_discovery_time": null,
-      "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
-      "last_review": "2026-12-13T18:02:16.981Z",
+      "last_review": "2026-12-14T18:00:19Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated within 2026-10-13 to 2026-12-11",
       "primary_sector": "04",
@@ -8364,14 +8352,74 @@
       "source_urls": [
         "https://status.bandwidth.com/",
         "https://status.bandwidth.com/history",
-        "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr"
+        "https://bandwidth.statuspage.io/"
       ],
       "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
-      "review_status": "Direct post-cutoff operator update; downstream call impact not quantified.",
-      "decision": "Keep watch_only; verify downstream materiality and normal service.",
+      "review_status": "Operator history confirms Dec11 07:37 EST restored, correcting earlier recovering status; downstream impact unverified.",
+      "decision": "Retain nonadditive watch.",
+      "candidate_id": "US-CAND-20261211-BW-DETROIT-340",
+      "event_name": "Bandwidth Detroit/Southfield MI local market impairment",
+      "event_date_local": "2026-12-11 00:53 EST",
+      "first_public_report_timestamp": "2026-12-11 00:53 EST first operator notice",
+      "region": "Midwest",
+      "location": "Detroit/Southfield, Michigan",
+      "occurrence": "Potential call impact; observed recovery 05:08 EST; carrier finishing repairs.",
+      "operational_status": "resolved",
+      "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-14",
+          "review_checkpoint": "2026-12-14T18:00:19Z",
+          "previous_fields": {
+            "operational_status": "Recovering at 05:08 EST; formal resolution unverified.",
+            "review_status": "Operator notice reviewed; nonadditive.",
+            "decision": "Monitor; reconcile against full morning register before qualification."
+          },
+          "changes": {
+            "operational_status": "resolved",
+            "review_status": "Operator history confirms Dec11 07:37 EST restored, correcting earlier recovering status; downstream impact unverified.",
+            "decision": "Retain nonadditive watch."
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/"
+          ],
+          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "prior_last_review": "2026-12-11T12:58:24-05:00"
+        }
+      ]
+    },
+    {
+      "incident_id": null,
+      "first_discovery_date": "2026-12-11",
+      "first_discovery_time": null,
+      "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
+      "last_review": "2026-12-14T18:00:19Z",
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "window_status": "dated within 2026-10-13 to 2026-12-11",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "first_public_source": "https://status.bandwidth.com/",
+      "source_urls": [
+        "https://status.bandwidth.com/",
+        "https://status.bandwidth.com/history",
+        "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr",
+        "https://bandwidth.statuspage.io/"
+      ],
+      "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
+      "review_status": "Operator Dec14 04:16 EST update: carrier repair ongoing; no verified call failure or material downstream impact.",
+      "decision": "Maintain watch_only and review restoration; not a separate count.",
       "candidate_id": "US-CAND-20261210-BW-ROCKYMOUNT-951",
       "event_name": "Bandwidth Rocky Mount NC local market impairment",
       "event_date_local": "2026-12-10 13:46 EST",
@@ -8379,7 +8427,7 @@
       "region": "Southeast",
       "location": "Rocky Mount, North Carolina",
       "occurrence": "Potential call impairment; cause identified; repair continuing Dec 11 04:55 EST.",
-      "operational_status": "Degraded at Dec 13 12:02 EST operator notice; repairs continuing.",
+      "operational_status": "degraded",
       "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive.",
       "exception_revision_history": [
         {
@@ -8394,6 +8442,25 @@
             "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr"
           ],
           "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        },
+        {
+          "review_date": "2026-12-14",
+          "review_checkpoint": "2026-12-14T18:00:19Z",
+          "previous_fields": {
+            "operational_status": "Degraded at Dec 13 12:02 EST operator notice; repairs continuing.",
+            "review_status": "Direct post-cutoff operator update; downstream call impact not quantified.",
+            "decision": "Keep watch_only; verify downstream materiality and normal service."
+          },
+          "changes": {
+            "operational_status": "degraded",
+            "review_status": "Operator Dec14 04:16 EST update: carrier repair ongoing; no verified call failure or material downstream impact.",
+            "decision": "Maintain watch_only and review restoration; not a separate count."
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/"
+          ],
+          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "prior_last_review": "2026-12-13T18:02:16.981Z"
         }
       ],
       "latest_review_sources": [
@@ -9260,14 +9327,174 @@
       "source_date": "2026-12-12 19:26 CST (displayed publication date; URL dated Dec 13)",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14",
+      "last_review": "2026-12-14T18:00:19Z",
       "occurrence": "Regional outlet quotes provider confirming outage involving cable, internet and telephone service across multiple communities.",
       "root_cause": "State representative attributed equipment damage to a vehicle collision, reportedly relaying operator information. Provider's direct statement to outlet did not confirm cause. Preliminary reported cause only.",
-      "operational_status": "Restoration projected on Dec 12; actual completion not verified.",
+      "operational_status": "unknown/stale",
       "continuity_impact": "Representative relayed approximately 7,900 affected accounts across two groups of communities; operator did not directly confirm count to outlet. Verify business communications and alternate service before standing down.",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
-      "decision": "Provisional material incident; not present in recovered 146-record checkpoint. Reserve next unused ID after checking current queue and register; integrate before release, recheck exact onset, restoration and operator corroboration."
+      "decision": "Retain reserved US26-0181 qualified unpublished; distinct from Orleans Parish electricity event; compare Cleco dependency before any second count; integrate before release.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-14",
+          "review_checkpoint": "2026-12-14T18:00:19Z",
+          "previous_fields": {
+            "review_status": null,
+            "operational_status": "Restoration projected on Dec 12; actual completion not verified.",
+            "decision": "Provisional material incident; not present in recovered 146-record checkpoint. Reserve next unused ID after checking current queue and register; integrate before release, recheck exact onset, restoration and operator corroboration."
+          },
+          "changes": {
+            "review_status": "Original KALB provider-attributed report rechecked; 7900 accounts and estimated 9pm restoration attributed to state representative, not direct operator confirmation; no verified restoration retrieved.",
+            "operational_status": "unknown/stale",
+            "decision": "Retain reserved US26-0181 qualified unpublished; distinct from Orleans Parish electricity event; compare Cleco dependency before any second count; integrate before release."
+          },
+          "source_urls": [
+            "https://www.kalb.com/2026/12/13/optimum-outage-affects-cenla-customers-repairs-underway/"
+          ],
+          "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+          "prior_last_review": "2026-12-14"
+        }
+      ],
+      "review_status": "Original KALB provider-attributed report rechecked; 7900 accounts and estimated 9pm restoration attributed to state representative, not direct operator confirmation; no verified restoration retrieved."
+    },
+    {
+      "candidate_id": "US-CAND-20261213-AZURE-YG6T-SK8",
+      "proposed_incident_id": "US26-0182",
+      "event_name": "Microsoft Azure multiregion storage and dependent services disruption",
+      "event_date_local": "2026-12-13 12:20 EST (17:20 UTC) to 2026-12-13 23:30 EST (Dec 14 04:30 UTC)",
+      "region": "National",
+      "location": "Multiple US Azure regions and international cloud dependencies; specific affected customer footprints unknown",
+      "primary_sector": "05",
+      "primary_mechanism": "09",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "occurrence_evidence": "E1",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "first_public_report_timestamp": "2026-12-13 20:18 UTC operator status update (earliest timestamped public operator update retrieved; first posting may be earlier)",
+      "source_urls": [
+        "https://azure.status.microsoft/status/history/?eventId=11223",
+        "https://health.atp.azure.com/en-us/status/",
+        "https://azure.status.microsoft/en-us/status",
+        "https://news.microsoft.com/events/microsoft-responds/2026/live-news/",
+        "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+      ],
+      "occurrence": "Operator confirms 11h10m impact window, subset of storage clusters, dependent VMs and databases; public status showed warnings across US regions for dependent services.",
+      "root_cause": "Host Agent (RDAgent) failures and indications of memory corruption; precise triggering change remains under investigation; technical failure supported, no cybersecurity evidence in preliminary analysis.",
+      "operational_status": "recovering",
+      "investigation_status": "open",
+      "continuity_impact": "R4 for dependent firms: failed reads/writes, latency, application and database availability; reconcile queued transactions, recovery and SLA claims; no quantified US customer losses established.",
+      "duplicate_check": "No corresponding December 13 Azure Storage event in December 10 released structured register, December 14 146-record private checkpoint, or pre-write queue. Distinct from Nov Microsoft 365 US26-0027. One parent event; do not count each service separately. Proposed ID follows existing reserved 0181; final cross-edition confirmation required.",
+      "review_status": "Pre-cutoff historical discovery; initial operator mitigation and residual risk verified; detailed PIR pending.",
+      "decision": "Include in next validated register as one material incident; verify tenant-level restoration and map only source-supported broad US regional scope.",
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+      "last_review": "2026-12-14T18:00:19Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261214-FL-AVIATION-WX",
+      "proposed_incident_id": "US26-0183",
+      "event_name": "Florida thunderstorm aviation disruption (Orlando/Miami and related markets)",
+      "event_date_local": "2026-12-14 08:01 EST (13:01 UTC earliest retrieved MCO ground-stop program start; earlier disruption possible)",
+      "region": "Southeast",
+      "location": "Orlando and Miami, Florida; wider Florida airport flow restrictions",
+      "primary_sector": "07",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12142026&gdp=-1&gstop=196238&number=034",
+      "first_public_report_timestamp": "2026-12-14 13:17 UTC (08:17 EST advisory 034; earliest retrieved specific stop)",
+      "source_urls": [
+        "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12142026&gdp=-1&gstop=196238&number=034",
+        "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12142026&gdp=129227&gstop=-1&number=38",
+        "https://www.fly.faa.gov/ois/oisedit/summary_pub",
+        "https://www.fly.faa.gov/fly/flyfaa/flyfaaindex?ARPT=MCO&p=1"
+      ],
+      "occurrence": "FAA confirmed ground stops and ground-delay program; 08:53 EST advisory assigned 110 min average arrival delay; 12:00 EST summary lists MCO/MIA stops and Florida departure delays. Program estimates are not final measured passenger delays.",
+      "root_cause": "Thunderstorms, FAA-confirmed",
+      "operational_status": "degraded",
+      "continuity_impact": "R3 travel/cargo schedule delays, missed connections, staffing and expedited freight; review actual flight and carrier schedules.",
+      "duplicate_check": "No matching Dec14 Florida aviation weather incident in queue or Dec10/Dec14 registers reviewed; Dec13 Delta waiver is readiness, separate nonadditive response; reconcile one weather/aviation parent not separate airport counts. Distinct from Dec13 Florida power record. Proposed ID pending final cross-edition reconciliation.",
+      "review_status": "Post-cutoff specific notice (08:17 EST), program started before 08:11:29 cutoff; no final restoration confirmed.",
+      "decision": "Include as one provisional aviation incident; verify subsequent cancellation and materiality before finalization.",
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+      "last_review": "2026-12-14T18:00:19Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261213-FL-IMPERIAL-TERRACE-WATER",
+      "event_name": "FGUA Imperial Terrace system-wide pressure loss and boil-water advisory",
+      "event_date_local": "2026-12-13 morning EST",
+      "region": "Southeast",
+      "location": "Imperial Terrace water system, Florida",
+      "primary_sector": "02",
+      "primary_mechanism": "14",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "status": "watch_only",
+      "first_public_source": "https://www.fgua.com/outages_notices/imperial-terrace-system-wide-boil-water-notice-advisory-12-13-2026/",
+      "first_public_report_timestamp": "2026-12-13 10:00 EST (first displayed notice)",
+      "source_urls": [
+        "https://www.fgua.com/outages_notices/imperial-terrace-system-wide-boil-water-notice-advisory-12-13-2026/"
+      ],
+      "occurrence": "System-wide pressure loss; 248 customer accounts; commercial power restored at 10:12 EST; precautionary boil advisory remains in effect in latest notice.",
+      "root_cause": "Incoming commercial power interruption; underlying power cause unknown.",
+      "operational_status": "recovering",
+      "continuity_impact": "Localized sanitation and potable water dependency; commercial customer footprint not established.",
+      "duplicate_check": "No named matching event in compared registers or queue; possible dependency link to US26-0180 Central Florida electricity incident requires confirmation; do not double count.",
+      "review_status": "Operator confirmed; materiality and link to wider outage unresolved.",
+      "decision": "Retain nonadditive pending materiality/duplicate review and advisory rescission.",
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+      "last_review": "2026-12-14T18:00:19Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261213-BW-SPRINGFIELD-374",
+      "event_name": "Bandwidth Springfield IL local market impairment",
+      "event_date_local": "2026-12-13 01:27 EST first notice; onset not precisely established",
+      "region": "Midwest",
+      "location": "Springfield, Illinois",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/incidents/252hyctm58kl",
+      "first_public_report_timestamp": "2026-12-13 01:27 EST",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/incidents/252hyctm58kl"
+      ],
+      "occurrence": "Operator reported impairment potentially affecting calls; restoration posted at 03:50 EST.",
+      "root_cause": "Carrier repair; underlying initiating cause unspecified.",
+      "operational_status": "resolved",
+      "continuity_impact": "Potential local calling impairment; confirmed material downstream disruption and failed emergency calls not established.",
+      "duplicate_check": "Distinct market/date and operator incident URL; no matching named record in queue or compared registers.",
+      "review_status": "Resolved operator notice; nonadditive pending business materiality.",
+      "decision": "Retain watch only; do not infer actual 911 failures.",
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+      "last_review": "2026-12-14T18:00:19Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established"
     }
   ],
   "scan_log": [
@@ -10716,6 +10943,59 @@
       ],
       "reconciliation": "Recovered 146-record morning checkpoint remains provisional; one additional qualifying candidate not yet integrated, no revised denominator certified.",
       "decision": "Do not release until material Optimum candidate integrated, matrices and map regenerated as appropriate, derivatives synchronized and full QA passed. Dec 10 remains live latest."
+    },
+    {
+      "scan_date": "2026-12-14",
+      "scan_time": "2026-12-14T18:00:19Z",
+      "discovery_interval": "2026-12-14 12:58:40 EST to at least 13:00:19 EST (17:58:40–18:00:19 UTC); individual retrieval instants not captured; final source checks followed",
+      "window": "2026-10-16 through 2026-12-14 inclusive; actual cutoff after 13:00 EST",
+      "lookback": "prior 72 hours and calendar-date retrospective Dec8–14, with earlier source comparisons as needed",
+      "baseline": "Dec10 published structured register recovered, 126 provisional; Dec14 private structured checkpoint 146, 08:11:29 EST cutoff, plus reserved Optimum not integrated. Public landing still Dec10.",
+      "source_checks": {
+        "10": "partial: Monadnock direct FAQ, HHS ASPR declaration index, registry search secondary",
+        "11": "partial: category search and CSP issuer statement; no comprehensive manufacturer check",
+        "12": "NC: FSIS/FDA query no usable current results",
+        "13": "partial: PHMSA newsroom and chemical category search, no current case-level coverage",
+        "14": "NC: commercial emergency/category search insufficient",
+        "15": "partial: state/local emergency category searches, California list stale Dec2, TX register Dec11 publication Dec1 order; no full jurisdiction sweep",
+        "16": "partial: RedSky status and emergency declaration category search, FEMA inaccessible",
+        "17": "NC: limited Navy/base query no usable current result",
+        "18": "partial: national aggregate trackers conflicting, no additive aggregate count",
+        "01": "partial: SNG listing/mirror, national tracker summaries, Guam/Rota regional results; PHMSA newsroom no current case detail; utility primary historical coverage incomplete",
+        "02": "partial: FGUA original, CUC advisories and regional Rota report",
+        "03": "NC: NRC event index failed; secondary nuclear summary insufficient",
+        "04": "partial: Bandwidth direct history and RedSky status, KALB Optimum; carrier-specific coverage incomplete",
+        "05": "partial: Microsoft status/history, HashiCorp; AWS dynamic, CISA failed",
+        "06": "NC: Stripe loading, Jack Henry/eDOC targeted search no usable update",
+        "07": "partial: FAA original MCO notices and national plan",
+        "08": "NC: USCG press releases inaccessible, regional search insufficient",
+        "09": "partial: Pacific Surfliner direct advisory; Brightline path inaccessible; broad rail search incomplete"
+      },
+      "regional_coverage": {
+        "Northeast": "partial: Monadnock direct, FAA BOS/NY constraints (planned not actual), regional emergency search sparse",
+        "Southeast": "partial: FGUA, FAA Florida, SNG AL, Bandwidth NC; FL/GA/Carolinas emergency search",
+        "Midwest": "partial: Bandwidth IL/MI and CSP IN; OH/IL/MI/WI emergency search yielded stale Ohio item",
+        "South/Central": "partial: Louisiana KALB, TX register and TX/LA/OK/NM emergency search",
+        "West": "partial: Pacific Surfliner, California emergency list; WA/AK/HI search no complete operator sweep",
+        "National": "partial: Microsoft Azure, FAA, Bandwidth/RedSky, HHS, PHMSA; CISA/FEMA/NRC/USCG/AWS/Stripe access gaps",
+        "Territories": "partial: CNMI CUC and Rota regional report, Guam secondary utility summary; PR/USVI category search; American Samoa unassessed"
+      },
+      "coverage_status": "NC all sectors/regions; no completeness or zero-incident claim",
+      "new_candidates": [
+        "US-CAND-20261213-AZURE-YG6T-SK8",
+        "US-CAND-20261214-FL-AVIATION-WX",
+        "US-CAND-20261213-FL-IMPERIAL-TERRACE-WATER",
+        "US-CAND-20261213-BW-SPRINGFIELD-374"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261122-AL-PIPELINE",
+        "US-CAND-20261210-BW-ROCKYMOUNT-951",
+        "US-CAND-20261211-BW-DETROIT-340",
+        "US-CAND-20261212-LA-OPTIMUM"
+      ],
+      "publication_gap": "Dec11–14 four editions not released per manifest and live homepage; current Dec14 dated URL unavailable.",
+      "reconciliation": "Two additional qualified incident candidates and two nonadditive watches, no revised incident denominator certified. One material historical restoration on US26-0063, no ID change. No age-off certified; preserve queue history.",
+      "decision": "Integrate Azure, Florida aviation, Optimum and SNG restoration into next validated master, reconcile IDs and dependency overlap. Section12 map and all visual/parity/link gates remain mandatory; no release or email."
     }
   ],
   "latest_review": {
@@ -10779,6 +11059,24 @@
       ],
       "checkpoint_count": 146,
       "status": "additional candidate not yet integrated; release withheld"
+    },
+    "afternoon_exception_20261214": {
+      "checkpoint": "2026-12-14T18:00:19Z",
+      "new_candidates": [
+        "US-CAND-20261213-AZURE-YG6T-SK8",
+        "US-CAND-20261214-FL-AVIATION-WX",
+        "US-CAND-20261213-FL-IMPERIAL-TERRACE-WATER",
+        "US-CAND-20261213-BW-SPRINGFIELD-374"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261122-AL-PIPELINE",
+        "US-CAND-20261210-BW-ROCKYMOUNT-951",
+        "US-CAND-20261211-BW-DETROIT-340",
+        "US-CAND-20261212-LA-OPTIMUM"
+      ],
+      "coverage": "NC",
+      "publication_status": "not released",
+      "baseline_cutoff": "2026-12-14T08:11:29-05:00"
     }
   },
   "latest_release": {
