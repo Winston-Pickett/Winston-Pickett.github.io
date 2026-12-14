@@ -1,0 +1,35 @@
+{
+  "edition_date": "2026-12-14",
+  "revision": "recovery_r5",
+  "created_at": "2026-12-14T22:20:29.831882+00:00",
+  "reason": "Restore the exact V2 mandatory disclaimer while retaining recovery and limited-collection labels. Scoped document-stage correction; no research or dataset changes.",
+  "old_text": "Recovery edition | Limited collection. Public-source planning brief, not an official intelligence bulletin.",
+  "new_text": "Recovery edition | Limited collection. Public-source awareness and planning brief. Not an official intelligence bulletin.",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "files": [
+    {
+      "kind": "FULL",
+      "source": "Europe_Readiness_Daily_2026-12-14_FULL_RECOVERY_R4.docx",
+      "source_sha256": "c1e552759002f8d78c91a80fb13c512c41860a795c6bb5aa3ae80257cad7999c",
+      "target": "Europe_Readiness_Daily_2026-12-14_FULL_RECOVERY_R5.docx",
+      "sha256": "ad8968c8a6ee73a5f70d0070b13ecb7d98a01ca898f79476e40d78b82cbe626a",
+      "changed_text_nodes": 1
+    },
+    {
+      "kind": "ABBREVIATED",
+      "source": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R4.docx",
+      "source_sha256": "bd2fe522fd1e6e233eeb5c6b2d0e52c8a07622d566a7b4956c716f3889ecd03f",
+      "target": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.docx",
+      "sha256": "f918c5e5fbc2e0b613a41e61cda54b445ac724a909d4351f56907c3c2a1c34ff",
+      "changed_text_nodes": 1
+    },
+    {
+      "kind": "LINKEDIN",
+      "source": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R4.docx",
+      "source_sha256": "f41442c831d81f1c94e633ef98dfafe007558f2153f4d03eeba615c6937d8452",
+      "target": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.docx",
+      "sha256": "2e0fc02793b294e4100d1ded8695a2926d9e18d952f1c5c8cbedb4bdf77f71a3",
+      "changed_text_nodes": 1
+    }
+  ]
+}

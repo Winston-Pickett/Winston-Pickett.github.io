@@ -1,0 +1,726 @@
+{
+  "analysis": {
+    "bridge": {
+      "current_identities": 497,
+      "missing_ids": [],
+      "new_ids": [
+        "EU-FIMI-SANCTIONS-20261214",
+        "GBR-CHINLEY-RAIL-20261214",
+        "GBR-EDINBURGH-RAIL-20261213",
+        "GBR-NATIONALRAIL-DIGITAL-20261213",
+        "GBR-NORWOOD-RAIL-20261214",
+        "GBR-PURLEY-RAIL-CANDIDATE-20261214",
+        "GBR-REDHILL-RAIL-20261214",
+        "GBR-SMETHWICK-RAIL-20261214",
+        "GBR-WARRINGTON-RAIL-20261214",
+        "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+        "UKR-DNIPRO-BUSINESS-20261214",
+        "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+        "UKR-DNIPRO-LOGISTICS-20261213",
+        "UKR-DNIPRO-POWER-20261214"
+      ],
+      "populations": {
+        "Incident": {
+          "additions": [
+            "GBR-CHINLEY-RAIL-20261214",
+            "GBR-EDINBURGH-RAIL-20261213",
+            "GBR-NATIONALRAIL-DIGITAL-20261213",
+            "GBR-NORWOOD-RAIL-20261214",
+            "GBR-REDHILL-RAIL-20261214",
+            "GBR-SMETHWICK-RAIL-20261214",
+            "GBR-WARRINGTON-RAIL-20261214",
+            "UKR-DNIPRO-BUSINESS-20261214",
+            "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+            "UKR-DNIPRO-LOGISTICS-20261213",
+            "UKR-DNIPRO-POWER-20261214"
+          ],
+          "current": 182,
+          "exclusions": [
+            "ROU-AIR-20261015",
+            "ROU-YARAJ-20261014"
+          ],
+          "previous": 173
+        },
+        "Readiness": {
+          "additions": [],
+          "current": 40,
+          "exclusions": [],
+          "previous": 40
+        },
+        "Strategic": {
+          "additions": [
+            "EU-FIMI-SANCTIONS-20261214"
+          ],
+          "current": 130,
+          "exclusions": [
+            "BGR-IAMD-APPROVAL-20261015",
+            "DEU-GBR-RUS-SANCTIONS-20261015",
+            "EU-RUS-SANCTIONS-20261015",
+            "GBR-CHORNOBYL-FUND-20261015",
+            "POL-EST-HYBRID-WARN-20261015",
+            "RUS-FSB-SWE-ARREST-20261015",
+            "RUS-WESTERN-ASSET-ORDER-20261015",
+            "UKR-ZNPP-REPAIRTRUCE-20261015"
+          ],
+          "previous": 137
+        }
+      },
+      "previous_edition": "2026-12-13",
+      "previous_identities": 483,
+      "retained_previous_ids": 483,
+      "transitions": [
+        {
+          "from": "Strategic",
+          "id": "BGR-IAMD-APPROVAL-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Strategic",
+          "id": "DEU-GBR-RUS-SANCTIONS-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "EU-FIMI-SANCTIONS-20261214",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Strategic"
+        },
+        {
+          "from": "Strategic",
+          "id": "EU-RUS-SANCTIONS-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-CHINLEY-RAIL-20261214",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "Strategic",
+          "id": "GBR-CHORNOBYL-FUND-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-EDINBURGH-RAIL-20261213",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-NATIONALRAIL-DIGITAL-20261213",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-NORWOOD-RAIL-20261214",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-PURLEY-RAIL-CANDIDATE-20261214",
+          "reason": "Underlying onset/eligibility or separation not established; disclosure only",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-REDHILL-RAIL-20261214",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-SMETHWICK-RAIL-20261214",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-WARRINGTON-RAIL-20261214",
+          "reason": "Distinct source-supported incident or dated documentary action",
+          "to": "Incident"
+        },
+        {
+          "from": "Strategic",
+          "id": "POL-EST-HYBRID-WARN-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Incident",
+          "id": "ROU-AIR-20261015",
+          "reason": "Romanian Ministry of Defence October 15 notice confirms alert ended that date; no October 16 overlap. Historical occurrence retained in audit only.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Incident",
+          "id": "ROU-YARAJ-20261014",
+          "reason": "October 16 Reuters article confirms towing but does not date towing to October 16; prior October 15 overlap no longer establishes qualifying activity on or after October 16. Hold nonadditively pending date-specific support; not verified resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Strategic",
+          "id": "RUS-FSB-SWE-ARREST-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Strategic",
+          "id": "RUS-WESTERN-ASSET-ORDER-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+          "reason": "Underlying onset/eligibility or separation not established; disclosure only",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "UKR-DNIPRO-BUSINESS-20261214",
+          "reason": "Supplemental source recovery of distinct qualifying incident in the original cutoff; not a duplicate of retained national aggregate or another affected asset.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+          "reason": "Supplemental source recovery of distinct qualifying incident in the original cutoff; not a duplicate of retained national aggregate or another affected asset.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "UKR-DNIPRO-LOGISTICS-20261213",
+          "reason": "Supplemental source recovery of distinct qualifying incident in the original cutoff; not a duplicate of retained national aggregate or another affected asset.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "UKR-DNIPRO-POWER-20261214",
+          "reason": "Supplemental source recovery of distinct qualifying incident in the original cutoff; not a duplicate of retained national aggregate or another affected asset.",
+          "to": "Incident"
+        },
+        {
+          "from": "Strategic",
+          "id": "UKR-ZNPP-REPAIRTRUCE-20261015",
+          "reason": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+          "to": "Nonadditive"
+        }
+      ]
+    },
+    "counts": {
+      "Incident": 182,
+      "Readiness": 40,
+      "Strategic": 130
+    },
+    "dated_incident_ids": [
+      "BEL-EC-INTERNAL-IT-20261203",
+      "BEL-REFRIG-CYBER-20261102",
+      "BGR-BETUL8-SINK-20261116",
+      "BGR-CONTSHIP-JET-20261028",
+      "BGR-GASHUSKY-SINK-20261117",
+      "CZE-INTERIOR-CYBER-20261210",
+      "DEU-HOCHFRANKEN-112-20261202",
+      "DEU-JENA-POWER-20261204",
+      "DEU-SULZBACH-POWER-20261205",
+      "EST-REFRIG-CYBER-20261102",
+      "EST-THREOD-ARSON-20261114",
+      "EUR-AVIATION-HOAX-20261103",
+      "EUR-AVIATION-HOAX-20261105",
+      "EUR-AVIATION-HOAX-20261106",
+      "EUR-PORT-LABOR-20261030",
+      "FIN-HELI-AIRSPACE-20261121",
+      "FIN-REFRIG-CYBER-20261102",
+      "FIN-RUS-WARSHIP-20261111",
+      "FIN-SPARTAII-GULF-20261121",
+      "FRA-ARLES-RAIL-VANDALISM-20261206",
+      "FRA-BORDEAUX-RAIL-POWER-20261208",
+      "FRA-EFS-PLASMA-20261102",
+      "FRA-LYON-METRO-IT-20261207",
+      "FRA-TRESOR-CYBER-20261210",
+      "GBR-APEXX-AIRLINE-CYBER-20261203",
+      "GBR-BEDFORD-LUTON-RAIL-20261204",
+      "GBR-CHARINGCROSS-SIGNAL-20261208",
+      "GBR-CHINLEY-RAIL-20261214",
+      "GBR-DULLINGHAM-RAIL-20261213",
+      "GBR-EDINBURGH-RAIL-20261213",
+      "GBR-HIGH-WYCOMBE-RAIL-20261213",
+      "GBR-LEEDS-RAIL-20261210",
+      "GBR-MOORGATE-POWER-20261210",
+      "GBR-NATIONALRAIL-DIGITAL-20261213",
+      "GBR-NORWOOD-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "GBR-REDHILL-RAIL-20261214",
+      "GBR-SMETHWICK-RAIL-20261214",
+      "GBR-UKAEA-IT-20261210",
+      "GBR-WARRINGTON-RAIL-20261214",
+      "GRC-CROWNIRIS-HOAX-20261103",
+      "GRC-REFRIG-CYBER-20261103",
+      "HUN-UKR-RAIL-SUSP-20261117",
+      "HUN-WIZZAIR-CYBER-20261210",
+      "IRL-REFRIG-CYBER-20261102",
+      "IRL-RTE-THREAT-20261106",
+      "ITA-TRANSIT-STRIKE-20261204",
+      "LTU-UAS-20261018",
+      "LUX-REFRIG-CYBER-20261102",
+      "LUX-THIONVILLE-BETTEMBOURG-RAIL-20261206",
+      "LVA-AIR-20261127",
+      "LVA-UAS-20261101",
+      "LVA-UAS-20261103",
+      "LVA-UAS-INC-20261111",
+      "MDA-AIR-20261016",
+      "NLD-HSL-STRANDED-20261209",
+      "NLD-REFRIG-CYBER-20261102",
+      "POL-AIRSPACE-20261120",
+      "POL-BIZNES-PORTAL-CYBER-20261211",
+      "POL-DRONE-20261123",
+      "POL-KRAKOW-SHOOTING-20261107",
+      "ROU-AIR-20261017",
+      "ROU-ALI-NAJAFOV-20261114",
+      "ROU-EVIA-PETROL-V-20261114",
+      "ROU-KHORYV-SINKING-20261023",
+      "ROU-LARISSA1-20261113",
+      "ROU-MARSOL-20261114",
+      "RUS-BASHKORTOSTAN-IND-20261117",
+      "RUS-BELGOROD-20261025",
+      "RUS-BELGOROD-20261107",
+      "RUS-BRYANSK-DRONE-20261024",
+      "RUS-EMERG-APP-CYBER-20261102",
+      "RUS-KARELIA-FUEL-20261108",
+      "RUS-KERCH-BRIDGE-20261116",
+      "RUS-KERCH-BRIDGE-20261117",
+      "RUS-KERCH-RAIL-20261119",
+      "RUS-LENINGRAD-AVIATION-20261127",
+      "RUS-MERKURY-BENGHAZI-20261122",
+      "RUS-MOSCOW-BOMB-20261113",
+      "RUS-MOSCOW-FLIGHTS-20261124",
+      "RUS-MOSCOW-UAS-20261021",
+      "RUS-MOSCOW-UAS-20261029",
+      "RUS-NIZHNEKAMSK-INDUSTRIAL-20261115",
+      "RUS-NNOV-INDUSTRY-20261101",
+      "RUS-NOVOROSSIYSK-20261127",
+      "RUS-ORYOL-20261107",
+      "RUS-ORYOL-STRIKE-20261023",
+      "RUS-OZON-LOGISTICS-20261104",
+      "RUS-ROSTOV-SUBSTATIONS-20261115",
+      "RUS-RYAZAN-OIL-20261105",
+      "RUS-SARATOV-20261107",
+      "RUS-STPETERSBURG-BOMB-20261112",
+      "RUS-TATARSTAN-OIL-20261119",
+      "RUS-USTLUGA-FIRE-20261111",
+      "RUS-VK-DATA-20261018",
+      "RUS-VOLGOGRAD-20261113",
+      "RUS-VORONEZH-DRONE-20261026",
+      "RUS-YAROSLAVL-REFINERY-20261103",
+      "SRB-BARIC-INDUSTRIAL-20261212",
+      "SWE-REFRIG-CYBER-20261102",
+      "UKR-ALERT-APP-CYBER-20261101",
+      "UKR-BILATSERKVA-20261125",
+      "UKR-CHERNIHIV-20261029",
+      "UKR-CHERNIHIV-COMMERCIAL-20261202",
+      "UKR-CHERNIHIV-LOGISTICS-20261205",
+      "UKR-CHERNIHIV-POWER-20261202",
+      "UKR-CHERNIHIV-POWER-20261208",
+      "UKR-CHERNIHIV-POWER-20261212-13",
+      "UKR-CHERNIHIV-STRIKE-20261026",
+      "UKR-CHORNOMORSK-GRID-20261115",
+      "UKR-CRIMEA-POWER-20261024",
+      "UKR-DNIPRO-BUSINESS-20261214",
+      "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+      "UKR-DNIPRO-LOGISTICS-20261213",
+      "UKR-DNIPRO-POWER-20261208",
+      "UKR-DNIPRO-POWER-20261214",
+      "UKR-DNIPRO-RAIL-20261029",
+      "UKR-DNP-SYNELNYKOVE-20261024",
+      "UKR-DRONE-STRIKES-20261105",
+      "UKR-DRONE-WAVE-20261101",
+      "UKR-DTEK-THERMAL-20261125",
+      "UKR-DYMER-STRIKE-20261122",
+      "UKR-ENERGY-20261019",
+      "UKR-ENERGY-20261021",
+      "UKR-ENERGY-20261103",
+      "UKR-ENERGY-20261204",
+      "UKR-ENERGY-20261205",
+      "UKR-ENERGY-20261211",
+      "UKR-ENERGY-ATTACK-20261130",
+      "UKR-ENERGY-OUTAGES-20261031",
+      "UKR-ENERHODAR-WORKER-20261111",
+      "UKR-GRID-OUTAGES-20261106",
+      "UKR-KHARKIV-20261126",
+      "UKR-KHARKIV-ATTACKS-20261102",
+      "UKR-KHARKIV-DRONE-20261028",
+      "UKR-KHARKIV-EDU-20261029",
+      "UKR-KHARKIV-STRIKES-20261026",
+      "UKR-KHARKIV-TRANSIT-20261202",
+      "UKR-KHERSON-ATTACKS-20261102",
+      "UKR-KOMYSHUVAKHA-20261102",
+      "UKR-KREMENCHUK-20261029",
+      "UKR-KRYVYI-POWER-20261110",
+      "UKR-KYIV-20261021-22",
+      "UKR-KYIV-ATTACK-20261026-27",
+      "UKR-KYIV-BARRAGE-20261107",
+      "UKR-KYIV-BRIDGES-20261117",
+      "UKR-KYIV-COMMERCIAL-20261125-26",
+      "UKR-KYIV-COMMERCIAL-20261203",
+      "UKR-KYIV-ENERGY-20261112",
+      "UKR-KYIV-EXPLOSION-20261211",
+      "UKR-KYIV-HOSPITAL-20261113",
+      "UKR-KYIV-KINETIC-20261201",
+      "UKR-KYIV-STRIKE-20261029",
+      "UKR-MASS-STRIKES-20261120",
+      "UKR-NAFTOGAZ-POLTAVA-20261125",
+      "UKR-NIZHYN-ENTERPRISE-20261127",
+      "UKR-ODESA-ASSETS-20261125",
+      "UKR-ODESA-ATTACKS-20261102",
+      "UKR-ODESA-COMMERCIAL-20261204",
+      "UKR-ODESA-GRAIN-20261126",
+      "UKR-ODESA-HOUSING-20261113",
+      "UKR-ODESA-MARKET-20261111",
+      "UKR-POLTAVA-FUEL-20261202",
+      "UKR-POWER-NOV10-20261110",
+      "UKR-SUMY-20261023",
+      "UKR-SUMY-FARM-20261024",
+      "UKR-TERNOPIL-POWER-20261210",
+      "UKR-ZAP-GLIDEBOMB-20261124",
+      "UKR-ZAP-HOUSING-20261125",
+      "UKR-ZAP-RESIDENTIAL-20261201",
+      "UKR-ZAP-RESIDENTIAL-20261202",
+      "UKR-ZAPORIZHZHIA-20261113",
+      "UKR-ZAPORIZHZHIA-20261115",
+      "UKR-ZAPORIZHZHIA-ATTACK-20261130",
+      "UKR-ZAPORIZHZHIA-BUSES-20261029",
+      "UKR-ZAPORIZHZHIA-PUBLIC-TRANSIT-20261211",
+      "UKR-ZAPORIZHZHIA-STRIKE-20261026",
+      "UKR-ZNPP-EXTERNAL-20261125"
+    ],
+    "edition": "2026-12-14",
+    "eligibility_counts": {
+      "dated": 339,
+      "excluded historical": 104,
+      "linked follow-up (nonadditive)": 2,
+      "nonadditive_pending": 14,
+      "overlap": 13,
+      "status observation": 7,
+      "unknown onset disclosure": 5,
+      "unverified disclosure": 13
+    },
+    "errors": [],
+    "identity_count": 497,
+    "integrity_passed": true,
+    "mechanism_matrix": {
+      "Cyberattack": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 8,
+        "H2": 6
+      },
+      "Electronic interference": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Equipment or mechanical failure": {
+        "D1": 6,
+        "D2": 1,
+        "H1": 0,
+        "H2": 0
+      },
+      "Espionage and hybrid activity": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Financial distress": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Human or contractor error": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Malicious operational technology interference": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 1
+      },
+      "Military or kinetic action": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 24,
+        "H2": 42
+      },
+      "Physical sabotage": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 2
+      },
+      "Severe weather and natural hazards": {
+        "D1": 1,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Software or technical failure": {
+        "D1": 4,
+        "D2": 1,
+        "H1": 0,
+        "H2": 0
+      },
+      "Supply-chain interruption": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Terrorism and deliberate violence": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 1,
+        "H2": 3
+      },
+      "Unresolved cause": {
+        "D1": 0,
+        "D2": 79,
+        "H1": 0,
+        "H2": 0
+      },
+      "Workforce or capacity constraints": {
+        "D1": 3,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      }
+    },
+    "nonadditive": 145,
+    "notice": "Arithmetic and structure only; editorial evidence and document certification remain separate.",
+    "overlap_ids": [
+      "BLR-CSTO-ARRIVAL-20261009",
+      "DEU-INIT-TICKETING-20261129",
+      "EUR-COUNCIL-20261015",
+      "EUR-ENERGY-CONCLUSIONS-20261015",
+      "ITA-TAJANI-CYBER-20261107",
+      "MDA-ENERGY-WATER-EMERG-20260922",
+      "NATO-HYBRID-SYMP-20261015-16",
+      "POL-BORDER-20260925",
+      "ROU-WINETRADER-20261015",
+      "SWE-POL-GRIPEN-20260930",
+      "UKR-WEATHER-POWER-20261209",
+      "USA-OFAC-LUKOIL-128D-20261015",
+      "USA-OFAC-LUKOIL-130B-20261015"
+    ],
+    "severity_matrix": {
+      "Aviation & airspace": {
+        "NR": 10,
+        "S1": 2,
+        "S2": 2,
+        "S3": 3,
+        "S4": 0,
+        "S5": 0
+      },
+      "Banking & financial services": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Chemical & hazardous materials": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 1
+      },
+      "Commercial facilities & retail": {
+        "NR": 11,
+        "S1": 0,
+        "S2": 0,
+        "S3": 3,
+        "S4": 0,
+        "S5": 1
+      },
+      "Defence & military": {
+        "NR": 1,
+        "S1": 1,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Emergency services & civil protection": {
+        "NR": 2,
+        "S1": 0,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Energy, electricity & fuel": {
+        "NR": 11,
+        "S1": 0,
+        "S2": 4,
+        "S3": 10,
+        "S4": 12,
+        "S5": 0
+      },
+      "Food & agriculture": {
+        "NR": 5,
+        "S1": 0,
+        "S2": 4,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Government & public services": {
+        "NR": 2,
+        "S1": 0,
+        "S2": 2,
+        "S3": 2,
+        "S4": 1,
+        "S5": 0
+      },
+      "Healthcare & public health": {
+        "NR": 0,
+        "S1": 1,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Information technology & data": {
+        "NR": 1,
+        "S1": 0,
+        "S2": 0,
+        "S3": 3,
+        "S4": 0,
+        "S5": 0
+      },
+      "Manufacturing & industrial": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 1,
+        "S3": 4,
+        "S4": 0,
+        "S5": 0
+      },
+      "Maritime, shipping & ports": {
+        "NR": 5,
+        "S1": 0,
+        "S2": 4,
+        "S3": 5,
+        "S4": 0,
+        "S5": 0
+      },
+      "Multi-sector / undetermined": {
+        "NR": 6,
+        "S1": 0,
+        "S2": 7,
+        "S3": 9,
+        "S4": 1,
+        "S5": 0
+      },
+      "Nuclear facilities & safety": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 1,
+        "S5": 0
+      },
+      "Rail, road & logistics": {
+        "NR": 10,
+        "S1": 0,
+        "S2": 11,
+        "S3": 16,
+        "S4": 0,
+        "S5": 2
+      },
+      "Telecommunications": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0
+      },
+      "Water & wastewater": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0
+      }
+    },
+    "window_end": "2026-12-14",
+    "window_start": "2026-10-16"
+  },
+  "collection_mode": "limited-collection",
+  "created_at": "2026-12-14T22:21:28+00:00",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "edition_date": "2026-12-14",
+  "editorial_exceptions": [],
+  "files": {
+    "change_audit": {
+      "bytes": 3679,
+      "path": "european-readiness/production/research/2026-12-14/r5/change_audit.json",
+      "sha256": "ef625bfbd4713ccc897e0660164f5a631cbc450ffadb27ccb9cb03de0d3e8d15"
+    },
+    "coverage": {
+      "bytes": 32461,
+      "path": "european-readiness/production/research/2026-12-14/r5/coverage.json",
+      "sha256": "9111d735314f69cec3372c1b904478886da7dd94ad059593a09f130e8ff4f37d"
+    },
+    "document_change_audit": {
+      "bytes": 1866,
+      "path": "european-readiness/production/research/2026-12-14/r5/document_change_audit.json",
+      "sha256": "407887256502540e9a00b76b86988c8b6ea219428aec1658c96d3a583e001ea6"
+    },
+    "editorial": {
+      "bytes": 1283702,
+      "path": "european-readiness/production/research/2026-12-14/r5/editorial.json",
+      "sha256": "633e14ed1aa0f9e954c635db2b8b8ecf6fbbd4d616b627da98291af7242e8dc6"
+    },
+    "exceptions": {
+      "bytes": 1697,
+      "path": "european-readiness/production/research/2026-12-14/r5/exceptions.json",
+      "sha256": "76442d331c1aebfb1c17882b162c9602ed7dd31d67a75a232624ffd3034f2f94"
+    },
+    "previous_register": {
+      "bytes": 555741,
+      "path": "european-readiness/production/research/2026-12-14/r5/previous_register.json.gz",
+      "sha256": "113ca85682ee22d7932fb141110a16ebf1a107ec1f076bbd8e29e4f624b0930d"
+    },
+    "register": {
+      "bytes": 5024308,
+      "path": "european-readiness/production/research/2026-12-14/r5/register.json",
+      "sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7"
+    }
+  },
+  "kind": "recovery",
+  "publication": "Europe Readiness Daily",
+  "recovery_disclosure": "Delayed recovery of December 14 working edition; original 08:55:13 EST cutoff retained. This is not a 07:15 cutoff edition and was not published at the original morning deadline.",
+  "region": "Europe",
+  "release_status": "not_evaluated",
+  "research_cutoff": "2026-12-14T08:55:13-05:00",
+  "scheduled_cutoff": "2026-12-14T07:15:00-05:00",
+  "schema_version": 1,
+  "snapshot_content_sha256": "6c69721165c2f714e9d4b11eba43011fec283cf36c8ef2703354bf8039f3380c"
+}

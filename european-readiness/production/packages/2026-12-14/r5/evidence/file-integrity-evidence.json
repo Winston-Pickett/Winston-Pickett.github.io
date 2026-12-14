@@ -1,0 +1,54 @@
+{
+  "completed_at": "2026-12-14T22:24:22+00:00",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "pymupdf_version": "1.26.6",
+  "artifacts": {
+    "master_docx": {
+      "path": "Europe_Readiness_Daily_2026-12-14_FULL_RECOVERY_R5.docx",
+      "sha256": "ad8968c8a6ee73a5f70d0070b13ecb7d98a01ca898f79476e40d78b82cbe626a",
+      "bytes": 3464813,
+      "crc": "passed",
+      "document_xml": "parsed"
+    },
+    "pdf": {
+      "path": "Europe_Readiness_Daily_2026-12-14_FULL_RECOVERY_R5.pdf",
+      "sha256": "68a77504758488b33543d8b4f0743edb5f6eed833f86c0da37825f8ebf633cc4",
+      "bytes": 3847166,
+      "page_count": 207,
+      "parse": "passed",
+      "text_on_every_page": true
+    },
+    "abbreviated_docx": {
+      "path": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.docx",
+      "sha256": "f918c5e5fbc2e0b613a41e61cda54b445ac724a909d4351f56907c3c2a1c34ff",
+      "bytes": 3250279,
+      "crc": "passed",
+      "document_xml": "parsed"
+    },
+    "abbreviated_pdf": {
+      "path": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.pdf",
+      "sha256": "7ad7dc866bb67824e6e46cc8a411f5973afeae93629fdb5f2d7f1c0466a4c954",
+      "bytes": 906785,
+      "page_count": 12,
+      "parse": "passed",
+      "text_on_every_page": true
+    },
+    "linkedin_docx": {
+      "path": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.docx",
+      "sha256": "2e0fc02793b294e4100d1ded8695a2926d9e18d952f1c5c8cbedb4bdf77f71a3",
+      "bytes": 3771565,
+      "crc": "passed",
+      "document_xml": "parsed"
+    },
+    "linkedin_pdf": {
+      "path": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.pdf",
+      "sha256": "10bc4937d67e44ce40aebae6ba5dacf7c413afd1d870505cfaed4b1994e55fde",
+      "bytes": 1322633,
+      "page_count": 12,
+      "parse": "passed",
+      "text_on_every_page": true
+    }
+  },
+  "scope": "Independent integrity checks supplement actual editorial and readable-page review; they do not certify source claims."
+}

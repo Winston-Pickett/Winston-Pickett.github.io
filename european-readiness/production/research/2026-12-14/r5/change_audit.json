@@ -1,0 +1,62 @@
+{
+  "revision": "R4 recovery",
+  "recovered_at": "2026-12-14T22:05:03.344538+00:00",
+  "original_research_cutoff": "2026-12-14T08:55:13-05:00",
+  "source_register_sha256": "ac813fd00f6a7fed64c486fb9afc5be7217be167de344ebfff0461088b37b9c6",
+  "source_docx_sha256": "923d05c8cd3286b211d30413975a297ff9b3b3258f30c9d9411974dc7e5f372d",
+  "record_correction": {
+    "id": "SRB-BARIC-INDUSTRIAL-20261212",
+    "fields": {
+      "narrative": {
+        "before": "December 12 industrial explosion caused widespread local destruction, evacuations and major life-safety consequences. Reuters December 13 update reports 13 deaths; more than 1,700 injuries reported. Investigation ongoing; no confirmed initiating cause or hostile attribution. No enterprise loss or wider industrial output estimate. Reports have revised tolls.",
+        "after": "December 12 industrial explosion caused widespread local destruction, evacuations and major life-safety consequences. Reuters December 13 reported deaths and more than 1,700 injuries; casualty totals were provisional. Investigation ongoing; no confirmed initiating cause or hostile attribution. No enterprise loss or wider industrial output estimate. Reports have revised tolls."
+      },
+      "release_finding": {
+        "before": "December 12 industrial explosion caused widespread local destruction, evacuations and major life-safety consequences. Reuters December 13 update reports 13 deaths; more than 1,700 injuries reported.",
+        "after": "December 12 industrial explosion caused widespread local destruction, evacuations and major life-safety consequences. Reuters December 13 reported deaths and more than 1,700 injuries; casualty totals were provisional."
+      }
+    },
+    "reason": "Cited Reuters syndication retrieved in recovery reports eleven deaths, while the checkpoint says thirteen. Remove unreconciled exact death total, retaining the supported severe life-safety occurrence and provisional casualty caveat.",
+    "source_url": "https://www.investing.com/news/world-news/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble-5083877",
+    "retrieval_reference": "turn960961884search2"
+  },
+  "metadata_correction": {
+    "release_disposition_summary": {
+      "before": {
+        "included": 348,
+        "nonadditive": 145
+      },
+      "after": {
+        "included": 352,
+        "nonadditive": 145
+      }
+    }
+  },
+  "document_edits": [
+    {
+      "paragraph": 1082,
+      "before": "Reuters December 13 update reports 13 deaths; more than 1,700 injuries reported.",
+      "after": "Reuters December 13 reported deaths and more than 1,700 injuries; casualty totals were provisional."
+    },
+    {
+      "paragraph": 4,
+      "before": "Public-source awareness and planning brief. Not an official intelligence bulletin.",
+      "after": "Recovery edition | Limited collection. Public-source planning brief, not an official intelligence bulletin."
+    },
+    {
+      "paragraph": 9,
+      "before": "Collection NC. Coverage is incomplete. Counts represent retained records, not the real-world incident rate. Read evidence and operational-status caveats throughout.",
+      "after": "Original December 14, 08:55:13 a.m. EST checkpoint retained; this is a later recovery edition. Collection NC. Counts are retained records, not the real-world incident rate."
+    }
+  ],
+  "counts_unchanged": {
+    "identities": 497,
+    "incident": 182,
+    "readiness": 40,
+    "strategic": 130,
+    "nonadditive": 145
+  },
+  "release_mode": "limited_collection",
+  "publication_status": "not_published",
+  "scope": "Bounded recovery and QA. No new research cycle. Original checkpoints preserved unchanged."
+}

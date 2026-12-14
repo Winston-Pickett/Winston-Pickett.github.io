@@ -1,0 +1,48 @@
+{
+  "edition_date": "2026-12-14",
+  "evidence_root": "european-readiness/production/packages/2026-12-14/r5/evidence",
+  "gate_receipt": {
+    "bytes": 3379,
+    "path": "european-readiness/production/packages/2026-12-14/r5/gate.json",
+    "sha256": "bdba75e8435bcbac42f442444d58c22a6e615a04eed47f80d73e90220e8bd7ad"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "Country-by-country and sector-by-sector European collection: Complete country-by-country and sector-by-sector coverage; no complete continental incident-rate or new-onset trend certification. Reason: Bounded current-source and historical boundary review; inherited certified fields retained with their original limitations.",
+      "Cumulative source claims and historical record fields: Universal independent certification of every historical ancillary claim and original link; 64 incident severity ratings remain NR. Reason: NC; bounded current source and boundary review, not universal source certification; frequency withheld",
+      "Original social posts and three dynamic UK rail notices: Original social media posts not directly readable; corroborating credible dated reports retrieved. Three National Rail originals could not be opened directly; indexed National Rail notices confirm Chinley, Warrington and Norwood, but Norwood snapshot earlier than checkpoint version. No assertion of completed external link audit. Reason: Source-specific access restrictions or dynamic page availability; credible dated reporting and indexed operator statements support only their specified facts.",
+      "Nonadditive pending, unknown-onset, attributed-claim and status records: The unresolved fields listed individually in record_limitations remain outside additive totals; preserving a disclosure does not verify an incident. Reason: Occurrence, onset, distinct event identity, implementation, impact or overlap is not sufficiently established in the retained record."
+    ],
+    "delivery_exceptions": [
+      "Private storage metadata and hashes verified; Google Drive independently blocked PDF download with cannotDownloadAbusiveFile. No Drive bypass performed. Static local security inspection found no targeted active-content mechanisms, without asserting antivirus clearance or a false-positive classification."
+    ],
+    "publication_type": "recovery",
+    "recovery_disclosure": "Delayed recovery of December 14 working edition; original 08:55:13 EST cutoff retained. This is not a 07:15 cutoff edition and was not published at the original morning deadline.",
+    "rendering_environment": {
+      "runtime_bundle": "26.1213.11034",
+      "source": "approved Word master exported by the bundled LibreOffice renderer; exact artifact and visual evidence retained",
+      "unattended_github_word_generation": "not yet authenticated or verified",
+      "word_first": true
+    },
+    "research_cutoff": "2026-12-14T08:55:13-05:00",
+    "summary": "Recovered December 14 edition covering Ukrainian electricity and civilian transport disruption, British rail interruptions, the Atlas Copco cybersecurity disclosure, EU restrictive measures, and Russian military force posture and NATO border readiness. The reconciled register contains 182 incidents, 40 readiness records and 130 strategic records; all 497 historical identities are preserved. Collection remains incomplete and source limitations are explicit.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 3847166,
+    "path": "european-readiness/production/packages/2026-12-14/r5/payload.pdf",
+    "sha256": "68a77504758488b33543d8b4f0743edb5f6eed833f86c0da37825f8ebf633cc4"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 18660,
+    "path": "european-readiness/production/packages/2026-12-14/r5/qa.json",
+    "sha256": "e8aaf79d0fb1101879a59c4c9b60a1558afea4e752ef788d6d73fcb17384e03a"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 23873,
+    "path": "european-readiness/production/research/2026-12-14/r5/snapshot.json",
+    "sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5"
+  }
+}

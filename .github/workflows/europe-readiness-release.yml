@@ -23,6 +23,7 @@ permissions:
 
 concurrency:
   group: europe-readiness-release
+  queue: max
   cancel-in-progress: false
 
 jobs:
@@ -120,12 +121,60 @@ jobs:
               f.write(f"snapshot_sha256={result['snapshot_sha256']}\n")
               f.write(f"historical={str(result.get('historical_only', False)).lower()}\n")
           PY
+      - name: Export only the confirmed committed public tree
+        id: site
+        env:
+          EXPECTED_COMMIT: ${{ steps.committed.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, subprocess, tarfile, tempfile
+          from pathlib import Path
+          def fail(code, message):
+              error = {'stage':'committed_site_export', 'code':code, 'message':message}
+              (Path(os.environ['RUNNER_TEMP'])/'europe-stage-error.json').write_text(json.dumps(error,indent=2)+'\n')
+              raise SystemExit(message)
+          expected = os.environ['EXPECTED_COMMIT']
+          local = subprocess.check_output(['git','rev-parse','HEAD'], text=True).strip()
+          remote = subprocess.check_output(['git','ls-remote','--exit-code','origin','refs/heads/main'], text=True).split()[0]
+          if expected != local or expected != remote:
+              fail('main_advanced', 'MAIN_ADVANCED: retry the same approved package from current main; do not deploy an older checkout')
+          files = subprocess.check_output(['git','ls-tree','-r','--name-only',expected,'--','european-readiness/production'], text=True).splitlines()
+          if any(Path(name).suffix.lower() in {'.doc','.docx','.docm'} for name in files):
+              fail('private_word_in_public_tree', 'PRIVATE_WORD_IN_PUBLIC_TREE: private Word documents must not be deployed')
+          directory = Path(tempfile.mkdtemp(prefix='europe-pages-site-', dir=os.environ['RUNNER_TEMP']))
+          archive = directory.parent / (directory.name + '.tar')
+          with archive.open('wb') as out:
+              subprocess.run(['git','archive','--format=tar',expected], stdout=out, check=True)
+          with tarfile.open(archive) as source:
+              source.extractall(directory, filter='data')
+          archive.unlink()
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f'path={directory}\n')
+          PY
       - name: Configure Pages
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
       - name: Package the committed public site
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
-          path: '.'
+          path: ${{ steps.site.outputs.path }}
+      - name: Confirm main has not advanced during artifact upload
+        id: deploy_head
+        env:
+          EXPECTED_COMMIT: ${{ steps.committed.outputs.sha }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          remote = subprocess.check_output(['git','ls-remote','--exit-code','origin','refs/heads/main'], text=True).split()[0]
+          if remote != os.environ['EXPECTED_COMMIT']:
+              message = 'MAIN_ADVANCED: deployment deferred; retry the unchanged approved package from current main'
+              error = {'stage':'deployment_head_check','code':'main_advanced','message':message}
+              (Path(os.environ['RUNNER_TEMP'])/'europe-stage-error.json').write_text(json.dumps(error,indent=2)+'\n')
+              raise SystemExit(message)
+          PY
       - name: Deploy explicitly because GITHUB_TOKEN pushes do not start Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
@@ -147,9 +196,12 @@ jobs:
           EDITION: ${{ steps.expected.outputs.edition }}
           JOB_STATUS: ${{ job.status }}
           COMMIT_SHA: ${{ steps.committed.outputs.sha }}
+          EXPECTED_OUTCOME: ${{ steps.expected.outcome }}
           VALIDATION_OUTCOME: ${{ steps.validation.outcome }}
           ASSEMBLY_OUTCOME: ${{ steps.assembly.outcome }}
           COMMIT_OUTCOME: ${{ steps.committed.outcome }}
+          SITE_OUTCOME: ${{ steps.site.outcome }}
+          DEPLOY_HEAD_OUTCOME: ${{ steps.deploy_head.outcome }}
           DEPLOY_OUTCOME: ${{ steps.deployment.outcome }}
           VERIFY_OUTCOME: ${{ steps.verification.outcome }}
         shell: bash
@@ -165,5 +217,6 @@ jobs:
             ${{ runner.temp }}/europe-validation.json
             ${{ runner.temp }}/europe-public-verification.json
             ${{ runner.temp }}/europe-release-outcome.json
+            ${{ runner.temp }}/europe-stage-error.json
           if-no-files-found: warn
           retention-days: 30

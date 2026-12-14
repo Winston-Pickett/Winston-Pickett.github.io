@@ -1,0 +1,137 @@
+{
+  "edition_date": "2026-12-14",
+  "revision": "recovery_r5",
+  "completed_at": "2026-12-14T22:22:20.989022+00:00",
+  "reviewer": "Europe recovery document reviewer and deterministic parity checks",
+  "derivatives": {
+    "abbreviated": {
+      "word_file": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.docx",
+      "word_sha256": "f918c5e5fbc2e0b613a41e61cda54b445ac724a909d4351f56907c3c2a1c34ff",
+      "pdf_file": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.pdf",
+      "pdf_sha256": "7ad7dc866bb67824e6e46cc8a411f5973afeae93629fdb5f2d7f1c0466a4c954",
+      "page_count": 12,
+      "body_paragraphs_checked": 478,
+      "paragraphs_absent_from_pdf": [],
+      "native_table_count": 6,
+      "inline_image_count": 2,
+      "docx_crc_error": null,
+      "pdf_repaired": false,
+      "pdf_encrypted": false,
+      "footer_errors": [],
+      "out_of_page_text": [],
+      "internal_link_errors": [],
+      "link_count": 245,
+      "canonical_full_pdf_link_present": true,
+      "replacement_glyphs": 0
+    },
+    "linkedin": {
+      "word_file": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.docx",
+      "word_sha256": "2e0fc02793b294e4100d1ded8695a2926d9e18d952f1c5c8cbedb4bdf77f71a3",
+      "pdf_file": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.pdf",
+      "pdf_sha256": "10bc4937d67e44ce40aebae6ba5dacf7c413afd1d870505cfaed4b1994e55fde",
+      "page_count": 12,
+      "body_paragraphs_checked": 141,
+      "paragraphs_absent_from_pdf": [],
+      "native_table_count": 0,
+      "inline_image_count": 8,
+      "docx_crc_error": null,
+      "pdf_repaired": false,
+      "pdf_encrypted": false,
+      "footer_errors": [],
+      "out_of_page_text": [],
+      "internal_link_errors": [],
+      "link_count": 245,
+      "canonical_full_pdf_link_present": true,
+      "replacement_glyphs": 0
+    }
+  },
+  "errors": [],
+  "table_parity": [
+    {
+      "table_index": 0,
+      "rows": 1,
+      "columns": 3,
+      "master_and_abbreviated_cells_identical": true,
+      "linkedin_matching_alt_text_count": 1,
+      "source_table_png_sha256": "97279c5d0a6e5b52ae639833b578ddaa9c4dd6427911ea182b7d7051af74d4dc",
+      "linkedin_embedded_image_sha256": [
+        "97279c5d0a6e5b52ae639833b578ddaa9c4dd6427911ea182b7d7051af74d4dc"
+      ],
+      "embedded_image_matches_render": true
+    },
+    {
+      "table_index": 1,
+      "rows": 17,
+      "columns": 7,
+      "master_and_abbreviated_cells_identical": true,
+      "linkedin_matching_alt_text_count": 1,
+      "source_table_png_sha256": "3700cfd500866ccf705df5b12a3e4b2f9074077e51b502a8b325ff90b4fba465",
+      "linkedin_embedded_image_sha256": [
+        "3700cfd500866ccf705df5b12a3e4b2f9074077e51b502a8b325ff90b4fba465"
+      ],
+      "embedded_image_matches_render": true
+    },
+    {
+      "table_index": 2,
+      "rows": 20,
+      "columns": 8,
+      "master_and_abbreviated_cells_identical": true,
+      "linkedin_matching_alt_text_count": 1,
+      "source_table_png_sha256": "fe3fc598ce8e6f937b712949fc72bef2fbd0f115c703e1458ed3bc8fe41c0a36",
+      "linkedin_embedded_image_sha256": [
+        "fe3fc598ce8e6f937b712949fc72bef2fbd0f115c703e1458ed3bc8fe41c0a36"
+      ],
+      "embedded_image_matches_render": true
+    },
+    {
+      "table_index": 3,
+      "rows": 5,
+      "columns": 3,
+      "master_and_abbreviated_cells_identical": true,
+      "linkedin_matching_alt_text_count": 1,
+      "source_table_png_sha256": "4781734d4871f8f8532054c30daf6654ab6ae7458e3d04d19eb4b0a577dd7dd5",
+      "linkedin_embedded_image_sha256": [
+        "4781734d4871f8f8532054c30daf6654ab6ae7458e3d04d19eb4b0a577dd7dd5"
+      ],
+      "embedded_image_matches_render": true
+    },
+    {
+      "table_index": 4,
+      "rows": 8,
+      "columns": 3,
+      "master_and_abbreviated_cells_identical": true,
+      "linkedin_matching_alt_text_count": 1,
+      "source_table_png_sha256": "443ace013388c0c8fc1d7300624dab61049dab921dacb88b079bf2dcf6e18dbd",
+      "linkedin_embedded_image_sha256": [
+        "443ace013388c0c8fc1d7300624dab61049dab921dacb88b079bf2dcf6e18dbd"
+      ],
+      "embedded_image_matches_render": true
+    },
+    {
+      "table_index": 5,
+      "rows": 6,
+      "columns": 3,
+      "master_and_abbreviated_cells_identical": true,
+      "linkedin_matching_alt_text_count": 1,
+      "source_table_png_sha256": "d6a7db9b91c6d48737827948235cb6c794de03277f8d418d03c3566233741d5d",
+      "linkedin_embedded_image_sha256": [
+        "d6a7db9b91c6d48737827948235cb6c794de03277f8d418d03c3566233741d5d"
+      ],
+      "embedded_image_matches_render": true
+    }
+  ],
+  "linkedin_non_table_body_identical_to_abbreviated": true,
+  "original_banner_and_map_byte_identical_in_both_derivatives": true,
+  "status": "passed",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "metadata_correction": {
+    "completed_at": "2026-12-14T22:23:08.432033+00:00",
+    "finding": "Corrected inherited report revision label from recovery_r4 to recovery_r5. Artifact hashes, test results and dataset unchanged."
+  },
+  "public_copy_provenance": {
+    "source_file": "derivative_qa_R5.json",
+    "source_sha256": "b352938d5f482825a7dee4ea9b525feec6379be7ce856c1e4a1ef97814e45b92",
+    "transformation": "Local paths reduced to basenames; internal retrieval references and reviewer task paths removed. Findings, timestamps and artifact hashes preserved."
+  }
+}

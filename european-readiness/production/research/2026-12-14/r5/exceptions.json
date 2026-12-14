@@ -1,0 +1,22 @@
+[
+  {
+    "assessment": "Original social posts and dynamic notices have retained alternative-evidence support for included core occurrences. Attributed cause and uncertain status are explicitly limited. No known material occurrence is silently omitted in the R4 adjudicated population.",
+    "disclosure": "See the source_access_exceptions URL list and individual source limitations; no universal direct-origin link audit is claimed.",
+    "id": "EUROPE-20261214-SOURCE-ACCESS",
+    "kind": "optional_source",
+    "materiality": "not_material",
+    "next_action": "Risk-based source recovery in the next edition, or a separate material correction if new evidence changes an included fact.",
+    "reviewer": "Europe recovery editorial checkpoint review, 2026-12-14",
+    "status": "deferred"
+  },
+  {
+    "assessment": "Unestablished events and dates remain visible as nonadditive disclosures. The Atlas Copco disclosure and its unverified onset/impact are included in the executive discussion without an incident denominator contribution. Existing 145 nonadditive identities are preserved; this is a disclosed evidence disposition, not a claim that the incidents are immaterial.",
+    "disclosure": "Individual unresolved fields and source URLs are retained in coverage.record_limitations and the complete cumulative register.",
+    "id": "EUROPE-20261214-NONADDITIVE",
+    "kind": "supplementary_research",
+    "materiality": "not_material",
+    "next_action": "Adjudicate the named unresolved fields when adequate evidence becomes available; do not add unsupported occurrences or dates.",
+    "reviewer": "Europe recovery editorial checkpoint review, 2026-12-14",
+    "status": "deferred"
+  }
+]

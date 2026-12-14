@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-14",
+  "revision": "R5",
+  "inspection_revision": 2,
+  "prior_inspection_sha256": "68fba3cb14223e92f509ae14124a03667abb31e1792308c3ddbbaeadbd08ece1",
+  "inspection_revision_note": "Distinguishes PDF structure-role /S values from true action subtypes; targeted scan findings unchanged.",
+  "checked_at": "2026-12-14T22:28:28+00:00",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "qa_sha256": "e8aaf79d0fb1101879a59c4c9b60a1558afea4e752ef788d6d73fcb17384e03a",
+  "release_gate_sha256": "bdba75e8435bcbac42f442444d58c22a6e615a04eed47f80d73e90220e8bd7ad",
+  "trigger": "Provider raw-download request returned HTTP403 cannotDownloadAbusiveFile and reported a malware-or-spam classification. No bypass or reupload attempted.",
+  "method": "Static local inspection of exact approved artifact bytes. PDF objects read independently by pypdf strict parsing and PyMuPDF. All referenced and unused indirect PDF objects scanned for active names/actions. Word ZIP parts, XML, relationships, content types and field instructions parsed without entity resolution or network access. No content, action, macro, embedded object or source link executed.",
+  "inspection_script": {
+    "file": "inspect_r5_active_content.py",
+    "sha256": "777fad8f77f1c600836e4ae677e3623ff12141c99bfea8de5424758fe793d8b7"
+  },
+  "versions": {
+    "pypdf": "6.21.4",
+    "pymupdf": "1.26.6",
+    "lxml": "6.1.1"
+  },
+  "files": [
+    {
+      "file": "Europe_Readiness_Daily_2026-12-14_FULL_RECOVERY_R5.docx",
+      "sha256": "ad8968c8a6ee73a5f70d0070b13ecb7d98a01ca898f79476e40d78b82cbe626a",
+      "bytes": 3464813,
+      "zip_crc_error": null,
+      "zip_part_count": 31,
+      "xml_parse_errors": [],
+      "relationship_type_counts": {
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "thumbnail": 1,
+        "styles": 1,
+        "stylesWithEffects": 1,
+        "settings": 1,
+        "webSettings": 1,
+        "fontTable": 1,
+        "theme": 1,
+        "customXml": 1,
+        "numbering": 1,
+        "header": 3,
+        "footer": 3,
+        "image": 8,
+        "hyperlink": 952,
+        "customXmlProps": 1
+      },
+      "external_relationship_count": 952,
+      "external_relationship_type_counts": {
+        "hyperlink": 952
+      },
+      "external_uri_schemes": {
+        "https": 952
+      },
+      "field_instruction_counts": {
+        "PAGE": 2,
+        "NUMPAGES": 2
+      },
+      "embedded_media": [
+        {
+          "part": "word/media/image1.jpg",
+          "bytes": 307152,
+          "sha256": "5e8e43cafe5a4f09df525bb7951694f2f568b657aebaab332b7004774a945b80",
+          "magic_hex": "ffd8ffe000104a4649460001"
+        },
+        {
+          "part": "word/media/image2.png",
+          "bytes": 359292,
+          "sha256": "61c3cef029d1bba7dec16ae36590fcab5205a621b774c0c9bf95d66c169ab275",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image3.png",
+          "bytes": 522091,
+          "sha256": "a10937dbc3f83a85e529c05d6c8a221319893c7eb589812e7b77df6f2c8f817e",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image4.png",
+          "bytes": 376850,
+          "sha256": "18022ee9f846a3aaa740b93975bf58225883f78258e46f7c594fdfe5d788593f",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image5.png",
+          "bytes": 452661,
+          "sha256": "08e99c8788b133dd1c8138b1f796d086a673a2f7352a8ed6e8a547f0b43f159d",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image6.png",
+          "bytes": 429928,
+          "sha256": "31217c526af72558ae61903f6c6b6fe5783ff0320b5fbc370df20a1afe6a3a93",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image7.png",
+          "bytes": 427103,
+          "sha256": "441daac0f59c237075c6a03ba36d8d7934af56aa7fb10b88c4ee4a15d79ced79",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image8.png",
+          "bytes": 370869,
+          "sha256": "4adcd6bc311ab451861a747126e77cce40c4e588dba0d626574979bbfb29148e",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        }
+      ],
+      "active_content_findings": [],
+      "targeted_active_content_absent": true,
+      "artifact_role": "master_docx"
+    },
+    {
+      "file": "Europe_Readiness_Daily_2026-12-14_FULL_RECOVERY_R5.pdf",
+      "sha256": "68a77504758488b33543d8b4f0743edb5f6eed833f86c0da37825f8ebf633cc4",
+      "bytes": 3847166,
+      "pypdf": {
+        "strict_mode": true,
+        "page_count": 207,
+        "indirect_objects_scanned": 10238,
+        "direct_and_indirect_dictionaries_scanned": 20388,
+        "parse_failures": [],
+        "warnings": [],
+        "active_content_findings": [],
+        "s_name_values_including_structure_roles": {
+          "/Document": 1,
+          "/Standard": 56,
+          "/Figure": 2,
+          "/ER Caveat": 2797,
+          "/Subtitle": 1,
+          "/ER Evidence": 944,
+          "/Link": 1553,
+          "/Table": 6,
+          "/TR": 57,
+          "/TD": 315,
+          "/H2": 396,
+          "/H1": 15,
+          "/TH": 24,
+          "/ER Matrix": 334,
+          "/ER Record": 790,
+          "/H3": 152,
+          "/URI": 1546
+        },
+        "action_subtypes": {
+          "/URI": 1546
+        },
+        "annotation_subtypes": {
+          "/Link": 1553
+        },
+        "uri_schemes": {
+          "https": 1546
+        },
+        "unique_uri_count": 942
+      },
+      "pymupdf": {
+        "page_count": 207,
+        "xref_count_including_free_zero": 10239,
+        "encrypted": false,
+        "parser_repair_required": false,
+        "embedded_file_count": 0,
+        "catalog": "<<\n  /Type /Catalog\n  /Pages 9622 0 R\n  /PageMode /UseOutlines\n  /ViewerPreferences <<\n    /DisplayDocTitle true\n  >>\n  /Outlines 9670 0 R\n  /StructTreeRoot 10235 0 R\n  /Lang (en-US)\n  /MarkInfo <<\n    /Marked true\n  >>\n  /Metadata 10234 0 R\n>>",
+        "active_name_findings": [],
+        "s_name_values_including_structure_roles": {
+          "/StructParents": 207,
+          "/Document": 1,
+          "/Standard": 56,
+          "/Figure": 2,
+          "/ER": 4865,
+          "/Subtitle": 1,
+          "/Link": 1553,
+          "/Table": 6,
+          "/TR": 57,
+          "/TD": 315,
+          "/H2": 396,
+          "/H1": 15,
+          "/TH": 24,
+          "/H3": 152,
+          "/URI": 1546
+        },
+        "action_subtypes": {
+          "/URI": 1546
+        },
+        "page_link_uri_schemes": {
+          "https": 1546
+        }
+      },
+      "targeted_active_content_absent": true,
+      "artifact_role": "pdf"
+    },
+    {
+      "file": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.docx",
+      "sha256": "f918c5e5fbc2e0b613a41e61cda54b445ac724a909d4351f56907c3c2a1c34ff",
+      "bytes": 3250279,
+      "zip_crc_error": null,
+      "zip_part_count": 31,
+      "xml_parse_errors": [],
+      "relationship_type_counts": {
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "thumbnail": 1,
+        "styles": 1,
+        "stylesWithEffects": 1,
+        "settings": 1,
+        "webSettings": 1,
+        "fontTable": 1,
+        "theme": 1,
+        "customXml": 1,
+        "numbering": 1,
+        "header": 3,
+        "footer": 3,
+        "image": 8,
+        "hyperlink": 953,
+        "customXmlProps": 1
+      },
+      "external_relationship_count": 953,
+      "external_relationship_type_counts": {
+        "hyperlink": 953
+      },
+      "external_uri_schemes": {
+        "https": 953
+      },
+      "field_instruction_counts": {
+        "PAGE": 2,
+        "NUMPAGES": 2
+      },
+      "embedded_media": [
+        {
+          "part": "word/media/image1.jpg",
+          "bytes": 307152,
+          "sha256": "5e8e43cafe5a4f09df525bb7951694f2f568b657aebaab332b7004774a945b80",
+          "magic_hex": "ffd8ffe000104a4649460001"
+        },
+        {
+          "part": "word/media/image2.png",
+          "bytes": 359292,
+          "sha256": "61c3cef029d1bba7dec16ae36590fcab5205a621b774c0c9bf95d66c169ab275",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image3.png",
+          "bytes": 522091,
+          "sha256": "a10937dbc3f83a85e529c05d6c8a221319893c7eb589812e7b77df6f2c8f817e",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image4.png",
+          "bytes": 376850,
+          "sha256": "18022ee9f846a3aaa740b93975bf58225883f78258e46f7c594fdfe5d788593f",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image5.png",
+          "bytes": 452661,
+          "sha256": "08e99c8788b133dd1c8138b1f796d086a673a2f7352a8ed6e8a547f0b43f159d",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image6.png",
+          "bytes": 429928,
+          "sha256": "31217c526af72558ae61903f6c6b6fe5783ff0320b5fbc370df20a1afe6a3a93",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image7.png",
+          "bytes": 427103,
+          "sha256": "441daac0f59c237075c6a03ba36d8d7934af56aa7fb10b88c4ee4a15d79ced79",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image8.png",
+          "bytes": 370869,
+          "sha256": "4adcd6bc311ab451861a747126e77cce40c4e588dba0d626574979bbfb29148e",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        }
+      ],
+      "active_content_findings": [],
+      "targeted_active_content_absent": true,
+      "artifact_role": "abbreviated_docx"
+    },
+    {
+      "file": "Europe_Readiness_Daily_2026-12-14_ABBREVIATED_RECOVERY_R5.pdf",
+      "sha256": "7ad7dc866bb67824e6e46cc8a411f5973afeae93629fdb5f2d7f1c0466a4c954",
+      "bytes": 906785,
+      "pypdf": {
+        "strict_mode": true,
+        "page_count": 12,
+        "indirect_objects_scanned": 1498,
+        "direct_and_indirect_dictionaries_scanned": 2931,
+        "parse_failures": [],
+        "warnings": [],
+        "active_content_findings": [],
+        "s_name_values_including_structure_roles": {
+          "/Document": 1,
+          "/Standard": 52,
+          "/Figure": 2,
+          "/ER Caveat": 20,
+          "/Subtitle": 1,
+          "/ER Evidence": 34,
+          "/Link": 245,
+          "/Table": 6,
+          "/TR": 57,
+          "/TD": 315,
+          "/H2": 27,
+          "/H1": 12,
+          "/TH": 24,
+          "/ER Matrix": 334,
+          "/URI": 242
+        },
+        "action_subtypes": {
+          "/URI": 242
+        },
+        "annotation_subtypes": {
+          "/Link": 245
+        },
+        "uri_schemes": {
+          "https": 242
+        },
+        "unique_uri_count": 28
+      },
+      "pymupdf": {
+        "page_count": 12,
+        "xref_count_including_free_zero": 1499,
+        "encrypted": false,
+        "parser_repair_required": false,
+        "embedded_file_count": 0,
+        "catalog": "<<\n  /Type /Catalog\n  /Pages 1416 0 R\n  /PageMode /UseOutlines\n  /ViewerPreferences <<\n    /DisplayDocTitle true\n  >>\n  /Outlines 1454 0 R\n  /StructTreeRoot 1495 0 R\n  /Lang (en-US)\n  /MarkInfo <<\n    /Marked true\n  >>\n  /Metadata 1494 0 R\n>>",
+        "active_name_findings": [],
+        "s_name_values_including_structure_roles": {
+          "/StructParents": 12,
+          "/Document": 1,
+          "/Standard": 52,
+          "/Figure": 2,
+          "/ER": 388,
+          "/Subtitle": 1,
+          "/Link": 245,
+          "/Table": 6,
+          "/TR": 57,
+          "/TD": 315,
+          "/H2": 27,
+          "/H1": 12,
+          "/TH": 24,
+          "/URI": 242
+        },
+        "action_subtypes": {
+          "/URI": 242
+        },
+        "page_link_uri_schemes": {
+          "https": 242
+        }
+      },
+      "targeted_active_content_absent": true,
+      "artifact_role": "abbreviated_pdf"
+    },
+    {
+      "file": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.docx",
+      "sha256": "2e0fc02793b294e4100d1ded8695a2926d9e18d952f1c5c8cbedb4bdf77f71a3",
+      "bytes": 3771565,
+      "zip_crc_error": null,
+      "zip_part_count": 37,
+      "xml_parse_errors": [],
+      "relationship_type_counts": {
+        "core-properties": 1,
+        "extended-properties": 1,
+        "officeDocument": 1,
+        "thumbnail": 1,
+        "styles": 1,
+        "stylesWithEffects": 1,
+        "settings": 1,
+        "webSettings": 1,
+        "fontTable": 1,
+        "theme": 1,
+        "customXml": 1,
+        "numbering": 1,
+        "header": 3,
+        "footer": 3,
+        "image": 14,
+        "hyperlink": 953,
+        "customXmlProps": 1
+      },
+      "external_relationship_count": 953,
+      "external_relationship_type_counts": {
+        "hyperlink": 953
+      },
+      "external_uri_schemes": {
+        "https": 953
+      },
+      "field_instruction_counts": {
+        "PAGE": 2,
+        "NUMPAGES": 2
+      },
+      "embedded_media": [
+        {
+          "part": "word/media/image1.jpg",
+          "bytes": 307152,
+          "sha256": "5e8e43cafe5a4f09df525bb7951694f2f568b657aebaab332b7004774a945b80",
+          "magic_hex": "ffd8ffe000104a4649460001"
+        },
+        {
+          "part": "word/media/image2.png",
+          "bytes": 359292,
+          "sha256": "61c3cef029d1bba7dec16ae36590fcab5205a621b774c0c9bf95d66c169ab275",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image3.png",
+          "bytes": 522091,
+          "sha256": "a10937dbc3f83a85e529c05d6c8a221319893c7eb589812e7b77df6f2c8f817e",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image4.png",
+          "bytes": 376850,
+          "sha256": "18022ee9f846a3aaa740b93975bf58225883f78258e46f7c594fdfe5d788593f",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image5.png",
+          "bytes": 452661,
+          "sha256": "08e99c8788b133dd1c8138b1f796d086a673a2f7352a8ed6e8a547f0b43f159d",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image6.png",
+          "bytes": 429928,
+          "sha256": "31217c526af72558ae61903f6c6b6fe5783ff0320b5fbc370df20a1afe6a3a93",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image7.png",
+          "bytes": 427103,
+          "sha256": "441daac0f59c237075c6a03ba36d8d7934af56aa7fb10b88c4ee4a15d79ced79",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image8.png",
+          "bytes": 370869,
+          "sha256": "4adcd6bc311ab451861a747126e77cce40c4e588dba0d626574979bbfb29148e",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image9.png",
+          "bytes": 17485,
+          "sha256": "97279c5d0a6e5b52ae639833b578ddaa9c4dd6427911ea182b7d7051af74d4dc",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image10.png",
+          "bytes": 101939,
+          "sha256": "3700cfd500866ccf705df5b12a3e4b2f9074077e51b502a8b325ff90b4fba465",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image11.png",
+          "bytes": 137127,
+          "sha256": "fe3fc598ce8e6f937b712949fc72bef2fbd0f115c703e1458ed3bc8fe41c0a36",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image12.png",
+          "bytes": 69255,
+          "sha256": "4781734d4871f8f8532054c30daf6654ab6ae7458e3d04d19eb4b0a577dd7dd5",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image13.png",
+          "bytes": 162602,
+          "sha256": "443ace013388c0c8fc1d7300624dab61049dab921dacb88b079bf2dcf6e18dbd",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        },
+        {
+          "part": "word/media/image14.png",
+          "bytes": 68547,
+          "sha256": "d6a7db9b91c6d48737827948235cb6c794de03277f8d418d03c3566233741d5d",
+          "magic_hex": "89504e470d0a1a0a0000000d"
+        }
+      ],
+      "active_content_findings": [],
+      "targeted_active_content_absent": true,
+      "artifact_role": "linkedin_docx"
+    },
+    {
+      "file": "Europe_Readiness_Daily_2026-12-14_LINKEDIN_RECOVERY_R5.pdf",
+      "sha256": "10bc4937d67e44ce40aebae6ba5dacf7c413afd1d870505cfaed4b1994e55fde",
+      "bytes": 1322633,
+      "pypdf": {
+        "strict_mode": true,
+        "page_count": 12,
+        "indirect_objects_scanned": 773,
+        "direct_and_indirect_dictionaries_scanned": 1452,
+        "parse_failures": [],
+        "warnings": [],
+        "active_content_findings": [],
+        "s_name_values_including_structure_roles": {
+          "/Document": 1,
+          "/Standard": 55,
+          "/Figure": 8,
+          "/ER Caveat": 20,
+          "/Subtitle": 1,
+          "/ER Evidence": 34,
+          "/Link": 245,
+          "/H2": 27,
+          "/H1": 12,
+          "/URI": 242
+        },
+        "action_subtypes": {
+          "/URI": 242
+        },
+        "annotation_subtypes": {
+          "/Link": 245
+        },
+        "uri_schemes": {
+          "https": 242
+        },
+        "unique_uri_count": 28
+      },
+      "pymupdf": {
+        "page_count": 12,
+        "xref_count_including_free_zero": 774,
+        "encrypted": false,
+        "parser_repair_required": false,
+        "embedded_file_count": 0,
+        "catalog": "<<\n  /Type /Catalog\n  /Pages 701 0 R\n  /PageMode /UseOutlines\n  /ViewerPreferences <<\n    /DisplayDocTitle true\n  >>\n  /Outlines 729 0 R\n  /StructTreeRoot 770 0 R\n  /Lang (en-US)\n  /MarkInfo <<\n    /Marked true\n  >>\n  /Metadata 769 0 R\n>>",
+        "active_name_findings": [],
+        "s_name_values_including_structure_roles": {
+          "/StructParents": 12,
+          "/Document": 1,
+          "/Standard": 55,
+          "/Figure": 8,
+          "/ER": 54,
+          "/Subtitle": 1,
+          "/Link": 245,
+          "/H2": 27,
+          "/H1": 12,
+          "/URI": 242
+        },
+        "action_subtypes": {
+          "/URI": 242
+        },
+        "page_link_uri_schemes": {
+          "https": 242
+        }
+      },
+      "targeted_active_content_absent": true,
+      "artifact_role": "linkedin_pdf"
+    }
+  ],
+  "all_targeted_active_content_checks_clear": true,
+  "limits": [
+    "This is a targeted structural active-content inspection, not an antivirus verdict or exhaustive proof that a file is harmless.",
+    "It does not identify the provider classifier rationale and cannot establish that its malware-or-spam classification is a false positive.",
+    "It does not evaluate exploitability of font/image/parser content or the current safety of external HTTP(S) destinations.",
+    "The provider download restriction remains a confirmed private-delivery access failure; this inspection does not bypass it or certify that download delivery succeeded."
+  ],
+  "public_release_status": "No public publication performed by this inspection; root release decision pending separate delivery/security disposition."
+}

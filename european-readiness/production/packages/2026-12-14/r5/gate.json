@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-14",
+  "checked_at": "2026-12-14T22:24:23+00:00",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "qa_sha256": "e8aaf79d0fb1101879a59c4c9b60a1558afea4e752ef788d6d73fcb17384e03a",
+  "artifact_sha256": {
+    "master_docx": "ad8968c8a6ee73a5f70d0070b13ecb7d98a01ca898f79476e40d78b82cbe626a",
+    "pdf": "68a77504758488b33543d8b4f0743edb5f6eed833f86c0da37825f8ebf633cc4",
+    "abbreviated_docx": "f918c5e5fbc2e0b613a41e61cda54b445ac724a909d4351f56907c3c2a1c34ff",
+    "abbreviated_pdf": "7ad7dc866bb67824e6e46cc8a411f5973afeae93629fdb5f2d7f1c0466a4c954",
+    "linkedin_docx": "2e0fc02793b294e4100d1ded8695a2926d9e18d952f1c5c8cbedb4bdf77f71a3",
+    "linkedin_pdf": "10bc4937d67e44ce40aebae6ba5dacf7c413afd1d870505cfaed4b1994e55fde",
+    "visual_certification": "d4725e63e198d261464acd46f5f542c96331ffba0015da6839b562e5e6abf850"
+  },
+  "artifact_observations": {
+    "master_docx": {
+      "zip_integrity": "passed",
+      "document_xml": "parsed"
+    },
+    "abbreviated_docx": {
+      "zip_integrity": "passed",
+      "document_xml": "parsed"
+    },
+    "pdf": {
+      "page_count": 207,
+      "parse": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 12,
+      "parse": "passed"
+    }
+  },
+  "release_mode": "limited-collection",
+  "release_approved": true,
+  "errors": [],
+  "collection_disclosures": [
+    {
+      "reason": "Bounded current-source and historical boundary review; inherited certified fields retained with their original limitations.",
+      "scope": "Country-by-country and sector-by-sector European collection",
+      "what_was_not_assessed": "Complete country-by-country and sector-by-sector coverage; no complete continental incident-rate or new-onset trend certification."
+    },
+    {
+      "reason": "NC; bounded current source and boundary review, not universal source certification; frequency withheld",
+      "scope": "Cumulative source claims and historical record fields",
+      "what_was_not_assessed": "Universal independent certification of every historical ancillary claim and original link; 64 incident severity ratings remain NR."
+    },
+    {
+      "reason": "Source-specific access restrictions or dynamic page availability; credible dated reporting and indexed operator statements support only their specified facts.",
+      "scope": "Original social posts and three dynamic UK rail notices",
+      "what_was_not_assessed": "Original social media posts not directly readable; corroborating credible dated reports retrieved. Three National Rail originals could not be opened directly; indexed National Rail notices confirm Chinley, Warrington and Norwood, but Norwood snapshot earlier than checkpoint version. No assertion of completed external link audit."
+    },
+    {
+      "reason": "Occurrence, onset, distinct event identity, implementation, impact or overlap is not sufficiently established in the retained record.",
+      "scope": "Nonadditive pending, unknown-onset, attributed-claim and status records",
+      "what_was_not_assessed": "The unresolved fields listed individually in record_limitations remain outside additive totals; preserving a disclosure does not verify an incident."
+    }
+  ],
+  "public_verification": "not_performed"
+}

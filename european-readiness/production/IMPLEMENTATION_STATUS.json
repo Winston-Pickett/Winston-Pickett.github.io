@@ -11,17 +11,37 @@
   "first_rescheduled_run": "2026-12-15T04:00:00-05:00",
   "last_public_edition_at_recovery_start": "2026-12-04",
   "current_recovery_edition": "2026-12-14",
-  "current_recovery_status": "quality_assurance_in_progress",
-  "current_snapshot": "european-readiness/production/research/2026-12-14/r4/snapshot.json",
-  "snapshot_sha256": "4942681e816554eeee7d13c9b3c6743561eb4d5f2e3a4433ed961c55b3c9637d",
+  "current_recovery_status": "final_R5_approved; automatic_release_test_pending",
+  "current_snapshot": "european-readiness/production/research/2026-12-14/r5/snapshot.json",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
   "preserved_identities": 497,
-  "approved_counts": null,
-  "release_engine": "implementation_and_tests_in_progress",
-  "independent_public_verifier": "local_tests_passed; live_probe_correctly_rejected_stale_December_4",
+  "approved_counts": {
+    "incident": 182,
+    "readiness": 40,
+    "strategic": 130,
+    "nonadditive": 145,
+    "all_preserved": 497,
+    "additive": 352
+  },
+  "release_engine": "deployed_to_main; end_to_end_release_test_pending",
+  "independent_public_verifier": "deployed_to_main; local_negative_and_positive_tests_passed",
   "private_word_generation_inside_github": "not_operational; authenticated_private_template_handoff_and_pinned_rendering_environment_not_verified",
   "current_supported_production_path": "authenticated_editorial_worker_supplies_validated_Word_derived_package; GitHub_performs_release_and_public_verification",
   "full_unattended_production_operational": false,
-  "seven_cycle_monitoring": "not_started",
+  "seven_cycle_monitoring": "scheduled_December_15_through_21_at_10_00_America_New_York",
   "historical_backfill_status": "December_11_14_original_checkpoints_recovered; historical_publication_not_claimed",
-  "us_publication_modified": false
+  "us_publication_modified": false,
+  "test_evidence": {
+    "local_core_tests": 28,
+    "local_publication_and_verification_tests": 51,
+    "github_test_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/49406499368",
+    "github_test_result": "success",
+    "local_total": 79
+  },
+  "private_delivery_status": {
+    "drive_metadata_and_permissions_verified": true,
+    "drive_pdf_download": "blocked_by_provider_malware_or_spam_classification",
+    "static_content_inspection": "no_targeted_active_content_found; not_an_antivirus_clearance",
+    "email": "not_sent"
+  }
 }

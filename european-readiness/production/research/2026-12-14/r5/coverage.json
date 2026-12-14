@@ -1,0 +1,521 @@
+{
+  "coverage_by_country": "Incomplete; no complete country-level coverage census was certified at the original cutoff.",
+  "coverage_by_sector": "Incomplete; all 18 required sector rows retained, with observed counts and NC status separate.",
+  "disclosures": [
+    {
+      "reason": "Bounded current-source and historical boundary review; inherited certified fields retained with their original limitations.",
+      "scope": "Country-by-country and sector-by-sector European collection",
+      "what_was_not_assessed": "Complete country-by-country and sector-by-sector coverage; no complete continental incident-rate or new-onset trend certification."
+    },
+    {
+      "reason": "NC; bounded current source and boundary review, not universal source certification; frequency withheld",
+      "scope": "Cumulative source claims and historical record fields",
+      "what_was_not_assessed": "Universal independent certification of every historical ancillary claim and original link; 64 incident severity ratings remain NR."
+    },
+    {
+      "reason": "Source-specific access restrictions or dynamic page availability; credible dated reporting and indexed operator statements support only their specified facts.",
+      "scope": "Original social posts and three dynamic UK rail notices",
+      "what_was_not_assessed": "Original social media posts not directly readable; corroborating credible dated reports retrieved. Three National Rail originals could not be opened directly; indexed National Rail notices confirm Chinley, Warrington and Norwood, but Norwood snapshot earlier than checkpoint version. No assertion of completed external link audit."
+    },
+    {
+      "reason": "Occurrence, onset, distinct event identity, implementation, impact or overlap is not sufficiently established in the retained record.",
+      "scope": "Nonadditive pending, unknown-onset, attributed-claim and status records",
+      "what_was_not_assessed": "The unresolved fields listed individually in record_limitations remain outside additive totals; preserving a disclosure does not verify an incident."
+    }
+  ],
+  "native_collection_label": "NC",
+  "record_limitations": [
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Romania - Black Sea / Sulina anchorage",
+      "record_disposition": "October 16 Reuters article confirms towing but does not date towing to October 16; prior October 15 overlap no longer establishes qualifying activity on or after October 16. Hold nonadditively pending date-specific support; not verified resolution.",
+      "record_id": "ROU-YARAJ-20261014",
+      "source_urls": [
+        "https://apnews.com/article/romania-black-sea-drones-nato-russia-war-b4a471ba3de9029f80e1450fecbc2ffc",
+        "https://militarnyi.com/en/news/unidentified-drone-strikes-yara-j-tanker-in-romanian-waters/",
+        "https://www.investing.com/news/world-news/two-ships-ablaze-in-romanian-black-sea-waters-7-sailors-missing-4950911",
+        "https://www.marketscreener.com/news/romania-resumes-search-for-seven-missing-sailors-from-drone-hit-ship-ce785cdadb89f124",
+        "https://www.reuters.com/world/romania-resumes-search-seven-missing-sailors-drone-hit-ship-2026-10-16/",
+        "https://www.reuters.com/world/two-ships-ablaze-romanian-black-sea-waters-8-sailors-missing-2026-10-15/"
+      ],
+      "what_remains_unestablished": "Attribution not independently established."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Romania - Bucharest and Ilfov",
+      "record_disposition": "Exercise scheduled through October 12, actual activity last established October 7–9; no actual October 12 activity established in bounded recovery. Preserve as nonadditive pending overlap evidence.",
+      "record_id": "ROU-MOBEX-20261005",
+      "source_urls": [
+        "https://www.mapn.ro/cpresa/19430_mobex-b-if-26",
+        "https://www.navy.ro/eveniment.php?id=2555",
+        "https://www.radioconstanta.ro/2026/10/09/mapn-atentie-circula-false-instiintari-despre-incorporarea-tinerilor-in-armata/"
+      ],
+      "what_remains_unestablished": "Training dates and actual completion separate; Oct 5 is document/initial exercise evidence."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - 22 regions / nationwide intercept claim",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-UAS-CLAIM-20261117",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - eight regions and occupied Crimea / air defence",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-MOD-DRONES-20261110",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - multiple regions / air defence",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-DRONES-CLAIM-20261112",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russia-ukraine-exchange-attacks-capitals-us-envoys-head-moscow-2026-11-12/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - multiple regions / drone interception aggregate",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-UAS-CLAIM-20261116",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/ukraine-launches-biggest-drone-attack-russia-since-war-began-defence-ministry-2026-11-16/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - nationwide",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-DRONE-CLAIM-20261128",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/russia-says-it-downed-1246-ukrainian-drones-overnight-2026-11-28/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - regions / overnight air defence claims",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-AIR-CLAIM-20261030",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-oleshky-ceasefire-1eb633aee4d33b3845a72053d7f6346c",
+        "https://www.reuters.com/world/europe/aid-convoy-sets-off-russian-held-town-oleshky-ukraine-izvestia-says-2026-10-30/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - Rostov region, Kamensky industrial facility",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-KAMENSKY-STRIKE-CLAIM-20261101",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russian-strikes-cut-power-thousands-ukraine-drones-damage-russian-facility-2026-11-01/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia - Yeysk airfield, Krasnodar region",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "UKR-RUS-YEYSK-CLAIM-20261130",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Russia / Ukraine - Black Sea, Pivdennyi cargo claim",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "RUS-BLACKSEA-SHIP-CLAIM-20261103",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-it-struck-ukrainian-electricity-grid-facilities-massive-overnight-2026-11-03/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Ukraine - Black Sea approaches to Chornomorsk and Odesa",
+      "record_disposition": "Nonadditive attributed claim: no identified vessel, affected-party/operator account or independent physical effect recovered.",
+      "record_id": "UKR-CHORNOMORSK-VESSELS-20261025",
+      "source_urls": [
+        "https://gcaptain.com/russia-says-it-hit-two-cargo-vessels-and-ukrainian-logistics-hubs/",
+        "https://www.reuters.com/world/russia-says-it-hit-cargo-vessel-ukrainian-logistic-hubs-overnight-2026-10-25/"
+      ],
+      "what_remains_unestablished": "No vessel identity, affected-party/operator account, or independent physical effect recovered. Keep the stable ID as nonadditive attributed claim; do not count the ministry's claimed hits as proven incidents. Remain nonadditive because the core claimed event is not adequately established; no causal assignment is certified. Severity describes historical consequences, not current status."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - eight electricity service regions",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-ENERGY-OUTAGES-20261117",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Ukraine - Kharkiv region",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "UKR-KHARKIV-LOGISTICS-20261025",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-it-hit-cargo-vessel-ukrainian-logistic-hubs-overnight-2026-10-25/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Ukraine - Kyiv / Dnipropetrovsk / Cherkasy / Vinnytsia regions",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "UKR-POWER-CLAIMS-20261109",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-talks-trump-514ff90fc04fae340898967e6655151c"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - Kyiv and Dnipropetrovsk regions",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-ENERGY-STATUS-20261128",
+      "source_urls": [
+        "https://unn.ua/en/news/emergency-power-outages-in-the-kyiv-region-the-dnipropetrovsk-region-is-operating-under-individual-schedules",
+        "https://unn.ua/en/news/on-november-28-schedules-will-be-in-effect-in-ukraine-how-long-you-will-have-to-sit-without-electricity"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "linked follow-up (nonadditive)",
+      "location": "Ukraine - Kyiv and multiple regions / electricity and water",
+      "record_disposition": "Nonadditive follow-up to UKR-ENERGY-20261103: the recovered operator evidence documents November 4 consequences and restoration of the November 3 attack, without establishing a distinct new initiating event.",
+      "record_id": "UKR-ENERGY-WATER-20261104",
+      "source_urls": [
+        "https://apnews.com/article/ukraine-russia-war-kyiv-airstrike-water-37dc5e85a5c8c135996bc2720e0674d9",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-5-2026/",
+        "https://unn.ua/en/news/what-is-the-situation-with-electricity-and-water-in-kyiv-morning-update",
+        "https://www.pravda.com.ua/eng/news/2026/11/04/8061208/",
+        "https://www.reuters.com/world/europe/russia-hits-power-stations-ukraines-regions-kyiv-zhytomyr-2026-11-04/"
+      ],
+      "what_remains_unestablished": "Preserve all November 4 narrative and links as a material update. Do not invent a separate new-onset count from its publication date; additional November 4 attacks would require distinct evidence."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - military satellite communications / Starlink-Starshield",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-STARLINK-RESTORE-20261024",
+      "source_urls": [
+        "https://mod.gov.ua/news/sistemi-monitoringu-ministerstva-oboroni-ukrayini-oficzijno-fiksuyut-vidnovlennya-shvidkosti-roboti-starlink-starshield",
+        "https://www.reuters.com/world/europe/ukraine-says-starlink-starshield-operating-400-kph-after-week-throttling-2026-10-24/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - multiple electricity regions",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-ENERGY-STATUS-20261124",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1241389.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/24/8064361/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "unknown onset disclosure",
+      "location": "Ukraine - national communications / external service dependency",
+      "record_disposition": "Existing nonadditive: unknown onset disclosure.",
+      "record_id": "UKR-STARLINK-20261014",
+      "source_urls": [
+        "https://www.reuters.com/business/media-telecom/ukraine-accuses-spacex-crippling-drone-missions-ties-with-us-worsen-2026-10-14/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unknown onset disclosure."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - National electricity service",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-ENERGY-STATUS-20261126",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1242698-amp.html"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - national electricity service",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-ENERGY-STATUS-20261127",
+      "source_urls": [
+        "https://unn.ua/en/news/the-electricity-situation-by-region-where-it-is-most-difficult"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Ukraine - nationwide / Volgograd Russian aircraft claim",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "UKR-RUS-SU34-CLAIM-20261029",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-we-have-intelligence-new-russian-ballistic-missile-strikes-2026-10-29/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "unverified disclosure",
+      "location": "Ukraine - Odesa / Chornomorsk maritime approaches",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "record_id": "UKR-BLACKSEA-SHIPS-20261108",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-hit-power-substations-ukraine-three-ships-black-sea-2026-11-08/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "eligibility": "linked follow-up (nonadditive)",
+      "location": "Ukraine - Zakarpattia, Mukachevo-Uzhhorod",
+      "record_disposition": "Nonadditive attributed background to the already counted Hungary-Ukraine rail restriction. No separately established damage occurrence justifies a second count for the same operational episode.",
+      "record_id": "UKR-ZAKARPATTIA-UAS-20261117",
+      "source_urls": [
+        "https://www.reuters.com/world/railway-traffic-between-hungary-ukraine-suspended-after-russian-drone-attack-2026-11-17/"
+      ],
+      "what_remains_unestablished": "Keep the alleged drone location and attribution qualified. Preserve the identity and original provenance without adding another incident for the same rail disruption."
+    },
+    {
+      "eligibility": "unknown onset disclosure",
+      "location": "Ukraine - Kyiv, electricity provider customer website",
+      "record_disposition": "Existing nonadditive: unknown onset disclosure.",
+      "record_id": "UKR-DTEK-WEB-DISCLOSURE-20261202",
+      "source_urls": [
+        "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unknown onset disclosure."
+    },
+    {
+      "eligibility": "status observation",
+      "location": "Ukraine - national electricity services",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "record_id": "UKR-ENERGY-STATUS-20261202",
+      "source_urls": [
+        "https://unn.ua/en/news/8-regions-are-partially-without-power-emergency-outages-have-been-expanded-where-the-situation-is-most-difficult"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "France - carrier messaging network",
+      "record_disposition": "Reported issue; qualifying actual disruption not established sufficiently for additive count.",
+      "record_id": "FRA-TWILIO-BOUYGUES-SMS-20261204",
+      "source_urls": [
+        "https://twilio.statuspage.io/incidents/yj5rhgrbppbq"
+      ],
+      "what_remains_unestablished": "Actual affected customer counts, material service consequences, exact onset and resolution unestablished; hold nonadditive pending actual qualifying impact."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Ukraine - Kropyvnytskyi",
+      "record_disposition": "Core occurrence date or additive relationship insufficiently established; retain separately.",
+      "record_id": "UKR-KROPYVNYTSKYI-COMMERCIAL-20261206-CAND",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4192205-commercial-premises-damaged-in-russian-strike-on-kropyvnytskyi.html"
+      ],
+      "what_remains_unestablished": "Publication date is established but exact occurrence date and separation from existing energy/commercial attack records are not established from accessible report; no additive count."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Ukraine - thermal generation, specific location not disclosed",
+      "record_disposition": "Underlying date or parent-event distinction not sufficiently established for additive treatment.",
+      "record_id": "UKR-DTEK-THERMAL-20261205-06-CAND",
+      "source_urls": [
+        "https://dtek.com/en/media-center/news/russia-strikes-dtek-thermal-power-plant-in-multiple-waves-injuring-energy-worker-repairing-damaged-equipment/",
+        "https://www.ukrinform.net/amp/rubric-economy/4192336-russian-forces-attack-dtek-thermal-power-plant-employee-injured.html"
+      ],
+      "what_remains_unestablished": "Original and Ukrinform direct retrieval unsuccessful; overlap with existing December 5 national energy record cannot yet be excluded. No additional incident counted or precise location mapped."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "European Union / European allies",
+      "record_disposition": "Underlying date or parent-event distinction not sufficiently established for additive treatment.",
+      "record_id": "EU-PEACE-FRAMEWORK-20261206-CAND",
+      "source_urls": [
+        "https://english.nv.ua/nation/europe-agrees-on-peace-talk-framework-offering-russia-conditional-sanctions-relief-50665711.html",
+        "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+      ],
+      "what_remains_unestablished": "Original Politico blocked. Secondary accounts share one underlying source. Actual agreement date, Russian acceptance, legal adoption and implementation unverified; not a change to sanctions compliance or a new incident."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "United States / Europe - policy contingency",
+      "record_disposition": "Conditional draft; implementation and underlying documentary date not established.",
+      "record_id": "USA-EUROPE-FUNDING-DRAFT-DISCLOSURE-20261208",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+      ],
+      "what_remains_unestablished": "Unsigned draft, no implemented withdrawal or aid suspension established, and exact document date not established. Keep outside additive totals until underlying documentary date and disposition support inclusion."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Netherlands - Rotterdam-Breda corridor",
+      "record_disposition": "Nonadditive until distinct material occurrence established.",
+      "record_id": "NLD-HSL-STRANDED-20261209-LATER-CAND",
+      "source_urls": [
+        "https://www.rijdendetreinen.nl/en/disruptions/70282-december-9-2026-stranded-train-rotterdam-breda"
+      ],
+      "what_remains_unestablished": "Independent event identity and material business relevance not established; do not count again."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "United Kingdom - London",
+      "record_disposition": "Nonadditive candidate; avoid duplicate London corridor count.",
+      "record_id": "GBR-ALEXANDRA-SIGNAL-20261210-CAND",
+      "source_urls": [
+        "https://www.nationalrail.co.uk/disruptions/alexandra-palace-20261210/"
+      ],
+      "what_remains_unestablished": "Potential overlap with London electricity interruption and distinct material effect require adjudication."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "France / Germany - cross-border rail",
+      "record_disposition": "Nonadditive pending source recovery.",
+      "record_id": "FRA-DEU-RAIL-20261209-CAND",
+      "source_urls": [
+        "https://transport.data.gouv.fr/resources/83196?locale=fr"
+      ],
+      "what_remains_unestablished": "Original dynamic December 9 service alert not preserved in this recovery; date, actual impact and duplicate distinction not recertified."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Germany / Poland / Romania",
+      "record_disposition": "Nonadditive pending evidence of implemented action or distinct occurrence.",
+      "record_id": "DEU-POL-ROU-RADAR-TALKS-20261211-CAND",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/germany-talks-deploy-anti-ballistic-radars-natos-eastern-flank-source-says-2026-12-11/"
+      ],
+      "what_remains_unestablished": "No official implementation, contract or assigned deployment verified; preserve as nonadditive proposal. Not evidence of Russian force posture."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "Russia - Baltic region",
+      "record_disposition": "Nonadditive pending evidence of implemented action or distinct occurrence.",
+      "record_id": "RUS-BALTIC-PORT-FIRE-20261211-CAND",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"
+      ],
+      "what_remains_unestablished": "Reuters could not independently confirm report; actual commercial service effects and distinct occurrence not established. Nonadditive pending verification."
+    },
+    {
+      "eligibility": "unknown onset disclosure",
+      "location": "Poland - LOT external claims provider",
+      "record_disposition": "Core occurrence reported, but onset/eligibility or event separation unresolved. Nonadditive pending.",
+      "record_id": "POL-LOT-CLAIMS-CYBER-DISCLOSURE-20261212",
+      "source_urls": [
+        "https://www.polskieradio.pl/395/7786/Artykul/3763030%2Cpolish-airline-lot-hit-by-data-breach",
+        "https://www.reuters.com/legal/litigation/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says-2026-12-12/"
+      ],
+      "what_remains_unestablished": "Onset or dated effect not established; do not use disclosure date as verified onset. Distinct provider from APEXX; affected count and impact unresolved."
+    },
+    {
+      "eligibility": "unknown onset disclosure",
+      "location": "Ukraine - Zakarpattia / Zaporizhzhia regions",
+      "record_disposition": "Core occurrence reported, but onset/eligibility or event separation unresolved. Nonadditive pending.",
+      "record_id": "UKR-WEATHER-POWER-DISCLOSURE-20261213",
+      "source_urls": [
+        "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+        "https://www.kmu.gov.ua/news/komentar-zastupnyka-ministra-enerhetyky-ukrainy-artema-nekrasova-shchodo-operatyvnoi-sytuatsii-v-enerhosystemi-stanom-na-14-hrudnia",
+        "https://www.ukrinform.net/rubric-economy/4194735-russian-attacks-cause-power-outages-in-nine-ukrainian-regions.html"
+      ],
+      "what_remains_unestablished": "Unknown onset and regional grouping; no inference that changing footprint reflects full restoration or separate incidents."
+    },
+    {
+      "eligibility": "unknown onset disclosure",
+      "location": "Sweden - Nacka / Atlas Copco Group, distributed operations",
+      "record_disposition": "Underlying onset/eligibility or separation not established; disclosure only",
+      "record_id": "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+      "source_urls": [
+        "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
+      ],
+      "what_remains_unestablished": "Disclosure dated December 14; attack mechanism, onset, production effects, data exposure and recovery unverified. Nonadditive until underlying occurrence eligibility is determined."
+    },
+    {
+      "eligibility": "nonadditive_pending",
+      "location": "United Kingdom - Purley corridor",
+      "record_disposition": "Underlying onset/eligibility or separation not established; disclosure only",
+      "record_id": "GBR-PURLEY-RAIL-CANDIDATE-20261214",
+      "source_urls": [
+        "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261214/"
+      ],
+      "what_remains_unestablished": "Specific initiating cause, separable operational consequences and event boundary require adjudication. No additive count."
+    }
+  ],
+  "reviewed_source_inventory": [
+    "https://www.consilium.europa.eu/en/meetings/european-council/2026/10/15-16/",
+    "https://www.nato.int/en/news-and-events/articles/news/2026/10/19/nato-allies-and-partners-meet-in-bucharest-to-strengthen-response-to-russias-hybrid-activities",
+    "https://www.marketscreener.com/news/romania-resumes-search-for-seven-missing-sailors-from-drone-hit-ship-ce785cdadb89f124",
+    "https://ofac.treasury.gov/faqs/1225",
+    "https://ofac.treasury.gov/media/937241/download",
+    "https://english.mapn.ro/cpresa/6887_press-release",
+    "https://www.kmu.gov.ua/news/komentar-zastupnyka-ministra-enerhetyky-ukrainy-artema-nekrasova-shchodo-operatyvnoi-sytuatsii-v-enerhosystemi-stanom-na-14-hrudnia",
+    "https://www.consilium.europa.eu/it/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
+    "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-remarks-high-representative-kaja-kallas-upon-arrival-13_en",
+    "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/",
+    "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+    "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/14/news/r-kaunas-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-remtis-faktais-ir-zvalgybos-duomenimis-45345653",
+    "https://www.nationalrail.co.uk/disruptions/smethwick-rolfe-street-20261214/",
+    "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261214/",
+    "https://www.nationalrail.co.uk/disruptions/redhill-20261214/",
+    "https://www.nationalrail.co.uk/disruptions/chinley-20261214/",
+    "https://www.nationalrail.co.uk/disruptions/warrington-central-20261214/",
+    "https://www.nationalrail.co.uk/disruptions/edinburgh-20261213/",
+    "https://www.nationalrail.co.uk/disruptions/national-rail-issue-20261213/",
+    "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
+    "https://www.consilium.europa.eu/de/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+    "https://www.ukrinform.ua/rubric-regions/4194869-armia-rf-atakuvala-u-peredmisti-dnipra-ofis-logisticnoi-kompanii-vinikla-pozeza.html",
+    "https://t.me/dnipropetrovskaODA/33979",
+    "https://www.ukrinform.ua/rubric-regions/4194962-castina-dnipra-ta-dniprovskogo-rajonu-bez-svitla-cerez-ataku-rf-po-energetici.html",
+    "https://www.rbc.ua/rus/news/chastina-dnipra-ta-rayonu-zalishilas-svitla-1797239498.html",
+    "https://t.me/dtek_ua/4954",
+    "https://www.pravda.com.ua/news/2026/12/14/8067627/",
+    "https://www.ukrinform.ua/rubric-regions/4194904-vijska-rf-atakuvali-transportnu-infrastrukturu-dnipra-e-zagiblij.html",
+    "https://hromadske.ua/en/war/275960-russian-strikes-hit-commuter-train-and-civilian-business-in-dnipropetrovsk-oblast",
+    "https://t.me/dnipropetrovskaODA/33987"
+  ],
+  "source_access_exceptions": [
+    {
+      "status": "original social post not directly readable in recorded source recovery",
+      "url": "https://t.me/dnipropetrovskaODA/33979"
+    },
+    {
+      "status": "original social post not directly readable in recorded source recovery",
+      "url": "https://t.me/dtek_ua/4954"
+    },
+    {
+      "status": "original social post not directly readable in recorded source recovery",
+      "url": "https://t.me/dnipropetrovskaODA/33987"
+    },
+    {
+      "status": "original not directly opened; indexed operator notice used with limits",
+      "url": "https://www.nationalrail.co.uk/disruptions/chinley-20261214/"
+    },
+    {
+      "status": "original not directly opened; indexed operator notice used with limits",
+      "url": "https://www.nationalrail.co.uk/disruptions/warrington-central-20261214/"
+    },
+    {
+      "status": "original not directly opened; indexed operator notice earlier than checkpoint version; later restoration not independently certified by this access record",
+      "url": "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261214/"
+    }
+  ],
+  "source_access_scope": "These are the exact URLs identified by the R3 supplemental-recovery note, not a claim that every retained URL was tested or that any access failure establishes falsity.",
+  "source_review_inventory_caveat": "Native recorded source inventory, with access exceptions above. A listed URL is not a blanket certification of direct-origin accessibility or all claims on the page.",
+  "status": "limited"
+}

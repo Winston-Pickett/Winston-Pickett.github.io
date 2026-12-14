@@ -1,0 +1,264 @@
+{
+  "edition": "2026-12-14",
+  "revision": "recovery_r5",
+  "reviewer": "Europe recovery editorial/document reviewer",
+  "completed_at": "2026-12-14T22:22:20.989022+00:00",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "word_sha256": "ad8968c8a6ee73a5f70d0070b13ecb7d98a01ca898f79476e40d78b82cbe626a",
+  "pdf_sha256": "68a77504758488b33543d8b4f0743edb5f6eed833f86c0da37825f8ebf633cc4",
+  "editorial_evidence_result": "passed for disclosed limited collection",
+  "scope": "Bounded recovery of preserved current and material source checks, classification, count and map evidence; no fresh research cycle and no assertion that all676 historical URLs were reopened.",
+  "original_cutoff": "2026-12-14T08:55:13-05:00",
+  "timing": "Later recovery source validation. It must not be represented as a contemporaneous morning publication.",
+  "unsupported_material_current_claims_remaining": [],
+  "known_unadjudicated_material_occurrences_omitted": [],
+  "current_nonadditive_disclosures": [
+    "Atlas Copco underlying onset and material service loss unknown",
+    "Ukraine weather outage onset unknown",
+    "Purley event separation not sufficiently established"
+  ],
+  "field_level_exceptions": [
+    {
+      "kind": "optional_source",
+      "materiality": "not_material",
+      "finding": "Direct Telegram origins inaccessible; dated secondary relays explicitly attributed and cross-checked. Current text discloses this."
+    },
+    {
+      "kind": "optional_source",
+      "materiality": "not_material",
+      "finding": "Some exact National Rail versions and Council localized pages could not be reopened; core source content available through operator indexed notices or official mirrors. No tool error treated as proof of broken public URL."
+    },
+    {
+      "kind": "supplementary_research",
+      "materiality": "not_material",
+      "finding": "EU broader political agreement independently corroborated during recovery; exact timing of original inaccessible statement not recertified. It is retained as strategic process, with explicit no-legal-enactment caveat, and introduces no additional incident."
+    },
+    {
+      "kind": "supplementary_research",
+      "materiality": "not_material",
+      "finding": "All historical source claims retain their dated field-level reviews and limitations. No universal fresh validation of676 URLs or historical ancillary details is claimed."
+    },
+    {
+      "kind": "minor_visual",
+      "materiality": "not_material",
+      "finding": "Page163 inherited heading Separate unknown-onset disclosures:2 describes Starlink and DTEK subsection. Later LOT/weather/Atlas entries remain separately present; global145 nonadditive total and all497 identities reconcile. Improve subsection label in next edition."
+    }
+  ],
+  "map_certification": {
+    "status": "passed",
+    "pages": [
+      5,
+      6
+    ],
+    "png_sha256": {
+      "5": "592e95667df34e25e2e8caa0da4993d43ce2e1fb10e1b52ac1877eb3945a615f",
+      "6": "9a3d2640a6fa15d3f5d9897dc4f9b7a0919a39163c9aa9157be25e48755e7501"
+    },
+    "borders": "Generalized real European geography and NATO member-area outlines, neutral Crimea hatch with Ukrainian status. Not a control or tactical map.",
+    "labels": "Readable countries and major waters; no label collisions that obstruct interpretation.",
+    "legend": "Incident/status red, strategic blue, readiness yellow with none mapped today; other borders and Crimea hatch explained.",
+    "scale": "Approximate500km scale and ETRS89-LAEA projection caption.",
+    "markers": [
+      {
+        "marker": 1,
+        "scope": "United Kingdom",
+        "type": "incident/status",
+        "evidence": "Seven bounded current/historical rail and digital service records; broad country reference, not exact footprint"
+      },
+      {
+        "marker": 2,
+        "scope": "Ukraine",
+        "type": "incident/status",
+        "evidence": "Dnipro area current incidents and national electricity status; aggregate is not separate attack count"
+      },
+      {
+        "marker": 3,
+        "scope": "EU / Brussels",
+        "type": "strategic",
+        "evidence": "Adopted FIMI listings and broader policy process, not a fresh hostile incident"
+      },
+      {
+        "marker": 4,
+        "scope": "Baltic region",
+        "type": "strategic",
+        "evidence": "Competing attributed assessments; no new combat-ready formation inferred"
+      }
+    ],
+    "provenance": "Natural Earth bundled low-resolution geometry, NATO official members, UN68/262. Unknown fixture upstream version is disclosed.",
+    "material_map_defects": []
+  },
+  "sources": [
+    {
+      "key": "Ukraine ministry December 14",
+      "url": "https://www.kmu.gov.ua/news/komentar-zastupnyka-ministra-enerhetyky-ukrainy-artema-nekrasova-shchodo-operatyvnoi-sytuatsii-v-enerhosystemi-stanom-na-14-hrudnia",
+      "finding": "Official Cabinet mirror supports seven-region continuing electricity interruption, restrictions and repairs. Published 13:19 Kyiv, before retained cutoff.",
+      "limitation": "Regional aggregate is not seven additional attacks; weather onset unresolved."
+    },
+    {
+      "key": "Dnipro commuter train and separate business",
+      "url": "https://hromadske.ua/en/war/275960-russian-strikes-hit-commuter-train-and-civilian-business-in-dnipropetrovsk-oblast",
+      "finding": "Dated 13:11 Kyiv report quotes railway chairman and regional authorities on separate train and business incidents with deaths and serious injuries. Supports the two S5 records.",
+      "limitation": "Official attribution is not independent causation; casualty reports are not aggregated."
+    },
+    {
+      "key": "Dnipro December 13 logistics",
+      "url": "https://www.ukrinform.ua/rubric-regions/4194869-armia-rf-atakuvala-u-peredmisti-dnipra-ofis-logisticnoi-kompanii-vinikla-pozeza.html",
+      "finding": "December 13 evening report relays regional account of fire at logistics company office.",
+      "limitation": "Direct Telegram inaccessible; retained record does not assert exact losses, restoration or casualties."
+    },
+    {
+      "key": "Dnipro December 14 electricity",
+      "url": "https://www.ukrinform.ua/rubric-regions/4194962-castina-dnipra-ta-dniprovskogo-rajonu-bez-svitla-cerez-ataku-rf-po-energetici.html",
+      "finding": "Dated report supports a distinct local power interruption; bounded independently of national service-status aggregate.",
+      "limitation": "Precise physical loss, duration, restoration and motive not established."
+    },
+    {
+      "key": "Dnipro DTEK account",
+      "url": "https://interfax.com.ua/news/general/1251741.html",
+      "finding": "Dated ministerial and DTEK account corroborates current energy-asset attack and interruption.",
+      "limitation": "Direct social media origin was not retrieved."
+    },
+    {
+      "key": "Atlas Copco",
+      "url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber",
+      "finding": "Operator confirms ongoing cybersecurity incident, protective application disconnection, remediation and authority notification.",
+      "limitation": "Underlying onset, production loss and data exposure unverified. Correctly disclosed and held nonadditive."
+    },
+    {
+      "key": "Serbia Baric",
+      "url": "https://www.investing.com/news/world-news/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble-5083877",
+      "finding": "Reuters December 13 reporting supports deadly December 12 industrial blasts and more than 1,700 injuries. R4 removes unsupported exact 13-fatality claim from current finding.",
+      "limitation": "Casualties provisional; cause unknown. Historical R3 narrative retained only as superseded provenance."
+    },
+    {
+      "key": "Earlier Ukrainian life-safety incident",
+      "url": "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/",
+      "finding": "December 11 reporting supports retained fatal bus-strike episode and S5 life-safety classification.",
+      "limitation": "Official casualty assessment, grouped conservatively; no new identity added in recovery."
+    },
+    {
+      "key": "National Rail Chinley",
+      "url": "https://www.nationalrail.co.uk/disruptions/chinley-20261214/",
+      "finding": "Operator notice confirms broken-down train and reopening by 11:29 UK update.",
+      "limitation": "Realized cancellation count and residual duration not certified."
+    },
+    {
+      "key": "National Rail Norwood Junction",
+      "url": "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261214/",
+      "finding": "Operator indexed notice confirms signal fault, reduced speed and depot departure impairment.",
+      "limitation": "Exact 11:57 captured version not reproduced during recovery; direct-open failure is not proof of dead URL. Core occurrence supported."
+    },
+    {
+      "key": "National Rail Redhill",
+      "url": "https://www.nationalrail.co.uk/disruptions/redhill-20261214/",
+      "finding": "Identified cable fault and GWR service interruption supported by operator notice.",
+      "limitation": "Restoration estimate is a forecast; no actual restoration inferred."
+    },
+    {
+      "key": "National Rail Smethwick",
+      "url": "https://www.nationalrail.co.uk/disruptions/smethwick-rolfe-street-20261214/",
+      "finding": "Defective-track speed restriction affecting multiple operators supported.",
+      "limitation": "Expected delay and revision forecasts not realized losses."
+    },
+    {
+      "key": "National Rail Warrington",
+      "url": "https://www.nationalrail.co.uk/disruptions/warrington-central-20261214/",
+      "finding": "Operator confirms points failure and cleared scheduled running at 10:29 UK.",
+      "limitation": "Cause does not establish malice."
+    },
+    {
+      "key": "National Rail December 13 digital recovery",
+      "url": "https://www.nationalrail.co.uk/disruptions/national-rail-issue-20261213/",
+      "finding": "Direct operator page confirms incident 10:15, cleared16:40, update16:41; website and app restored.",
+      "limitation": "Technical cause and data loss not established."
+    },
+    {
+      "key": "National Rail December 13 Edinburgh recovery",
+      "url": "https://www.nationalrail.co.uk/disruptions/edinburgh-20261213/",
+      "finding": "Direct operator page confirms incident15:06, cleared19:41; emergency service work complete and scheduled trains restored.",
+      "limitation": "Reason for emergency response is not established."
+    },
+    {
+      "key": "EU FIMI decision",
+      "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+      "finding": "Official Council mirror confirms adopted eight-person, three-entity FIMI listings, separately from wider sanctions negotiations.",
+      "limitation": "German original inaccessible directly in recovery; official French mirror supports core. Legal applicability remains subject to acts."
+    },
+    {
+      "key": "EU broader sanctions political agreement",
+      "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
+      "finding": "Official High Representative press conference corroborates political agreement on December 14.",
+      "limitation": "Recovery corroboration; exact original-cutoff timing is not newly certified. Arrival remarks only anticipated agreement. Neither source establishes full legal enactment. Report explicitly labels later recovery and bounded source recovery."
+    },
+    {
+      "key": "EU earlier arrival remarks",
+      "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-remarks-high-representative-kaja-kallas-upon-arrival-13_en",
+      "finding": "Official morning remarks establish expected political endorsement and proposed duration.",
+      "limitation": "Expectation alone is not agreement; later official conference supplies recovery corroboration."
+    },
+    {
+      "key": "Proposed Christmas pause",
+      "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/",
+      "finding": "Reuters13:16UTC report supports attributable Russian announcement before original cutoff.",
+      "limitation": "Prospective statement, not implemented pause, acceptance or continuity recovery."
+    },
+    {
+      "key": "ISW Kaliningrad assessment",
+      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+      "finding": "Original research reports recent military transport activity and manpower constraints.",
+      "limitation": "Assessment is not direct verification of cargo, newly assigned combat-ready formation or intent."
+    },
+    {
+      "key": "Lithuanian counterassessment",
+      "url": "https://www.tv3.lt/naujiena/lietuva/ministras-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-n1576717",
+      "finding": "ELTA interview syndication at11:44 local reports minister Kaunas describing rotation and comparable annual activity.",
+      "limitation": "Official assessment; not independent proof of no change. Original cited Lrytas page not newly retrieved."
+    },
+    {
+      "key": "Finnish Army interview",
+      "url": "https://yle.fi/a/74-20262059",
+      "finding": "Direct Yle December12 interview confirms planned defensive trial sections and policy posture.",
+      "limitation": "Planned construction is not completed operational readiness."
+    },
+    {
+      "key": "Finnish attributed garrison assessment",
+      "url": "https://newsukraine.rbc.ua/news/finland-s-army-commander-warns-russia-rapidly-1797091292.html",
+      "finding": "December12 report attributes faster Russian garrison construction to commander and states intended personnel largely remain in Ukraine.",
+      "limitation": "Public assessment, not independent verification of new combat-ready deployment."
+    },
+    {
+      "key": "NATO member outline reference",
+      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+      "finding": "Official list of32 members supports NATO member-area outlines including Finland and Sweden.",
+      "limitation": "Map is regional overview; broad marker placement does not identify precise facilities."
+    },
+    {
+      "key": "Natural Earth map provenance",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/",
+      "finding": "Natural Earth1:110m cultural vectors correspond to general border reference.",
+      "limitation": "Bundled pyogrio0.12.1 fixture has unknown upstream release version, disclosed in map caption; website current version is not claimed for fixture."
+    },
+    {
+      "key": "UN Crimea reference",
+      "url": "https://mandates.un.org/mandate/A/RES/68/262",
+      "finding": "Official UN registry supplies resolution preserving internationally recognized Ukrainian territorial integrity and nonrecognition of changed Crimea status.",
+      "limitation": "Original docs.un.org route inaccessible; official registry alternate used. Map hatch denotes Ukrainian territory under Russian occupation."
+    }
+  ],
+  "prior_source_review_completed_at": "2026-12-14T22:15:46.225320+00:00",
+  "source_review_transfer": {
+    "prior_evidence": {
+      "path": "source_map_evidence_R4.json",
+      "sha256": "0ad3482d5a3adaf994d2464136f4a18b08a2f527bf896e6114f33ee82686cadb",
+      "bytes": 16590
+    },
+    "basis": "R4 to R5 exact editorial XML comparison changes only cover disclaimer. All source claims, classifications, record identities, caveats and references remain unchanged. No new research cycle. Map pages5 and6 re-inspected because raster hashes varied; geography, legend and source-supported broad markers remain correct.",
+    "completed_at": "2026-12-14T22:22:20.989022+00:00"
+  },
+  "public_copy_provenance": {
+    "source_file": "source_map_evidence_R5.json",
+    "source_sha256": "a55404931094956cc12d35f58d825e8583532848ca3b8da69c9c8319fcfb3075",
+    "transformation": "Local paths reduced to basenames; internal retrieval references and reviewer task paths removed. Findings, timestamps and artifact hashes preserved."
+  }
+}

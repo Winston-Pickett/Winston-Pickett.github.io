@@ -24,6 +24,7 @@ permissions:
 
 concurrency:
   group: europe-readiness-checkpoints
+  queue: max
   cancel-in-progress: false
 
 jobs:
@@ -42,6 +43,7 @@ jobs:
       - name: Install exact PDF parser version
         run: python -m pip install --disable-pip-version-check --no-deps PyMuPDF==1.26.6
       - name: Run the scheduled checkpoint
+        id: checkpoint
         env:
           PHASE_INPUT: ${{ inputs.phase || '' }}
           EDITION_INPUT: ${{ inputs.edition || '' }}
@@ -63,14 +65,47 @@ jobs:
           "${args[@]}"
       - name: Persist exact outcome, including blocking conditions
         if: always()
+        env:
+          PHASE_INPUT: ${{ inputs.phase || '' }}
+          EDITION_INPUT: ${{ inputs.edition || '' }}
+          SCHEDULE: ${{ github.event.schedule || '' }}
+          CHECKPOINT_OUTCOME: ${{ steps.checkpoint.outcome }}
         shell: bash
         run: |
           set -euo pipefail
           python - <<'PY'
-          import json, os
+          from datetime import date, datetime, timezone
+          import json, os, re
           from pathlib import Path
+          from zoneinfo import ZoneInfo
           p = Path(os.environ['RUNNER_TEMP']) / 'europe-checkpoint.json'
-          result = json.loads(p.read_text()) if p.exists() else {'status':'blocked','errors':['Checkpoint could not execute; inspect setup logs.']}
+          try:
+              result = json.loads(p.read_text())
+          except (OSError, ValueError):
+              edition = os.environ.get('EDITION_INPUT') or datetime.now(ZoneInfo('America/New_York')).date().isoformat()
+              try:
+                  if date.fromisoformat(edition).isoformat() != edition:
+                      raise ValueError('Noncanonical edition date')
+              except ValueError:
+                  edition = datetime.now(ZoneInfo('America/New_York')).date().isoformat()
+              phase = os.environ.get('PHASE_INPUT') or {'15 7 * * *':'freeze','30 7 * * *':'build','30 8 * * *':'qa'}.get(os.environ.get('SCHEDULE'), 'unknown')
+              if phase not in {'freeze','build','qa'}:
+                  phase = 'unknown'
+              result = {'schema_version':1, 'edition_date':edition, 'phase':phase,
+                        'recorded_at':datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                        'publication_verified':False, 'status':'blocked',
+                        'failed_stage':'runner_setup_or_checkpoint_execution',
+                        'errors':['Checkpoint produced no valid machine receipt; inspect the setup and checkpoint-command logs.']}
+              payload = json.dumps(result, indent=2) + '\n'
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_text(payload)
+              run, attempt = os.environ.get('GITHUB_RUN_ID',''), os.environ.get('GITHUB_RUN_ATTEMPT','1')
+              if re.fullmatch(r'\d+',run) and re.fullmatch(r'\d+',attempt):
+                  history = Path('european-readiness/production/cycles')/edition/f'{run}-{attempt}-{phase}-setup.json'
+                  history.parent.mkdir(parents=True, exist_ok=True)
+                  if history.exists() and history.read_text() != payload:
+                      raise SystemExit('Existing checkpoint failure receipt must remain immutable')
+                  history.write_text(payload)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
               f.write('## Europe production checkpoint\n\n')
               f.write('This is an intermediate stage, not a verified publication.\n\n')

@@ -1,0 +1,78 @@
+{
+  "completed_at": "2026-12-14T22:24:21+00:00",
+  "snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "dataset_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "ordered_headings": [
+    {
+      "heading": "European Business Risk Outlook | Executive judgment",
+      "index": 0
+    },
+    {
+      "heading": "Common rolling 60-day threat-mechanism matrix",
+      "index": 1
+    },
+    {
+      "heading": "Common rolling 60-day sector severity heatmap",
+      "index": 2
+    },
+    {
+      "heading": "Incident frequency and trend analysis",
+      "index": 3
+    },
+    {
+      "heading": "Geographic exposure assessment and location evidence",
+      "index": 4
+    },
+    {
+      "heading": "Sector exposure and operational status",
+      "index": 5
+    },
+    {
+      "heading": "Executive decisions and financial implications",
+      "index": 6
+    },
+    {
+      "heading": "Detailed current intelligence: December 14",
+      "index": 12
+    },
+    {
+      "heading": "Russian Military Force Posture and NATO Border Readiness",
+      "index": 20
+    },
+    {
+      "heading": "Recovery, readiness and upcoming developments",
+      "index": 36
+    },
+    {
+      "heading": "Collection coverage, evidence quality, corrections and balanced conclusion",
+      "index": 37
+    },
+    {
+      "heading": "Appendix A: complete rolling 60-day incident register",
+      "index": 38
+    },
+    {
+      "heading": "Appendix B: complete rolling 60-day readiness register",
+      "index": 221
+    },
+    {
+      "heading": "Appendix C: complete rolling 60-day strategic register",
+      "index": 262
+    },
+    {
+      "heading": "Appendix D: sources, methods and separate contextual records",
+      "index": 393
+    }
+  ],
+  "principal_matrix_physical_pages": [
+    2,
+    3
+  ],
+  "exact_cover_disclaimer_all_three_word_documents": "Recovery edition | Limited collection. Public-source awareness and planning brief. Not an official intelligence bulletin.",
+  "banner_display_aspect_ratio": 1.7777780188069652,
+  "banner_expected_aspect_ratio": "16:9",
+  "full_native_table_count": 6,
+  "abbreviated_native_table_count": 6,
+  "permanent_public_url": "https://winston-pickett.github.io/european-readiness/",
+  "linkedin_specific_instruction": "European WORKFLOW.md section 17, user-approved December 4, specifically requires every LinkedIn Word table embedded as PNG/JPEG and the complete clickable publication URL at the top. Native master/abbreviated tables remain selectable; exact six-table image parity is recorded in derivative evidence."
+}
