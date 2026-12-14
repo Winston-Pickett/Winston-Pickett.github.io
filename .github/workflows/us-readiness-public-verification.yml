@@ -2,6 +2,7 @@ name: U.S. Readiness public release verification
 on:
   push:
     paths:
+      - 'us-readiness/editions.json'
       - '.github/workflows/us-readiness-public-verification.yml'
   workflow_dispatch:
 permissions:
@@ -9,27 +10,49 @@ permissions:
 jobs:
   verify-public:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      - name: Verify December 10 public release over HTTPS
+      - name: Checkout publication metadata
+        uses: actions/checkout@v4
+      - name: Verify newest public edition, archive, manifest and PDF
         shell: bash
         run: |
-          set -euo pipefail
-          base='https://winston-pickett.github.io/us-readiness'
-          for attempt in 1 2 3 4 5 6 7 8 9 10; do
-            if curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/" -o home.html &&
-              curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/2026-12-10/" -o edition.html &&
-              curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "$base/editions.json" -o editions.json &&
-              curl -fsSL --max-time 30 -H 'Cache-Control: no-cache' "$base/editions/US_Domestic_Readiness_Daily_2026-12-10_FULL.pdf" -o issue.pdf &&
-              grep -Fq '95 pages · 126 provisional dated/overlap incidents' home.html &&
-              grep -Fq '91 pages · 123 provisional dated/overlap incidents' home.html &&
-              grep -Fq '95 pages · 126 provisional dated/overlap incidents' edition.html &&
-              python -c 'import json; a=json.load(open("editions.json"))["editions"][0]; assert a["date"]=="2026-12-10" and a["pages"]==95 and a["bytes"]==1944326 and a["sha256"]=="18ba8315e3f9952c89f0310741f288e58fa35a371e5f63c84e7a13f8dde48b7d"' &&
-              echo '18ba8315e3f9952c89f0310741f288e58fa35a371e5f63c84e7a13f8dde48b7d  issue.pdf' | sha256sum --check; then
-              echo 'PASS: Public homepage, archive, dated page, manifest and PDF all verified over HTTPS.'
-              exit 0
-            fi
-            echo "Attempt $attempt: public release not yet independently verified."
-            sleep 8
-          done
-          exit 1
+          python3 - <<'PY'
+          import json, urllib.request, hashlib, time, sys
+          with open("us-readiness/editions.json",encoding="utf-8") as f:
+              expected=json.load(f)["editions"][0]
+          date=expected["date"]
+          pdfpath=expected["pdf"]
+          base="https://winston-pickett.github.io"
+          urlmap={
+              "home":base+"/us-readiness/",
+              "edition":base+expected["page"],
+              "manifest":base+"/us-readiness/editions.json",
+              "pdf":base+pdfpath
+          }
+          def get(url):
+              request=urllib.request.Request(url+"?verify="+date.replace("-",""),headers={"Cache-Control":"no-cache","Pragma":"no-cache","User-Agent":"USReadinessReleaseVerifier/2.0"})
+              with urllib.request.urlopen(request,timeout=45) as response:
+                  return response.read()
+          for attempt in range(1,37):
+              try:
+                  h=get(urlmap["home"]).decode("utf-8")
+                  e=get(urlmap["edition"]).decode("utf-8")
+                  public=json.loads(get(urlmap["manifest"]).decode("utf-8"))["editions"][0]
+                  p=get(urlmap["pdf"])
+                  assert expected["date"] == public["date"],"public manifest edition mismatch"
+                  assert expected["sha256"] == public["sha256"],"manifest hash mismatch"
+                  assert expected["pages"] == public["pages"],"page count metadata mismatch"
+                  assert expected["page"] in h,"homepage latest edition link missing"
+                  assert expected["pdf"] in h and expected["pdf"] in e,"PDF links missing"
+                  assert date in e,"dated edition missing"
+                  assert p.startswith(b"%PDF"),"not PDF"
+                  assert len(p) == expected["bytes"],"public PDF size mismatch"
+                  assert hashlib.sha256(p).hexdigest() == expected["sha256"],"public PDF checksum mismatch"
+                  print("PASS: HTTPS live homepage, dated page, archive manifest and exact PDF checksum for "+date)
+                  sys.exit(0)
+              except Exception as exc:
+                  print(f"Attempt {attempt}/36: public package not yet verified: {exc}",flush=True)
+                  if attempt<36: time.sleep(10)
+          sys.exit("FAIL: latest public edition was not independently verified")
+          PY
