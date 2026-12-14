@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-14",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-14/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-14_FULL.pdf",
+      "status": "published-review",
+      "revision": "Source-bounded late-supplement recovery of December 14 morning master",
+      "pages": 114,
+      "bytes": 2194510,
+      "sha256": "17c78a24c686b80f73ab78ad6a690d8795d883fdcdfabded0036ffc0b2350dc7",
+      "format_certified": false,
+      "research_cutoff": "December 14, 2026, 8:11:29 a.m. EST; late supplementary review at approximately 4:55 p.m. EST",
+      "note": "October 16 through December 14: 147 provisional incident records (143 dated operational references and four evidenced older overlaps), H1 19 / H2 30 / D1 54 / D2 44; S5 1, S4 30, S3 93, S2 19, S1 1, NR 3. Twelve date-limited disclosures, 22 readiness and five strategic records remain separate. Bridge from the December 13 working checkpoint: 141 plus six qualifying discoveries = 147, with no verified age-off. US26-0181 is a late supplement supported by local reporting; 7,900 accounts and a vehicle-crash explanation remain attributed, not independently carrier-confirmed. Collection NC, historic claim certification incomplete; this is not a national incident rate. PDF checksum, incident identities, matrices, pagination and hyperlink annotations programmatically checked; readable-size sampled pages and all-page contact sheet reviewed. Not a certification of all historical evidence or every external destination."
+    },
+    {
       "date": "2026-12-10",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-10/",
