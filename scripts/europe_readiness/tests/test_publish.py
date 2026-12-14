@@ -20,7 +20,8 @@ import verify_public
 SOURCE_ROOT = Path(__file__).resolve().parents[3]
 HOME = (SOURCE_ROOT / 'european-readiness/index.html').read_text()
 PAGE = (SOURCE_ROOT / 'european-readiness/2026-12-04/index.html').read_text()
-OLD_ENTRY = json.loads((SOURCE_ROOT / 'european-readiness/editions.json').read_text())['editions'][0]
+OLD_ENTRY = next(entry for entry in json.loads((SOURCE_ROOT / 'european-readiness/editions.json').read_text())['editions']
+                 if entry['date'] == '2026-12-04')
 
 
 def write_json(path, data):
