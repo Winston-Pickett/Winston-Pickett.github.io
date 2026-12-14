@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T18:02:16.981Z",
+  "updated_at": "2026-12-14T08:11:29-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1805,7 +1805,7 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-14T08:11:29-05:00",
       "decision": "Retain US26-0082; operator December 7 restoration statement recovered, already included in morning PDF. Commissioning and complete restoration not confirmed.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -1983,7 +1983,7 @@
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "Degraded/recovery work continues per Dec 10 WAPA; no confirmed additional commissioned capacity or end of rotations.",
+      "operational_status": "Recovering, Dec 13 operator statement: repaired generator and first of four standby units online; reduced rotations expected Dec 14, not full resolution.",
       "severity": "S4",
       "source_urls": [
         "https://usvinetwork.com/power",
@@ -1993,7 +1993,8 @@
         "https://apnews.com/article/dba8cbbf923bcaed565bd2753e04b3a5",
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/09/wapa-reports-on-next-steps-to-generation-restoration-standby-power-and-advanced-metering-initiatives",
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives"
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
@@ -2001,7 +2002,8 @@
         "source_url": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/07/wapa-shares-updated-status-of-generation-restoration-efforts"
       },
       "continuity_impact": "Maintain site-tested backup generation and fuel; reconcile estimated bills against actual meter records.",
-      "review_checkpoint": "2026-12-11T12:58:24-05:00"
+      "review_checkpoint": "2026-12-11T12:58:24-05:00",
+      "latest_review_note": "One existing incident, no additive record. Displayed Dec 13 release date differs from URL date."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -8577,7 +8579,7 @@
     },
     {
       "candidate_id": "US-CAND-20261206-NBP-GARVIN",
-      "incident_id": null,
+      "incident_id": "US26-0176",
       "event_name": "Northern Border pipeline equipment failure",
       "event_date_local": "Dec 6 gas day; Dec 11 refiling",
       "region": "Midwest",
@@ -8587,7 +8589,7 @@
       "register_class": "incident",
       "proposed_class": "D1",
       "severity": "S3 provisional",
-      "occurrence_evidence": "E3",
+      "occurrence_evidence": "E3; source-bounded",
       "status": "qualified_unpublished",
       "occurrence": "Republished operator notices indicate nomination restriction; original notice and material delivery impact not established.",
       "source_urls": [
@@ -8601,11 +8603,11 @@
       "first_public_source": "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T18:02:16.981Z",
-      "review_checkpoint": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-14T08:11:29-05:00",
+      "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Provisional qualification based on material transport restriction; assign permanent incident ID only after morning reconciliation; no new onset or ongoing outage inferred.",
+      "decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted.",
       "exception_revision_history": [
         {
           "review_checkpoint": "2026-12-13T18:02:16.981Z",
@@ -8646,7 +8648,8 @@
         "https://www.piperiv.com/feed/notice/northern-border/26409008/57676",
         "https://www.piperiv.com/feed/notice/northern-border/26411015/57769",
         "https://enercast.com/notices/"
-      ]
+      ],
+      "proposed_incident_id": "US26-0176"
     },
     {
       "candidate_id": "US-CAND-20261211-MD-EO",
@@ -9033,7 +9036,7 @@
     },
     {
       "candidate_id": "US-CAND-20261208-CNMI-ROTA-WATER",
-      "incident_id": null,
+      "incident_id": "US26-0177",
       "event_name": "Rota island water interruption and emergency supply response",
       "event_date_local": "2026-12-08 ChST first dated operational evidence; exact onset unverified; majority loss reported Dec 10 evening ChST",
       "region": "Territories",
@@ -9044,7 +9047,7 @@
       "proposed_class": "D1",
       "severity": "S4 provisional",
       "business_relevance": "R4",
-      "occurrence_evidence": "E1 for disruption; operator advisory title/date and two local reports quoting officials; primary advisory body image not extracted",
+      "occurrence_evidence": "E3; source-bounded",
       "status": "qualified_unpublished",
       "operational_status": "degraded as of Dec 13 local report; full restoration not verified",
       "first_public_source": "https://cucgov.org/news-and-events/public-advisories/2026-12-08-public-advisory-re-update-on-island-wide-low-to-no-water-pressure-on-rota-on-december-8-2026/",
@@ -9061,14 +9064,15 @@
       "continuity_impact": "Sanitation, school/municipal operations, hospitality, emergency supply and business operating continuity; site operators verify safe water and service before resuming full operations; finance track actual emergency supply and interruption costs.",
       "duplicate_check": "No Rota candidate in 209-row queue; Dec 10 full PDF no 'Rota water' match; Dec 13 private full R2 text no 'Rota ' match. Distinct territory from Guam water cases; reconcile before assigning permanent incident ID.",
       "review_status": "Material pre-cutoff historical discovery; official dated notices and regional reports reviewed; no current all-clear.",
-      "decision": "Include one incident in next validated master after ID and severity reconciliation; emergency aid is linked response, not another incident.",
+      "decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted.",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)",
-      "last_review": "2026-12-13T18:02:16.981Z",
-      "review_checkpoint": "2026-12-13T18:02:16.981Z",
+      "last_review": "2026-12-14T08:11:29-05:00",
+      "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "foreign_warfare_attribution": "None established",
-      "window_status": "In-window dated operational reference, October 15–December 13 inclusive"
+      "window_status": "In-window dated operational reference, October 15–December 13 inclusive",
+      "proposed_incident_id": "US26-0177"
     },
     {
       "candidate_id": "US-CAND-20261211-GU-GPA-THEFT-DISCLOSURE",
@@ -9106,6 +9110,132 @@
       "last_review": "2026-12-13T18:02:16.981Z",
       "review_checkpoint": "2026-12-13T18:02:16.981Z",
       "foreign_warfare_attribution": "None established"
+    },
+    {
+      "candidate_id": "US26-0178",
+      "incident_id": "US26-0178",
+      "event_name": "Virginia regional electricity outage",
+      "event_date_local": "2026-12-13",
+      "region": "Southeast",
+      "location": "Virginia including Fairfax and Richmond",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S4",
+      "occurrence_evidence": "E3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://theoutagedesk.com/storms/virginia-2026-12-13/",
+      "source_urls": [
+        "https://theoutagedesk.com/storms/virginia-2026-12-13/",
+        "https://massoutage.com/virginia/fairfax-county",
+        "https://massoutage.com/virginia/richmond-city"
+      ],
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "last_review": "2026-12-14T08:11:29-05:00",
+      "review_checkpoint": "2026-12-14T08:11:29-05:00",
+      "occurrence": "Tracker reports 591,460 accounts peak at 18:30 EST and 90% recovery within an hour; county archives corroborate large short-duration interruption; not audited operator totals.",
+      "root_cause": "Unresolved; direct Dominion access failed; no demonstrated common cause or hostile attribution.",
+      "operational_status": "substantial restoration reported",
+      "continuity_impact": "Verify actual facility restart, downtime and deferred output.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+    },
+    {
+      "candidate_id": "US26-0179",
+      "incident_id": "US26-0179",
+      "event_name": "Orleans Parish electricity interruption",
+      "event_date_local": "2026-12-13",
+      "region": "South/Central",
+      "location": "Orleans Parish, Louisiana",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://theoutagedesk.com/live/entergy-outage-orleans-la-2026-12-13/",
+      "source_urls": [
+        "https://theoutagedesk.com/live/entergy-outage-orleans-la-2026-12-13/",
+        "https://massoutage.com/louisiana/orleans-parish",
+        "https://www.wdsu.com/article/louisiana-power-outages-live-map-tracking-severe-storms-12-13/74689238"
+      ],
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "last_review": "2026-12-14T08:11:29-05:00",
+      "review_checkpoint": "2026-12-14T08:11:29-05:00",
+      "occurrence": "Two aggregators report 13,510 peak accounts; duration estimates differ.",
+      "root_cause": "Severe weather context only; operator cause unavailable.",
+      "operational_status": "largely recovered per trackers",
+      "continuity_impact": "Verify utility status; actual downtime and backup costs.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+    },
+    {
+      "candidate_id": "US26-0180",
+      "incident_id": "US26-0180",
+      "event_name": "Central Florida multi-utility electricity disruption",
+      "event_date_local": "2026-12-14",
+      "region": "Southeast",
+      "location": "Central Florida",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://theoutagedesk.com/storms/florida-2026-12-14/",
+      "source_urls": [
+        "https://theoutagedesk.com/storms/florida-2026-12-14/",
+        "https://origin-east-www-wpc.woc.noaa.gov/metwatch/metwatch_mpd_multi.php?md=1628&yr=2026",
+        "https://theoutagedesk.com/live/duke-florida-outage-marion-fl-2026-12-14/"
+      ],
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "last_review": "2026-12-14T08:11:29-05:00",
+      "review_checkpoint": "2026-12-14T08:11:29-05:00",
+      "occurrence": "Tracker reports about 25,685 accounts out at 06:49 EST; provisional regional cluster.",
+      "root_cause": "WPC rainfall warning provides context; individual operator cause and shared mechanism unverified.",
+      "operational_status": "active at cited morning snapshot; later status unverified",
+      "continuity_impact": "Verify utility and supplier continuity; actual cost and revenue timing.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+    },
+    {
+      "candidate_id": "US26-RDY-DELTA-2026-12-13",
+      "incident_id": null,
+      "event_name": "Delta eastern U.S. travel waiver",
+      "event_date_local": "2026-12-13",
+      "region": "National",
+      "location": "Eastern United States",
+      "primary_sector": "07",
+      "primary_mechanism": "NA",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://pro.delta.com/content/agency/au/en/news/exception-policy-archive/2026/december-2026/eastern-united-states-severe-weather---bulletin-1-.html",
+      "source_urls": [
+        "https://pro.delta.com/content/agency/au/en/news/exception-policy-archive/2026/december-2026/eastern-united-states-severe-weather---bulletin-1-.html"
+      ],
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "last_review": "2026-12-14T08:11:29-05:00",
+      "review_checkpoint": "2026-12-14T08:11:29-05:00",
+      "occurrence": "Operator travel waiver for Dec 14–15, no actual cancellations established.",
+      "root_cause": "Protective action; forecast weather.",
+      "operational_status": "planned/preventive",
+      "continuity_impact": "Review itinerary flexibility and avoid assumed losses.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
     }
   ],
   "scan_log": [
@@ -10521,55 +10651,81 @@
       "historical_discoveries": "Rota material water interruption and Northern Border qualification/restoration; Guam theft date-limited, nonadditive. GPA chronology corrected from primary source.",
       "publication_gap": "Dec 11–13 absent from manifest/homepage; Dec 13 private count 141 vs Dec 10 published 126; no new certified denominator.",
       "decision": "No issue/reissue, email, manifest, Europe or schedule changes. Carry qualified candidates for next validated production. Map and all release gates retained."
+    },
+    {
+      "scan_date": "2026-12-14",
+      "scan_time": "2026-12-14T08:11:29-05:00",
+      "window": "2026-10-16 through 2026-12-14 inclusive",
+      "coverage": "NC across all sectors and regions; targeted outage, weather, territorial, pipeline, operator and government searches. CISA, FEMA, USCG, NRC, direct Dominion and RedSky path inaccessible. SEC/FAA dynamic, Bandwidth history incomplete. HHS, PHMSA and DOJ index reviewed; original notices and local/sector coverage incomplete.",
+      "new_candidates": [
+        "US26-0178",
+        "US26-0179",
+        "US26-0180",
+        "US26-RDY-DELTA-2026-12-13"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261206-NBP-GARVIN",
+        "US-CAND-20261208-CNMI-ROTA-WATER",
+        "US26-0082"
+      ],
+      "reconciliation": "141 + five provisional incidents = 146; 142 dated operational references, four older overlaps; H1 19/H2 30/D1 54/D2 43; 22 readiness, five strategic, 12 date-limited. No verified age-off; no new-onset frequency inference.",
+      "decision": "Private cumulative structured register saved to established Drive folder. Release gates not passed; previous public edition remains Dec 10."
     }
   ],
   "latest_review": {
-    "date": "2026-12-13",
-    "checkpoint": "2026-12-13T08:49:58-05:00",
+    "date": "2026-12-14",
+    "checkpoint": "2026-12-14T08:11:29-05:00",
+    "status": "QA_PENDING_NOT_PUBLISHED",
+    "working_incident_count": 146,
+    "source_coverage": "NC",
     "prior_review": {
-      "date": "2026-12-12",
-      "checkpoint": "2026-12-12T08:17:52-05:00",
+      "date": "2026-12-13",
+      "checkpoint": "2026-12-13T08:49:58-05:00",
       "prior_review": {
-        "date": "2026-12-11",
-        "checkpoint": "2026-12-11T12:58:24-05:00",
+        "date": "2026-12-12",
+        "checkpoint": "2026-12-12T08:17:52-05:00",
         "prior_review": {
           "date": "2026-12-11",
-          "checkpoint": "2026-12-11T08:49:46-05:00",
-          "qualified_unpublished": 8,
-          "status": "private structured reconciliation QA_PENDING; not published",
+          "checkpoint": "2026-12-11T12:58:24-05:00",
           "prior_review": {
-            "date": "2026-12-10",
-            "checkpoint": "2026-12-10T13:02:46-05:00",
-            "qualified_unpublished": 2,
-            "status": "afternoon partial exception scan; no publication",
+            "date": "2026-12-11",
+            "checkpoint": "2026-12-11T08:49:46-05:00",
+            "qualified_unpublished": 8,
+            "status": "private structured reconciliation QA_PENDING; not published",
             "prior_review": {
               "date": "2026-12-10",
-              "checkpoint": "2026-12-10T08:08:40-05:00",
-              "qualified_unpublished": 0,
-              "status": "source-bounded release verified; underlying evidence limitations retained"
+              "checkpoint": "2026-12-10T13:02:46-05:00",
+              "qualified_unpublished": 2,
+              "status": "afternoon partial exception scan; no publication",
+              "prior_review": {
+                "date": "2026-12-10",
+                "checkpoint": "2026-12-10T08:08:40-05:00",
+                "qualified_unpublished": 0,
+                "status": "source-bounded release verified; underlying evidence limitations retained"
+              },
+              "additions": 4,
+              "updates": 6
             },
-            "additions": 4,
-            "updates": 6
+            "working_incident_count": 133
           },
-          "working_incident_count": 133
+          "status": "afternoon bounded exception scan; publication gap remains; no release",
+          "additions": 4,
+          "updates": 7,
+          "qualified_unpublished": 8,
+          "qualified_readiness_pending": 1,
+          "working_incident_count": 133,
+          "working_count_qualification": "morning checkpoint only; not recertified"
         },
-        "status": "afternoon bounded exception scan; publication gap remains; no release",
-        "additions": 4,
-        "updates": 7,
-        "qualified_unpublished": 8,
-        "qualified_readiness_pending": 1,
-        "working_incident_count": 133,
-        "working_count_qualification": "morning checkpoint only; not recertified"
+        "status": "QA_PENDING_NOT_PUBLISHED",
+        "working_incident_count": 136,
+        "qualified_unpublished": 11,
+        "source_coverage": "NC"
       },
       "status": "QA_PENDING_NOT_PUBLISHED",
-      "working_incident_count": 136,
-      "qualified_unpublished": 11,
+      "working_incident_count": 141,
+      "qualified_unpublished_incident_count": 18,
       "source_coverage": "NC"
-    },
-    "status": "QA_PENDING_NOT_PUBLISHED",
-    "working_incident_count": 141,
-    "qualified_unpublished_incident_count": 18,
-    "source_coverage": "NC"
+    }
   },
   "latest_release": {
     "issue_date": "2026-12-10",
