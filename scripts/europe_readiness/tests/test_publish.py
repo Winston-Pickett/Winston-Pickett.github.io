@@ -1,6 +1,7 @@
 """Exercises gated publication, rollback, historical recovery and corrections."""
 from copy import deepcopy
 from datetime import date, timedelta
+import io
 import json
 from pathlib import Path
 import sys
@@ -64,7 +65,7 @@ def register(edition):
 
 
 class PackageFixture:
-    def __init__(self, root, private, edition='2026-12-14', revision='r1', kind='scheduled', limited=False, omit=None):
+    def __init__(self, root, private, edition='2026-12-14', revision='r1', kind='scheduled', limited=False, omit=None, freeze=True):
         self.root = root
         self.private = private / (edition + '-' + revision)
         self.private.mkdir()
@@ -79,8 +80,11 @@ class PackageFixture:
             'coverage': coverage, 'exceptions': []}.items()}
         recovery = 'Recovered from date-specific evidence during a later test; not a contemporaneous morning publication.' if kind != 'scheduled' else ''
         self.snapshot = research / 'snapshot.json'
-        snapshot = core.make_snapshot(root, paths, edition, kind, recovery_note=recovery, created_at=edition + 'T12:15:00Z')
+        snapshot = core.make_snapshot(root, paths, edition, kind, recovery_note=recovery, created_at=edition + 'T12:05:00Z')
         core.immutable_json(self.snapshot, snapshot)
+        self.frozen = root / 'european-readiness/production/frozen' / (edition + '.json')
+        if kind == 'scheduled' and freeze:
+            self.freeze()
         for name in ('master.docx', 'abbreviated.docx'):
             docx(self.private / name)
         self.pdf = self.private / 'report.pdf'
@@ -91,7 +95,7 @@ class PackageFixture:
         artifacts = {role: core.reference(self.private / name, self.private) for role, name in artifact_names.items()}
         hashes = {role: item['sha256'] for role, item in artifacts.items()}
         checks = {name: {'status': 'passed', 'reviewer': 'unit-test-only', 'finding': 'Synthetic gate fixture; not an editorial certification.',
-                         'completed_at': edition + 'T13:00:00Z', 'dataset_sha256': snapshot['dataset_sha256'],
+                         'completed_at': edition + 'T12:10:00Z', 'dataset_sha256': snapshot['dataset_sha256'],
                          'artifact_sha256': hashes, 'evidence': core.reference(evidence, self.private)} for name in core.REQUIRED_CHECKS}
         checks['full_page_visual'].update(pdf_page_count=2, pdf_pages_inspected=[1, 2], abbreviated_page_count=2, abbreviated_pages_inspected=[1, 2])
         self.qa = write_json(self.private / 'qa.json', {'snapshot_sha256': core.file_sha(self.snapshot), 'dataset_sha256': snapshot['dataset_sha256'], 'artifacts': artifacts, 'checks': checks})
@@ -102,6 +106,13 @@ class PackageFixture:
         self.meta = write_json(self.private / 'metadata.json', {'summary': 'Synthetic publication used only in isolated unit-test temporary directories.'})
         self.package_dir = f'european-readiness/production/packages/{edition}/{revision}'
         self.ready = root / 'european-readiness/production' / ('ready-' + edition + '-' + revision + '.json')
+
+    def freeze(self, **overrides):
+        snapshot = core.load_json(self.snapshot)
+        pointer = {'edition_date': snapshot['edition_date'], 'snapshot_path': self.snapshot.relative_to(self.root).as_posix(),
+                   'snapshot_sha256': core.file_sha(self.snapshot), 'research_cutoff': snapshot['research_cutoff'],
+                   'target_cutoff': snapshot['scheduled_cutoff'], 'frozen_at': snapshot['edition_date'] + 'T12:15:00Z'}
+        return write_json(self.frozen, {**pointer, **overrides})
 
     def stage(self):
         args = type('Args', (), dict(root=self.root, package_dir=self.package_dir, snapshot=self.snapshot,
@@ -166,6 +177,83 @@ class PublicationTests(unittest.TestCase):
         self.assertTrue(verified['verified'], verified)
         self.assertEqual(result['snapshot_sha256'], verified['snapshot_sha256'])
         self.assertFalse(list((self.root / 'european-readiness/production/packages').rglob('*.docx')))
+
+    def test_early_staging_is_preflight_only_until_exact_snapshot_is_frozen(self):
+        f = self.fixture(freeze=False)
+        result = f.stage()
+        self.assertTrue(result['package_integrity_passed'])
+        self.assertFalse(result['release_approved'])
+        self.assertFalse(result['publication_ready'])
+        self.assertEqual('unconfirmed', result['frozen_snapshot_status'])
+        self.assertTrue(f.ready.exists())
+        package_bytes = (self.root / f.package_dir / 'package.json').read_bytes()
+        for operation in (publish.validate_ready, publish.publish):
+            with self.assertRaisesRegex(ValueError, 'FROZEN_INPUT_MISSING'):
+                operation(self.root, f.ready, '2026-12-14')
+        self.assertEqual(HOME, (self.root / 'european-readiness/index.html').read_text())
+        f.freeze()
+        approved = publish.summary(publish.validate_ready(self.root, f.ready, '2026-12-14'))
+        self.assertTrue(approved['publication_ready'])
+        self.assertEqual('confirmed', approved['frozen_snapshot_status'])
+        self.assertEqual(package_bytes, (self.root / f.package_dir / 'package.json').read_bytes())
+        self.assertTrue(publish.publish(self.root, f.ready, '2026-12-14')['publication_ready'])
+
+    def test_preflight_cli_does_not_authorize_missing_cutoff_pointer(self):
+        f = self.fixture(freeze=False); f.stage()
+        command = ['validate', '--root', str(self.root), '--ready', str(f.ready), '--expected-date', '2026-12-14']
+        with patch('sys.stdout', new_callable=io.StringIO) as output:
+            self.assertEqual(0, publish.main(command + ['--preflight']))
+            self.assertFalse(json.loads(output.getvalue())['publication_ready'])
+        with patch('sys.stdout', new_callable=io.StringIO) as output:
+            self.assertEqual(2, publish.main(command))
+            self.assertFalse(json.loads(output.getvalue())['publication_ready'])
+
+    def test_preflight_still_rejects_corrupted_evidence_before_freeze(self):
+        f = self.fixture(freeze=False); f.stage()
+        write_json(self.root / f.package_dir / 'evidence/review.json', {'modified': True})
+        with self.assertRaisesRegex(ValueError, 'evidence:'):
+            publish.validate_ready(self.root, f.ready, preflight=True)
+
+    def test_changed_frozen_pointer_blocks_release_and_preflight(self):
+        f = self.fixture(); f.stage()
+        original = core.load_json(f.frozen)
+        alternate = f.snapshot.with_name('identical-snapshot.json')
+        alternate.write_bytes(f.snapshot.read_bytes())
+        cases = {'edition_date': '2026-12-13', 'snapshot_path': alternate.relative_to(self.root).as_posix(),
+                 'snapshot_sha256': '0' * 64, 'research_cutoff': '2026-12-14T06:59:00-05:00',
+                 'target_cutoff': '2026-12-14T07:14:00-05:00'}
+        for key, value in cases.items():
+            with self.subTest(field=key):
+                write_json(f.frozen, {**original, key: value})
+                for preflight in (False, True):
+                    with self.assertRaisesRegex(ValueError, 'FROZEN_INPUT_MISMATCH'):
+                        publish.validate_ready(self.root, f.ready, preflight=preflight)
+                with self.assertRaisesRegex(ValueError, 'FROZEN_INPUT_MISMATCH'):
+                    f.stage()
+        self.assertEqual(HOME, (self.root / 'european-readiness/index.html').read_text())
+
+    def test_invalid_freeze_timestamps_block_release(self):
+        f = self.fixture(); f.stage()
+        original = core.load_json(f.frozen)
+        for stamp in (None, '', '2026-12-14T12:15:00', '2026-12-14T11:59:00Z',
+                      '2026-12-14T12:14:59Z', '9999-12-14T12:15:00Z'):
+            with self.subTest(frozen_at=stamp):
+                write_json(f.frozen, {**original, 'frozen_at': stamp})
+                with self.assertRaisesRegex(ValueError, 'FROZEN_INPUT_INVALID'):
+                    publish.validate_ready(self.root, f.ready)
+        write_json(f.frozen, {key: value for key, value in original.items() if key != 'frozen_at'})
+        with self.assertRaisesRegex(ValueError, 'FROZEN_INPUT_INVALID'):
+            publish.validate_ready(self.root, f.ready)
+
+    def test_recovery_and_correction_keep_separate_explicit_release_path(self):
+        for kind in ('recovery', 'correction'):
+            with self.subTest(kind=kind):
+                f = self.fixture(kind=kind, revision=kind, freeze=False)
+                self.assertTrue(f.stage()['publication_ready'])
+                self.assertFalse(f.frozen.exists())
+                result = publish.summary(publish.validate_ready(self.root, f.ready))
+                self.assertTrue(result['release_approved'])
+                self.assertEqual('not_applicable', result['frozen_snapshot_status'])
 
     def test_retry_identical_package_makes_no_changes(self):
         f = self.fixture(); f.stage()

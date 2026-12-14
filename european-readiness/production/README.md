@@ -6,7 +6,7 @@ Read [the approved recovery policy](../RECOVERY_PLAN.md), the [V2 standard](../.
 
 The authenticated editorial worker conducts research and builds the private Word master and derivatives. It exports the full PDF from Word and completes the mandatory editorial, map, parity and all-page review. GitHub Actions accepts only the resulting approved public package and performs deterministic validation, atomic publication, explicit Pages deployment and live verification.
 
-This handoff uses existing supported connections. It does not assume that a Google Drive connection in ChatGPT is a GitHub credential. Fully unattended Word production inside GitHub remains a separate dependency until authenticated private-template access and a pinned renderer pass an end-to-end test. The 07:30 checkpoint can reuse a completed approved package; it cannot mark missing generation as complete.
+This handoff uses existing supported connections. It does not assume that a Google Drive connection in ChatGPT is a GitHub credential. Fully unattended Word production inside GitHub remains a separate dependency until authenticated private-template access and a pinned renderer pass an end-to-end test. The 07:30 production handoff audit checks whether the external worker has already supplied a fully QA-approved package. A missing package is an explicit pending-production dependency, not proof of a content defect or a completed build. The worker can finish before the 08:30 QA audit and 09:00 release; the missing earlier checkpoint does not discard valid work. This job cannot generate the private Word documents itself.
 
 ## Research and immutable inputs
 
@@ -24,7 +24,7 @@ python scripts/europe_readiness/checkpoint.py validate --root . --snapshot SNAPS
 
 `REGISTER`, `PREVIOUS` and other capitalized terms above denote the actual file paths, not literal filenames. Additional map/source/reconciliation inputs can be frozen using repeated `--input NAME=PATH`. The complete CLI is available with `--help`.
 
-Submit a small candidate pointer at `candidates/YYYY-MM-DD.json` containing `edition_date`, `snapshot_path` relative to repository root and `snapshot_sha256`. The 07:15 job verifies this snapshot and records an immutable `frozen/YYYY-MM-DD.json` pointer. A changed snapshot cannot overwrite a passed freeze; use a new correction revision.
+Submit a small candidate pointer at `candidates/YYYY-MM-DD.json` containing `edition_date`, `snapshot_path` relative to repository root and `snapshot_sha256`. The 07:15 job verifies this snapshot and records an immutable `frozen/YYYY-MM-DD.json` pointer. A changed snapshot cannot overwrite a passed freeze; use a new correction revision. If the scheduled freeze is missing, the 07:30 build or 08:30 QA audit can recover it only from the exact candidate matching the approved package, with a valid actual research cutoff and a separately recorded recovery time. This recovery never extends the 07:15 research cutoff or replaces an existing frozen pointer.
 
 ## Document and QA checkpoint
 
@@ -46,6 +46,8 @@ Create metadata with title, summary, actual `research_cutoff`, `publication_type
 python scripts/europe_readiness/publish.py stage --root . --snapshot SNAPSHOT --gate-receipt GATE_RECEIPT --qa-attestation QA --pdf APPROVED_PDF --evidence-root EVIDENCE_DIRECTORY --metadata METADATA --package-dir european-readiness/production/packages/YYYY-MM-DD/REVISION --ready european-readiness/production/ready.json
 python scripts/europe_readiness/publish.py validate --root . --ready european-readiness/production/ready.json --expected-date YYYY-MM-DD
 ```
+
+An early-finishing worker can stage the package before the 07:15 job. Use `validate --preflight` for that early package-integrity check; it does not authorize publication. Default validation and every actual scheduled publication require the approved package to match the immutable frozen pointer. A missing pointer blocks release; an existing mismatched pointer also blocks preflight and cannot be overwritten.
 
 Commit the immutable input files, approved package and ready pointer as one handoff. Normal release is scheduled for 09:00 Eastern. Recovery retries at 09:15 and 09:45 reuse the same approved bytes. Do not trigger publication by changing an old report's date or replacing the last valid PDF with an unapproved draft.
 

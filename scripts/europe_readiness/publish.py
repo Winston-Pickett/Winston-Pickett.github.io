@@ -68,7 +68,37 @@ def disclosure_lines(disclosures):
     return [f"{d['scope']}: {d['what_was_not_assessed']} Reason: {d['reason']}" for d in disclosures]
 
 
-def validate_ready(root, ready_path, expected_date=None):
+def validate_freeze(root, snapshot_path, snapshot, *, preflight=False):
+    """Bind a scheduled release to the cutoff decision, permitting early staging."""
+    if snapshot["kind"] != "scheduled":
+        return "not_applicable"
+    edition = snapshot["edition_date"]
+    path = safe_region_path(root, f"{REGION}/production/frozen/{edition}.json")
+    if not path.exists():
+        require(preflight, "FROZEN_INPUT_MISSING: scheduled release requires the morning cutoff pointer")
+        return "unconfirmed"
+    frozen = core.load_json(path)
+    require(isinstance(frozen, dict), "FROZEN_INPUT_INVALID: cutoff pointer must be an object")
+    require(frozen.get("edition_date") == edition, "FROZEN_INPUT_MISMATCH: edition date")
+    require(core.within(root, frozen.get("snapshot_path")) == snapshot_path,
+            "FROZEN_INPUT_MISMATCH: snapshot path")
+    require(frozen.get("snapshot_sha256") == core.file_sha(snapshot_path),
+            "FROZEN_INPUT_MISMATCH: snapshot SHA-256")
+    require(frozen.get("research_cutoff") == snapshot["research_cutoff"],
+            "FROZEN_INPUT_MISMATCH: actual research cutoff")
+    require(frozen.get("target_cutoff") == snapshot["scheduled_cutoff"],
+            "FROZEN_INPUT_MISMATCH: scheduled cutoff")
+    try:
+        frozen_at = core.timestamp(frozen["frozen_at"])
+    except (AttributeError, KeyError, TypeError, ValueError) as exc:
+        raise ValueError("FROZEN_INPUT_INVALID: frozen_at needs an explicit UTC offset") from exc
+    require(max(core.timestamp(snapshot["created_at"]), core.timestamp(snapshot["scheduled_cutoff"]))
+            <= frozen_at <= datetime.now(timezone.utc) + timedelta(minutes=1),
+            "FROZEN_INPUT_INVALID: frozen_at precedes the snapshot/cutoff or is in the future")
+    return "confirmed"
+
+
+def validate_ready(root, ready_path, expected_date=None, *, preflight=False):
     root = root.resolve()
     ready = core.load_json(ready_path)
     require(isinstance(ready, dict), "Ready pointer must be an object")
@@ -89,6 +119,7 @@ def validate_ready(root, ready_path, expected_date=None):
     validation = core.validate_snapshot(snapshot, root)
     require(validation.get("integrity_passed") is True, "Snapshot integrity failed: " + "; ".join(validation.get("errors", [])))
     require(snapshot.get("edition_date") == edition, "Snapshot/package edition date mismatch")
+    freeze_status = validate_freeze(root, paths["snapshot"], snapshot, preflight=preflight)
     require(gate.get("release_approved") is True and gate.get("errors") == [], "Package has no passed release gate")
     require(gate.get("edition_date") == edition and gate.get("release_mode") in {"normal", "limited-collection"}, "Unapproved release mode or gate date")
     require(gate["release_mode"] == validation["collection_mode"], "Gate collection mode differs from frozen snapshot")
@@ -156,11 +187,14 @@ def validate_ready(root, ready_path, expected_date=None):
     if snapshot["kind"] != "scheduled":
         require(meta.get("recovery_disclosure") == snapshot["recovery_disclosure"] and bool(meta["recovery_disclosure"].strip()), "Recovery/correction timing disclosure is missing or changed")
     return {"root": root, "ready": ready, "package": package, "paths": paths, "snapshot": snapshot,
-            "gate": gate, "qa": qa, "pdf": pdf_observation, "metadata": meta}
+            "gate": gate, "qa": qa, "pdf": pdf_observation, "metadata": meta,
+            "publication_ready": freeze_status != "unconfirmed", "frozen_snapshot_status": freeze_status}
 
 
 def summary(context):
-    return {"release_approved": True, "edition_date": context["package"]["edition_date"],
+    return {"release_approved": context["publication_ready"], "package_integrity_passed": True,
+            "publication_ready": context["publication_ready"], "frozen_snapshot_status": context["frozen_snapshot_status"],
+            "edition_date": context["package"]["edition_date"],
             "pdf_sha256": context["pdf"]["sha256"], "snapshot_sha256": context["gate"]["snapshot_sha256"],
             "publication_type": context["snapshot"]["kind"], "release_mode": context["gate"]["release_mode"],
             "package_sha256": context["ready"]["package_sha256"], "public_verification": "not_performed"}
@@ -410,7 +444,7 @@ def stage(args):
     with tempfile.TemporaryDirectory() as temp:
         trial = Path(temp) / "ready.json"
         trial.write_text(json.dumps(ready))
-        context = validate_ready(root, trial, snapshot["edition_date"])
+        context = validate_ready(root, trial, snapshot["edition_date"], preflight=True)
     args.ready.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.ready.with_suffix(".tmp")
     temporary.write_text(json.dumps(ready, indent=2) + "\n")
@@ -428,6 +462,8 @@ def main(argv=None):
         command.add_argument("--output", type=Path)
         if name != "stage":
             command.add_argument("--expected-date", required=name == "publish")
+            if name == "validate":
+                command.add_argument("--preflight", action="store_true", help="Check package integrity before the scheduled cutoff; never authorizes publication without its frozen pointer")
         else:
             for option in ("snapshot", "gate-receipt", "qa-attestation", "pdf", "evidence-root", "metadata"):
                 command.add_argument("--" + option, type=Path, required=True)
@@ -439,10 +475,10 @@ def main(argv=None):
         elif args.command == "publish":
             result = publish(args.root, args.ready, args.expected_date)
         else:
-            result = {**summary(validate_ready(args.root, args.ready, args.expected_date)), "changed_files": []}
+            result = {**summary(validate_ready(args.root, args.ready, args.expected_date, preflight=args.preflight)), "changed_files": []}
         status = 0
     except (ValueError, KeyError, TypeError, OSError, verify_public.VerificationFailure) as exc:
-        result = {"release_approved": False, "status": "blocked", "stage": "public_package_validation" if args.command != "publish" else "publication_staging",
+        result = {"release_approved": False, "publication_ready": False, "status": "blocked", "stage": "public_package_validation" if args.command != "publish" else "publication_staging",
                   "errors": [str(exc)], "changed_files": [], "public_verification": "not_performed"}
         status = 2
     if args.output:
