@@ -921,6 +921,71 @@
       ],
       "resultingRecordCount": 194,
       "note": "Added exact findings published December 2-4, 2026. Records preserve respondent populations, unavailable field dates and subgroup counts, current-versus-forward-looking status, geography, forecast horizons, priority and risk-selection qualifiers, and units; advice, implementation guidance, secondary coverage, older studies and uncertain publication dates were excluded."
+    },
+    {
+      "date": "2026-12-14",
+      "action": "weekly-research-update",
+      "recordsAdded": 16,
+      "recordsUpdated": 0,
+      "recordsArchived": 0,
+      "recordIdsAdded": [
+        "P-25",
+        "P-26",
+        "D-25",
+        "O-34",
+        "A-58",
+        "R-44",
+        "R-45",
+        "A-53",
+        "A-54",
+        "A-55",
+        "A-56",
+        "A-57",
+        "R-46",
+        "P-27",
+        "R-47",
+        "A-59"
+      ],
+      "categoriesAffected": [
+        "Planning & forecasting",
+        "Data & systems",
+        "AI in finance",
+        "Operating model",
+        "Risk & resilience"
+      ],
+      "sourcesUsed": [
+        "Association for Financial Professionals (AFP), AFP Survey: Financial Professionals Approach 2027 with Caution but Still See Paths to Growth",
+        "Tipalti, Tipalti Report Finds Finance AI Use Is Widespread, but Teams Are Still Defining AI's Limits",
+        "PwC US, PwC survey: Executives see opportunity amid rising risks, but shifting policies are rewriting the business playbook"
+      ],
+      "candidatesRejected": [
+        {
+          "source": "Deloitte European CFO Survey, Autumn 2026 secondary coverage published December 10",
+          "reason": "The dated article is secondary coverage, while Deloitte's original Europe-wide overview still does not display a verifiable publication date; the separately dated Dutch findings were already added on December 7."
+        },
+        {
+          "source": "Datarails, CFO Earnings Calls 2026",
+          "reason": "The original research page provides detailed methodology but does not display a verifiable publication date; the dated release was available through a distributor rather than the original research page."
+        },
+        {
+          "source": "TD Bank U.S. treasury technology survey",
+          "reason": "The original TD newsroom page could not be opened for verification; accessible pages were republished coverage, and the population was a convenience sample of 187 AFP conference attendees."
+        },
+        {
+          "source": "Gartner, Cloud ERP applications will automate 80% of transactional finance tasks by 2030",
+          "reason": "The public release states a forecast but does not disclose the modeling method, supporting benchmark population or evidence base."
+        },
+        {
+          "source": "ETR Digital and treasuryXL, Five working capital questions to ask in 2027",
+          "reason": "The December 8 article is advice and implementation-oriented material, and the underlying Working Capital Reality Check survey does not provide a complete public methodology or exact original release date."
+        },
+        {
+          "source": "Secondary coverage and syndicated distributions of AFP, Tipalti and PwC findings",
+          "reason": "Excluded because original publisher pages were publicly accessible and verified."
+        }
+      ],
+      "resultingRecordCount": 210,
+      "note": "Added exact findings published December 8-10, 2026. Records preserve field periods, respondent populations, mixed-role and geographic coverage, current-versus-forward-looking status, prior-year percentage-point comparisons, time horizons and response qualifiers; advice, secondary coverage, inaccessible original pages, undated research and forecasts without a disclosed evidence base were excluded."
     }
   ]
 }
