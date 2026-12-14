@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "recovery_date": "2026-12-14",
+  "last_public_edition_at_recovery_start": "2026-12-04",
+  "checkpoints": [
+    {
+      "edition": "2026-12-04",
+      "original_filename": "Europe_Readiness_Daily_2026-12-04_REGISTER_R3_RELEASE_READY.json",
+      "sha256": "1f58b240d49a3d06a61f9080149082726032fd49f932ee4f87497882e2ae6e64",
+      "bytes": 4170952,
+      "identities": 421,
+      "counts": {
+        "Readiness": 49,
+        "Strategic": 162,
+        "Incident": 155
+      },
+      "original_status": "RELEASE_READY; editorial and format gates passed; public deployment pending",
+      "actual_cutoff": "2026-12-04T08:11:42-05:00",
+      "all_previous_inventory_ids_retained": true,
+      "missing_previous_ids": [],
+      "storage_verification": "Recovered original private checkpoint; exact bytes retained; no final publication implied"
+    },
+    {
+      "edition": "2026-12-11",
+      "original_filename": "Europe_Readiness_Daily_2026-12-11_REGISTER_QA_PENDING.json",
+      "sha256": "95e5f2b3f8b0a8b149ce7a0df06fb0828cb3a8651642c58cb41233707ab2bf58",
+      "bytes": 4631451,
+      "identities": 466,
+      "counts": {
+        "Readiness": 43,
+        "Strategic": 144,
+        "Incident": 167
+      },
+      "original_status": "QA_PENDING; differential and integrated working master; not release certified",
+      "actual_cutoff": "2026-12-11T08:24:26-05:00",
+      "all_previous_inventory_ids_retained": true,
+      "missing_previous_ids": [],
+      "storage_verification": "Recovered original private checkpoint; exact bytes retained; no final publication implied"
+    },
+    {
+      "edition": "2026-12-12",
+      "original_filename": "Europe_Readiness_Daily_2026-12-12_REGISTER_QA_PENDING_Revised_1.json",
+      "sha256": "c028a0d663f59b42dd5b06f01f30ac4083a4aa652e110575363d6fba11da6389",
+      "bytes": 4712016,
+      "identities": 471,
+      "counts": {
+        "Readiness": 44,
+        "Strategic": 142,
+        "Incident": 169
+      },
+      "original_status": "QA_PENDING",
+      "actual_cutoff": "2026-12-12T08:33:02-05:00",
+      "all_previous_inventory_ids_retained": true,
+      "missing_previous_ids": [],
+      "storage_verification": "Recovered original private checkpoint; exact bytes retained; no final publication implied"
+    },
+    {
+      "edition": "2026-12-13",
+      "original_filename": "Europe_Readiness_Daily_2026-12-13_REGISTER_QA_PENDING.json",
+      "sha256": "025b3277db53f42e70d081baacf598f7b133602815008070b4a2d6f0fbdcb661",
+      "bytes": 4834657,
+      "identities": 483,
+      "counts": {
+        "Readiness": 40,
+        "Strategic": 137,
+        "Incident": 173
+      },
+      "original_status": "QA_PENDING",
+      "actual_cutoff": "2026-12-13T08:05:48-05:00",
+      "all_previous_inventory_ids_retained": true,
+      "missing_previous_ids": [],
+      "storage_verification": "Recovered original private checkpoint; exact bytes retained; no final publication implied"
+    },
+    {
+      "edition": "2026-12-14",
+      "original_filename": "Europe_Readiness_Daily_2026-12-14_REGISTER_QA_PENDING_R3.json",
+      "sha256": "ac813fd00f6a7fed64c486fb9afc5be7217be167de344ebfff0461088b37b9c6",
+      "bytes": 5018837,
+      "identities": 497,
+      "counts": {
+        "Readiness": 40,
+        "Strategic": 130,
+        "Incident": 182
+      },
+      "original_status": "QA_PENDING",
+      "actual_cutoff": "2026-12-14T08:55:13-05:00",
+      "all_previous_inventory_ids_retained": true,
+      "missing_previous_ids": [],
+      "storage_verification": "Recovered original private checkpoint; exact bytes retained; no final publication implied"
+    }
+  ],
+  "note": "December 12 had a cumulative structured checkpoint; a same-day integrated master was not identified. Later recovery must preserve its actual evidence cutoff. December5\u201310 remain in cumulative audit history; this inventory does not claim separate editions were released."
+}

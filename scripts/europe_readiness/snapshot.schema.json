@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Europe Readiness frozen research snapshot",
+  "type": "object",
+  "required": ["schema_version", "publication", "region", "edition_date", "kind", "created_at", "research_cutoff", "scheduled_cutoff", "recovery_disclosure", "dataset_sha256", "files", "analysis", "collection_mode", "editorial_exceptions", "release_status", "snapshot_content_sha256"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "publication": {"const": "Europe Readiness Daily"},
+    "region": {"const": "Europe"},
+    "edition_date": {"type": "string", "format": "date"},
+    "kind": {"enum": ["scheduled", "recovery", "correction"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "research_cutoff": {"type": "string", "format": "date-time"},
+    "scheduled_cutoff": {"type": "string", "format": "date-time"},
+    "recovery_disclosure": {"type": "string"},
+    "dataset_sha256": {"$ref": "#/$defs/sha256"},
+    "snapshot_content_sha256": {"$ref": "#/$defs/sha256"},
+    "release_status": {"const": "not_evaluated"},
+    "collection_mode": {"enum": ["normal", "limited-collection", "blocked"]},
+    "editorial_exceptions": {"type": "array", "items": {"type": "string"}},
+    "files": {
+      "type": "object",
+      "required": ["register", "previous_register", "editorial", "coverage", "exceptions"],
+      "additionalProperties": {"$ref": "#/$defs/file"}
+    },
+    "analysis": {
+      "type": "object",
+      "required": ["edition", "window_start", "window_end", "identity_count", "counts", "nonadditive", "eligibility_counts", "mechanism_matrix", "severity_matrix", "dated_incident_ids", "overlap_ids", "bridge", "errors", "integrity_passed"],
+      "properties": {
+        "counts": {"type": "object", "required": ["Incident", "Readiness", "Strategic"], "additionalProperties": {"type": "integer", "minimum": 0}},
+        "identity_count": {"type": "integer", "minimum": 1},
+        "nonadditive": {"type": "integer", "minimum": 0},
+        "bridge": {"type": "object"},
+        "errors": {"type": "array", "maxItems": 0},
+        "integrity_passed": {"const": true}
+      }
+    }
+  },
+  "allOf": [
+    {"if": {"properties": {"kind": {"enum": ["recovery", "correction"]}}}, "then": {"properties": {"recovery_disclosure": {"minLength": 1}}}}
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "file": {
+      "type": "object",
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "bytes": {"type": "integer", "minimum": 1}
+      },
+      "additionalProperties": false
+    }
+  }
+}

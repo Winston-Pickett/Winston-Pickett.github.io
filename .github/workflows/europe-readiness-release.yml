@@ -1,0 +1,169 @@
+name: Europe Readiness automatic release
+
+on:
+  schedule:
+    - cron: '0 9 * * *'
+      timezone: America/New_York
+    - cron: '15,45 9 * * *'
+      timezone: America/New_York
+  push:
+    branches: [main]
+    paths: ['european-readiness/production/recovery-request.json']
+  workflow_dispatch:
+    inputs:
+      expected_date:
+        description: 'Explicit recovery date; blank means today in America/New_York'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: europe-readiness-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Publish exact approved package and verify public bytes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Read current main without replacing concurrent work
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install exact PDF parser version
+        run: python -m pip install --disable-pip-version-check --no-deps PyMuPDF==1.26.6
+      - name: Resolve expected edition
+        id: expected
+        env:
+          REQUESTED_DATE: ${{ inputs.expected_date || '' }}
+          EVENT_NAME: ${{ github.event_name }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          import json, os, re
+          from pathlib import Path
+          requested = os.environ.get('REQUESTED_DATE')
+          if requested:
+              edition = requested
+          elif os.environ['EVENT_NAME'] == 'push':
+              # A specifically submitted recovery package carries its historical date.
+              import hashlib
+              request = json.loads(Path('european-readiness/production/recovery-request.json').read_text())
+              ready = Path('european-readiness/production/ready.json')
+              if request.get('kind') not in {'recovery','correction'}:
+                  raise SystemExit('Immediate release requires an explicit recovery or correction request')
+              if request.get('ready_sha256') != hashlib.sha256(ready.read_bytes()).hexdigest():
+                  raise SystemExit('Recovery request does not match the approved ready pointer')
+              edition = request['edition_date']
+          else:
+              edition = datetime.now(ZoneInfo('America/New_York')).date().isoformat()
+          if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', edition):
+              raise SystemExit('Invalid edition date')
+          datetime.strptime(edition, '%Y-%m-%d')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'edition={edition}\n')
+          PY
+      - name: Validate the approved immutable package
+        id: validation
+        env:
+          EDITION: ${{ steps.expected.outputs.edition }}
+        run: |
+          set -o pipefail
+          python scripts/europe_readiness/publish.py validate --root . --ready european-readiness/production/ready.json --expected-date "$EDITION" 2>&1 | tee "$RUNNER_TEMP/europe-validation.json"
+      - name: Assemble the publication unit
+        id: assembly
+        env:
+          EDITION: ${{ steps.expected.outputs.edition }}
+        run: python scripts/europe_readiness/publish.py publish --root . --ready european-readiness/production/ready.json --expected-date "$EDITION" --output "$RUNNER_TEMP/europe-publication.json"
+      - name: Commit publication files atomically
+        id: committed
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          result = json.loads((Path(os.environ['RUNNER_TEMP']) / 'europe-publication.json').read_text())
+          files = result['changed_files']
+          if any(not p.startswith('european-readiness/') or '..' in Path(p).parts for p in files):
+              raise SystemExit('Publication attempted to change a path outside Europe')
+          subprocess.run(['git','config','user.name','github-actions[bot]'], check=True)
+          subprocess.run(['git','config','user.email','41898282+github-actions[bot]@users.noreply.github.com'], check=True)
+          if files:
+              subprocess.run(['git','add','--',*files], check=True)
+          changed = subprocess.run(['git','diff','--cached','--quiet']).returncode
+          if changed:
+              subprocess.run(['git','commit','-m',f"Publish Europe Readiness {result['edition_date']} from approved checkpoint"], check=True)
+              # A non-fast-forward is a retryable release failure, not permission to overwrite main.
+              subprocess.run(['git','push','origin','HEAD:main'], check=True)
+          sha = subprocess.check_output(['git','rev-parse','HEAD'], text=True).strip()
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"sha={sha}\n")
+              f.write(f"pdf_sha256={result['pdf_sha256']}\n")
+              f.write(f"snapshot_sha256={result['snapshot_sha256']}\n")
+              f.write(f"historical={str(result.get('historical_only', False)).lower()}\n")
+          PY
+      - name: Configure Pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+      - name: Package the committed public site
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: '.'
+      - name: Deploy explicitly because GITHUB_TOKEN pushes do not start Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+      - name: Independently verify the actual public edition
+        id: verification
+        env:
+          EDITION: ${{ steps.expected.outputs.edition }}
+          PDF_SHA256: ${{ steps.committed.outputs.pdf_sha256 }}
+          HISTORICAL: ${{ steps.committed.outputs.historical }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(python scripts/europe_readiness/verify_public.py --expected-date "$EDITION" --expected-sha256 "$PDF_SHA256" --output "$RUNNER_TEMP/europe-public-verification.json" --attempts 6 --retry-delay 10 --timeout 20)
+          if [[ "$HISTORICAL" == true ]]; then args+=(--allow-historical); fi
+          "${args[@]}"
+      - name: Preserve a publication result or exact failed stage
+        if: always()
+        env:
+          EDITION: ${{ steps.expected.outputs.edition }}
+          JOB_STATUS: ${{ job.status }}
+          COMMIT_SHA: ${{ steps.committed.outputs.sha }}
+          VALIDATION_OUTCOME: ${{ steps.validation.outcome }}
+          ASSEMBLY_OUTCOME: ${{ steps.assembly.outcome }}
+          COMMIT_OUTCOME: ${{ steps.committed.outcome }}
+          DEPLOY_OUTCOME: ${{ steps.deployment.outcome }}
+          VERIFY_OUTCOME: ${{ steps.verification.outcome }}
+        shell: bash
+        run: |
+          python scripts/europe_readiness/release_outcome.py --edition "$EDITION" --status "$JOB_STATUS" --commit "$COMMIT_SHA" --work-dir "$RUNNER_TEMP" --root .
+      - name: Preserve public recovery evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: europe-release-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/europe-publication.json
+            ${{ runner.temp }}/europe-validation.json
+            ${{ runner.temp }}/europe-public-verification.json
+            ${{ runner.temp }}/europe-release-outcome.json
+          if-no-files-found: warn
+          retention-days: 30

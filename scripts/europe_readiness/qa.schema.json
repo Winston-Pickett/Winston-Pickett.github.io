@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private Europe Readiness QA attestation",
+  "type": "object",
+  "required": ["snapshot_sha256", "dataset_sha256", "artifacts", "checks"],
+  "properties": {
+    "snapshot_sha256": {"$ref": "#/$defs/sha256"},
+    "dataset_sha256": {"$ref": "#/$defs/sha256"},
+    "artifacts": {
+      "type": "object", "required": ["master_docx", "pdf", "abbreviated_docx"],
+      "additionalProperties": {"$ref": "#/$defs/file"}
+    },
+    "checks": {
+      "type": "object",
+      "required": ["editorial_evidence", "record_reconciliation", "mandatory_content", "word_pdf_parity", "full_page_visual", "map_certification", "links_navigation", "file_integrity", "derivative_parity"],
+      "additionalProperties": {"$ref": "#/$defs/check"},
+      "properties": {
+        "full_page_visual": {
+          "allOf": [
+            {"$ref": "#/$defs/check"},
+            {"type": "object", "required": ["pdf_page_count", "pdf_pages_inspected", "abbreviated_page_count", "abbreviated_pages_inspected"],
+             "properties": {
+               "pdf_page_count": {"type": "integer", "minimum": 1},
+               "pdf_pages_inspected": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true},
+               "abbreviated_page_count": {"type": "integer", "minimum": 1},
+               "abbreviated_pages_inspected": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true}
+             }}
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "file": {
+      "type": "object", "required": ["path", "sha256"],
+      "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"$ref": "#/$defs/sha256"}, "bytes": {"type": "integer", "minimum": 1}}
+    },
+    "check": {
+      "type": "object",
+      "required": ["status", "reviewer", "completed_at", "finding", "dataset_sha256", "artifact_sha256", "evidence"],
+      "properties": {
+        "status": {"enum": ["pending", "failed", "passed"]},
+        "reviewer": {"type": "string", "minLength": 1},
+        "completed_at": {"type": "string", "format": "date-time"},
+        "finding": {"type": "string", "minLength": 1},
+        "dataset_sha256": {"$ref": "#/$defs/sha256"},
+        "artifact_sha256": {"type": "object", "required": ["master_docx", "pdf", "abbreviated_docx"], "additionalProperties": {"$ref": "#/$defs/sha256"}},
+        "evidence": {"$ref": "#/$defs/file"}
+      }
+    }
+  }
+}
