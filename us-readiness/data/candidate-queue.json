@@ -1802,7 +1802,9 @@
       "additional_review_urls": [
         "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
         "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/11/25/wapa-reports-on-st.-croix-restoration-and-ongoing-generating-unit-repairs-in-the-st.-thomas-st.-john-district",
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight"
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/24/wapa-updates-st.-croix-customers-on-power-supply-challenges-rotating-outages-expected-tonight",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
+        "https://viconsortium.com/vi-wapa/virgin-islands-wapa-expects-to-scale-back-monday-s-outages-on-st--thomas-and-st--john-as-two-generators-come-online"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
       "last_review": "2026-12-14T08:11:29-05:00",
@@ -2003,7 +2005,7 @@
       },
       "continuity_impact": "Maintain site-tested backup generation and fuel; reconcile estimated bills against actual meter records.",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
-      "latest_review_note": "One existing incident, no additive record. Displayed Dec 13 release date differs from URL date."
+      "latest_review_note": "Dec 14 recovery follow-up: alternate official domain displays Dec 13 statement confirming repaired generator and first temporary standby generator online; reduced rotations anticipated, not full restoration. Retain existing incident."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -9236,6 +9238,36 @@
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
       "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+    },
+    {
+      "candidate_id": "US-CAND-20261212-LA-OPTIMUM",
+      "proposed_incident_id": "US26-0181",
+      "event_name": "Central Louisiana Optimum communications outage",
+      "event_date_local": "2026-12-12 (reported day; precise onset not established)",
+      "region": "South/Central",
+      "location": "Central Louisiana, Rapides and Avoyelles parishes",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.kalb.com/2026/12/13/optimum-outage-affects-cenla-customers-repairs-underway/",
+      "source_urls": [
+        "https://www.kalb.com/2026/12/13/optimum-outage-affects-cenla-customers-repairs-underway/"
+      ],
+      "source_date": "2026-12-12 19:26 CST (displayed publication date; URL dated Dec 13)",
+      "first_discovery_date": "2026-12-14",
+      "first_discovery_time": null,
+      "last_review": "2026-12-14",
+      "occurrence": "Regional outlet quotes provider confirming outage involving cable, internet and telephone service across multiple communities.",
+      "root_cause": "State representative attributed equipment damage to a vehicle collision, reportedly relaying operator information. Provider's direct statement to outlet did not confirm cause. Preliminary reported cause only.",
+      "operational_status": "Restoration projected on Dec 12; actual completion not verified.",
+      "continuity_impact": "Representative relayed approximately 7,900 affected accounts across two groups of communities; operator did not directly confirm count to outlet. Verify business communications and alternate service before standing down.",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "decision": "Provisional material incident; not present in recovered 146-record checkpoint. Reserve next unused ID after checking current queue and register; integrate before release, recheck exact onset, restoration and operator corroboration."
     }
   ],
   "scan_log": [
@@ -10670,6 +10702,20 @@
       ],
       "reconciliation": "141 + five provisional incidents = 146; 142 dated operational references, four older overlaps; H1 19/H2 30/D1 54/D2 43; 22 readiness, five strategic, 12 date-limited. No verified age-off; no new-onset frequency inference.",
       "decision": "Private cumulative structured register saved to established Drive folder. Release gates not passed; previous public edition remains Dec 10."
+    },
+    {
+      "scan_date": "2026-12-14",
+      "scan_time": null,
+      "window": "2026-10-16 through 2026-12-14 inclusive",
+      "coverage": "Supplemental targeted check: opened live publication landing page and Dec 10 page; KALB local provider-attributed report; Rota operator advisory and public radio; outage-tracker press snapshots; alternate WAPA official domain and local corroboration. NC; no comprehensive national sweep.",
+      "new_candidates": [
+        "US-CAND-20261212-LA-OPTIMUM"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261118-VI-STT-STJ"
+      ],
+      "reconciliation": "Recovered 146-record morning checkpoint remains provisional; one additional qualifying candidate not yet integrated, no revised denominator certified.",
+      "decision": "Do not release until material Optimum candidate integrated, matrices and map regenerated as appropriate, derivatives synchronized and full QA passed. Dec 10 remains live latest."
     }
   ],
   "latest_review": {
@@ -10725,6 +10771,14 @@
       "working_incident_count": 141,
       "qualified_unpublished_incident_count": 18,
       "source_coverage": "NC"
+    },
+    "supplemental_recovery": {
+      "date": "2026-12-14",
+      "additional_qualified_unpublished": [
+        "US-CAND-20261212-LA-OPTIMUM"
+      ],
+      "checkpoint_count": 146,
+      "status": "additional candidate not yet integrated; release withheld"
     }
   },
   "latest_release": {
