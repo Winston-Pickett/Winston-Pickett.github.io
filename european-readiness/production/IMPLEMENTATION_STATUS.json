@@ -61,5 +61,15 @@
   "scheduled_cutoff_enforcement": "default_validation_and_publish_require_exact_frozen_pointer; early_preflight_does_not_authorize_publication",
   "missing_freeze_recovery": "build_or_qa_can_recover_only_exact_matching_candidate_with_valid_original_cutoff; actual_recovery_time_and_prior_receipts_preserved",
   "all_delivery_channels_complete": false,
-  "scope_audit": "european-readiness/production/scope-audit-2026-12-14.json"
+  "scope_audit": "european-readiness/production/scope-audit-2026-12-14.json",
+  "monitoring_observations": {
+    "2026-12-15": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-15/monitor-deadline-observation.json",
+      "primary_blocker": "mandatory final-artifact QA and approved package handoff",
+      "secondary_blocker": "scheduled frozen pointer absent at deadline observation",
+      "last_verified_public_edition": "2026-12-14"
+    }
+  }
 }
