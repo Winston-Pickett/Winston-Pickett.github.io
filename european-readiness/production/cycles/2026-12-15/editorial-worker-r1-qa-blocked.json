@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-15",
+  "recorded_at": "2026-12-15T09:19:23.951Z",
+  "stage": "qa",
+  "status": "blocked",
+  "snapshot_sha256": "4342baf20c783d97615aa0251bade37926568778091d171a8e2b73a0dacd8c86",
+  "dataset_sha256": "684fcc8816d21dba1c557b56d88866a5551fb4add08286082839df68e5609311",
+  "candidate_commit": "8ba8c11c73af8fafeb9959007c0d2817cbad784c",
+  "research_cutoff": "2026-12-15T04:05:09.789428-05:00",
+  "counts": {
+    "incident": 183,
+    "readiness": 38,
+    "strategic": 128,
+    "additive": 349,
+    "nonadditive": 155,
+    "identities": 504
+  },
+  "collection": "limited-collection",
+  "snapshot_integrity": "passed",
+  "artifact_sha256": {
+    "master_docx": "93a87526c02e3da13da96adbe9b2a6f9c7c3ed3d889143b0ad44955aaf25a585",
+    "pdf": "535ed97187625e20187e8391ba9051bad798fbc16ab5ff88697901808a003458",
+    "abbreviated_docx": "b4b2dcf11943d2bb29e6c57e9463238c37c290bf9f9f61dfd660baa7eaf260c6",
+    "linkedin_docx": "07ae4a86f3c96129a8c0db29dd63e7d398585f8054ce7772bb1cd65c3d8d02e8"
+  },
+  "artifact_observations": {
+    "pdf_pages": 211,
+    "abbreviated_pages": 12,
+    "linkedin_pages": 12,
+    "stable_ids_found": 504,
+    "unique_additive_headings": 349,
+    "full_pdf_links": 1605,
+    "full_pdf_bookmarks": 571,
+    "footer_errors": 0,
+    "invalid_internal_destinations": 0,
+    "out_of_page_text": 0
+  },
+  "gate_checked_at": "2026-12-15T09:18:21+00:00",
+  "gate_release_approved": false,
+  "gate_errors": [
+    "Mandatory QA check not passed: editorial_evidence",
+    "Mandatory QA check not passed: record_reconciliation",
+    "Mandatory QA check not passed: mandatory_content",
+    "Mandatory QA check not passed: word_pdf_parity",
+    "Mandatory QA check not passed: full_page_visual",
+    "Mandatory QA check not passed: map_certification",
+    "Mandatory QA check not passed: links_navigation",
+    "Mandatory QA check not passed: derivative_parity",
+    "Readable-size visual inspection is incomplete: pdf",
+    "Readable-size visual inspection is incomplete: abbreviated"
+  ],
+  "reason": "Validated candidate recovered from large transport errors using gzip; full and derivative Word drafts and Word-derived PDFs generated; private draft storage verified. Required substantive final-artifact attestations remain incomplete, notably every-page readable-size visual review and derivative image/cell parity. No ready package or publication authorized. Original December 14 validated edition preserved. This is an early production checkpoint, not a 10:00 deadline finding.",
+  "recovery": "Resume QA on exact artifact hashes; correct material defects in versioned artifacts, do not reopen research or replace scheduled frozen pointer. No email or new public release performed."
+}
