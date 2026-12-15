@@ -1,0 +1,141 @@
+{
+  "edition_date": "2026-12-15",
+  "status": "initial_research_checkpoint_not_frozen",
+  "recorded_at": "2026-12-15T09:03:26.087Z",
+  "baseline_snapshot_sha256": "ed1ce530b038643e472706d872ca7b1a1ee68ff02af42f67ce50fe8efeba67c5",
+  "baseline_register": "european-readiness/production/research/2026-12-14/r5/register.json",
+  "baseline_register_sha256": "2fbf603318634dfff610e5304f49ef48826f7382717ae8c38650731b6268b6b7",
+  "window_start": "2026-10-17",
+  "window_end": "2026-12-15",
+  "boundary_decisions": [
+    {
+      "id": "BGR-NATO-AID-20261016",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "EUR-UKR-COUNCIL-20261016",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "MDA-AIR-20261016",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "RUS-BALTIC-BOMBERS-20261016",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "EUR-ENERGY-CONCLUSIONS-20261015",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "EUR-COUNCIL-20261015",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "NATO-HYBRID-SYMP-20261015-16",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    },
+    {
+      "id": "ROU-WINETRADER-20261015",
+      "decision": "exclude from additive window, preserve original identity and history",
+      "reason": "Last documented qualifying event/effect no later than October 16; no subsequent qualifying effect established in bounded review."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "GBR-BEVERLEY-RAIL-20261214",
+      "class": "Incident",
+      "date": "2026-12-14",
+      "decision": "historical discovery; route interruption cleared December 15 UK local time",
+      "source": "https://www.nationalrail.co.uk/disruptions/beverley-20261214/",
+      "cause": "D2",
+      "severity": "S3",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-WINDSOR-RAIL-20261214",
+      "class": "Incident",
+      "date": "2026-12-14",
+      "decision": "historical discovery; train fault; cleared December 15 UK local time",
+      "source": "https://www.nationalrail.co.uk/disruptions/windsor-eton-central-20261214/",
+      "cause": "D1",
+      "severity": "S3",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "class": "Incident",
+      "date": "2026-12-06",
+      "decision": "historical discovery; attributed attack, vessel reported adrift Dec 14; crew evacuated, towing arranged; attribution and completed tow unverified",
+      "source": "https://m.aa.com.tr/en/turkiye/cargo-ship-reportedly-hit-by-drone-in-black-sea-drifts-off-turkiye-s-coast/4158376",
+      "cause": "H2",
+      "severity": "S3",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "class": "Strategic",
+      "date": "2026-12-14",
+      "decision": "sanctions and attributed earlier cyber events outside 60-day window; not new incidents; attribution disputed",
+      "source": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+      "class": "Strategic",
+      "date": "2026-12-14",
+      "decision": "official assessment of possible future pressure, also assesses Russia does not seek NATO war; not new deployment",
+      "source": "https://www.rusi.org/news-and-comment/rusi-news/cds-warns-russian-pressure-ukraine-and-nato-2027-rusi-lecture",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "class": "Incident",
+      "decision": "nonadditive material candidate pending separation, dates and corroboration; do not count two independent attacks yet",
+      "source": "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "class": "Readiness",
+      "decision": "nonadditive unknown onset; indexed reporting only, original imagery timing and purpose not established; no new combat-ready deployment established",
+      "source": "https://www.gazette.fi/articles/russia-builds-helipads-and-renovates-harbor-on-island-near-finland/",
+      "accepted_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "decision": "update same ID; operator confirmed clearance December 15 UK local time",
+      "source": "https://www.nationalrail.co.uk/disruptions/xc-disruption-20261212/"
+    },
+    {
+      "id": "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "decision": "update same ID; political-level agreement described by president December 14, military parameters still unresolved; not implemented ceasefire",
+      "source": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821"
+    },
+    {
+      "id": "UKR-ENERGY-20261211",
+      "decision": "secondary schedule report not direct operator confirmation; no new incident count",
+      "source": "https://ukrainenews.org/power-outages/"
+    }
+  ],
+  "coverage": "NC; bounded early review, not country/sector exhaustive. Direct original access failed for selected Polish and Russian construction sources. No all-page or source/map QA.",
+  "critical_exception": {
+    "stage": "research checkpoint handoff",
+    "reason": "Full cumulative JSON create_file attempt returned HTTP/2 protocol error reading response; subsequent readback returned 404. Native register snapshot has not been persisted or frozen. Current material Black Sea disclosures need disposition. Word-first build and QA not completed; no ready pointer or release authorization."
+  },
+  "projected_counts_not_certified": {
+    "historical_identities": 504,
+    "incident": 183,
+    "readiness": 38,
+    "strategic": 128,
+    "nonadditive": 155
+  }
+}
