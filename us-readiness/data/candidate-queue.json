@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T18:01:53Z",
+  "updated_at": "2026-12-15T13:42:07Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -8053,14 +8053,14 @@
         "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
         "https://illinoiscomptroller.gov/state-agencies/agency-support-hub"
       ],
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T13:42:07Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "suspected",
       "foreign_warfare_attribution": "none established",
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
-      "review_status": "Iowa official restoration corroborated 09:07 CST; Illinois still restricted at 09:52 CST. H2/S4 and unpublished disposition retained.",
+      "review_status": "Existing US26-0159 included Dec 14; Utah and Colorado updates reviewed, no proof of full settlement; retain single vendor incident H2/S4.",
       "exception_revision_history": [
         {
           "review_checkpoint": "2026-12-11T12:58:24-05:00",
@@ -8103,7 +8103,25 @@
           "source": "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time"
         }
       ],
-      "latest_operational_review": "Iowa processing restored and payroll submitted Dec 11; Illinois restoration in progress at last report."
+      "latest_operational_review": "Iowa processing restored and payroll submitted Dec 11; Illinois restoration in progress at last report.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "additional_sources": [
+        {
+          "url": "https://finance.utah.gov/vantage-application-outage-update/",
+          "date": "2026-12-09",
+          "status": "opened"
+        },
+        {
+          "url": "https://utahnewsdispatch.com/2026/12/14/utah-state-employee-payroll-system-outage-cyberattack/",
+          "date": "2026-12-14",
+          "status": "opened"
+        },
+        {
+          "url": "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/",
+          "date": "2026-12-14",
+          "status": "opened"
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261206-GRANICUS",
@@ -9319,7 +9337,7 @@
       "proposed_class": "D2",
       "severity": "S3",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.kalb.com/2026/12/13/optimum-outage-affects-cenla-customers-repairs-underway/",
       "source_urls": [
         "https://www.kalb.com/2026/12/13/optimum-outage-affects-cenla-customers-repairs-underway/"
@@ -9327,7 +9345,7 @@
       "source_date": "2026-12-12 19:26 CST (displayed publication date; URL dated Dec 13)",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T18:01:53Z",
+      "last_review": "2026-12-15T13:42:07Z",
       "occurrence": "Regional outlet quotes provider confirming outage involving cable, internet and telephone service across multiple communities.",
       "root_cause": "State representative attributed equipment damage to a vehicle collision, reportedly relaying operator information. Provider's direct statement to outlet did not confirm cause. Preliminary reported cause only.",
       "operational_status": "unknown/stale",
@@ -9356,7 +9374,8 @@
           "prior_last_review": "2026-12-14"
         }
       ],
-      "review_status": "Original KALB provider-attributed report rechecked; 7900 accounts and estimated 9pm restoration attributed to state representative, not direct operator confirmation; no verified restoration retrieved."
+      "review_status": "Included US26-0181 in verified Dec 14 late release; KALB rechecked Dec 15, restoration not confirmed, count/cause attributed.",
+      "publication_ref": "/us-readiness/2026-12-14/"
     },
     {
       "candidate_id": "US-CAND-20261213-AZURE-YG6T-SK8",
@@ -9387,15 +9406,25 @@
       "investigation_status": "open",
       "continuity_impact": "R4 for dependent firms: failed reads/writes, latency, application and database availability; reconcile queued transactions, recovery and SLA claims; no quantified US customer losses established.",
       "duplicate_check": "No corresponding December 13 Azure Storage event in December 10 released structured register, December 14 146-record private checkpoint, or pre-write queue. Distinct from Nov Microsoft 365 US26-0027. One parent event; do not count each service separately. Proposed ID follows existing reserved 0181; final cross-edition confirmation required.",
-      "review_status": "Pre-cutoff historical discovery; initial operator mitigation and residual risk verified; detailed PIR pending.",
+      "review_status": "Operator incident history and downstream status opened Dec 15; integrated privately US26-0182 D1/S4; 11h10m, technical mechanism, precise trigger pending; no verified universal recovery.",
       "decision": "Include in next validated register as one material incident; verify tenant-level restoration and map only source-supported broad US regional scope.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
-      "last_review": "2026-12-14T18:01:53Z",
+      "last_review": "2026-12-15T13:42:07Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
-      "source_date": "2026-12-13 20:18 UTC (earliest timestamped operator update retrieved; earlier public posting possible)"
+      "source_date": "2026-12-13 20:18 UTC (earliest timestamped operator update retrieved; earlier public posting possible)",
+      "additional_sources": [
+        {
+          "url": "https://azure.status.microsoft/status/history/?eventId=11223",
+          "status": "opened"
+        },
+        {
+          "url": "https://statuspage.incident.io/tungstencloud/americas/incidents/01M9RH0C7ENCFQ106J0Y7S9YVB",
+          "status": "opened"
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261214-FL-AVIATION-WX",
@@ -9424,12 +9453,12 @@
       "operational_status": "degraded",
       "continuity_impact": "R3 travel/cargo schedule delays, missed connections, staffing and expedited freight; review actual flight and carrier schedules.",
       "duplicate_check": "No matching Dec14 Florida aviation weather incident in queue or Dec10/Dec14 registers reviewed; Dec13 Delta waiver is readiness, separate nonadditive response; reconcile one weather/aviation parent not separate airport counts. Distinct from Dec13 Florida power record. Proposed ID pending final cross-edition reconciliation.",
-      "review_status": "Post-cutoff specific notice (08:17 EST), program started before 08:11:29 cutoff; no final restoration confirmed.",
+      "review_status": "FAA advisories opened; integrated privately US26-0183 D1/S3, assigned average delay not observed passenger delay, restoration unverified.",
       "decision": "Include as one provisional aviation incident; verify subsequent cancellation and materiality before finalization.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
-      "last_review": "2026-12-14T18:01:53Z",
+      "last_review": "2026-12-15T13:42:07Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established"
     },
@@ -9496,6 +9525,86 @@
       "last_review": "2026-12-14T18:01:53Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established"
+    },
+    {
+      "candidate_id": "US-CAND-20261214-NE-OMAHA-GOV",
+      "proposed_incident_id": "US26-0184",
+      "event_name": "Omaha/Douglas County government network interruption",
+      "event_date_local": "2026-12-14",
+      "location": "Omaha, Nebraska",
+      "sector": "Government/public services",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
+      "source_date": "2026-12-14",
+      "first_discovery_time": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-15T13:42:07Z",
+      "review_status": "Opened source; integrated private Dec 15 register, pending release",
+      "continuity_impact": "Official-attributed local reporting: nonemergency services and vehicle registrations affected; 911 functional, cause unresolved, full restoration unverified.",
+      "decision": "D2/S3; preserve stable ID, no foreign attribution established."
+    },
+    {
+      "candidate_id": "US-CAND-20261214-IN-SILVER-CREEK",
+      "proposed_incident_id": "US26-0185",
+      "event_name": "Silver Creek School Corporation cybersecurity disruption",
+      "event_date_local": "2026-12-14",
+      "location": "Sellersburg, Indiana",
+      "sector": "Government/public services",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.wdrbwave.com/2026/12/14/cyber-security-incident-causes-silver-creek-school-corporation-go-e-learning/?outputType=amp",
+      "source_date": "2026-12-14",
+      "first_discovery_time": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-15T13:42:07Z",
+      "review_status": "Opened source; integrated private Dec 15 register, pending release",
+      "continuity_impact": "District-attributed report; e-learning Dec14/15; exact initiating cause and attribution unverified.",
+      "decision": "H2/S3; preserve stable ID, no foreign attribution established."
+    },
+    {
+      "candidate_id": "US-CAND-20261215-TRUSTAGE-OVERLAP",
+      "proposed_incident_id": "US26-0186",
+      "event_name": "TruStage continuing financial services recovery",
+      "event_date_local": "2026-07-11",
+      "location": "National",
+      "sector": "Banking/financial services",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.trustage.com/outage",
+      "source_date": "2026-07-11",
+      "first_discovery_time": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-15T13:42:07Z",
+      "review_status": "Opened source; integrated private Dec 15 register, pending release",
+      "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
+      "decision": "H1/S4; preserve stable ID, no foreign attribution established."
+    },
+    {
+      "candidate_id": "US-CAND-20261214-DOE-TVA-CUMBERLAND",
+      "proposed_incident_id": "US26-RDY-DOE-202-26-55",
+      "event_name": "DOE TVA Cumberland order",
+      "event_date_local": "2026-12-14",
+      "location": "Tennessee",
+      "sector": "Energy",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.energy.gov/ceser/federal-power-act-section-202c-tva-order-no-202-26-55",
+      "source_date": "2026-12-14",
+      "first_discovery_time": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-15T13:42:07Z",
+      "review_status": "Opened source; integrated private Dec 15 register, pending release",
+      "continuity_impact": "Effective Dec15 through Mar14; preventive generation measure, not actual outage.",
+      "decision": "readiness; preserve stable ID, no foreign attribution established."
+    },
+    {
+      "candidate_id": "US-CAND-20261214-DOJ-AKIRA",
+      "proposed_incident_id": "US26-RDY-DOJ-AKIRA-2026-12-14",
+      "event_name": "DOJ ransomware network disruption",
+      "event_date_local": "2026-12-14",
+      "location": "National",
+      "sector": "Information technology",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+      "source_date": "2026-12-14",
+      "first_discovery_time": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-15T13:42:07Z",
+      "review_status": "Opened source; integrated private Dec 15 register, pending release",
+      "continuity_impact": "Enforcement/protective action; cumulative historical attack counts not additive to 60-day incidents.",
+      "decision": "readiness; preserve stable ID, no foreign attribution established."
     }
   ],
   "scan_log": [
@@ -11083,13 +11192,13 @@
   "latest_release": {
     "issue_date": "2026-12-10",
     "verified_at": "2026-12-10T08:28:26-05:00",
-    "publication_commit": "6a7505755eca8f758b83c4f399c1aef9dcb46ae8",
+    "publication_commit": "b2aa0a01e9a8409f4839c2834e12a5df619fa162",
     "pages_deploy_run": 48556538426,
     "site_standard_run": 48556538552,
-    "public_verification_run": 48556538386,
-    "incident_count": 126,
+    "public_verification_run": 49403180254,
+    "incident_count": 147,
     "source_coverage": "NC",
-    "pdf_sha256": "18ba8315e3f9952c89f0310741f288e58fa35a371e5f63c84e7a13f8dde48b7d",
+    "pdf_sha256": "17c78a24c686b80f73ab78ad6a690d8795d883fdcdfabded0036ffc0b2350dc7",
     "published_incident_ids": [
       "US26-0154",
       "US26-0155",
@@ -11099,6 +11208,34 @@
       "US26-RDY-REDSKY-TT1118072",
       "US26-RDY-REDSKY-TT1118948"
     ],
-    "note": "Source-bounded release; prior archive, manifest and exact public PDF checksum verified. Readiness candidates excluded from incident denominators."
+    "note": "Source-bounded release; prior archive, manifest and exact public PDF checksum verified. Readiness candidates excluded from incident denominators.",
+    "date": "2026-12-14",
+    "status": "published-review; not full V2 format certified"
+  },
+  "dec15_checkpoint": {
+    "date": "2026-12-15",
+    "status": "QA_PENDING_NOT_RELEASED",
+    "previous_verified_public": "2026-12-14",
+    "provisional_incidents": 152,
+    "dated": 147,
+    "older_overlap": 5,
+    "classes": {
+      "H1": 20,
+      "H2": 31,
+      "D1": 56,
+      "D2": 45
+    },
+    "readiness": 23,
+    "strategic": 5,
+    "date_limited": 12,
+    "coverage": "NC",
+    "qualified_additions": [
+      "US26-0182",
+      "US26-0183",
+      "US26-0184",
+      "US26-0185",
+      "US26-0186"
+    ],
+    "note": "No new onset on Dec 15 established in this bounded sweep. Current integrated clean-copy Word/PDF and JPEG derivative remain outstanding."
   }
 }
