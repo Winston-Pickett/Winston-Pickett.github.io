@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T13:55:20Z",
+  "updated_at": "2026-12-15T18:07:19.597Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1832,8 +1832,8 @@
         "https://viconsortium.com/vi-wapa/virgin-islands-wapa-expects-to-scale-back-monday-s-outages-on-st--thomas-and-st--john-as-two-generators-come-online"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-14T08:11:29-05:00",
-      "decision": "Retain US26-0082; operator December 7 restoration statement recovered, already included in morning PDF. Commissioning and complete restoration not confirmed.",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "decision": "Retain US26-0082, verify actual feeder restoration before stand-down.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
@@ -1883,7 +1883,7 @@
           "review": "WAPA Nov 19 districtwide event supports S4 rather than NR; December 3 temporary-generation tests/repairs not commissioned capacity."
         }
       ],
-      "review_status": "Dec 10 update: two Wärtsilä units in testing, Cummins wiring/testing, power ship preparation; about 15% receive estimated bills; no new incident.",
+      "review_status": "Dec13 WAPA statement and Dec14 attributed CEO interview reviewed; trackers disagree and have stale records; no full restoration verified.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
@@ -2010,7 +2010,7 @@
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "Recovering, Dec 13 operator statement: repaired generator and first of four standby units online; reduced rotations expected Dec 14, not full resolution.",
+      "operational_status": "recovering; WAPA CEO interview Dec14 night reports second Cummins generator added 2.5 MW; expects remaining rotations to end within days, not confirmed",
       "severity": "S4",
       "source_urls": [
         "https://usvinetwork.com/power",
@@ -2021,7 +2021,9 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/09/wapa-reports-on-next-steps-to-generation-restoration-standby-power-and-advanced-metering-initiatives",
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/11/19/wapa-provides-community-update-on-generation-challenges-and-restoration-efforts-across-the-territory",
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives",
-        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district"
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
+        "https://viconsortium.com/mobile/vi-wapa/virgin-islands-wapa-ceo-says-end-to-rotating-outages-on-st--thomas-and-st--john-is-days-away"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
@@ -2030,7 +2032,28 @@
       },
       "continuity_impact": "Maintain site-tested backup generation and fuel; reconcile estimated bills against actual meter records.",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
-      "latest_review_note": "Dec 14 recovery follow-up: alternate official domain displays Dec 13 statement confirming repaired generator and first temporary standby generator online; reduced rotations anticipated, not full restoration. Retain existing incident."
+      "latest_review_note": "Dec 14 recovery follow-up: alternate official domain displays Dec 13 statement confirming repaired generator and first temporary standby generator online; reduced rotations anticipated, not full restoration. Retain existing incident.",
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-15T18:07:19.597Z",
+          "previous_fields": {
+            "operational_status": "Recovering, Dec 13 operator statement: repaired generator and first of four standby units online; reduced rotations expected Dec 14, not full resolution.",
+            "review_status": "Dec 10 update: two Wärtsilä units in testing, Cummins wiring/testing, power ship preparation; about 15% receive estimated bills; no new incident.",
+            "decision": "Retain US26-0082; operator December 7 restoration statement recovered, already included in morning PDF. Commissioning and complete restoration not confirmed."
+          },
+          "changes": {
+            "operational_status": "recovering; WAPA CEO interview Dec14 night reports second Cummins generator added 2.5 MW; expects remaining rotations to end within days, not confirmed",
+            "review_status": "Dec13 WAPA statement and Dec14 attributed CEO interview reviewed; trackers disagree and have stale records; no full restoration verified.",
+            "decision": "Retain US26-0082, verify actual feeder restoration before stand-down."
+          },
+          "source_urls": [
+            "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
+            "https://viconsortium.com/mobile/vi-wapa/virgin-islands-wapa-ceo-says-end-to-rotating-outages-on-st--thomas-and-st--john-is-days-away"
+          ],
+          "prior_last_review": "2026-12-14T08:11:29-05:00",
+          "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)"
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -4022,7 +4045,7 @@
       "publication_ref": null
     },
     {
-      "last_review": "2026-12-13T18:02:16.981Z",
+      "last_review": "2026-12-15T18:07:19.597Z",
       "first_discovery_time": "2026-12-03 morning sweep 08:20–08:26 EST; exact individual discovery time not recorded",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "malicious_evidence": "none reported",
@@ -4040,7 +4063,7 @@
       "provisional_severity": "S4",
       "business_relevance": "R4",
       "evidence_grade": "E1",
-      "operational_status": "Recovering: Dec 11 primary release states GT1 returned Dec 10 local; 336 MW available vs 235 MW forecast peak; no load shedding anticipated. Remaining unit repairs and weekend capacity forecast not verified actual.",
+      "operational_status": "recovering/renewed capacity risk as of Dec14 local report: 242 MW available vs 235 MW forecast peak, Piti 9 load testing, Ukudu GT3 offline, Piti 8 limited 22 MW; no rolling outages anticipated; subsequent actual recovery unknown",
       "status": "published",
       "proposed_incident_id": "US26-0104",
       "first_public_source": "https://guamnewsnetwork.com/news/gpa-implements-rotating-outages-as-generation-capacity",
@@ -4056,9 +4079,9 @@
       "occurrence": "Actual rotating outages as generation capacity fell; multiple operator-quoted reports.",
       "root_cause": "Generating units unavailable; operator subsequently attributed one trip to human error; underlying technical findings not independently verified.",
       "continuity_impact": "Island power interruptions; verify backup fuel, site service and actual operating losses.",
-      "review_status": "Primary one-page release opened and visually inspected; correct prior Dec 12 scan's Friday return date to Thursday Dec 10. Weekend 314 MW and post-repair 356 MW are projections.",
+      "review_status": "Operator-attributed Dec14 local reporting; direct updated GPA notice not recovered. 7 MW indicative headroom, not firm reserve.",
       "duplicate_check": "Distinct territory and date; no matching Dec 2 baseline or queue record.",
-      "decision": "Preserve US26-0104 D1/S4 and historical occurrence; verify site service before stand-down; no new incident.",
+      "decision": "Retain US26-0104; monitor utility restoration and backup readiness. No fresh load-shedding incident established.",
       "register_eligibility": "In-window occurrence Dec 2",
       "exception_revision_history": [
         {
@@ -4152,11 +4175,33 @@
       "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
       "source_urls": [
         "https://www.guampowerauthority.com/news-and-media",
-        "https://fe40979c-838a-406f-a7ed-25d2b7816fd5.usrfiles.com/ugd/fe4097_1825370fe18346cf992ae6a7c055ebdc.pdf"
+        "https://fe40979c-838a-406f-a7ed-25d2b7816fd5.usrfiles.com/ugd/fe4097_1825370fe18346cf992ae6a7c055ebdc.pdf",
+        "https://guamnewsnetwork.com/news/gpa-implements-rotating-outages-as-generation-capacity",
+        "https://guamnewsnetwork.com/news/gpa-reports-generating-unit-issues-says-no-rolling-outages"
       ],
       "latest_review_sources": [
         "https://www.guampowerauthority.com/news-and-media",
         "https://fe40979c-838a-406f-a7ed-25d2b7816fd5.usrfiles.com/ugd/fe4097_1825370fe18346cf992ae6a7c055ebdc.pdf"
+      ],
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-15T18:07:19.597Z",
+          "previous_fields": {
+            "operational_status": "Recovering: Dec 11 primary release states GT1 returned Dec 10 local; 336 MW available vs 235 MW forecast peak; no load shedding anticipated. Remaining unit repairs and weekend capacity forecast not verified actual.",
+            "review_status": "Primary one-page release opened and visually inspected; correct prior Dec 12 scan's Friday return date to Thursday Dec 10. Weekend 314 MW and post-repair 356 MW are projections.",
+            "decision": "Preserve US26-0104 D1/S4 and historical occurrence; verify site service before stand-down; no new incident."
+          },
+          "changes": {
+            "operational_status": "recovering/renewed capacity risk as of Dec14 local report: 242 MW available vs 235 MW forecast peak, Piti 9 load testing, Ukudu GT3 offline, Piti 8 limited 22 MW; no rolling outages anticipated; subsequent actual recovery unknown",
+            "review_status": "Operator-attributed Dec14 local reporting; direct updated GPA notice not recovered. 7 MW indicative headroom, not firm reserve.",
+            "decision": "Retain US26-0104; monitor utility restoration and backup readiness. No fresh load-shedding incident established."
+          },
+          "source_urls": [
+            "https://guamnewsnetwork.com/news/gpa-reports-generating-unit-issues-says-no-rolling-outages"
+          ],
+          "prior_last_review": "2026-12-13T18:02:16.981Z",
+          "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)"
+        }
       ]
     },
     {
@@ -5653,7 +5698,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T18:07:19.597Z",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5670,7 +5715,7 @@
       "occurrence_evidence": "E2",
       "business_relevance": "R4",
       "status": "published",
-      "operational_status": "Recovering: Dec 8 14:11 EST operator notice confirms Sage Intacct, VolunteerMatrix and DP Address Updater restored; Classic Crowdfunding listed operational; mobile and remaining integrations impaired.",
+      "operational_status": "recovering; Dec14 15:21 EST DonorSearch/APIANT restored; Dec15 08:51 ReadySetAuction restored, 11 partner integrations; DP Mobile and others remain under repair",
       "first_public_source": "https://status.donorperfect.com/",
       "source_date": "November 10, 2026, 20:16 EST operator platform shutdown notice; earlier reporting issues November 2 and 6 not proven part of same security incident",
       "earliest_public_timestamp": "2026-11-10T20:16:00-05:00",
@@ -5685,7 +5730,7 @@
       "continuity_impact": "Nonprofits validate integration reconnection, gift-to-ledger completeness and year-end reconciliation.",
       "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
       "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
-      "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices.",
+      "decision": "Retain historical US26-0135; reconcile partner data and backlog; no new incident.",
       "exception_revision_history": [
         {
           "review_date": "2026-12-06",
@@ -5743,7 +5788,7 @@
       "latest_review_sources": [
         "https://status.donorperfect.com/"
       ],
-      "review_status": "Historical restoration Dec 8, not new attack; crowdfunding resolution timestamp inconsistent, not assigned.",
+      "review_status": "Direct vendor history corrects prior Dec8 attribution: Dec8 14:11 posting restored DP Address Updater, Sage Intacct, VolunteerMatrix (confirmed history); latest updates postdate prior review and Dec15 08:51 postdates morning cutoff.",
       "review_history": [
         {
           "date": "2026-12-12T08:17:52-05:00",
@@ -5752,7 +5797,27 @@
           "source": "https://status.donorperfect.com/"
         }
       ],
-      "latest_operational_review": "Dec 8 operator confirms additional integrations restored; mobile recovery not verified."
+      "latest_operational_review": "Dec 8 operator confirms additional integrations restored; mobile recovery not verified.",
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-15T18:07:19.597Z",
+          "previous_fields": {
+            "operational_status": "Recovering: Dec 8 14:11 EST operator notice confirms Sage Intacct, VolunteerMatrix and DP Address Updater restored; Classic Crowdfunding listed operational; mobile and remaining integrations impaired.",
+            "review_status": "Historical restoration Dec 8, not new attack; crowdfunding resolution timestamp inconsistent, not assigned.",
+            "decision": "Published once in December 7 full incident register and reflected in both reconciled incident matrices."
+          },
+          "changes": {
+            "operational_status": "recovering; Dec14 15:21 EST DonorSearch/APIANT restored; Dec15 08:51 ReadySetAuction restored, 11 partner integrations; DP Mobile and others remain under repair",
+            "review_status": "Direct vendor history corrects prior Dec8 attribution: Dec8 14:11 posting restored DP Address Updater, Sage Intacct, VolunteerMatrix (confirmed history); latest updates postdate prior review and Dec15 08:51 postdates morning cutoff.",
+            "decision": "Retain historical US26-0135; reconcile partner data and backlog; no new incident."
+          },
+          "source_urls": [
+            "https://status.donorperfect.com/"
+          ],
+          "prior_last_review": "2026-12-12T08:17:52-05:00",
+          "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)"
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-05",
@@ -8430,7 +8495,7 @@
       "first_discovery_date": "2026-12-11",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-11 12:56:28–12:58:24 EST (17:56:28–17:58:24 UTC); collection interval, individual discovery times not captured",
-      "last_review": "2026-12-14T18:01:53Z",
+      "last_review": "2026-12-15T18:07:19.597Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated within 2026-10-13 to 2026-12-11",
       "primary_sector": "04",
@@ -8446,14 +8511,15 @@
         "https://status.bandwidth.com/",
         "https://status.bandwidth.com/history",
         "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr",
-        "https://bandwidth.statuspage.io/"
+        "https://bandwidth.statuspage.io/",
+        "https://status.bandwidth.com/?unsubscribe=58g1t1sjt0lv"
       ],
       "root_cause": "Carrier/network impairment acknowledged; initiating mechanism undisclosed.",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Validate call completion for exposed numbers; no confirmed failed emergency calls or quantified materiality.",
-      "review_status": "Operator Dec14 04:16 EST update: carrier repair ongoing; no verified call failure or material downstream impact.",
-      "decision": "Maintain watch_only and review restoration; not a separate count.",
+      "review_status": "Indexed operator history explicitly confirms carrier repair complete; direct page open failed",
+      "decision": "Retain watch_only and original ID; no failed emergency calls established; no new count.",
       "candidate_id": "US-CAND-20261210-BW-ROCKYMOUNT-951",
       "event_name": "Bandwidth Rocky Mount NC local market impairment",
       "event_date_local": "2026-12-10 13:46 EST",
@@ -8461,7 +8527,7 @@
       "region": "Southeast",
       "location": "Rocky Mount, North Carolina",
       "occurrence": "Potential call impairment; cause identified; repair continuing Dec 11 04:55 EST.",
-      "operational_status": "degraded",
+      "operational_status": "resolved Dec15 00:02 EST",
       "duplicate_check": "Queue event-name/date comparison; separate dates/notices; Dec 10 OKC distinct from Dec 4. Dec 10 PDF screened; Dec 11 full private register unavailable; nonadditive.",
       "exception_revision_history": [
         {
@@ -8499,6 +8565,27 @@
       ],
       "latest_review_sources": [
         "https://bandwidth.statuspage.io/incidents/80p7t4rk1tqr"
+      ],
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-15T18:07:19.597Z",
+          "previous_fields": {
+            "operational_status": "degraded",
+            "review_status": "Operator Dec14 04:16 EST update: carrier repair ongoing; no verified call failure or material downstream impact.",
+            "decision": "Maintain watch_only and review restoration; not a separate count."
+          },
+          "changes": {
+            "operational_status": "resolved Dec15 00:02 EST",
+            "review_status": "Indexed operator history explicitly confirms carrier repair complete; direct page open failed",
+            "decision": "Retain watch_only and original ID; no failed emergency calls established; no new count."
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/",
+            "https://status.bandwidth.com/?unsubscribe=58g1t1sjt0lv"
+          ],
+          "prior_last_review": "2026-12-14T18:01:53Z",
+          "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)"
+        }
       ]
     },
     {
@@ -9659,6 +9746,241 @@
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Enforcement/protective action; cumulative historical attack counts not additive to 60-day incidents.",
       "decision": "readiness; preserve stable ID, no foreign attribution established."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261211-VA-LEESBURG-WATER",
+      "event_name": "Leesburg townwide water main break and boil-water advisory",
+      "event_date_local": "2026-12-11 (evening EST; exact onset unknown)",
+      "region": "Southeast",
+      "location": "Leesburg, Virginia",
+      "primary_sector": "02",
+      "primary_mechanism": "08",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361c0c",
+      "first_public_report_timestamp": "2026-12-11T18:49:00-05:00 (earliest retrieved; exact seconds unknown)",
+      "source_urls": [
+        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361c0c",
+        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361f66",
+        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4362605",
+        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/43625d6"
+      ],
+      "occurrence": "Town confirmed major main break affecting entire town, conservation request and townwide boil advisory; Dec12 confirmed pipe failure. Expected Dec14 lifting conditional on tests; no rescission retrieved.",
+      "root_cause": "Pipe failure confirmed by town; detailed initiating failure cause unknown.",
+      "operational_status": "unknown/stale; advisory last verified Dec12, forecast lifting not proof of active outage or restoration",
+      "continuity_impact": "Food preparation, hospitality, water-dependent businesses and sanitation; town facilities remained open Dec12. No measured losses.",
+      "duplicate_check": "No Leesburg match in 225-record queue, Dec14 public PDF or Dec15 private R2 PDF text; separate from Virginia electric outage. Permanent ID pending full production reconciliation.",
+      "review_status": "Qualified pre-cutoff historical omission; official dated bulletins; seek rescission",
+      "decision": "Integrate once, verify test clearance; retain historical onset and do not assert ongoing outage."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261210-FL-G20-READINESS",
+      "event_name": "Florida G20 emergency declaration and protective traffic measures",
+      "event_date_local": "2026-12-10 declaration; Dec14 amendment; summit Dec14–15",
+      "region": "Southeast",
+      "location": "Miami-Dade / Broward / Palm Beach, Florida",
+      "primary_sector": "16",
+      "primary_mechanism": "15",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "occurrence_evidence": "E2",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.miamidade.gov/g20/",
+      "first_public_report_timestamp": "2026-12-08 (advance traffic advisory); declaration Dec10, exact publication time unknown",
+      "source_urls": [
+        "https://www.miamidade.gov/g20/",
+        "https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-262.pdf",
+        "https://www.miamidade.gov/global/release.page?Mduid_release=rel1796913401322248",
+        "https://www.mdso.com/mdso_g20"
+      ],
+      "occurrence": "Dec14 EO26-262 amends Dec10 emergency declaration EO26-261 for summit protective operations; county advisory anticipates detours and delays.",
+      "root_cause": "Planned protective measures; no adverse initiating mechanism established.",
+      "operational_status": "planned/preventive; ongoing summit security measures",
+      "continuity_impact": "Travel and delivery schedule risk; no independent realized disruption quantified.",
+      "duplicate_check": "No G20 match in queue, Dec14 public or Dec15 private R2 PDF text. Separate from Florida weather aviation incident.",
+      "review_status": "Qualified readiness; official amendment page visually inspected; actual closure impact not verified",
+      "decision": "Include separate readiness record; do not count as incident; verify imposed closure if independently material."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261214-BW-DAYTON-328",
+      "event_name": "Bandwidth Dayton OH local market impairment",
+      "event_date_local": "2026-12-14 (earliest retrieved notice, exact onset unverified)",
+      "region": "Midwest",
+      "location": "Dayton, Ohio",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2 (indexed operator notice; direct open failed)",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "first_public_report_timestamp": "Dec14 22:44 EST initial notice; Dec15 00:31 repairs ongoing",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Operator market 328 calling impairment and carrier repair notice.",
+      "root_cause": "Carrier identified cause internally, details not disclosed.",
+      "operational_status": "unknown/stale after latest retrieved update; restoration unverified",
+      "continuity_impact": "Potential calling interruption; actual failed 911 calls and downstream materiality not established.",
+      "duplicate_check": "Distinct market; no matching name in queue or either compared master text.",
+      "review_status": "Operator indexed history only; seek direct detail and restoration",
+      "decision": "Nonadditive watch."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261215-BW-PROVIDENCE-130",
+      "event_name": "Bandwidth Providence RI local market impairment",
+      "event_date_local": "2026-12-15 (earliest retrieved notice, exact onset unverified)",
+      "region": "Northeast",
+      "location": "Providence, Rhode Island",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2 (indexed operator notice; direct open failed)",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "first_public_report_timestamp": "Dec15 00:50 EST identified update; actual onset unknown",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Operator market 130 calling impairment and carrier repair notice.",
+      "root_cause": "Carrier identified cause internally, details not disclosed.",
+      "operational_status": "unknown/stale after latest retrieved update; restoration unverified",
+      "continuity_impact": "Potential calling interruption; actual failed 911 calls and downstream materiality not established.",
+      "duplicate_check": "Distinct market; no matching name in queue or either compared master text.",
+      "review_status": "Operator indexed history only; seek direct detail and restoration",
+      "decision": "Nonadditive watch."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+      "event_name": "Southern Natural Gas Gwinville compressor unit outage",
+      "event_date_local": "2026-12-14 reported; restriction effective Dec15 evening gas cycle",
+      "region": "South/Central",
+      "location": "Jefferson Davis County, Mississippi",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E2 listing; E3 mirror detail",
+      "status": "needs_recheck",
+      "first_public_source": "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+      "first_public_report_timestamp": "2026-12-14 16:14:38 operator portal time (zone unverified)",
+      "source_urls": [
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.piperiv.com/feed/notice/southern/712746/57858",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746"
+      ],
+      "occurrence": "Critical listing confirms unscheduled unit outage; reproduced notice says 24 MDth/d reduction from 234 MDth/d (~10.3%) Dec15 evening through Dec16, expected return Dec17. Mirror target capacity unit inconsistent; do not repeat as precise absolute.",
+      "root_cause": "Unscheduled unit outage; detailed cause not specified.",
+      "operational_status": "unit outage confirmed in notice; scheduled capacity impact and actual flow not verified",
+      "continuity_impact": "Possible interruptible/out-of-path gas nominations restricted; actual deliveries or losses not established.",
+      "duplicate_check": "No Gwinville in queue or compared PDFs; distinct segment/notice from York US26-0063; check connection to prior capacity restrictions.",
+      "review_status": "Direct notice detail inaccessible; operator list and reproduction match notice ID",
+      "decision": "Nonadditive pending actual material constraint, verify Dec17 return."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261214-MS365-MO1591835",
+      "event_name": "Microsoft 365 West Europe Azure DNS dependent service interruption",
+      "event_date_local": "2026-12-14 06:05–11:00 EST",
+      "region": "National/multiregion (US impact unverified)",
+      "location": "West Europe infrastructure; US tenant footprint unknown",
+      "primary_sector": "05",
+      "primary_mechanism": "09",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "NR",
+      "occurrence_evidence": "E2 vendor report reproduced by US university",
+      "status": "needs_recheck",
+      "first_public_source": "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+      "first_public_report_timestamp": "2026-12-14 report; final update 12:34:50 EST; original publication time unknown",
+      "source_urls": [
+        "https://mailservices.isc.upenn.edu/computing/email/penno365/alerts/ms-incidents.html",
+        "https://cybersecuritynews.com/microsoft-365-outage-2/"
+      ],
+      "occurrence": "MO1591835 service restored; distinct DNS network issue in West Europe affected routed users of Teams, SharePoint, OneDrive and other services. US customer material impact not established.",
+      "root_cause": "Preliminary DNS network issue.",
+      "operational_status": "resolved Dec14 11:00 EST per incident report",
+      "continuity_impact": "Potential productivity and workflow interruption; verify US tenant impact before domestic addition.",
+      "duplicate_check": "No MO1591835 in either master or queue; separate time/mechanism from US26-0182 storage incident; upstream/downstream correlation and US scope pending.",
+      "review_status": "Historical dependency watch; do not modify Europe task",
+      "decision": "Nonadditive pending US materiality; count neither downstream apps nor separate copies of same DNS failure."
+    },
+    {
+      "first_discovery_date": "2026-12-15",
+      "first_discovery_time": null,
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "last_review": "2026-12-15T18:07:19.597Z",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "candidate_id": "US-CAND-20261215-MI-ELECTRIC-TRACKER",
+      "event_name": "Michigan electricity tracker discrepancy",
+      "event_date_local": "2026-12-15 tracker date; onset unresolved",
+      "region": "Midwest",
+      "location": "Michigan",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "occurrence_evidence": "E5 conflicting secondary trackers",
+      "status": "needs_recheck",
+      "first_public_source": "https://theoutagedesk.com/",
+      "first_public_report_timestamp": "2026-12-15, exact timestamp unknown",
+      "source_urls": [
+        "https://theoutagedesk.com/",
+        "https://power-outage.org/",
+        "https://massoutage.com/"
+      ],
+      "occurrence": "Outage Desk indicates 252,873 Michigan peak; different national tracker observations and lack of operator corroboration prevent reliable event footprint.",
+      "root_cause": "Unverified",
+      "operational_status": "unknown/stale",
+      "continuity_impact": "Potential regional power interruption; no verified aggregate loss or operator event.",
+      "duplicate_check": "No matching new statewide Dec15 record in queue; potential overlap with local market or storm aggregates must be checked.",
+      "review_status": "Conflicting secondary aggregate, no usable direct utility evidence",
+      "decision": "Nonadditive watch; obtain DTE/Consumers primary snapshots."
     }
   ],
   "scan_log": [
@@ -11160,6 +11482,62 @@
       "publication_gap": "Dec11–14 four editions not released per manifest and live homepage; current Dec14 dated URL unavailable.",
       "reconciliation": "Two additional qualified incident candidates and two nonadditive watches, no revised incident denominator certified. One material historical restoration on US26-0063, no ID change. No age-off certified; preserve queue history.",
       "decision": "Integrate Azure, Florida aviation, Optimum and SNG restoration into next validated master, reconcile IDs and dependency overlap. Section12 map and all visual/parity/link gates remain mandatory; no release or email."
+    },
+    {
+      "scan_date": "2026-12-15",
+      "scan_time": "2026-12-15T18:07:19.597Z",
+      "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
+      "window": "2026-10-17 through 2026-12-15 inclusive (60 calendar dates); end at actual scan",
+      "lookback": "72h preceding run (Dec12 13:04 EST through Dec15 scan), retrospective Dec9–15 plus earlier comparison",
+      "baseline": "Dec14 public 114-page 147 incident PDF retrieved and text searched, homepage and dated page confirmed; Dec15 private R2 117-page PDF recovered and searched, 152 provisional incidents, cutoff 08:42:07 EST. Dec15 not in manifest.",
+      "source_checks": {
+        "10": "NC partial: Monadnock direct Dec11, HHS search insufficient",
+        "11": "NC industrial fire category search insufficient; no facility-level sweep",
+        "12": "NC FDA/FSIS category search insufficient",
+        "13": "NC PHMSA newsroom no current case data; chemical searches incomplete",
+        "14": "NC commercial fire category search insufficient",
+        "15": "NC partial state/local emergency category searches, Florida order and Miami county; no jurisdiction census",
+        "16": "NC partial Florida protective order, RedSky; FEMA inaccessible",
+        "17": "NC military base category search insufficient",
+        "18": "NC secondary aggregates inconsistent, no national count",
+        "01": "NC partial: SNG direct critical list, mirror 712746, outage trackers conflicting, Guam/WAPA reports; PHMSA newsroom no case data; no complete utility histories",
+        "02": "NC partial: Leesburg official Dec11–12, no rescission; Rota secondary and stale CUC landing",
+        "03": "NC NRC event page inaccessible; no current primary case-level source",
+        "04": "NC partial: indexed Bandwidth history (direct inaccessible), RedSky indexed history, local market notices",
+        "05": "NC partial: Microsoft reports reproduced by Penn, DonorPerfect direct; AWS empty, CISA inaccessible",
+        "06": "NC Stripe loading; payment provider history incomplete",
+        "07": "NC FAA form accessible but current advisories not comprehensively obtained; category search, Florida weather known",
+        "08": "NC USCG inaccessible; maritime category search insufficient",
+        "09": "NC partial: Pacific Surfliner direct; Brightline inaccessible; BNSF/CSX query insufficient"
+      },
+      "regional_coverage": {
+        "Northeast": "NC partial: Providence, Monadnock, PECO tracker; broad emergency search",
+        "Southeast": "NC partial: Leesburg, Florida, Rocky Mount, Florida aviation; no comprehensive operator list",
+        "Midwest": "NC partial: Dayton, Michigan tracker; other state and operator checks insufficient",
+        "South/Central": "NC partial: Mississippi pipeline, Texas/Oklahoma tracker, category searches",
+        "West": "NC partial: Pacific Surfliner, western weather/emergency queries; AK/HI not independently operator-verified",
+        "National": "NC partial: Microsoft, telecom, DonorPerfect, federal source attempts",
+        "Territories": "NC partial: Guam, USVI, Rota; Puerto Rico and American Samoa category search insufficient, no independent operator coverage"
+      },
+      "coverage_status": "NC all 18 sectors and all 7 reporting groups; not a comprehensive scan",
+      "new_candidates": [
+        "US-CAND-20261211-VA-LEESBURG-WATER",
+        "US-CAND-20261210-FL-G20-READINESS",
+        "US-CAND-20261214-BW-DAYTON-328",
+        "US-CAND-20261215-BW-PROVIDENCE-130",
+        "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+        "US-CAND-20261214-MS365-MO1591835",
+        "US-CAND-20261215-MI-ELECTRIC-TRACKER"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261210-BW-ROCKYMOUNT-951",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261202-GU-GPA-LOADSHED",
+        "US-CAND-20261118-VI-STT-STJ"
+      ],
+      "publication_gap": "Dec15 unreleased, Dec14 source-bounded review latest public. Dec11–13 absent from archive. Dec14 page5 map has real boundaries, scale, legend, attribution, but late US26-0181 explicitly unplotted; dated page top cutoff conflicts with detailed cutoff (08:11:02 vs 08:11:29). No map release certification.",
+      "reconciliation": "One qualified incident historical omission (Leesburg), one qualified readiness, five nonadditive candidates; no revised denominator certified or age-off claimed. Dec15 private comparison based on full extracted PDF keyword searches and existing queue, not independent record-level age-off audit.",
+      "decision": "Incorporate Leesburg after stable ID reservation in production; G20 readiness separately; carry recoveries, verify Gwinville, Michigan, US cloud footprint and market impacts; complete map and full gates before release."
     }
   ],
   "latest_review": {
@@ -11241,6 +11619,27 @@
       "coverage": "NC",
       "publication_status": "not released",
       "baseline_cutoff": "2026-12-14T08:11:29-05:00"
+    },
+    "afternoon_exception_20261215": {
+      "checkpoint": "2026-12-15T18:07:19.597Z",
+      "new_candidates": [
+        "US-CAND-20261211-VA-LEESBURG-WATER",
+        "US-CAND-20261210-FL-G20-READINESS",
+        "US-CAND-20261214-BW-DAYTON-328",
+        "US-CAND-20261215-BW-PROVIDENCE-130",
+        "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+        "US-CAND-20261214-MS365-MO1591835",
+        "US-CAND-20261215-MI-ELECTRIC-TRACKER"
+      ],
+      "updated_candidates": [
+        "US-CAND-20261210-BW-ROCKYMOUNT-951",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261202-GU-GPA-LOADSHED",
+        "US-CAND-20261118-VI-STT-STJ"
+      ],
+      "coverage": "NC",
+      "baseline_cutoff": "2026-12-15T08:42:07-05:00",
+      "publication_status": "Dec15 not released; Dec14 public"
     }
   },
   "latest_release": {
