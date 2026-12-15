@@ -1,0 +1,462 @@
+{
+  "edition_date": "2026-12-15",
+  "research_cutoff": "2026-12-15T04:05:09.789428-05:00",
+  "publication": "Europe Readiness Daily",
+  "subtitle": "Verified preparations, escalation signals, and fact checks",
+  "collection_status": "limited",
+  "source_baseline": "December 14 R5 public release; 497 native identities; prior private master hash ad8968c8a6ee73a5f70d0070b13ecb7d98a01ca898f79476e40d78b82cbe626a; no private locator.",
+  "rendering_plan": "Clone last validated integrated Word visual baseline; exact original cover retained. Update specified existing paragraphs, tables, geographic map, current evidence links, and record blocks from native register. Retain all original historical blocks; move excluded blocks to separate appendix, insert new stable IDs in sorted population, append same-ID status updates. Do not recreate PDF separately.",
+  "paragraph_replacements": {
+    "2": "TUESDAY, DECEMBER 15, 2026  |  04:05:09 AM EST  |  60-DAY EDITION",
+    "4": "Limited collection. Public-source awareness and planning brief. Not an official intelligence bulletin.",
+    "6": "The early December 15 review adds historical discoveries of two December 14 British rail interruptions and one December 6 commercial-vessel incident with reported continuing recovery exposure. National Rail confirmed the two routes reopened, and a previously retained CrossCountry driver-shortage disruption ended. Black Sea maritime reporting identifies damage to two other Turkish-operated ships around December 11–12; precise onset and separation remain unresolved, so they are disclosed outside additive counts. Ukraine’s previously documented utility and civilian safety exposure continues to warrant dependency checks; planned restrictions are not evidence of newly realized outages. Atlas Copco’s prior cybersecurity disclosure has no newly established onset or recovery.",
+    "7": "The UK announced sanctions on December 14 and attributed earlier energy cyber events to Russian intelligence; those underlying events fall outside this window. Its military chief described prospective hybrid pressure while assessing Russia does not seek war with NATO. Ukraine described political-level holiday ceasefire parameters; implementation remains unverified. No newly verified assigned combat-ready Russian formation is established. Collection limitations preclude a continental all-clear or comparable incident-rate trend.",
+    "8": "Management priorities: COO/CHRO verify Ukrainian site and workforce availability; Logistics check Black Sea carrier, port, insurance and rail status; CFO quantify actual delay and inventory costs; CISO review supplier and energy-system exposure; Legal verify enacted sanctions; CEO monitor documented readiness changes.",
+    "9": "Actual early research cutoff: December 15, 04:05:09 EST. Collection NC. Counts are retained records, not the real-world incident rate.",
+    "13": "Data scope: October 17 to December 15, 2026 (60 calendar dates). 183 retained dated or overlapping incidents. Zero means none identified in the reviewed collection, not no real-world events.",
+    "14": "Separate populations: 38 readiness and 128 strategic records. All 504 stable identities preserved; 155 contextual, linked, pending or aged-off records are nonadditive.",
+    "19": "Reporting period: October 17 to December 15, 2026 (60 calendar dates). Rows match the U.S. taxonomy. NC indicates incomplete collection; ratings are not official alerts.",
+    "20": "All-sector total: 183 retained incidents. NR = 63 where impact evidence is insufficient for severity. Ratings describe event-time consequences, not current conditions. Collection NC.",
+    "24": "Incident reconciliation against December 14 R5: 182 + 3 historical discoveries - 2 boundary exclusions = 183. No newly accepted December 15 onset in the bounded early sweep. The October 16 Moldovan airspace and October 15 Romanian maritime records are excluded because qualifying effects after October 16 are not established. Exclusion does not establish restoration.",
+    "25": "Readiness: 40 - 2 = 38. Strategic: 130 + 2 - 4 = 128. All 497 prior IDs plus seven new identities = 504; 349 additive and 155 nonadditive. Nine overlap-class records (3 incident, 3 readiness, 3 strategic) are separately retained; exclude them from new-onset frequency. Two new disclosures are nonadditive. Collection NC; no comparable frequency is reported.",
+    "29": "Current geographic reference map: broad country or sea references only. (1) UK rail service and recovery; (2) Ukrainian electricity status and previous local impairment; (3) Black Sea commercial shipping exposure; (4) UK/Poland sanctions and strategic assessment; (5) Gulf of Finland strategic watch with unresolved construction timing; (6) Sweden multinational cyber disclosure, corporate reference not an affected facility. No current military positions shown. Markers do not imply precise impact footprints or incident counts.",
+    "31": "Natural Earth 1:110m bundled low-resolution geometry (upstream fixture release version not supplied), ETRS89-LAEA projection. Generalized international borders and NATO member outline based on official member list reviewed December 14. Neutral hatch denotes Crimea as internationally recognized Ukrainian territory under Russian occupation, consistent with UN General Assembly resolution 68/262. Other disputed boundaries generalized; not a tactical control map. Markers are approximate country or sea references, not precise locations. Collection NC.",
+    "36": "The 18-sector heatmap counts one primary dependency per eligible incident. Two historical British rail interruptions and one previously unrecorded commercial-vessel incident enter today’s register. CrossCountry restoration updates an existing record. The two other reported Turkish-operated ship incidents remain a separate nonadditive disclosure because precise onset and event separation are not established. Prior Ukrainian power and civilian transport records remain, with national aggregates treated as status updates.",
+    "37": "Atlas Copco’s disclosure remains nonadditive because underlying onset and material service impact are unresolved. The UK sanctions and attribution announcement is strategic; earlier cyber incidents are outside the window. The UK military assessment is prospective, not newly verified assigned combat-ready deployment. No new S5 classification was added.",
+    "38": "Collection NC. Current bounded review covers UK rail, Black Sea maritime reporting, Ukrainian utility-status and diplomacy, UK/Poland sanctions and northern/eastern strategic-posture searches. Other countries, all other sectors and full capability coverage are incompletely observed. Prior source-specific limitations remain; no all-clear inferred.",
+    "43": "Dependency: electricity, water, safe transportation access and staffing in Ukraine and previously affected sites elsewhere. Trigger: authenticated local warning, service impairment or inability to access work safely. Horizon: immediately/24 hours. Verify service status and stand down after actual clearance; scheduled power restrictions are not realized outage costs.",
+    "45": "Dependency: supplier output, delivery, inventory, receivables, cargo and working capital. Trigger: confirmed lost production, missed shipment, cargo spoilage or contractual exposure. Horizon: 24–30 days. Separate realized loss from contingency and avoid double-counting revenue and inventory. Update forecast when actual operating impacts are documented.",
+    "47": "Dependency: Black Sea maritime and UK rail routes. Trigger: carrier service suspension, port or insurer instruction, authenticated operator interruption or legally effective restriction. Horizon: 24 hours. Confirm actual availability, alternative routes, liability and cargo insurance terms; stand down after verified recovery.",
+    "49": "Dependency: Atlas Copco applications, energy-sector and previously disclosed public-service systems. Trigger: authenticated notice or impaired contracted service. Horizon: 24 hours–30 days. Validate access controls, recovery and contractual notification. Do not infer new cyber incidents from historical attribution or technical rail faults.",
+    "51": "Dependency: people, revenue and essential services. Trigger: verified service degradation, protective action, enacted restriction or independently documented readiness change. Horizon: 30–90 days. Review continuity spending against actual dependencies and stand down temporary actions on validated restoration.",
+    "54": "Detailed current intelligence: December 15",
+    "55": "Ukraine | Continuing electricity service baseline",
+    "56": "December 14 Ministry of Energy reported residual interruptions and repair work, following earlier December 11 disruption. A secondary December 14 schedule compilation reproduces planned December 15 restrictions in most regions; original operator notice was not opened in this sweep. Treat these as planned restrictions, not proof of actual December 15 realized outages or a new attack. No independently verified new material utility change was established beyond the historical baseline.",
+    "58": "Black Sea / Türkiye | Commercial maritime exposure",
+    "59": "Anadolu reported on December 14, citing Turkish local authorities, that the disabled commercial vessel Lider Ilyas had been located drifting after a reported December 6 attack. Crew evacuation had occurred and towing was arranged. The original incident is a historical discovery in this edition. The initiating attack attribution, completed tow, actual cargo loss and financial consequences are not established.",
+    "60": "Maritime trade sources including Haber Denizde, MarineTraffic, The Maritime Executive and Lloyd’s List report damage to two other Turkish-operated vessels, Mira and Aurelia, around December 11–12; both reportedly returned toward Turkish waters. Crew injuries were reported for Mira; exact damage and the condition of Aurelia’s crew are uncertain. Direct original operator or authority confirmation was not obtained.",
+    "61": "Materiality disposition: report the two named vessel exposures explicitly, but retain a single nonadditive disclosure pending precise initiating dates and separation of distinct incident units. Local and industry reports differ on timing and details. Do not convert publication dates to onset, add unverified attack counts, or assign responsibility. The commercial-vessel recovery exposure is material to carriers, shippers and insurers even though the additional disclosure does not contribute to the matrix.",
+    "62": "Management implication: confirm carrier movement, cargo status, port availability, insurance coverage and contractual obligations directly before changing plans. The supported risk is localized maritime disruption and delay, not a blanket closure of the Black Sea or an established regional military escalation.",
+    "64": "Sweden / multinational | Atlas Copco prior cyber disclosure",
+    "65": "December 14 issuer disclosure described temporary disconnection of internet-facing applications and notification to authorities. No later authenticated restoration or underlying onset/impact was established in this bounded early review. Preserve the prior nonadditive disposition; do not infer production loss or data exposure.",
+    "67": "United Kingdom | Two December 14 historical rail discoveries",
+    "68": "National Rail reports a Hull/Beverley route interruption involving emergency services and subsequent reopening at 00:07 UK local time on December 15. Initiating cause is unresolved. A separate Slough/Windsor service suspension attributed to a train fault was cleared at 00:24 UK local time on December 15. Neither operational update is evidence of deliberate interference. The two initiating occurrences are December 14 historical discoveries, not December 15 onsets.",
+    "70": "United Kingdom | Recovery status for existing incident",
+    "71": "National Rail confirmed the existing December 12 CrossCountry driver-shortage interruption ended at 00:02 UK local time on December 15. Update the same record rather than count another incident. Earlier UK rail notices remain dated historical context; no universal rail all-clear inferred.",
+    "73": "United Kingdom / Poland / EU | Sanctions and historic cyber attribution",
+    "74": "On December 14 the UK announced sanctions against a Russian intelligence unit and attributed earlier UK and Polish energy-sector cyber events to that unit. The UK described limited domestic impact without a threat to energy supply. The underlying June 2026 UK and December 2025 Polish events are outside this window and are not counted again. Attribution is an official assessment and is disputed by Moscow. EU’s December 14 adopted FIMI listings and separate broader package political agreement remain the prior dated baseline; distinguish actual legal effect from a proposal.",
+    "76": "Diplomacy and strategic assessments",
+    "77": "Ukraine’s president described political-level agreement with U.S. representatives on parameters for three holiday ceasefire periods in a December 14 address; military details and actual implementation remain unresolved. The UK Chief of Defence Staff’s December 14 RUSI address assessed possible increased Russian pressure and hybrid activity in 2027, while also assessing Russia does not seek a war with NATO. These are official assessments, not evidence of new combat-ready deployment or a probability forecast.",
+    "80": "December 15 bounded review: No newly verified material change in assigned combat-ready Russian formations near NATO. The UK military chief’s strategic assessment points to possible future pressure but assesses Russia does not seek NATO war. The prior competing Kaliningrad assessments remain counterevidence to inferring deployment from transport alone.",
+    "82": "Northern approaches: December 12 Finnish army commander assessment remains the last identified public baseline of infrastructure development and personnel constraints. Indexed reporting describes construction activity on an island in the Gulf of Finland; direct source access and imagery timing/purpose were not established. Preserve nonadditively as a strategic-posture watch. No newly verified material assigned formation change. Norway, Kola and Arctic visibility incomplete.",
+    "84": "Baltic approaches: December 14 Lithuanian defence minister characterized activity as routine rotation and reported comparable annual activity; this is an official assessment, not direct verification of every movement. Baltic and Latvian border readiness coverage incomplete; no newly verified material deployment change.",
+    "86": "Poland, Kaliningrad and Belarus: competing December 13–14 assessments of regional activity remain the dated baseline. UK/Polish historic energy-cyber attribution is not force deployment. No independently verified newly assigned combat-ready formation or offensive preparation established. Belarusian personnel, exercises and sustainment visibility incomplete.",
+    "88": "Black Sea approaches: credible commercial maritime damage and recovery reporting is material for shipping, not evidence of changed Russian or NATO naval deployment. No newly verified material assigned force change established for Romania, Bulgaria or Türkiye; air, naval and land capability coverage incomplete.",
+    "90": "Targeted public searches included Russian armor/T-90/T-90M, other ground forces, northern/eastern and Black Sea approaches, garrisons and construction, personnel, fuel/ammunition/rail/medical sustainment and Belarusian preparations. No newly verified material change in assigned combat-ready formations. Storage, transport, construction, assigned formation and combat readiness remain separate. No comprehensive capability or deployment assessment is claimed.",
+    "95": "Latest material change: UK official prospective hybrid-pressure assessment, including counterevidence that Russia is assessed not to seek NATO war; unresolved Gulf of Finland construction report. No verified new assigned combat-ready formation.",
+    "111": "Latest material change: Black Sea commercial-vessel disruption and recovery reports; two UK rail historical discoveries and confirmed restoration. Ukrainian utility conditions remain previous baseline; actual enterprise impacts conditional.",
+    "120": "Latest material change: previously documented Ukrainian utility and civilian safety exposures remain relevant; monitor safe site access and actual restrictions. Black Sea crew and vessel recovery remain carrier-specific.",
+    "125": "Latest material change: UK sanctions and attribution of earlier cyber incidents; underlying occurrences are outside the window. Atlas Copco onset remains unresolved. No new cyber incident inferred.",
+    "129": "Latest material change: Ukraine described political-level parameters for holiday ceasefire periods; implementation and military details unverified. Prior EU sanctions adoption remains separate from broader package agreement.",
+    "133": "Monitor Ukrainian electricity restoration, UK rail status, Black Sea carrier and insurance conditions, authenticated Atlas Copco notices, enacted sanctions and actual holiday-pause compliance. Previously affected Serbian and European public-service/aviation dependencies remain historical baseline until verified recovery. No forecast of war or precise military readiness from partial public reporting.",
+    "136": "Europe Readiness Daily is published to support awareness and practical planning, not to create fear or suggest that war is inevitable. Actual early research cutoff: 2026-12-15T04:05:09.789428-05:00; window October 17 through December 15, 2026. Reviewed current sources include National Rail, UK government, RUSI, Ukrainian president, Anadolu, maritime trade reports including Haber Denizde, MarineTraffic, The Maritime Executive and Lloyd’s List, and indexed Polish and Russian construction reporting. Prior source reviews are retained with original dates and limitations. Collection is incomplete. It brings together publicly documented security developments and distinguishes verified events from official assessments, routine exercises, recycled reporting, and unverified claims. The purpose is to help readers, finance and operations leaders, and CEOs recognize relevant exposures, protect people and assets, maintain business continuity, and make informed budget and forecast decisions. Preparation should be proportionate to credible evidence and actual dependencies, not alarming headlines. This is a public-source planning brief, not an official intelligence warning.",
+    "137": "Reconciliation: 497 prior IDs + 7 = 504. 349 additive (183 incident, 38 readiness, 128 strategic), 155 nonadditive. Eight boundary exclusions preserved; two new disclosures nonadditive; three historical incident discoveries. Nine overlap-class records (3 incident, 3 readiness, 3 strategic) retained. No comparable new-onset frequency inferred.",
+    "138": "Reality checks: railway recovery is not a new incident; proposed ceasefire is not implementation; earlier cyber attribution is not a fresh attack; multiple vessel reports are not automatically independent incident units; national utility aggregates are not separate attacks; official strategic assessments and construction reporting do not establish new combat-ready formations.",
+    "139": "Balanced conclusion: documented service and shipping exposure justifies dependency-specific review. British rail restoration, prospective ceasefire dialogue and the UK assessment that Russia does not seek NATO war constrain escalation inference. Source and timing limitations remain explicit. Verify actual operating conditions, trigger and stand-down evidence.",
+    "143": "183 retained incident records in the rolling 60-day register. Current findings and evidence limitations explicit; historical sources retained. Nonadditive records in Appendix D.",
+    "2104": "38 retained readiness records; excluded records preserved in Appendix D.",
+    "2468": "128 retained strategic records; excluded records preserved in Appendix D.",
+    "3663": "Current and historical sources remain preserved. Appendix D retains 155 nonadditive structured identities and legacy contextual disclosures with provenance. Collection NC.",
+    "5149": "All 504 identities and prior provenance preserved in cumulative data. December 14 to 15 bridge detailed in trend analysis. Collection NC; dated exclusions and current evidence limitations are explicit."
+  },
+  "source_reference_records": {
+    "26": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "27": [
+      "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "UKR-ENERGY-20261211",
+      "UKR-RUS-HOLIDAY-TRUCE-20261211"
+    ],
+    "32": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "UKR-ENERGY-20261211",
+      "UKR-DNIPRO-POWER-20261214",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+    ],
+    "33": [
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+      "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214"
+    ],
+    "39": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "40": [
+      "UKR-ENERGY-20261211",
+      "UKR-DNIPRO-POWER-20261214",
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214"
+    ],
+    "52": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "53": [
+      "UKR-ENERGY-20261211",
+      "UKR-DNIPRO-POWER-20261214",
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+      "UKR-RUS-HOLIDAY-TRUCE-20261211"
+    ],
+    "57": [
+      "UKR-ENERGY-20261211",
+      "UKR-DNIPRO-POWER-20261214",
+      "UKR-WEATHER-POWER-DISCLOSURE-20261213"
+    ],
+    "63": [
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+    ],
+    "66": [
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214"
+    ],
+    "69": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214"
+    ],
+    "72": [
+      "GBR-RAIL-CROSSCOUNTRY-20261212"
+    ],
+    "75": [
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "EU-FIMI-SANCTIONS-20261214",
+      "EU-COREPER-SANCTIONS-20261209"
+    ],
+    "78": [
+      "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "91": [
+      "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "FIN-ARMY-ASSESSMENT-20261212",
+      "RUS-KALININGRAD-ASSESSMENT-20261210",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "97": [
+      "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+      "FIN-ARMY-ASSESSMENT-20261212",
+      "RUS-KALININGRAD-ASSESSMENT-20261210"
+    ],
+    "101": [
+      "FIN-ARMY-ASSESSMENT-20261212",
+      "RUS-KALININGRAD-ASSESSMENT-20261210",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "105": [
+      "FIN-ARMY-ASSESSMENT-20261212"
+    ],
+    "109": [
+      "FIN-ARMY-ASSESSMENT-20261212",
+      "RUS-KALININGRAD-ASSESSMENT-20261210"
+    ],
+    "113": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+    ],
+    "114": [
+      "UKR-ENERGY-20261211",
+      "UKR-DNIPRO-POWER-20261214"
+    ],
+    "118": [
+      "FIN-ARMY-ASSESSMENT-20261212",
+      "RUS-KALININGRAD-ASSESSMENT-20261210"
+    ],
+    "122": [
+      "UKR-ENERGY-20261211",
+      "UKR-DNIPRO-POWER-20261214",
+      "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+      "UKR-DNIPRO-BUSINESS-20261214",
+      "UKR-DNIPRO-LOGISTICS-20261213"
+    ],
+    "123": [
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+    ],
+    "127": [
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+      "EU-FIMI-SANCTIONS-20261214"
+    ],
+    "131": [
+      "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "EU-FIMI-SANCTIONS-20261214",
+      "EU-COREPER-SANCTIONS-20261209"
+    ],
+    "134": [
+      "UKR-ENERGY-20261211",
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "UKR-RUS-HOLIDAY-TRUCE-20261211"
+    ],
+    "140": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+    ],
+    "141": [
+      "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "UKR-ENERGY-20261211",
+      "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214"
+    ]
+  },
+  "country_snapshot_rows": [
+    [
+      "Ukraine\nCritical locally | Not established",
+      "Prior utility and civilian safety exposure; planned restrictions not realized outages",
+      "COO confirm site and power availability; CFO actual costs."
+    ],
+    [
+      "UK\nModerate after local recovery | Improving locally",
+      "Two historical rail interruptions and CrossCountry status cleared",
+      "Logistics verify current service and stand down contingencies."
+    ],
+    [
+      "Türkiye / Black Sea\nElevated locally | Deteriorating reported exposure",
+      "Reported commercial vessel damage and recovery; timing and event units uncertain",
+      "Confirm carrier, cargo, port and insurance terms."
+    ],
+    [
+      "Sweden / multinational\nElevated where dependent | Not established",
+      "Prior Atlas Copco disclosure; onset and impact unresolved",
+      "CISO verify contracted services and notifications."
+    ],
+    [
+      "UK / Poland / EU\nElevated compliance | Not established",
+      "UK sanctions and historic cyber attribution; prior EU decisions",
+      "Legal verify enacted measures and actual counterparties."
+    ],
+    [
+      "Finland / Norway / Baltic approaches\nElevated strategic exposure | Not established",
+      "Infrastructure watch, competing assessments; no new assigned formations",
+      "Monitor corroborated readiness evidence."
+    ],
+    [
+      "Other Europe\nInsufficient evidence",
+      "Collection incomplete",
+      "Assess actual dependencies; no all-clear."
+    ]
+  ],
+  "upcoming_rows": [
+    [
+      "24 hours",
+      "Ukraine utility restrictions and safe site access",
+      "Actual operator conditions / restoration"
+    ],
+    [
+      "24 hours",
+      "UK rail and Black Sea maritime status",
+      "Carrier or operator service availability; cargo and insurance"
+    ],
+    [
+      "24 hours–30 days",
+      "Atlas Copco / energy-sector dependencies",
+      "Authenticated recovery and notifications"
+    ],
+    [
+      "30 days",
+      "Financial and legal exposure",
+      "Realized cost, working capital and enacted restrictions"
+    ],
+    [
+      "90 days",
+      "Strategic posture / continuity spending",
+      "Independently verified readiness / actual dependency"
+    ]
+  ],
+  "new_records": [
+    "GBR-BEVERLEY-RAIL-20261214",
+    "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+    "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+    "GBR-WINDSOR-RAIL-20261214",
+    "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+    "TUR-LIDER-ILYAS-MARITIME-20261206",
+    "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+  ],
+  "excluded_records": [
+    "BGR-NATO-AID-20261016",
+    "EUR-COUNCIL-20261015",
+    "EUR-ENERGY-CONCLUSIONS-20261015",
+    "EUR-UKR-COUNCIL-20261016",
+    "MDA-AIR-20261016",
+    "NATO-HYBRID-SYMP-20261015-16",
+    "ROU-WINETRADER-20261015",
+    "RUS-BALTIC-BOMBERS-20261016"
+  ],
+  "same_identity_updates": [
+    "GBR-RAIL-CROSSCOUNTRY-20261212",
+    "UKR-RUS-HOLIDAY-TRUCE-20261211",
+    "UKR-ENERGY-20261211"
+  ],
+  "map_reference": {
+    "edition_date": "2026-12-15",
+    "geometry": "Natural Earth 1:110m bundled low-resolution fixture; upstream release version not supplied",
+    "projection": "ETRS89-LAEA (EPSG:3035)",
+    "geometry_source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "nato_source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+    "nato_reviewed": "2026-12-14",
+    "crimea": "Neutral generalized hatch; internationally recognized Ukrainian territory, occupied by Russia; not a current operational-control map",
+    "crimea_source": "https://docs.un.org/en/A/RES/68/262",
+    "scale": "Approximate 500 km projected scale",
+    "markers": [
+      {
+        "n": 1,
+        "label": "UK rail disruptions and recovery",
+        "lon": -1.4,
+        "lat": 52.6,
+        "kind": "incident/status",
+        "ids": [
+          "GBR-BEVERLEY-RAIL-20261214",
+          "GBR-WINDSOR-RAIL-20261214",
+          "GBR-RAIL-CROSSCOUNTRY-20261212"
+        ]
+      },
+      {
+        "n": 2,
+        "label": "Ukraine electricity conditions / status",
+        "lon": 34.7,
+        "lat": 48.0,
+        "kind": "incident/status",
+        "ids": [
+          "UKR-ENERGY-20261211",
+          "UKR-DNIPRO-POWER-20261214"
+        ]
+      },
+      {
+        "n": 3,
+        "label": "Black Sea commercial maritime exposure, broad sea reference only",
+        "lon": 35.8,
+        "lat": 42.0,
+        "kind": "incident/status",
+        "ids": [
+          "TUR-LIDER-ILYAS-MARITIME-20261206",
+          "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+        ]
+      },
+      {
+        "n": 4,
+        "label": "UK/Poland sanctions and attributed historic cyber activity; broad Poland reference",
+        "lon": 21.8,
+        "lat": 51.0,
+        "kind": "strategic",
+        "ids": [
+          "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+          "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+        ]
+      },
+      {
+        "n": 5,
+        "label": "Gulf of Finland strategic-posture watch; nonadditive construction disclosure; no installation location",
+        "lon": 26.0,
+        "lat": 60.2,
+        "kind": "strategic",
+        "ids": [
+          "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214"
+        ]
+      },
+      {
+        "n": 6,
+        "label": "Sweden multinational cyber disclosure; previous-day unresolved onset",
+        "lon": 18.7,
+        "lat": 59.0,
+        "kind": "incident/status",
+        "ids": [
+          "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214"
+        ]
+      }
+    ],
+    "image_sha256": "1920e434378ed83ee7e2714d8c92594e086dcdc8e7fa7febd63f1b7f07cf30ba",
+    "image_bytes": 290577,
+    "classification": "Broad country or sea references, no exact asset locations, no incident frequency map"
+  },
+  "source_review_notes": {
+    "direct_reviewed": [
+      "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "https://www.rusi.org/news-and-comment/rusi-news/cds-warns-russian-pressure-ukraine-and-nato-2027-rusi-lecture",
+      "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+      "https://www.nationalrail.co.uk/disruptions/beverley-20261214/",
+      "https://www.nationalrail.co.uk/disruptions/windsor-eton-central-20261214/",
+      "https://www.nationalrail.co.uk/disruptions/xc-disruption-20261212/",
+      "https://m.aa.com.tr/en/turkiye/cargo-ship-reportedly-hit-by-drone-in-black-sea-drifts-off-turkiye-s-coast/4158376"
+    ],
+    "indexed_or_secondary": [
+      "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+      "https://www.haberdenizde.com/english-news/mira-and-aurelia-were-hit/",
+      "https://www.marinetraffic.com/en/maritime-news/15/maritime-security/2026/13481/ro-ro-cargo-vessel-and-container-ship-hit-by-drones-in-black",
+      "https://www.lloydslist.com/LL1159564/Two-Turkish-owned-ships-hit-by-drones-as-Black-Sea-attacks-escalate",
+      "https://partner-ship.org/war-risk-watch/register?theatre=black-sea",
+      "https://www.gazette.fi/articles/russia-builds-helipads-and-renovates-harbor-on-island-near-finland/",
+      "https://theins.org/en/news/300651"
+    ],
+    "limitations": [
+      {
+        "scope": "Country-by-country collection",
+        "what_was_not_assessed": "Full current census for Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Vatican City, and wider European approaches; also no exhaustive regional census in the selected countries.",
+        "reason": "Bounded early differential only; absence of newly identified record is not absence of event."
+      },
+      {
+        "scope": "Sector coverage",
+        "what_was_not_assessed": "Comprehensive current collection for water/wastewater, nuclear safety, telecommunications, banking/financial services, aviation, healthcare, manufacturing, food/agriculture, chemical/hazardous materials, commercial facilities/retail, emergency services and multi-sector/undetermined; limited sweeps in the remaining six sectors.",
+        "reason": "Selected material current-source review; all matrix rows retained but no comparable real-world rate."
+      },
+      {
+        "scope": "Black Sea maritime",
+        "what_was_not_assessed": "Exact Mira/Aurelia onset, independent operator or authority confirmation, event-unit separation, responsibility, full damage and cargo/crew outcomes; Lider Ilyas completed tow and final cargo outcome.",
+        "reason": "Trade and local authority-attributed reporting supports material exposure; explicit nonadditive disclosure for the two other named vessels pending precise fields."
+      },
+      {
+        "scope": "Russian posture and NATO border readiness",
+        "what_was_not_assessed": "Comprehensive T-90/T-90M and other armor movements, staffed formations, personnel, garrison/depot construction, ammunition/fuel/rail/medical logistics, air/missile/naval changes and Belarusian preparations across all northern/eastern/Black Sea approaches.",
+        "reason": "Bounded public-source search; no newly verified assigned combat-ready change; indexed Gulf of Finland reports have unresolved acquisition date and purpose."
+      },
+      {
+        "scope": "Current source access and historical provenance",
+        "what_was_not_assessed": "Direct original Polish MFA statement and indexed Russian construction articles; original Ukrainian electricity operator notice for December 15 schedule; no fresh universal recertification of all prior links or ancillary claims. 63 incidents remain NR.",
+        "reason": "Access and materiality limitations disclosed; supporting sources retained with original dates. No source-access failure treated as falsity."
+      }
+    ]
+  }
+}

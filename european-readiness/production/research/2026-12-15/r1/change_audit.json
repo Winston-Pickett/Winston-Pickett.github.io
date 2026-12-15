@@ -1,0 +1,382 @@
+{
+  "edition_date": "2026-12-15",
+  "research_cutoff": "2026-12-15T04:05:09.789428-05:00",
+  "bridge": {
+    "current_identities": 504,
+    "missing_ids": [],
+    "new_ids": [
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+      "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+    ],
+    "populations": {
+      "Incident": {
+        "additions": [
+          "GBR-BEVERLEY-RAIL-20261214",
+          "GBR-WINDSOR-RAIL-20261214",
+          "TUR-LIDER-ILYAS-MARITIME-20261206"
+        ],
+        "current": 183,
+        "exclusions": [
+          "MDA-AIR-20261016",
+          "ROU-WINETRADER-20261015"
+        ],
+        "previous": 182
+      },
+      "Readiness": {
+        "additions": [],
+        "current": 38,
+        "exclusions": [
+          "NATO-HYBRID-SYMP-20261015-16",
+          "RUS-BALTIC-BOMBERS-20261016"
+        ],
+        "previous": 40
+      },
+      "Strategic": {
+        "additions": [
+          "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+          "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214"
+        ],
+        "current": 128,
+        "exclusions": [
+          "BGR-NATO-AID-20261016",
+          "EUR-COUNCIL-20261015",
+          "EUR-ENERGY-CONCLUSIONS-20261015",
+          "EUR-UKR-COUNCIL-20261016"
+        ],
+        "previous": 130
+      }
+    },
+    "previous_edition": "2026-12-14",
+    "previous_identities": 497,
+    "retained_previous_ids": 497,
+    "transitions": [
+      {
+        "from": "Strategic",
+        "id": "BGR-NATO-AID-20261016",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "Strategic",
+        "id": "EUR-COUNCIL-20261015",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "Strategic",
+        "id": "EUR-ENERGY-CONCLUSIONS-20261015",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "Strategic",
+        "id": "EUR-UKR-COUNCIL-20261016",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "New identity",
+        "id": "GBR-BEVERLEY-RAIL-20261214",
+        "reason": "Historical discovery, distinct route notice after prior cutoff.",
+        "to": "Incident"
+      },
+      {
+        "from": "New identity",
+        "id": "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+        "reason": "Distinct official strategic assessment.",
+        "to": "Strategic"
+      },
+      {
+        "from": "New identity",
+        "id": "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+        "reason": "One strategic sanctions/attribution decision; not a new cyber incident.",
+        "to": "Strategic"
+      },
+      {
+        "from": "New identity",
+        "id": "GBR-WINDSOR-RAIL-20261214",
+        "reason": "Historical discovery, distinct operator notice and route.",
+        "to": "Incident"
+      },
+      {
+        "from": "Incident",
+        "id": "MDA-AIR-20261016",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "Readiness",
+        "id": "NATO-HYBRID-SYMP-20261015-16",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "Incident",
+        "id": "ROU-WINETRADER-20261015",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "Readiness",
+        "id": "RUS-BALTIC-BOMBERS-20261016",
+        "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "New identity",
+        "id": "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+        "reason": "Unresolved date and purpose; nonadditive posture watch.",
+        "to": "Nonadditive"
+      },
+      {
+        "from": "New identity",
+        "id": "TUR-LIDER-ILYAS-MARITIME-20261206",
+        "reason": "Historical discovery; distinct named vessel and material operational impairment.",
+        "to": "Incident"
+      },
+      {
+        "from": "New identity",
+        "id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+        "reason": "Material candidate; explicitly outside additive counts pending individual date/unit adjudication; do not hide reported damage.",
+        "to": "Nonadditive"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "id": "BGR-NATO-AID-20261016",
+      "previous": {
+        "eligibility": "dated",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+        "overlap_basis": ""
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "EUR-UKR-COUNCIL-20261016",
+      "previous": {
+        "eligibility": "dated",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Retained on cumulative dated evidence in the appropriate register; prior incomplete reopening was not a substantive exclusion basis.",
+        "overlap_basis": ""
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "MDA-AIR-20261016",
+      "previous": {
+        "eligibility": "dated",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+        "overlap_basis": ""
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "RUS-BALTIC-BOMBERS-20261016",
+      "previous": {
+        "eligibility": "dated",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Retained and reclassified from Strategic to Readiness on the documented action stage. Retained on cumulative dated evidence in the appropriate register; prior incomplete reopening was not a substantive exclusion basis.",
+        "overlap_basis": ""
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "EUR-ENERGY-CONCLUSIONS-20261015",
+      "previous": {
+        "eligibility": "overlap",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Retained due to specifically documented in-window activity/authorization; not new onset.",
+        "overlap_basis": "Council summit October 15–16; outcome documentation on October 16; topic-specific energy conclusions retained as prior separate policy output, not a new summit."
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "EUR-COUNCIL-20261015",
+      "previous": {
+        "eligibility": "overlap",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Retained due to specifically documented in-window activity/authorization; not new onset.",
+        "overlap_basis": "Council meeting and conclusions October 15–16; official October 16 outcome date supports overlap; related energy output not a second meeting."
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "NATO-HYBRID-SYMP-20261015-16",
+      "previous": {
+        "eligibility": "overlap",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Retained due to specifically documented in-window activity/authorization; not new onset.",
+        "overlap_basis": "NATO October 19 account confirms meeting occurred October 15–16; retained for October 16 activity, not a new exercise."
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "ROU-WINETRADER-20261015",
+      "previous": {
+        "eligibility": "overlap",
+        "release_disposition": "included",
+        "count_contribution": 1,
+        "release_reason": "Retained due to specifically documented in-window activity/authorization; not new onset.",
+        "overlap_basis": "Reuters October 16 reports resumed rescue/search operation on October 16 after distinct October 15 vessel incident; evidenced overlap."
+      },
+      "new": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0
+      },
+      "reason": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-BEVERLEY-RAIL-20261214",
+      "new": {
+        "eligibility": "dated",
+        "count_contribution": 1
+      },
+      "reason": "Historical discovery, distinct route notice after prior cutoff.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-WINDSOR-RAIL-20261214",
+      "new": {
+        "eligibility": "dated",
+        "count_contribution": 1
+      },
+      "reason": "Historical discovery, distinct operator notice and route.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+      "new": {
+        "eligibility": "dated",
+        "count_contribution": 1
+      },
+      "reason": "One strategic sanctions/attribution decision; not a new cyber incident.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-JIC-HYBRID-ASSESSMENT-20261214",
+      "new": {
+        "eligibility": "dated",
+        "count_contribution": 1
+      },
+      "reason": "Distinct official strategic assessment.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "new": {
+        "eligibility": "dated",
+        "count_contribution": 1
+      },
+      "reason": "Historical discovery; distinct named vessel and material operational impairment.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "new": {
+        "eligibility": "nonadditive_pending",
+        "count_contribution": 0
+      },
+      "reason": "Material candidate; explicitly outside additive counts pending individual date/unit adjudication; do not hide reported damage.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "new": {
+        "eligibility": "unknown onset disclosure",
+        "count_contribution": 0
+      },
+      "reason": "Unresolved date and purpose; nonadditive posture watch.",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "transition": "same identity update",
+      "prior": {
+        "release_finding": "National Rail confirmed reduced CrossCountry services owing to train crew shortages on December 12.",
+        "release_limitations": "Possible cancellations and shortened journeys are not realized counts; recovery and financial loss not yet established.",
+        "operational_state": "degraded"
+      },
+      "finding": "National Rail confirmed driver-shortage interruption ended December 15 at 00:02 UK local time.",
+      "limit": "Recovery only, not a new incident.",
+      "url": "https://www.nationalrail.co.uk/disruptions/xc-disruption-20261212/",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "transition": "same identity update",
+      "prior": {
+        "release_finding": "December 14 Reuters reports Russian Defence Ministry announcement of intended Western Christmas truce December 24–25 in addition to previously announced New Year and Orthodox Christmas pauses.",
+        "release_limitations": "An attributed prospective announcement; Ukrainian acceptance, actual compliance, implementation and business recovery not established.",
+        "operational_state": "announced"
+      },
+      "finding": "Ukraine president December 14 stated political-level agreement with U.S. representatives on three holiday ceasefire periods; military parameters unresolved.",
+      "limit": "No implemented ceasefire established.",
+      "url": "https://www.president.gov.ua/en/news/vdalosya-uzgoditi-pripinennya-vognyu-na-tri-periodi-rizdvo-n-107821",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    },
+    {
+      "id": "UKR-ENERGY-20261211",
+      "transition": "same identity update",
+      "prior": {
+        "release_finding": "Ukrenergo reporting reproduced by Ukrinform identifies renewed outages in Kyiv and nine regions after a new attack episode; emergency restrictions in Kharkiv and Dnipropetrovsk and industrial limits. Repair work is continuing. December 11 notice provides December 12 restrictions; actual December 12 realized duration and restoration unverified. December 14 Ministry of Energy reports residual interruptions in seven regions, nationwide scheduled restrictions in most regions, industrial limits and continuing repairs. Ministry weekly attack/damage statistics are aggregate, not individually deduplicated occurrences.",
+        "release_limitations": "Exact extent, onset of each constituent outage, restoration and losses unresolved. Do not add national aggregate or seven regions as independent incidents.",
+        "operational_state": "degraded"
+      },
+      "finding": "Secondary schedule compilation reports planned December 15 electricity restrictions in most regions.",
+      "limit": "Original operator notice not opened; scheduled restrictions are not evidence of realized outages or a new attack.",
+      "url": "https://ukrainenews.org/power-outages/",
+      "reviewed_at": "2026-12-15T09:03:26.087Z"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "EUROPE-20261215-MARITIME-DISPOSITION",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "materiality": "material",
+    "resolution": "Current material exposure included explicitly as reported damage and return toward Turkish waters for two named vessels, with nonadditive disposition pending exact initiating dates and event-unit separation. No asserted independent event count or attribution. Lider Ilyas historical record separately counted with attribution caveat. This resolves editorial disposition for the frozen draft, not the underlying uncertainty.",
+    "reviewer": "Europe editorial checkpoint review, 2026-12-15",
+    "evidence": [
+      "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+      "https://www.haberdenizde.com/english-news/mira-and-aurelia-were-hit/",
+      "https://www.marinetraffic.com/en/maritime-news/15/maritime-security/2026/13481/ro-ro-cargo-vessel-and-container-ship-hit-by-drones-in-black",
+      "https://www.lloydslist.com/LL1159564/Two-Turkish-owned-ships-hit-by-drones-as-Black-Sea-attacks-escalate",
+      "https://partner-ship.org/war-risk-watch/register?theatre=black-sea"
+    ]
+  },
+  {
+    "id": "EUROPE-20261215-SOURCE-ACCESS",
+    "kind": "optional_source",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Core supported UK sanctions action and UK official assessment are reported as such; secondary Ukrainian schedule is only planned restrictions; Gulf construction is explicitly nonadditive and not a verified deployment. No unsupported material claim is made on the inaccessible original pages.",
+    "reviewer": "Europe editorial checkpoint review, 2026-12-15",
+    "disclosure": "Original Polish statement, Ukrainian operator schedule and indexed Russian construction pages not directly reopened; retain attribution and source limitations.",
+    "next_action": "Reopen exact original statements when accessible; version material correction if included fact changes."
+  },
+  {
+    "id": "EUROPE-20261215-BOUNDED-COLLECTION",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Known material current reports reviewed and explicitly included/dispositioned. Other countries/sectors and historical claims not exhaustively rechecked; no comparable incident-rate or all-clear claim. No known material event silently omitted by this assessment.",
+    "reviewer": "Europe editorial checkpoint review, 2026-12-15",
+    "disclosure": "Detailed coverage gaps and record limitations in coverage input.",
+    "next_action": "Continue targeted evidence collection in next edition; material correction under approved revision policy."
+  }
+]

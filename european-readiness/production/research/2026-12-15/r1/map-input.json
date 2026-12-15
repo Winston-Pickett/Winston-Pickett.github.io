@@ -1,0 +1,81 @@
+{
+  "edition_date": "2026-12-15",
+  "geometry": "Natural Earth 1:110m bundled low-resolution fixture; upstream release version not supplied",
+  "projection": "ETRS89-LAEA (EPSG:3035)",
+  "geometry_source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+  "nato_source": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+  "nato_reviewed": "2026-12-14",
+  "crimea": "Neutral generalized hatch; internationally recognized Ukrainian territory, occupied by Russia; not a current operational-control map",
+  "crimea_source": "https://docs.un.org/en/A/RES/68/262",
+  "scale": "Approximate 500 km projected scale",
+  "markers": [
+    {
+      "n": 1,
+      "label": "UK rail disruptions and recovery",
+      "lon": -1.4,
+      "lat": 52.6,
+      "kind": "incident/status",
+      "ids": [
+        "GBR-BEVERLEY-RAIL-20261214",
+        "GBR-WINDSOR-RAIL-20261214",
+        "GBR-RAIL-CROSSCOUNTRY-20261212"
+      ]
+    },
+    {
+      "n": 2,
+      "label": "Ukraine electricity conditions / status",
+      "lon": 34.7,
+      "lat": 48.0,
+      "kind": "incident/status",
+      "ids": [
+        "UKR-ENERGY-20261211",
+        "UKR-DNIPRO-POWER-20261214"
+      ]
+    },
+    {
+      "n": 3,
+      "label": "Black Sea commercial maritime exposure, broad sea reference only",
+      "lon": 35.8,
+      "lat": 42.0,
+      "kind": "incident/status",
+      "ids": [
+        "TUR-LIDER-ILYAS-MARITIME-20261206",
+        "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213"
+      ]
+    },
+    {
+      "n": 4,
+      "label": "UK/Poland sanctions and attributed historic cyber activity; broad Poland reference",
+      "lon": 21.8,
+      "lat": 51.0,
+      "kind": "strategic",
+      "ids": [
+        "GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214",
+        "GBR-JIC-HYBRID-ASSESSMENT-20261214"
+      ]
+    },
+    {
+      "n": 5,
+      "label": "Gulf of Finland strategic-posture watch; nonadditive construction disclosure; no installation location",
+      "lon": 26.0,
+      "lat": 60.2,
+      "kind": "strategic",
+      "ids": [
+        "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214"
+      ]
+    },
+    {
+      "n": 6,
+      "label": "Sweden multinational cyber disclosure; previous-day unresolved onset",
+      "lon": 18.7,
+      "lat": 59.0,
+      "kind": "incident/status",
+      "ids": [
+        "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214"
+      ]
+    }
+  ],
+  "image_sha256": "1920e434378ed83ee7e2714d8c92594e086dcdc8e7fa7febd63f1b7f07cf30ba",
+  "image_bytes": 290577,
+  "classification": "Broad country or sea references, no exact asset locations, no incident frequency map"
+}

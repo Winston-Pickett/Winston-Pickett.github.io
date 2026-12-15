@@ -1,0 +1,1488 @@
+{
+  "status": "limited",
+  "native_collection_label": "NC",
+  "coverage_by_country": "Bounded targeted current review for United Kingdom, Ukraine, Poland, Türkiye/Black Sea, Russia and Finland/Gulf of Finland; historical EU and Sweden status retained. No complete country census.",
+  "coverage_by_sector": "All 18 matrix rows retained; targeted current review rail/road/logistics, maritime/shipping/ports, energy/electricity/fuel, information technology/data, government/public services, defence/military. No comprehensive current collection in other sectors.",
+  "disclosures": [
+    {
+      "scope": "Country-by-country collection",
+      "what_was_not_assessed": "Full current census for Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Vatican City, and wider European approaches; also no exhaustive regional census in the selected countries.",
+      "reason": "Bounded early differential only; absence of newly identified record is not absence of event."
+    },
+    {
+      "scope": "Sector coverage",
+      "what_was_not_assessed": "Comprehensive current collection for water/wastewater, nuclear safety, telecommunications, banking/financial services, aviation, healthcare, manufacturing, food/agriculture, chemical/hazardous materials, commercial facilities/retail, emergency services and multi-sector/undetermined; limited sweeps in the remaining six sectors.",
+      "reason": "Selected material current-source review; all matrix rows retained but no comparable real-world rate."
+    },
+    {
+      "scope": "Black Sea maritime",
+      "what_was_not_assessed": "Exact Mira/Aurelia onset, independent operator or authority confirmation, event-unit separation, responsibility, full damage and cargo/crew outcomes; Lider Ilyas completed tow and final cargo outcome.",
+      "reason": "Trade and local authority-attributed reporting supports material exposure; explicit nonadditive disclosure for the two other named vessels pending precise fields."
+    },
+    {
+      "scope": "Russian posture and NATO border readiness",
+      "what_was_not_assessed": "Comprehensive T-90/T-90M and other armor movements, staffed formations, personnel, garrison/depot construction, ammunition/fuel/rail/medical logistics, air/missile/naval changes and Belarusian preparations across all northern/eastern/Black Sea approaches.",
+      "reason": "Bounded public-source search; no newly verified assigned combat-ready change; indexed Gulf of Finland reports have unresolved acquisition date and purpose."
+    },
+    {
+      "scope": "Current source access and historical provenance",
+      "what_was_not_assessed": "Direct original Polish MFA statement and indexed Russian construction articles; original Ukrainian electricity operator notice for December 15 schedule; no fresh universal recertification of all prior links or ancillary claims. 63 incidents remain NR.",
+      "reason": "Access and materiality limitations disclosed; supporting sources retained with original dates. No source-access failure treated as falsity."
+    }
+  ],
+  "record_limitations": [
+    {
+      "record_id": "BGR-BLACKSEA-SHIPS-20261013",
+      "eligibility": "excluded historical",
+      "record_disposition": "Age-off at December 12 boundary; retained in audit history; no qualifying overlap established.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/bulgaria-expects-join-nato-anti-drone-initiative-this-month-says-minister-2026-10-14/"
+      ],
+      "what_remains_unestablished": "Vessel identity and final impacts not fully checked; attribution unresolved."
+    },
+    {
+      "record_id": "BGR-BLACKSEA-SHIPS-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Official October 14 departure from Bulgarian EEZ is last supported overlap; no later qualifying effect established.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/bulgaria-expects-join-nato-anti-drone-initiative-this-month-says-minister-2026-10-14/",
+        "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1221655-ministerstvo-na-otbranata-vvs-i-vms-izvarshiha-uspeshno-razuznavatelna-operatsi",
+        "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1224297-mts-korabat-able-napusna-balgarskata-izklyuchitelna-ikonomicheska-zona",
+        "https://www.bta.bg/en/news/bulgaria/1221490-fate-of-drone-damaged-ship-able-remains-uncertain-navy-commander-says",
+        "https://www.mtc.government.bg/bg/category/1/korabt-able-napusna-blgarskata-izklyuchitelna-ikonomicheska-zona"
+      ],
+      "what_remains_unestablished": "Direct retrieval of the BTA originals unsuccessful; substantive indexed source text recovered, consistent with retained prior evidence. No confirmed attribution or return to commercial service. No additional incident counted."
+    },
+    {
+      "record_id": "BGR-IAMD-PROC-20261007",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 7 cabinet proposal aged off. October 15 parliamentary approval is a distinct subsequent decision, separately staged and not a delivery.",
+      "source_urls": [
+        "https://sofiaglobe.com/2026/10/15/bulgarias-parliament-approves-purchase-of-five-more-german-iris-t-anti-aircraft-missile-systems/",
+        "https://government.bg/bg/prestsentar/zasedaniya-na-ms/dneven-red-na-zasedanie-na-ministerskiya-savet-na-07-10-2026-g"
+      ],
+      "what_remains_unestablished": "This record establishes a proposed acquisition and authorization process, not deployed systems or operational capability."
+    },
+    {
+      "record_id": "BGR-NATO-AID-20261016",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/bulgaria-seeks-nato-anti-drone-systems-says-defence-minister-2026-10-16/"
+      ],
+      "what_remains_unestablished": "Request is not an executed deployment."
+    },
+    {
+      "record_id": "BGR-NATO-COUNTERUAS-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/bulgaria-expects-join-nato-anti-drone-initiative-this-month-says-minister-2026-10-14/"
+      ],
+      "what_remains_unestablished": "No actual membership or equipment deployment established."
+    },
+    {
+      "record_id": "BGR-NATSEC-20261007",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 7 consultation aged off; no new operational overlap established.",
+      "source_urls": [
+        "https://www.bta.bg/en/news/1219856-russia-s-war-against-ukraine-has-led-to-significant-deterioration-in-black-sea-s"
+      ],
+      "what_remains_unestablished": "Retain the dated policy meeting; it is not an additional vessel attack or a resolution of perpetrator attribution."
+    },
+    {
+      "record_id": "DNK-PET-HYBRID-20261007",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 7 public allegation aged off; October 8 report update is not new action.",
+      "source_urls": [
+        "https://www.marketscreener.com/news/denmark-says-russia-has-conducted-sabotage-attacks-against-its-defense-firms-ce785ddedb81f327"
+      ],
+      "what_remains_unestablished": "Retain the public assessment, not multiple unnamed incidents. The updated wording is attempted sabotage, not verified successful attacks."
+    },
+    {
+      "record_id": "EST-ACTIVE-DEF-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last sourced actual implementation observation October 7, before new October 8 boundary; no later specific qualifying operational overlap established in this pass. Does not imply protective measures stopped.",
+      "source_urls": [
+        "https://news.err.ee/1610156476/ft-estonia-moving-troops-closer-to-russia-in-active-defense-push",
+        "https://www.stripes.com/theaters/europe/2026-10-07/estonia-russia-nato-defense-23080974.html"
+      ],
+      "what_remains_unestablished": "The policy began earlier; October 5 evidences ongoing implementation, not a new emergency mobilization or completed force expansion."
+    },
+    {
+      "record_id": "BAL-EU-RUS-GRAIN-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://valitsus.ee/en/news/estonia-latvia-and-lithuania-call-eu-ban-transit-russian-grain"
+      ],
+      "what_remains_unestablished": "Proposal, not EU-wide ban."
+    },
+    {
+      "record_id": "EU-UKR-FINANCE-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://ca.marketscreener.com/news/eu-seeks-to-raise-cash-for-ukraine-at-imf-and-g7-meetings-dombrovskis-says-ce785dd2dc8af121"
+      ],
+      "what_remains_unestablished": "Funding needs and negotiations are not new commitments, disbursements or delivered defence capability."
+    },
+    {
+      "record_id": "EU-MOBILITY-WG-20261002",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/meetings/mpo/2026/10/ad-hoc-working-party-on-military-mobility-%28371325%29/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "EU-KALLAS-HYBRID-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 5 assessment is a dated strategic document outside the new window.",
+      "source_urls": [
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/10/05/russia-puts-lives-at-risk-across-europe-with-hybrid-attacks-kallas-says"
+      ],
+      "what_remains_unestablished": "Retain the dated assessment; attribution of individual incidents remains case-specific and unproven by the speech itself."
+    },
+    {
+      "record_id": "EU-HYBRID-WG-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/meetings/mpo/2026/10/wp-on-hybrid-threats-%28370228%29/"
+      ],
+      "what_remains_unestablished": "Calendar entry only; actual meeting outcomes not established."
+    },
+    {
+      "record_id": "EU-BLACKSEA-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www.marketscreener.com/news/attacks-on-civilian-shipping-in-black-sea-are-unacceptable-eu-s-von-der-leyen-says-ce785dd8d080f523"
+      ],
+      "what_remains_unestablished": "The statement does not identify a verified perpetrator or create an additional maritime incident."
+    },
+    {
+      "record_id": "EU-CHEM-RENEW-20261012",
+      "eligibility": "excluded historical",
+      "record_disposition": "December 11 boundary: documented occurrence/action or evidenced overlap ends before October 13; no later qualifying effect established in retained evidence. Not a finding of resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/fr/press/press-releases/2026/10/12/chemical-weapons-council-renews-framework-for-restrictive-measures-and-individual-listings/"
+      ],
+      "what_remains_unestablished": "Policy action; individual legal applicability not reviewed."
+    },
+    {
+      "record_id": "EUR-ENERGY-CONCLUSIONS-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/meetings/european-council/2026/10/15/",
+        "https://www.consilium.europa.eu/en/meetings/european-council/2026/10/15-16/"
+      ],
+      "what_remains_unestablished": "This is the energy-policy topic, distinct from the Ukraine-support conclusions. It is not a new binding subsidy, energy loss or implemented procurement."
+    },
+    {
+      "record_id": "EU-RUS-LIST-20261007",
+      "eligibility": "excluded historical",
+      "record_disposition": "December 11 boundary: documented occurrence/action or evidenced overlap ends before October 13; no later qualifying effect established in retained evidence. Not a finding of resolution.",
+      "source_urls": [
+        "https://finance.ec.europa.eu/news/eu-adopts-largest-ever-package-listings-against-russia-2026-10-12_en",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/10/12/russia-s-war-of-aggression-against-ukraine-eu-agrees-largest-ever-package-of-listings-targeting-almost-1600-individuals-and-entities-in-russia-s-military-industrial-complex/"
+      ],
+      "what_remains_unestablished": "Oct 7 preliminary agreement not independently re-established; preserve earlier date as unverified negotiation stage."
+    },
+    {
+      "record_id": "EU-AGILE-20261012",
+      "eligibility": "excluded historical",
+      "record_disposition": "December 11 boundary: documented occurrence/action or evidenced overlap ends before October 13; no later qualifying effect established in retained evidence. Not a finding of resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/10/12/programme-for-agile-and-rapid-defence-innovation-council-gives-final-green-light/"
+      ],
+      "what_remains_unestablished": "Source-specific review supports the stated fact; additional claims not certified."
+    },
+    {
+      "record_id": "EUR-COUNCIL-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/meetings/european-council/2026/10/15/",
+        "https://www.consilium.europa.eu/en/meetings/european-council/2026/10/15-16/"
+      ],
+      "what_remains_unestablished": "Related to energy and Ukraine conclusion records."
+    },
+    {
+      "record_id": "EU-UKR-DISBURSE-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://defence-industry-space.ec.europa.eu/commission-disburses-eur286-billion-ukraine-drones-missiles-and-urgent-battlefield-needs-2026-10-27_en"
+      ],
+      "what_remains_unestablished": "No evidence every financed asset delivered."
+    },
+    {
+      "record_id": "EUR-UKR-COUNCIL-20261016",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/10/16/european-council-conclusions-15-and-16-october-2026/"
+      ],
+      "what_remains_unestablished": "Keep this distinct policy topic separate from energy conclusions. Adopted conclusions are not proof of completed national implementation or a NATO combat order."
+    },
+    {
+      "record_id": "EU-RUS-SANCTIONS-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/10/15/closing-loopholes-council-lists-individuals-and-entities-for-circumventing-eu-sanctions/"
+      ],
+      "what_remains_unestablished": "Legal annex not reopened."
+    },
+    {
+      "record_id": "EU-HYBRID-RENEW-20261008",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/10/08/russia-s-hybrid-activities-council-prolongs-restrictive-measures-until-october-2027/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026D2258"
+      ],
+      "what_remains_unestablished": "Not a fresh incident."
+    },
+    {
+      "record_id": "EU-DTEB-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://eda.europa.eu/news-and-events/news/2026/10/06/eda-calls-for-closer-testing-cooperation-to-support-defence-readiness"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "EU-UKR-ACCESSION-20261013",
+      "eligibility": "excluded historical",
+      "record_disposition": "Age-off at December 12 boundary; retained in audit history; no qualifying overlap established.",
+      "source_urls": [
+        "https://enlargement.ec.europa.eu/news/eu-opens-accession-negotiations-ukraine-internal-market-competitiveness-and-inclusive-growth-2026-10-13_en"
+      ],
+      "what_remains_unestablished": "Not accession itself."
+    },
+    {
+      "record_id": "EU-EVS-20260928",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.eda.europa.eu/news-and-events/news/2026/10/07/european-vigilant-shield--testing-joint-response-to-weaponised-drones"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "FRA-COLDCHAIN-CYBER-20261011",
+      "eligibility": "excluded historical",
+      "record_disposition": "December 11 boundary: documented occurrence/action or evidenced overlap ends before October 13; no later qualifying effect established in retained evidence. Not a finding of resolution.",
+      "source_urls": [
+        "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf"
+      ],
+      "what_remains_unestablished": "Government attribution assessment is not independent forensic corroboration; avoid duplicate retail victims."
+    },
+    {
+      "record_id": "FRA-M51-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www.defense.gouv.fr/dga/actualites/tir-dacceptation-dun-missile-m513-snle-vigilant?trk=public_post_comment-text"
+      ],
+      "what_remains_unestablished": "No alert-state change inferred."
+    },
+    {
+      "record_id": "DEU-BND-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 5 parliamentary assessment outside the new window.",
+      "source_urls": [
+        "https://www.streetinsider.com/Reuters/Germany%2Bat%2Brisk%2Bof%2Bviolent%2Bconflict%2Bwith%2BRussia%2C%2Bintel%2Bchief%2Bsays/27144848.html"
+      ],
+      "what_remains_unestablished": "The warning is an attributable assessment, not proof of a new specific attack or imminent NATO-Russia war."
+    },
+    {
+      "record_id": "DEU-SHADOW-20261012",
+      "eligibility": "excluded historical",
+      "record_disposition": "December 11 boundary: documented occurrence/action or evidenced overlap ends before October 13; no later qualifying effect established in retained evidence. Not a finding of resolution.",
+      "source_urls": [
+        "https://www.streetinsider.com/Reuters/Germany%2Bfaces%2B%22shadow%2Bwar%22%2Bthat%2Bgoes%2Bbeyond%2BCold%2BWar%2Bthreats%2C%2Binterior%2Bminister%2Bwarns/27173481.html"
+      ],
+      "what_remains_unestablished": "Claims about Russian responsibility remain attributed; no separate, precisely dated incident is counted from the general assessment."
+    },
+    {
+      "record_id": "DEU-NORDSTREAM-TRIAL-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://www.reutersconnect.com/item/ukrainian-ex-officer-stands-trial-in-germany-over-nord-stream-bombing/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMDA0NjE0MTAyMDI2UlAx",
+        "https://d2233.cms.socastsrm.com/2026/10/13/ukrainian-ex-officer-stands-trial-in-germany-over-nord-stream-bombing/"
+      ],
+      "what_remains_unestablished": "The case concerns the 2022 explosions; the trial is not a new pipeline attack, conviction or established state sponsorship."
+    },
+    {
+      "record_id": "EU-TECD-20260929",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.eda.europa.eu/news-and-events/events/2026/09/29/default-calendar/test---evaluation-community-days"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "NATO-DEU-1GNC-20261001",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.nato.int/en/news-and-events/articles/news/2026/10/01/nato-secretary-general-in-munster-keep-calm-carry-on-and-continue-support-for-ukraine"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "DEU-HYBRID-20261001",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/merz-warns-more-russian-hybrid-attacks-he-reaffirms-support-ukraine-2026-10-01/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "DEU-IEA-OIL-RELEASE-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.gulf-times.com/article/735322/international/ukeurope/germany-to-release-up-to-15mn-barrels-of-oil-under-g7-plan"
+      ],
+      "what_remains_unestablished": "The stated maximum and proposed sequence are not verified actual withdrawals, deliveries or market effects."
+    },
+    {
+      "record_id": "DEU-RUS-SANCTIONS-20261010",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.aol.com/articles/germany-sticks-russia-sanctions-trump-105818000.html"
+      ],
+      "what_remains_unestablished": "A ministerial position is not evidence that sanctions were lifted or that a new restrictive instrument entered force."
+    },
+    {
+      "record_id": "DEU-UKR-AID-20261004",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/germanys-merz-arrives-kyiv-finalize-drone-deal-release-aid-2026-10-04/",
+        "https://www.marketscreener.com/news/germany-s-merz-arrives-in-kyiv-to-the-sound-of-sirens-and-explosions-ce785ddbdc8aff22"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "DEU-GBR-RUS-SANCTIONS-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://whbl.com/2026/10/15/germanys-klingbeil-says-support-for-ukraine-comes-with-reform-expectations/"
+      ],
+      "what_remains_unestablished": "Replace unsupported inherited G20/Russian-assets/UK-shipping assertions. The source does not establish those claims; no new sanctions package is inferred."
+    },
+    {
+      "record_id": "JEF-MIN-20261002",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.gov.uk/government/news/joint-statement-from-defence-ministers-of-the-joint-expeditionary-force-02-october-2026"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "USA-ISL-ARCTIC-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://apnews.com/article/f3df30e44c47d88a87eddc60194f3a70",
+        "https://www.publicnow.com/view/636A4AA95548024B8C370D466C2762141044D365"
+      ],
+      "what_remains_unestablished": "The visit and public statements are supported. New basing rights, operational deployments or completed investment are not established. Direct original retrieval failed; indexed source-body recovery is documented."
+    },
+    {
+      "record_id": "LVA-IAMD-20260928",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.mod.gov.lv/lv/zinas/lielvarde-notiks-nato-mediju-diena-demonstres-gaisa-un-pretgaisa-aizsardzibas-spejas"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "LVA-NAMEJS-20260917",
+      "eligibility": "excluded historical",
+      "record_disposition": "Organizer-confirmed exercise ended October 8, before new boundary.",
+      "source_urls": [
+        "https://www.mod.gov.lv/en/news/2-september-8-october-comprehensive-national-defence-exercise-namejs-2026-will-take-place",
+        "https://www.mil.lv/lv/zinas/noslegusas-visaptverosas-valsts-aizsardzibas-macibas-namejs-2026"
+      ],
+      "what_remains_unestablished": "Source-specific review supports the stated fact; additional claims not certified."
+    },
+    {
+      "record_id": "LVA-ELECT-SEC-20260928",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://vdd.gov.lv/en/news/press-releases/vdd-implements-enhanced-measures-to-ensure-free-and-fair-saeima-elections"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "LVA-ELECT-RESULT-20261003",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/latvian-pm-track-lead-pro-ukraine-coalition-after-election-win-2026-10-04/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "LTU-VYTIS-20260926",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://lrv.lt/en/news/vycio-skliautas-2026-exercise-to-test-lithuanias-preparedness-for-mobilisation-teQz/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "LTU-ARTICLE137-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www3.lrs.lt/pls/inter/w5_sale_new.bals?p_bals_id=-60208&p_mark=&p_rus=2&p_var=1",
+        "https://www.delfi.lt/en/politics/proposal-to-amend-constitution-over-deployment-of-nuclear-weapons-passes-first-seimas-vote-120314930"
+      ],
+      "what_remains_unestablished": "A further constitutional vote was required; this record does not establish a completed amendment, nuclear deployment or new foreign base."
+    },
+    {
+      "record_id": "LTU-USBASE-20261005-06",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www.marketscreener.com/news/lithuania-says-it-would-pay-the-cost-if-us-establishes-military-base-ce785dd8df81fe27",
+        "https://www.defensenews.com/global/europe/2026/10/06/lithuania-says-it-would-pay-the-cost-if-us-establishes-military-base/"
+      ],
+      "what_remains_unestablished": "The proposal is not US acceptance, a completed basing agreement or newly deployed permanent forces."
+    },
+    {
+      "record_id": "LTU-VIL-AIR-20261003",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://lt72.lt/oro-pavojaus-atsaukimas-balta/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "MDA-UAS-20260930",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.army.md/en/press-releases/press-release"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "MDA-RESERVE-BALTI-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.army.md/en/press-releases/exercises-armed-forces-reservists-balti",
+        "https://presa.army.md/ro/post/exercitiile-cu-rezervistii-fortelor-armate-la-balti-s-au-incheiat-762"
+      ],
+      "what_remains_unestablished": "Completion not independently confirmed."
+    },
+    {
+      "record_id": "MDA-AIR-20261007",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying October 7 unauthorized overflight falls outside October 8 boundary. October 9 official retrospective report confirms date; no in-window continuing effect established.",
+      "source_urls": [
+        "https://www.army.md/ro/comunicate-de-presa/informeaza-25",
+        "https://www.army.md/en/press-releases/inform-27"
+      ],
+      "what_remains_unestablished": "Platform identity uncertain."
+    },
+    {
+      "record_id": "MDA-AIR-20261016",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.army.md/ro/comunicate-de-presa/sapte-incidente-de-incalcare-spatiului-aerian-al-republicii-moldova-perioada-10"
+      ],
+      "what_remains_unestablished": "Exclude the separately unreviewed crash detail from the published core. Do not claim a common operator or count the full October 10-16 bulletin as new events."
+    },
+    {
+      "record_id": "MDA-AIR-20261003",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.army.md/en/press-releases/clarification"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "MDA-FORCE-STRUCTURE-20261008",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 8 vote; no documented later implementation in the carried evidence.",
+      "source_urls": [
+        "https://radiomoldova.md/p/86816/"
+      ],
+      "what_remains_unestablished": "The classified contents, exact force strength and implementation remained undisclosed. This is not evidence of general mobilization."
+    },
+    {
+      "record_id": "MDA-DRONE-LAW-PROPOSAL-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.marketscreener.com/news/moldova-to-change-laws-to-produce-arms-for-itself-parliament-head-says-ce785ddcdb8cf227"
+      ],
+      "what_remains_unestablished": "The proposal was for national use by his account; it was not an enacted law, production line or delivered drone fleet."
+    },
+    {
+      "record_id": "MDA-PALANCA-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 5 border disruption and resumption precede October 6 boundary; no separate qualifying in-window effect established.",
+      "source_urls": [
+        "https://border.gov.md/index.php/incident-urma-atacurilor-rusiei-asupra-infrastructurii-ucrainene"
+      ],
+      "what_remains_unestablished": "Source-specific review supports the stated fact; additional claims not certified."
+    },
+    {
+      "record_id": "NATO-RISK-20260930",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.nato.int/en/news-and-events/events/transcripts/2026/09/30/remarks-by-nato-secretary-general-at-euronews-defence--space-summit"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "NATO-STEADFAST-NOON-ANN-20261008",
+      "eligibility": "excluded historical",
+      "record_disposition": "Record counts October 8 announcement, not the later exercise itself; actual later execution not established by reviewed announcement. Preserve scheduled activity as context.",
+      "source_urls": [
+        "https://www.nato.int/en/news-and-events/articles/news/2026/10/08/nato-holds-annual-nuclear-exercise-steadfast-noon"
+      ],
+      "what_remains_unestablished": "Actual completion not established; announcement is record unit."
+    },
+    {
+      "record_id": "NATO-SACEUR-WARSAW-20261012",
+      "eligibility": "excluded historical",
+      "record_disposition": "December 11 boundary: documented occurrence/action or evidenced overlap ends before October 13; no later qualifying effect established in retained evidence. Not a finding of resolution.",
+      "source_urls": [
+        "https://www.investing.com/news/world-news/nato-commander-grynkewich-warns-russia-attack-would-be-utterly-futile-4944147?trk=public_post_comment-text",
+        "https://www.investing.com/news/world-news/nato-general-sets-out-tough-military-response-to-any-foolish-russian-attack-4944765"
+      ],
+      "what_remains_unestablished": "A public theory of response is not a new attack order, Article 5 activation, deployment or nuclear alert."
+    },
+    {
+      "record_id": "NATO-HYBRID-SYMP-20261015-16",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.nato.int/en/news-and-events/articles/news/2026/10/19/nato-allies-and-partners-meet-in-bucharest-to-strengthen-response-to-russias-hybrid-activities"
+      ],
+      "what_remains_unestablished": "Not evidence of new attacks."
+    },
+    {
+      "record_id": "NATO-NSPA-UKR-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://mod.gov.ua/en/news/ukraine-nato-procurement-via-nspa",
+        "https://mod.gov.ua/news/ukraina-rozshyriuie-spivpratsiu-z-nato-novi-mozhlyvosti-dlia-oboronnykh-zakupivel-i-vyrobnykiv-opk"
+      ],
+      "what_remains_unestablished": "Framework establishes procurement access, not completed deliveries."
+    },
+    {
+      "record_id": "NLD-INTELIC-DRONE-TEST-20260930",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.reuters.com/business/autos-transportation/dutch-firm-uses-ai-help-drone-systems-talk-ukraines-battlefield-2026-10-08/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "POL-AIR-ROE-20260930",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/poland-to-set-quicker-air-defence-procedures-defence-minister-says"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "SWE-POL-PATRIOT-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www.government.se/press-releases/2026/10/swedish-air-defence-unit-to-nato-operations-in-poland/"
+      ],
+      "what_remains_unestablished": "Announcement only; actual December deployment not verified."
+    },
+    {
+      "record_id": "POL-EST-HYBRID-WARN-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://theprint.in/world/estonia-fears-russia-will-erode-western-support-for-ukraine-minister-says/3072974/",
+        "https://www.reutersconnect.com/item/estonia-fears-russia-will-erode-western-support-for-ukraine-says-minister/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBMDM4NzE1MTAyMDI2UlAx"
+      ],
+      "what_remains_unestablished": "The accompanying video dates interview footage to October 13. October 15 is the dated public report; no new attack or verified plot is established."
+    },
+    {
+      "record_id": "POL-PM-THREAT-20261011",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/10/11/poland-says-police-got-information-about-possible-attack-on-pm-and-defence-minister",
+        "https://malaysia.news.yahoo.com/poland-says-police-got-information-084800945.html"
+      ],
+      "what_remains_unestablished": "Update the inherited no-suspect wording. The arrest does not establish a realized attack, proven operational plot, motive or foreign sponsorship."
+    },
+    {
+      "record_id": "POL-NIF-WARSAW-20261013",
+      "eligibility": "excluded historical",
+      "record_disposition": "Age-off at December 12 boundary; retained in audit history; no qualifying overlap established.",
+      "source_urls": [
+        "https://www.nif.fund/news/nato-innovation-fund-deepens-presence-in-poland-to-accelerate-technology-adoption-across-central-and-eastern-europe/",
+        "https://www.marketscreener.com/news/nato-fund-targets-drone-defence-technologies-as-ukraine-reshapes-priorities-ce785ddddd89fe26"
+      ],
+      "what_remains_unestablished": "This financial and institutional development is not a military deployment, a specific procurement award or delivered equipment."
+    },
+    {
+      "record_id": "EU-OPEX-20260925",
+      "eligibility": "excluded historical",
+      "record_disposition": "Official exercise campaign ended October 14; no later qualifying effect established.",
+      "source_urls": [
+        "https://eda.europa.eu/news-and-events/news/2026/09/25/major-european-defence-experimentation-campaign-begins-in-portugal",
+        "https://www.eda.europa.eu/news-and-events/press-office/latest-press-releases/2026/10/14/eda-accelerates-defence-innovation-through-operational-experimentation-in-portugal"
+      ],
+      "what_remains_unestablished": "Source-specific review supports the stated fact; additional claims not certified."
+    },
+    {
+      "record_id": "ROU-YARAJ-20261014",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "October 16 Reuters article confirms towing but does not date towing to October 16; prior October 15 overlap no longer establishes qualifying activity on or after October 16. Hold nonadditively pending date-specific support; not verified resolution.",
+      "source_urls": [
+        "https://www.marketscreener.com/news/romania-resumes-search-for-seven-missing-sailors-from-drone-hit-ship-ce785cdadb89f124",
+        "https://www.investing.com/news/world-news/two-ships-ablaze-in-romanian-black-sea-waters-7-sailors-missing-4950911",
+        "https://militarnyi.com/en/news/unidentified-drone-strikes-yara-j-tanker-in-romanian-waters/",
+        "https://www.reuters.com/world/romania-resumes-search-seven-missing-sailors-drone-hit-ship-2026-10-16/"
+      ],
+      "what_remains_unestablished": "Attribution not independently established."
+    },
+    {
+      "record_id": "ROU-BLACKSEA-ROYAD-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 5 rescue and sinking precede October 6 boundary; later reporting alone is not an evidenced operational overlap.",
+      "source_urls": [
+        "https://www.mai.gov.ro/structurile-ministerului-afacerilor-interne-misiune-complexa-pentru-salvarea-echipajului-unei-nave-care-s-a-scufundat-in-marea-neagra/"
+      ],
+      "what_remains_unestablished": "Source-specific review supports the stated fact; additional claims not certified."
+    },
+    {
+      "record_id": "ROU-WINETRADER-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.marketscreener.com/news/romania-resumes-search-for-seven-missing-sailors-from-drone-hit-ship-ce785cdadb89f124"
+      ],
+      "what_remains_unestablished": "Search continuation is not a new onset."
+    },
+    {
+      "record_id": "ROU-DIGITAL-HUB-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.mapn.ro/cpresa/19434_Guvernul-a-aprobat-fundamentarea-investi%C8%9Biei-pentru-proiectul-%E2%80%9EHUB-de-servicii-MApN-%E2%80%93-Digital-HUB%E2%80%9D"
+      ],
+      "what_remains_unestablished": "No commissioning or completed infrastructure inferred."
+    },
+    {
+      "record_id": "ROU-MOBEX-20261005",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Exercise scheduled through October 12, actual activity last established October 7–9; no actual October 12 activity established in bounded recovery. Preserve as nonadditive pending overlap evidence.",
+      "source_urls": [
+        "https://www.mapn.ro/cpresa/19430_mobex-b-if-26",
+        "https://www.navy.ro/eveniment.php?id=2555",
+        "https://www.radioconstanta.ro/2026/10/09/mapn-atentie-circula-false-instiintari-despre-incorporarea-tinerilor-in-armata/"
+      ],
+      "what_remains_unestablished": "Training dates and actual completion separate; Oct 5 is document/initial exercise evidence."
+    },
+    {
+      "record_id": "ROU-AIR-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6883_Press-Release"
+      ],
+      "what_remains_unestablished": "No national-airspace intrusion reported."
+    },
+    {
+      "record_id": "ROU-AIR-20261005",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 5 protective alert precedes October 6 boundary; no documented continuing in-window action established.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6879_press-information"
+      ],
+      "what_remains_unestablished": "No intrusion; alert in window, prior detection time not precisely established."
+    },
+    {
+      "record_id": "ROU-AIR-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6880_press-release"
+      ],
+      "what_remains_unestablished": "No national-airspace incursion reported."
+    },
+    {
+      "record_id": "ROU-C130-TRANSFER-ANN-20261013",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://www.mapn.ro/cpresa/19436_Ceremonie-de-predare-primire-a-unei-aeronave-C-130H-Hercules%2C-%C3%AEn-Baza-90-Transport-Aerian",
+        "https://foto.agerpres.ro/ro/otopeni-baza-90-transport-aerian-otopeni-ceremonie-predare-primire-aeronave-c-130h-hercules/2971665"
+      ],
+      "what_remains_unestablished": "Physical ceremony evidenced; actual combat readiness, staffing and flight availability not established."
+    },
+    {
+      "record_id": "ROU-PLAURU-20261002",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6878_press-information"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "ROU-AIR-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "Romanian Ministry of Defence October 15 notice confirms alert ended that date; no October 16 overlap. Historical occurrence retained in audit only.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6887_Press-Release"
+      ],
+      "what_remains_unestablished": "No additional attribution inferred."
+    },
+    {
+      "record_id": "ROU-AIR-20261014-B",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6886_Press-Information"
+      ],
+      "what_remains_unestablished": "Do not merge solely because of shared reporting date."
+    },
+    {
+      "record_id": "ROU-AIR-20261014-A",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://english.mapn.ro/cpresa/6885_Press-Information"
+      ],
+      "what_remains_unestablished": "Do not merge solely because of shared reporting date."
+    },
+    {
+      "record_id": "ROU-TULCEA-AIR-20261010",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.mapn.ro/cpresa/19435_Informa%C8%9Bie-de-Pres%C4%83"
+      ],
+      "what_remains_unestablished": "Targets were outside Romanian airspace; no new confirmed Romanian attack."
+    },
+    {
+      "record_id": "RUS-UAS-CLAIM-20261117",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-SBER-DATA-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://meduza.io/en/news/2026/10/14/users-start-reporting-outages-in-sberbank-services-after-ukrainian-drone-attack-on-company-s-data-center",
+        "https://meduza.io/en/feature/2026/10/14/ukraine-strikes-a-sberbank-data-center-in-russia-meanwhile-kyiv-isn-t-getting-crucial-missile-warnings-from-the-u-s-and-spacex-is-restricting-starlink"
+      ],
+      "what_remains_unestablished": "Operator said services continued normally. User complaints do not prove the site caused all platform outages. Under-construction capacity and final damage remain uncertain. Operator acknowledgment supports a suspected kinetic attack; unrelated service complaints are not used to prove its downstream effects. Severity describes historical consequences, not current status."
+    },
+    {
+      "record_id": "RUS-BLACKSEA-AFRAMAX-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 6 occurrence, October 7 documented inspection/recovery; no qualifying effect on or after October 8 established in the bounded review. Age-off is not resolution.",
+      "source_urls": [
+        "https://www.streetinsider.com/Reuters/Russia%2Bsays%2Btanker%2Bcrew%2Brescued%2Bin%2BBlack%2BSea%2Bafter%2Battack%2Bset%2Bship%2Bablaze/27155415.html?classic=1",
+        "https://www.executiveship.com/press_2026.html"
+      ],
+      "what_remains_unestablished": "No final restoration to service established; perpetrator remains unresolved. Historical recovery not present-day status."
+    },
+    {
+      "record_id": "RUS-WESTERN-ASSET-ORDER-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://947thebeast.com/2026/10/16/russia-moves-on-more-european-firms-ahead-of-zelenskiys-appearance-at-eu-summit/"
+      ],
+      "what_remains_unestablished": "Reported legal action is supported. Corporate loss estimates, ultimate ownership, reversibility and ongoing operating effects are not independently resolved."
+    },
+    {
+      "record_id": "RUS-MOD-DRONES-20261110",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-YANDEX-KALUGA-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://ir.yandex/press-releases?id=2026-10-09&year=2026",
+        "https://www.marketscreener.com/news/russia-s-yandex-says-second-data-centre-was-hit-by-drone-attack-ce785ddfde81f426"
+      ],
+      "what_remains_unestablished": "Count the distinct Kaluga site event once, separate from Sasovo and Vladimir. Exact damaged-module count and full service consequences remain bounded. Operator acknowledgment supports suspected kinetic cause; exact damaged-module count and actor attribution remain bounded. Severity describes historical consequences, not current status."
+    },
+    {
+      "record_id": "RUS-T90M-STORAGE-20261003",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://istories.media/news/2026/10/17/rossiya-nakaplivaet-novuyu-tehniku-na-bazah-hraneniya-v-tom-chisle-u-granits-nato/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "RUS-FRA-M51-RESP-20261007",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 7 diplomatic response aged off; publication or recheck date does not reset it.",
+      "source_urls": [
+        "https://www.aol.com/articles/kremlin-says-frances-test-nuclear-113121000.html"
+      ],
+      "what_remains_unestablished": "Count the Russian response only. Do not infer a nuclear-alert change or count the French test again."
+    },
+    {
+      "record_id": "RUS-LTU-WARN-20261006",
+      "eligibility": "excluded historical",
+      "record_disposition": "Underlying dated action ended before October 7 boundary; no qualifying in-window implementation or effect established by this record. Preserve identity and original evidence; age-off is not resolution.",
+      "source_urls": [
+        "https://www.themoscowtimes.com/2026/10/06/kremlin-warns-lithuania-lifting-nuclear-arms-ban-risks-escalation-a93891"
+      ],
+      "what_remains_unestablished": "No nuclear weapon deployment, completed constitutional change or constructed base is established by this statement."
+    },
+    {
+      "record_id": "RUS-CYBER-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://www.aol.com/articles/putin-convenes-top-russian-officials-102654000.html"
+      ],
+      "what_remains_unestablished": "The announcement does not establish an implemented order, a new cyberattack or causation of earlier outages."
+    },
+    {
+      "record_id": "RUS-DRONES-CLAIM-20261112",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russia-ukraine-exchange-attacks-capitals-us-envoys-head-moscow-2026-11-12/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-UAS-CLAIM-20261116",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/ukraine-launches-biggest-drone-attack-russia-since-war-began-defence-ministry-2026-11-16/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-DRONE-CLAIM-20261128",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/russia-says-it-downed-1246-ukrainian-drones-overnight-2026-11-28/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-FSB-SWE-ARREST-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://amp.dw.com/en/russia-arrests-swedish-national-claims-hes-ukraine-fighter/a-79671942"
+      ],
+      "what_remains_unestablished": "E3 supports the announcement. The alleged sabotage role and claimed confession remain attributed, unsubstantiated allegations; no attempted attack is added."
+    },
+    {
+      "record_id": "RUS-AIR-CLAIM-20261030",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/aid-convoy-sets-off-russian-held-town-oleshky-ukraine-izvestia-says-2026-10-30/",
+        "https://apnews.com/article/russia-ukraine-oleshky-ceasefire-1eb633aee4d33b3845a72053d7f6346c"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-KAMENSKY-STRIKE-CLAIM-20261101",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russian-strikes-cut-power-thousands-ukraine-drones-damage-russian-facility-2026-11-01/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-YANDEX-20261008",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russias-yandex-says-unclear-whether-data-centre-can-be-restored-after-drone-2026-10-08/",
+        "https://ir.yandex/press-releases?id=2026-10-09&year=2026"
+      ],
+      "what_remains_unestablished": "Retain event date October 8 with preceding-night qualifier. Exact server/supercomputer loss and final restoration remain unverified. The affected operator identifies an attack; exact weapon, attacker and equipment-loss claims are not independently verified. Severity describes historical consequences, not current status."
+    },
+    {
+      "record_id": "RUS-CENTER26-20261002",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://apnews.com/article/russia-putin-military-drills-chebarkul-china-135efde9d1f078bd2bd14b5d1e072711"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "RUS-VALDAI-NUC-20261001",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-putin-europe-nuclear-weapons-aff3356bf202ba72507f02fd1fafcede"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "RUS-YANDEX-VLADIMIR-20261011",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.aol.com/articles/russias-yandex-says-data-centre-073846000.html",
+        "https://kyivindependent.com/third-yandex-data-center-in-russia-shut-down-following-reported-drone-attack/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "what_remains_unestablished": "Third separate dated site episode; no injuries reported. Do not infer unrecoverable data loss or present-day outage without separate evidence. Operator acknowledgment supports suspected kinetic attack; independent perpetrator proof and final restoration are absent. Severity describes historical consequences, not current status."
+    },
+    {
+      "record_id": "UKR-RUS-YEYSK-CLAIM-20261130",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-energy-attacks-8cc882d6e15214e161dbd3990936a6f3"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-BALTIC-BOMBERS-20261016",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 17 rolling boundary: last documented qualifying event or effect falls on or before October 16. No subsequent in-window effect established in bounded review. Original identity and history preserved; exclusion is not resolution.",
+      "source_urls": [
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/10/16/russia-says-strategic-bombers-made-planned-flight-over-baltic-sea-interfax-reports"
+      ],
+      "what_remains_unestablished": "This attributed exercise/readiness flight is not a hostile incursion. No independent flight track or evidence of nuclear weapons aboard was reviewed."
+    },
+    {
+      "record_id": "CSTO-INTERACTION-20260927",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://odkb-csto.org/news/news_odkb/v-rossiyskoy-federatsii-zavershilas-aktivnaya-faza-ucheniy-odkb-vzaimodeystvie-2026-poisk-2026-eshel/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "RUS-BLACKSEA-SHIP-CLAIM-20261103",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-it-struck-ukrainian-electricity-grid-facilities-massive-overnight-2026-11-03/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "RUS-USA-CALL-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://www.aol.com/articles/neither-putin-nor-trump-wanted-131512000.html"
+      ],
+      "what_remains_unestablished": "Retain one diplomatic interaction. Descriptions of private discussion are attributed; the call alone does not prove fuel deliveries or an implemented peace agreement."
+    },
+    {
+      "record_id": "ESP-USA-ROTA-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "Dated occurrence or previously evidenced operational interval ends before October 15; no record-specific qualifying later effect established in bounded review. Retain identity; age-off is not resolution.",
+      "source_urls": [
+        "https://www.dvidshub.net/news/576872/uss-john-basilone-arrives-new-homeport-rota-spain",
+        "https://www.eucom.mil/article/44302/uss-john-basilone-arrives-at-new-homeport-in-rota-spain"
+      ],
+      "what_remains_unestablished": "Routine posture, not an emergency mobilization."
+    },
+    {
+      "record_id": "UKR-CHORNOMORSK-VESSELS-20261025",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Nonadditive attributed claim: no identified vessel, affected-party/operator account or independent physical effect recovered.",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-it-hit-cargo-vessel-ukrainian-logistic-hubs-overnight-2026-10-25/",
+        "https://gcaptain.com/russia-says-it-hit-two-cargo-vessels-and-ukrainian-logistics-hubs/"
+      ],
+      "what_remains_unestablished": "No vessel identity, affected-party/operator account, or independent physical effect recovered. Keep the stable ID as nonadditive attributed claim; do not count the ministry's claimed hits as proven incidents. Remain nonadditive because the core claimed event is not adequately established; no causal assignment is certified. Severity describes historical consequences, not current status."
+    },
+    {
+      "record_id": "UKR-ENERGY-OUTAGES-20261117",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "UKR-KHARKIV-LOGISTICS-20261025",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-it-hit-cargo-vessel-ukrainian-logistic-hubs-overnight-2026-10-25/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "UKR-POWER-CLAIMS-20261109",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://apnews.com/article/russia-ukraine-war-talks-trump-514ff90fc04fae340898967e6655151c"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "UKR-ENERGY-STATUS-20261128",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://unn.ua/en/news/emergency-power-outages-in-the-kyiv-region-the-dnipropetrovsk-region-is-operating-under-individual-schedules",
+        "https://unn.ua/en/news/on-november-28-schedules-will-be-in-effect-in-ukraine-how-long-you-will-have-to-sit-without-electricity"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "UKR-ENERGY-WATER-20261104",
+      "eligibility": "linked follow-up (nonadditive)",
+      "record_disposition": "Nonadditive follow-up to UKR-ENERGY-20261103: the recovered operator evidence documents November 4 consequences and restoration of the November 3 attack, without establishing a distinct new initiating event.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russia-hits-power-stations-ukraines-regions-kyiv-zhytomyr-2026-11-04/",
+        "https://www.pravda.com.ua/eng/news/2026/11/04/8061208/",
+        "https://unn.ua/en/news/what-is-the-situation-with-electricity-and-water-in-kyiv-morning-update",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-5-2026/"
+      ],
+      "what_remains_unestablished": "Preserve all November 4 narrative and links as a material update. Do not invent a separate new-onset count from its publication date; additional November 4 attacks would require distinct evidence."
+    },
+    {
+      "record_id": "UKR-STARLINK-RESTORE-20261024",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://mod.gov.ua/news/sistemi-monitoringu-ministerstva-oboroni-ukrayini-oficzijno-fiksuyut-vidnovlennya-shvidkosti-roboti-starlink-starshield",
+        "https://www.reuters.com/world/europe/ukraine-says-starlink-starshield-operating-400-kph-after-week-throttling-2026-10-24/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "UKR-ENERGY-STATUS-20261124",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1241389.html",
+        "https://www.pravda.com.ua/eng/news/2026/11/24/8064361/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "UKR-STARLINK-20261014",
+      "eligibility": "unknown onset disclosure",
+      "record_disposition": "Existing nonadditive: unknown onset disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/business/media-telecom/ukraine-accuses-spacex-crippling-drone-missions-ties-with-us-worsen-2026-10-14/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unknown onset disclosure."
+    },
+    {
+      "record_id": "UKR-ENERGY-STATUS-20261126",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://en.interfax.com.ua/news/general/1242698-amp.html"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "UKR-ENERGY-STATUS-20261127",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://unn.ua/en/news/the-electricity-situation-by-region-where-it-is-most-difficult"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "UKR-RUS-ENERGY-RECIP-20261011",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://ca.marketscreener.com/news/ukraine-will-halt-strikes-on-refineries-if-russia-stops-energy-attacks-zelenskiy-says-ce785ddcdc88ff24"
+      ],
+      "what_remains_unestablished": "Count the conditional Ukrainian position. It does not establish a reciprocal agreement or observed cessation of strikes."
+    },
+    {
+      "record_id": "UKR-ENERGY-20261014",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 planned restrictions attributable to cumulative attacks, not specifically isolated to October 14 episode; no record-specific later realized effect established. Retain historical identity.",
+      "source_urls": [
+        "https://www.aol.ca/articles/russian-strikes-kill-one-hit-041449000.html",
+        "https://www.ukrinform.net/amp/rubric-economy/4174487-power-outage-schedules-to-be-in-effect-in-some-regions-of-ukraine-on-thursday.html"
+      ],
+      "what_remains_unestablished": "Keep October 14 distinct from the preceding October 13 attack; exact 30-facility and population totals remain official estimates, not audited losses. Hours-long strikes and dated on-scene evidence establish malicious kinetic action; exact targets and weapon totals remain attributed. Severity describes historical consequences, not current status."
+    },
+    {
+      "record_id": "UKR-RUS-SU34-CLAIM-20261029",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-we-have-intelligence-new-russian-ballistic-missile-strikes-2026-10-29/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "UKR-BLACKSEA-SHIPS-20261108",
+      "eligibility": "unverified disclosure",
+      "record_disposition": "Existing nonadditive: unverified disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/russia-says-hit-power-substations-ukraine-three-ships-black-sea-2026-11-08/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unverified disclosure."
+    },
+    {
+      "record_id": "UKR-ZAKARPATTIA-UAS-20261117",
+      "eligibility": "linked follow-up (nonadditive)",
+      "record_disposition": "Nonadditive attributed background to the already counted Hungary-Ukraine rail restriction. No separately established damage occurrence justifies a second count for the same operational episode.",
+      "source_urls": [
+        "https://www.reuters.com/world/railway-traffic-between-hungary-ukraine-suspended-after-russian-drone-attack-2026-11-17/"
+      ],
+      "what_remains_unestablished": "Keep the alleged drone location and attribution qualified. Preserve the identity and original provenance without adding another incident for the same rail disruption."
+    },
+    {
+      "record_id": "UKR-ZNPP-REPAIRTRUCE-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://www.aol.com/articles/russias-rosatom-says-truce-place-111418000.html"
+      ],
+      "what_remains_unestablished": "This supports the announcement and stated purpose. It does not independently verify ceasefire compliance, completed repairs or restored redundancy."
+    },
+    {
+      "record_id": "GBR-MI5-HYBRID-20261013",
+      "eligibility": "excluded historical",
+      "record_disposition": "Age-off at December 12 boundary; retained in audit history; no qualifying overlap established.",
+      "source_urls": [
+        "https://www.mi5.gov.uk/mi5-director-general-delivers-annual-threat-update?adhoc_referrer=559503848"
+      ],
+      "what_remains_unestablished": "Assessment not independent verification of each underlying incident."
+    },
+    {
+      "record_id": "GBR-RUS-SANCTIONS-20261008",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 8 package designation decision; no separately evidenced in-window implementation event in this record. Preserve as continuing legal context, not fresh strategic decision.",
+      "source_urls": [
+        "https://www.gov.uk/government/news/new-uk-sanctions-hit-the-money-oil-and-supply-chains-fuelling-russias-war?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://assets.publishing.service.gov.uk/media/6ac767c6e8ef5609e7c93369/Sanctions_Notice__Russia__8_October_2026.pdf#page=1"
+      ],
+      "what_remains_unestablished": "The notice establishes official designations; the government's allegations remain attributed and military deployments are not implied."
+    },
+    {
+      "record_id": "GBR-USA-RUS-POLICY-20261010",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.gov.uk/government/news/uk-government-response-to-agreement-between-us-and-russia-9-october"
+      ],
+      "what_remains_unestablished": "Not independent verification of implementation."
+    },
+    {
+      "record_id": "GBR-UKR-CALL-20261010",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.gov.uk/government/news/pm-call-with-president-volodymyr-zelenskyy-of-ukraine-10-october-2026"
+      ],
+      "what_remains_unestablished": "No enacted agreement established."
+    },
+    {
+      "record_id": "USA-GBR-B1-20261004",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.reuters.com/world/uk/us-removes-b-1-bombers-uk-base-amid-security-concerns-2026-10-04/",
+        "https://www.stripes.com/branches/air_force/2026-10-05/us-bombers-uk-iran-23059876.html"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "GBR-MOLESWORTH-20261008",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 7–8 security occurrence; investigation is not evidence of operational overlap after October 8.",
+      "source_urls": [
+        "https://www.stripes.com/theaters/europe/2026-10-08/2-arrested-us-operated-base-britain-23094344.html",
+        "https://www.aol.com/articles/uk-counter-terror-police-investigating-145151000.html"
+      ],
+      "what_remains_unestablished": "The breach is an actual security event. National-security suspicions do not prove hostile motive, foreign-state direction, explosives or a Fairford connection."
+    },
+    {
+      "record_id": "GBR-RUS-SANCTIONS-20261001",
+      "eligibility": "excluded historical",
+      "record_disposition": "Existing nonadditive: excluded historical.",
+      "source_urls": [
+        "https://www.gov.uk/government/news/new-uk-sanctions-target-kremlin-war-chest-propagandists-and-torturers"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: excluded historical."
+    },
+    {
+      "record_id": "GBR-CHORNOBYL-FUND-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://www.gov.uk/government/news/britain-funds-critical-repairs-to-chornobyl-nuclear-power-plant-damaged-by-russian-drone-attack"
+      ],
+      "what_remains_unestablished": "No completed repairs established."
+    },
+    {
+      "record_id": "USA-UKR-ENERGY-DEMAND-20261010",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.rferl.org/a/ukraine-russia-drone-attack-zaporizhzhya-kyiv/33874079.html"
+      ],
+      "what_remains_unestablished": "Count the public demand. No legal order, Ukrainian compliance or causal economic effect is established."
+    },
+    {
+      "record_id": "USA-RUS-DIESEL-GL135-20261009",
+      "eligibility": "excluded historical",
+      "record_disposition": "Last supported dated occurrence or implementation falls before October 10; no distinct qualifying operational effect within new window established in retained evidence. Age-off is not resolution. Prior legal authorities or status may remain context.",
+      "source_urls": [
+        "https://ofac.treasury.gov/recent-actions/20261009_33"
+      ],
+      "what_remains_unestablished": "No shipment or commercial realization inferred."
+    },
+    {
+      "record_id": "USA-ENERGY-TRUCE-20261011",
+      "eligibility": "excluded historical",
+      "record_disposition": "Reviewed event date falls before October 12; no documented qualifying effect in new window.",
+      "source_urls": [
+        "https://www.rferl.org/amp/europe-backs-zelenskyy-trump-russia-diesel-deal-drone-strikes/33874495.html"
+      ],
+      "what_remains_unestablished": "Count the announcement, not an implemented or observed truce. It is distinct from the earlier Ukrainian conditional offer under UKR-RUS-ENERGY-RECIP-20261011."
+    },
+    {
+      "record_id": "UKR-DTEK-WEB-DISCLOSURE-20261202",
+      "eligibility": "unknown onset disclosure",
+      "record_disposition": "Existing nonadditive: unknown onset disclosure.",
+      "source_urls": [
+        "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: unknown onset disclosure."
+    },
+    {
+      "record_id": "UKR-ENERGY-STATUS-20261202",
+      "eligibility": "status observation",
+      "record_disposition": "Existing nonadditive: status observation.",
+      "source_urls": [
+        "https://unn.ua/en/news/8-regions-are-partially-without-power-emergency-outages-have-been-expanded-where-the-situation-is-most-difficult"
+      ],
+      "what_remains_unestablished": "Existing nonadditive: status observation."
+    },
+    {
+      "record_id": "FRA-TWILIO-BOUYGUES-SMS-20261204",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Reported issue; qualifying actual disruption not established sufficiently for additive count.",
+      "source_urls": [
+        "https://twilio.statuspage.io/incidents/yj5rhgrbppbq"
+      ],
+      "what_remains_unestablished": "Actual affected customer counts, material service consequences, exact onset and resolution unestablished; hold nonadditive pending actual qualifying impact."
+    },
+    {
+      "record_id": "BGR-IAMD-APPROVAL-20261015",
+      "eligibility": "excluded historical",
+      "record_disposition": "October 15 underlying event/decision before new October 16 boundary; no separately evidenced in-window qualifying operational effect in bounded review. Prior identity and source provenance preserved; age-off does not mean resolution.",
+      "source_urls": [
+        "https://www.bta.bg/en/news/bulgaria/1225231-parliament-approves-project-for-five-more-air-defence-systems"
+      ],
+      "what_remains_unestablished": "Approval does not establish actual procurement execution, deliveries or operational capability; not a December 6 event."
+    },
+    {
+      "record_id": "UKR-KROPYVNYTSKYI-COMMERCIAL-20261206-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Core occurrence date or additive relationship insufficiently established; retain separately.",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-ato/4192205-commercial-premises-damaged-in-russian-strike-on-kropyvnytskyi.html"
+      ],
+      "what_remains_unestablished": "Publication date is established but exact occurrence date and separation from existing energy/commercial attack records are not established from accessible report; no additive count."
+    },
+    {
+      "record_id": "UKR-DTEK-THERMAL-20261205-06-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Underlying date or parent-event distinction not sufficiently established for additive treatment.",
+      "source_urls": [
+        "https://dtek.com/en/media-center/news/russia-strikes-dtek-thermal-power-plant-in-multiple-waves-injuring-energy-worker-repairing-damaged-equipment/",
+        "https://www.ukrinform.net/amp/rubric-economy/4192336-russian-forces-attack-dtek-thermal-power-plant-employee-injured.html"
+      ],
+      "what_remains_unestablished": "Original and Ukrinform direct retrieval unsuccessful; overlap with existing December 5 national energy record cannot yet be excluded. No additional incident counted or precise location mapped."
+    },
+    {
+      "record_id": "EU-PEACE-FRAMEWORK-20261206-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Underlying date or parent-event distinction not sufficiently established for additive treatment.",
+      "source_urls": [
+        "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+        "https://english.nv.ua/nation/europe-agrees-on-peace-talk-framework-offering-russia-conditional-sanctions-relief-50665711.html"
+      ],
+      "what_remains_unestablished": "Original Politico blocked. Secondary accounts share one underlying source. Actual agreement date, Russian acceptance, legal adoption and implementation unverified; not a change to sanctions compliance or a new incident."
+    },
+    {
+      "record_id": "USA-EUROPE-FUNDING-DRAFT-DISCLOSURE-20261208",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Conditional draft; implementation and underlying documentary date not established.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/"
+      ],
+      "what_remains_unestablished": "Unsigned draft, no implemented withdrawal or aid suspension established, and exact document date not established. Keep outside additive totals until underlying documentary date and disposition support inclusion."
+    },
+    {
+      "record_id": "NLD-HSL-STRANDED-20261209-LATER-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Nonadditive until distinct material occurrence established.",
+      "source_urls": [
+        "https://www.rijdendetreinen.nl/en/disruptions/70282-december-9-2026-stranded-train-rotterdam-breda"
+      ],
+      "what_remains_unestablished": "Independent event identity and material business relevance not established; do not count again."
+    },
+    {
+      "record_id": "GBR-ALEXANDRA-SIGNAL-20261210-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Nonadditive candidate; avoid duplicate London corridor count.",
+      "source_urls": [
+        "https://www.nationalrail.co.uk/disruptions/alexandra-palace-20261210/"
+      ],
+      "what_remains_unestablished": "Potential overlap with London electricity interruption and distinct material effect require adjudication."
+    },
+    {
+      "record_id": "FRA-DEU-RAIL-20261209-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Nonadditive pending source recovery.",
+      "source_urls": [
+        "https://transport.data.gouv.fr/resources/83196?locale=fr"
+      ],
+      "what_remains_unestablished": "Original dynamic December 9 service alert not preserved in this recovery; date, actual impact and duplicate distinction not recertified."
+    },
+    {
+      "record_id": "DEU-POL-ROU-RADAR-TALKS-20261211-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Nonadditive pending evidence of implemented action or distinct occurrence.",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/germany-talks-deploy-anti-ballistic-radars-natos-eastern-flank-source-says-2026-12-11/"
+      ],
+      "what_remains_unestablished": "No official implementation, contract or assigned deployment verified; preserve as nonadditive proposal. Not evidence of Russian force posture."
+    },
+    {
+      "record_id": "RUS-BALTIC-PORT-FIRE-20261211-CAND",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Nonadditive pending evidence of implemented action or distinct occurrence.",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/"
+      ],
+      "what_remains_unestablished": "Reuters could not independently confirm report; actual commercial service effects and distinct occurrence not established. Nonadditive pending verification."
+    },
+    {
+      "record_id": "POL-LOT-CLAIMS-CYBER-DISCLOSURE-20261212",
+      "eligibility": "unknown onset disclosure",
+      "record_disposition": "Core occurrence reported, but onset/eligibility or event separation unresolved. Nonadditive pending.",
+      "source_urls": [
+        "https://www.reuters.com/legal/litigation/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says-2026-12-12/",
+        "https://www.polskieradio.pl/395/7786/Artykul/3763030%2Cpolish-airline-lot-hit-by-data-breach"
+      ],
+      "what_remains_unestablished": "Onset or dated effect not established; do not use disclosure date as verified onset. Distinct provider from APEXX; affected count and impact unresolved."
+    },
+    {
+      "record_id": "UKR-WEATHER-POWER-DISCLOSURE-20261213",
+      "eligibility": "unknown onset disclosure",
+      "record_disposition": "Core occurrence reported, but onset/eligibility or event separation unresolved. Nonadditive pending.",
+      "source_urls": [
+        "https://www.ukrinform.net/rubric-economy/4194735-russian-attacks-cause-power-outages-in-nine-ukrainian-regions.html",
+        "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+        "https://www.kmu.gov.ua/news/komentar-zastupnyka-ministra-enerhetyky-ukrainy-artema-nekrasova-shchodo-operatyvnoi-sytuatsii-v-enerhosystemi-stanom-na-14-hrudnia"
+      ],
+      "what_remains_unestablished": "Unknown onset and regional grouping; no inference that changing footprint reflects full restoration or separate incidents."
+    },
+    {
+      "record_id": "SWE-ATLAS-COPCO-CYBER-DISCLOSURE-20261214",
+      "eligibility": "unknown onset disclosure",
+      "record_disposition": "Underlying onset/eligibility or separation not established; disclosure only",
+      "source_urls": [
+        "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
+      ],
+      "what_remains_unestablished": "Disclosure dated December 14; attack mechanism, onset, production effects, data exposure and recovery unverified. Nonadditive until underlying occurrence eligibility is determined."
+    },
+    {
+      "record_id": "GBR-PURLEY-RAIL-CANDIDATE-20261214",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Underlying onset/eligibility or separation not established; disclosure only",
+      "source_urls": [
+        "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261214/"
+      ],
+      "what_remains_unestablished": "Specific initiating cause, separable operational consequences and event boundary require adjudication. No additive count."
+    },
+    {
+      "record_id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "eligibility": "nonadditive_pending",
+      "record_disposition": "Material candidate; explicitly outside additive counts pending individual date/unit adjudication; do not hide reported damage.",
+      "source_urls": [
+        "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+        "https://www.haberdenizde.com/english-news/mira-and-aurelia-were-hit/",
+        "https://www.marinetraffic.com/en/maritime-news/15/maritime-security/2026/13481/ro-ro-cargo-vessel-and-container-ship-hit-by-drones-in-black",
+        "https://www.lloydslist.com/LL1159564/Two-Turkish-owned-ships-hit-by-drones-as-Black-Sea-attacks-escalate",
+        "https://partner-ship.org/war-risk-watch/register?theatre=black-sea"
+      ],
+      "what_remains_unestablished": "Material shipping exposure disclosed. Exact initiating dates and attack-event separation remain uncertain; no direct original carrier or authority corroboration obtained. Retain both vessel names without inflating independent event counts; no attribution established. No inference from publication date."
+    },
+    {
+      "record_id": "RUS-LAVANSAARI-CONSTRUCTION-DISCLOSURE-20261214",
+      "eligibility": "unknown onset disclosure",
+      "record_disposition": "Unresolved date and purpose; nonadditive posture watch.",
+      "source_urls": [
+        "https://www.gazette.fi/articles/russia-builds-helipads-and-renovates-harbor-on-island-near-finland/",
+        "https://theins.org/en/news/300651"
+      ],
+      "what_remains_unestablished": "Direct original pages inaccessible; acquisition dates and purpose not verified; no inference of staffed combat-ready formations or imminent military action."
+    }
+  ]
+}
