@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "publication": "Europe Readiness Daily",
+  "edition_date": "2026-12-15",
+  "observation_started_at": "2026-12-15T10:02:57-05:00",
+  "deadline_eastern": "2026-12-15T10:00:00-05:00",
+  "status": "critical_publication_exception",
+  "verified": false,
+  "verified_by_deadline": false,
+  "failed_stage": "mandatory_final_artifact_QA_and_approved_package_handoff",
+  "details": "December 15 snapshot integrity passed, draft outputs generated, but final mandatory QA blocked; ready pointer remains December 14. No December 15 frozen pointer or scheduled checkpoint/release receipt found. Recent repository Actions listing shows no December 15 automatic release; cause of missing scheduled execution not established. Independent verifier confirmed expected date absent from live manifest; homepage and first archive row still December 14.",
+  "checkpoint": "european-readiness/production/cycles/2026-12-15/editorial-worker-r1-qa-blocked.json",
+  "candidate": "european-readiness/production/candidates/2026-12-15.json",
+  "snapshot": "european-readiness/production/research/2026-12-15/r1/snapshot.json",
+  "snapshot_sha256": "4342baf20c783d97615aa0251bade37926568778091d171a8e2b73a0dacd8c86",
+  "counts": {
+    "incident": 183,
+    "readiness": 38,
+    "strategic": 128,
+    "nonadditive": 155,
+    "identities": 504
+  },
+  "counts_status": "draft_not_release_certified",
+  "draft_pdf_pages": 211,
+  "collection": "limited-collection_candidate",
+  "approved_pdf_sha256": null,
+  "public_pdf_sha256": null,
+  "independent_verifier": {
+    "run": "49556824651",
+    "checked_at_utc": "2026-12-15T13:58:22Z",
+    "status": "failed",
+    "stage": "public_manifest",
+    "code": "expected_edition_missing",
+    "attempts": 4,
+    "latest": "2026-12-14",
+    "artifact_url": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/49556824651/artifacts/16887242102"
+  },
+  "independent_monitor": {
+    "homepage": "latest_and_archive_2026-12-14",
+    "expected_reader": "retrieval_unsuccessful",
+    "expected_pdf": "retrieval_unsuccessful",
+    "manifest_direct_web": "retrieval_unsuccessful; GitHub verifier retrieved live manifest",
+    "local_verifier": "could not fetch script due to DNS resolution failure"
+  },
+  "last_verified_public_edition": "2026-12-14",
+  "last_verified_receipt": "european-readiness/production/cycles/2026-12-14/49409949404-1-release.json",
+  "retry": "not authorized; no unchanged approved December 15 package. Resume mandatory QA on exact candidate artifacts; recover matching freeze under documented contract; stage approved package and recover release only after gates pass.",
+  "private_word_generation_inside_github": "not operational; private template authentication and pinned renderer unverified",
+  "full_unattended_production_operational": false,
+  "monitor_cycle": 1
+}
