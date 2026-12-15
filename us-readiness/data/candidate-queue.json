@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T13:42:07Z",
+  "updated_at": "2026-12-15T13:55:20Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -7815,7 +7815,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T08:49:46-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "none established",
@@ -7838,14 +7838,14 @@
       "severity": "S3",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Issuer confirms suspended production pending safety inspections; cause unresolved and restart unverified.",
       "root_cause": "Under investigation; initiating cause unverified.",
       "operational_status": "Production suspended at December 9 issuer statement; restart unverified.",
       "continuity_impact": "Procurement/COO verify order coverage, inventory and approved alternate supply; CFO quantify actual expediting, idle time and interruption exposure. Stand down on supplier-confirmed restart and shipment validation.",
       "duplicate_check": "No Huntington CSP fire matched in 174-record queue or recovered Dec 10 full structured register; distinct from other industrial fire cases.",
       "review_status": "source-bounded; no universal certification",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "prior_review_history": [
         {
           "last_review": "2026-12-10T13:02:46-05:00",
@@ -7858,14 +7858,16 @@
           ],
           "incident_id": null
         }
-      ]
+      ],
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "incident_id": "US26-0158",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T08:49:46-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "none established",
@@ -7889,14 +7891,14 @@
       "severity": "S3",
       "occurrence_evidence": "E3",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Fire department-attributed coverage reports affected adjacent units, roads restricted; fire controlled; tenant restart unknown.",
       "root_cause": "Initiating cause unknown; no verified malicious evidence.",
       "operational_status": "Fire controlled; tenant occupancy, road reopening and business restart unverified.",
       "continuity_impact": "Facilities and risk verify safe access, inventory and property coverage; quantify actual business interruption and temporary relocation; no audited losses.",
       "duplicate_check": "No matching San Jose warehouse occurrence in queue or December 10 full structured register; distinct from Los Angeles commercial fire US26-0148 and other warehouse events.",
       "review_status": "source-bounded; no universal certification",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "prior_review_history": [
         {
           "last_review": "2026-12-10T13:02:46-05:00",
@@ -7910,14 +7912,16 @@
           ],
           "incident_id": null
         }
-      ]
+      ],
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "incident_id": "US26-0163",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T08:49:46-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "none established",
@@ -7942,14 +7946,14 @@
       "severity": "S4",
       "occurrence_evidence": "E2",
       "business_relevance": "R2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "PSE storm notice and local operator interview support Dec 10 wind-related outage and recovery. Separate service episode from US26-0154; no addition of tracker aggregates.",
       "root_cause": "Unknown; weather and utility equipment reported by tracker only.",
       "operational_status": "Secondary snapshots suggest outages; no operator confirmation of current footprint.",
       "continuity_impact": "Verify actual facility power, utility restoration and backup arrangements; no additive count.",
       "duplicate_check": "Potential overlap US26-0154 and prior Washington weather records; keep uncounted pending causal and operator reconciliation.",
       "review_status": "source-bounded; no universal certification",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "prior_review_history": [
         {
           "last_review": "2026-12-10T13:02:46-05:00",
@@ -7962,14 +7966,16 @@
           ],
           "incident_id": null
         }
-      ]
+      ],
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "incident_id": "US26-RDY-FL-EO26-260",
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-10 13:01:08 to 13:02:46 EST (18:01:08 to 18:02:46 UTC); actual run interval; exact individual discovery instants not recorded",
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-12 to 2026-12-10",
       "malicious_evidence": "none established in reviewed evidence",
@@ -7993,14 +7999,14 @@
       "severity": "NA",
       "occurrence_evidence": "E2",
       "business_relevance": "R2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Signed EO 26-260 dated Dec 4 immediately renews EO 26-202 as amended by 26-211, 26-212, 26-233 for 60 days. Filing stamp Dec 4 11:01 local; public posting time unknown.",
       "root_cause": "NA protective action",
       "operational_status": "Protective recovery authority renewed; not actual outage.",
       "continuity_impact": "Verify emergency relief and administrative authority; no new operational loss implied.",
       "duplicate_check": "Promoted in place; reconcile against morning readiness register and prior hurricane records.",
       "review_status": "Original signed two-page order visually inspected; existence verified. Scope defined by incorporated amendments.",
-      "decision": "Integrated privately as readiness; no incident or new storm onset.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "exception_revision_history": [
         {
           "review_checkpoint": "2026-12-11T12:58:24-05:00",
@@ -8026,7 +8032,9 @@
             "https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-260.pdf"
           ]
         }
-      ]
+      ],
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated privately as readiness; no incident or new storm onset."
     },
     {
       "candidate_id": "US-CAND-20261208-CGI-ADVANTAGE",
@@ -8144,14 +8152,16 @@
         "https://status.granicus.com/incidents/xfs57xtv43jv",
         "https://dysruptionhub.com/granicus-meeting-records-cyber-outage/"
       ],
-      "last_review": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T08:49:46-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "suspected",
       "foreign_warfare_attribution": "none established",
-      "status": "qualified_unpublished",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
-      "review_status": "source-bounded; no universal certification"
+      "status": "published",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "review_status": "source-bounded; no universal certification",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "candidate_id": "US-CAND-20261209-HASHICORP",
@@ -8175,13 +8185,13 @@
         "https://status.hashicorp.com/",
         "https://status.hashicorp.com/history"
       ],
-      "last_review": "2026-12-11T12:58:24-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "confirmed",
       "foreign_warfare_attribution": "none established",
-      "status": "qualified_unpublished",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
+      "status": "published",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "review_status": "Operator recheck; retain H1/S4 and unpublished disposition.",
       "exception_revision_history": [
         {
@@ -8213,7 +8223,9 @@
       "root_cause": "Provider-confirmed unauthorized access; initiating mechanism unresolved.",
       "first_public_report_timestamp": "Dec 9 11:13 displayed operator history; timezone not explicit; earliest exact timestamp unverified",
       "business_relevance": "R4",
-      "duplicate_check": "Existing US26-0161; related product and CI investigation not separate."
+      "duplicate_check": "Existing US26-0161; related product and CI investigation not separate.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "candidate_id": "US-CAND-20261209-EXAMSOFT",
@@ -8235,14 +8247,16 @@
         "https://www.nybarexam.org/",
         "https://dysruptionhub.com/examsoft-cyber-incident-exam-outage/"
       ],
-      "last_review": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T08:49:46-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "suspected",
       "foreign_warfare_attribution": "none established",
-      "status": "qualified_unpublished",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
-      "review_status": "source-bounded; no universal certification"
+      "status": "published",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "review_status": "source-bounded; no universal certification",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "candidate_id": "US-CAND-20261210-CA-BART",
@@ -8263,14 +8277,16 @@
       "source_urls": [
         "https://www.sfgate.com/news/bayarea/article/regional-update-bart-service-resumes-between-22575681.php"
       ],
-      "last_review": "2026-12-11T08:49:46-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-11T08:49:46-05:00",
       "window_status": "dated operational reference within 2026-10-13 to 2026-12-11",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
-      "status": "qualified_unpublished",
-      "decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain.",
-      "review_status": "source-bounded; no universal certification"
+      "status": "published",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "review_status": "source-bounded; no universal certification",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Provisionally allocated stable ID and reconciled into Dec 11 private structured QA_PENDING register. Not published; Word/map/PDF/visual and release gates remain."
     },
     {
       "candidate_id": "US-CAND-20261130-ICAHN-DISCLOSURE",
@@ -8572,7 +8588,7 @@
       "proposed_class": "H2",
       "severity": "S4",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Partial restoration; customer transaction restrictions independently reported. No confirmed actor or exfiltration; issuer does not expect material corporate impact.",
       "source_urls": [
         "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
@@ -8581,11 +8597,13 @@
       "first_public_source": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
     },
     {
       "candidate_id": "US-CAND-20261209-BEEBE",
@@ -8600,7 +8618,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Investigation continues; no confirmed data removal; precise initiating onset unknown.",
       "source_urls": [
         "https://www.beebehealthcare.org/news-release/beebe-healthcare-provides-community-update-cybersecurity-incident"
@@ -8608,11 +8626,11 @@
       "first_public_source": "https://www.beebehealthcare.org/news-release/beebe-healthcare-provides-community-update-cybersecurity-incident",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated in private structured checkpoint; final release gates incomplete.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "review_history": [
         {
           "review": "2026-12-13T08:49:58-05:00",
@@ -8622,7 +8640,9 @@
           "decision": "Beebe Dec 11 operator update: suspicious activity detected Dec 9, normal clinical operations restored Dec 11; initiating attack onset unknown."
         }
       ],
-      "dec13_review": "Beebe Dec 11 operator update: suspicious activity detected Dec 9, normal clinical operations restored Dec 11; initiating attack onset unknown."
+      "dec13_review": "Beebe Dec 11 operator update: suspicious activity detected Dec 9, normal clinical operations restored Dec 11; initiating attack onset unknown.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
     },
     {
       "candidate_id": "US-CAND-20261210-VIMO",
@@ -8637,7 +8657,7 @@
       "proposed_class": "H2",
       "severity": "S4",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Common vendor service impairment; deadline extensions confirmed. Restoration and attribution unresolved.",
       "source_urls": [
         "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
@@ -8648,11 +8668,11 @@
       "first_public_source": "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated in private structured checkpoint; final release gates incomplete.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "review_history": [
         {
           "review": "2026-12-13T08:49:58-05:00",
@@ -8662,7 +8682,9 @@
           "decision": "Vimo Dec 12 reports six state exchange restorations, IL/NV/PA pending; federal exchange operational."
         }
       ],
-      "dec13_review": "Vimo Dec 12 reports six state exchange restorations, IL/NV/PA pending; federal exchange operational."
+      "dec13_review": "Vimo Dec 12 reports six state exchange restorations, IL/NV/PA pending; federal exchange operational.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
     },
     {
       "candidate_id": "US-CAND-20261206-NBP-GARVIN",
@@ -8677,7 +8699,7 @@
       "proposed_class": "D1",
       "severity": "S3 provisional",
       "occurrence_evidence": "E3; source-bounded",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Republished operator notices indicate nomination restriction; original notice and material delivery impact not established.",
       "source_urls": [
         "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
@@ -8690,11 +8712,11 @@
       "first_public_source": "https://mail.enercast.com/notice/northern-border-pipeline-nbp-nbpl-26388010-r1.html",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T08:11:29-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "exception_revision_history": [
         {
           "review_checkpoint": "2026-12-13T18:02:16.981Z",
@@ -8736,7 +8758,9 @@
         "https://www.piperiv.com/feed/notice/northern-border/26411015/57769",
         "https://enercast.com/notices/"
       ],
-      "proposed_incident_id": "US26-0176"
+      "proposed_incident_id": "US26-0176",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted."
     },
     {
       "candidate_id": "US-CAND-20261211-MD-EO",
@@ -8751,7 +8775,7 @@
       "proposed_class": "NA",
       "severity": "NA",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Emergency authority and National Guard assistance; separate readiness linked to existing UI disruption, no new incident.",
       "source_urls": [
         "https://governor.maryland.gov/media/1165"
@@ -8759,11 +8783,13 @@
       "first_public_source": "https://governor.maryland.gov/media/1165",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
     },
     {
       "candidate_id": "US-CAND-20261211-DOE-54",
@@ -8778,7 +8804,7 @@
       "proposed_class": "NA",
       "severity": "NA",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Protective generation availability direction through Mar 11; not verified service interruption.",
       "source_urls": [
         "https://www.energy.gov/ceser/federal-power-act-section-202c-transalta-order-no-202-26-54"
@@ -8786,11 +8812,13 @@
       "first_public_source": "https://www.energy.gov/ceser/federal-power-act-section-202c-transalta-order-no-202-26-54",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
     },
     {
       "candidate_id": "US-CAND-20261211-NSPM19",
@@ -8805,7 +8833,7 @@
       "proposed_class": "NA",
       "severity": "NA",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Policy direction; implementation not verified; nonincident.",
       "source_urls": [
         "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
@@ -8813,11 +8841,13 @@
       "first_public_source": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-12T08:17:52-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
     },
     {
       "candidate_id": "US-CAND-20261211-SKOKOMISH",
@@ -8886,7 +8916,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Portal, virtual care and online payment restored Dec 11 per spokesperson; in-person care continued; cause and actor unverified.",
       "source_urls": [
         "https://www.newsbreak.com/tacoma-news-tribune-1592581/5061140650652-update-multicare-mychart-portal-virtual-visits-restored-after-outage",
@@ -8895,11 +8925,13 @@
       "first_public_source": "https://www.newsbreak.com/tacoma-news-tribune-1592581/5061140650652-update-multicare-mychart-portal-virtual-visits-restored-after-outage",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261210-WA-TACOMA-CITY",
@@ -8914,7 +8946,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Website restored Dec 11; other systems not verified. No common cause with MultiCare established.",
       "source_urls": [
         "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
@@ -8923,11 +8955,13 @@
       "first_public_source": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261211-NM-ALAMOGORDO",
@@ -8942,7 +8976,7 @@
       "proposed_class": "H2",
       "severity": "S3",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "City restricted administrative services, emergency and water functions continued. Full restoration and malicious mechanism unresolved.",
       "source_urls": [
         "https://ci.alamogordo.nm.us/AlertCenter.aspx?AID=PSA-Temporary-System-Outage-15508",
@@ -8952,11 +8986,13 @@
       "first_public_source": "https://ci.alamogordo.nm.us/AlertCenter.aspx?AID=PSA-Temporary-System-Outage-15508",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261209-PR-PRITS",
@@ -8971,7 +9007,7 @@
       "proposed_class": "H1",
       "severity": "S3",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Agency reports blocked unauthorized access attempts and isolation; service restoration conditional. Specific scope and data loss not established; WIC restoration reported secondarily; disputed CRIM interruption not separately counted.",
       "source_urls": [
         "https://www.elnuevodia.com/negocios/economia/notas/prits-informa-que-freno-ciberataques-y-mantiene-desconectados-los-servidores-en-riesgo/",
@@ -8980,11 +9016,13 @@
       "first_public_source": "https://www.elnuevodia.com/negocios/economia/notas/prits-informa-que-freno-ciberataques-y-mantiene-desconectados-los-servidores-en-riesgo/",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261210-OH-WORTHINGTON",
@@ -8999,7 +9037,7 @@
       "proposed_class": "H2",
       "severity": "S2",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Network/email interruption, classes expected to continue. Attack and recovery unconfirmed.",
       "source_urls": [
         "https://www.newsbreak.com/newsforce-24-7-411463152/5065763305129-worthington-schools-grapple-with-network-disruption-after-suspicious-activity-found",
@@ -9008,11 +9046,13 @@
       "first_public_source": "https://www.newsbreak.com/newsforce-24-7-411463152/5065763305129-worthington-schools-grapple-with-network-disruption-after-suspicious-activity-found",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261208-OH-UPPERARLINGTON",
@@ -9027,7 +9067,7 @@
       "proposed_class": "H2",
       "severity": "S2",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Telephone and online services affected; alternate channels and classes continue. Cause unresolved.",
       "source_urls": [
         "https://www.wosu.org/higher-education-and-k-12-education/2026-12-10/ongoing-network-disruption-affects-phones-online-services-at-upper-arlington-schools",
@@ -9036,11 +9076,13 @@
       "first_public_source": "https://www.wosu.org/higher-education-and-k-12-education/2026-12-10/ongoing-network-disruption-affects-phones-online-services-at-upper-arlington-schools",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261212-MO-BOTHWELL",
@@ -9055,7 +9097,7 @@
       "proposed_class": "H2",
       "severity": "S2",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "occurrence": "Portal unavailable; appointments continued. Secondary registry reports operator statement, direct original not recovered; provisional limited impact.",
       "source_urls": [
         "https://dysruptionhub.com/incidents/profiles/bothwell-regional-health-center-2026-01/"
@@ -9063,11 +9105,13 @@
       "first_public_source": "https://dysruptionhub.com/incidents/profiles/bothwell-regional-health-center-2026-01/",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Integrated into private Dec 13 working register; release gates pending."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
     },
     {
       "candidate_id": "US-CAND-20261009-FL-ISAIAS-OVERLAP",
@@ -9135,7 +9179,7 @@
       "severity": "S4 provisional",
       "business_relevance": "R4",
       "occurrence_evidence": "E3; source-bounded",
-      "status": "qualified_unpublished",
+      "status": "published",
       "operational_status": "degraded as of Dec 13 local report; full restoration not verified",
       "first_public_source": "https://cucgov.org/news-and-events/public-advisories/2026-12-08-public-advisory-re-update-on-island-wide-low-to-no-water-pressure-on-rota-on-december-8-2026/",
       "first_public_report_timestamp": "2026-12-08 19:36 displayed by CUC (site timezone assumed ChST, equivalent 04:36 EST if confirmed); earliest retrieved, not exhaustive",
@@ -9151,15 +9195,17 @@
       "continuity_impact": "Sanitation, school/municipal operations, hospitality, emergency supply and business operating continuity; site operators verify safe water and service before resuming full operations; finance track actual emergency supply and interruption costs.",
       "duplicate_check": "No Rota candidate in 209-row queue; Dec 10 full PDF no 'Rota water' match; Dec 13 private full R2 text no 'Rota ' match. Distinct territory from Guam water cases; reconcile before assigning permanent incident ID.",
       "review_status": "Material pre-cutoff historical discovery; official dated notices and regional reports reviewed; no current all-clear.",
-      "decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted.",
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)",
-      "last_review": "2026-12-14T08:11:29-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "foreign_warfare_attribution": "None established",
       "window_status": "In-window dated operational reference, October 15–December 13 inclusive",
-      "proposed_incident_id": "US26-0177"
+      "proposed_incident_id": "US26-0177",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted."
     },
     {
       "candidate_id": "US-CAND-20261211-GU-GPA-THEFT-DISCLOSURE",
@@ -9211,7 +9257,7 @@
       "proposed_class": "D2",
       "severity": "S4",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://theoutagedesk.com/storms/virginia-2026-12-13/",
       "source_urls": [
         "https://theoutagedesk.com/storms/virginia-2026-12-13/",
@@ -9220,7 +9266,7 @@
       ],
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T08:11:29-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "occurrence": "Tracker reports 591,460 accounts peak at 18:30 EST and 90% recovery within an hour; county archives corroborate large short-duration interruption; not audited operator totals.",
       "root_cause": "Unresolved; direct Dominion access failed; no demonstrated common cause or hostile attribution.",
@@ -9228,7 +9274,9 @@
       "continuity_impact": "Verify actual facility restart, downtime and deferred output.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
     },
     {
       "candidate_id": "US26-0179",
@@ -9243,7 +9291,7 @@
       "proposed_class": "D2",
       "severity": "S3",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://theoutagedesk.com/live/entergy-outage-orleans-la-2026-12-13/",
       "source_urls": [
         "https://theoutagedesk.com/live/entergy-outage-orleans-la-2026-12-13/",
@@ -9252,7 +9300,7 @@
       ],
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T08:11:29-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "occurrence": "Two aggregators report 13,510 peak accounts; duration estimates differ.",
       "root_cause": "Severe weather context only; operator cause unavailable.",
@@ -9260,7 +9308,9 @@
       "continuity_impact": "Verify utility status; actual downtime and backup costs.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
     },
     {
       "candidate_id": "US26-0180",
@@ -9275,7 +9325,7 @@
       "proposed_class": "D2",
       "severity": "S3",
       "occurrence_evidence": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://theoutagedesk.com/storms/florida-2026-12-14/",
       "source_urls": [
         "https://theoutagedesk.com/storms/florida-2026-12-14/",
@@ -9284,7 +9334,7 @@
       ],
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T08:11:29-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "occurrence": "Tracker reports about 25,685 accounts out at 06:49 EST; provisional regional cluster.",
       "root_cause": "WPC rainfall warning provides context; individual operator cause and shared mechanism unverified.",
@@ -9292,7 +9342,9 @@
       "continuity_impact": "Verify utility and supplier continuity; actual cost and revenue timing.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
     },
     {
       "candidate_id": "US26-RDY-DELTA-2026-12-13",
@@ -9307,14 +9359,14 @@
       "proposed_class": "NA",
       "severity": "NA",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://pro.delta.com/content/agency/au/en/news/exception-policy-archive/2026/december-2026/eastern-united-states-severe-weather---bulletin-1-.html",
       "source_urls": [
         "https://pro.delta.com/content/agency/au/en/news/exception-policy-archive/2026/december-2026/eastern-united-states-severe-weather---bulletin-1-.html"
       ],
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
-      "last_review": "2026-12-14T08:11:29-05:00",
+      "last_review": "2026-12-15T13:55:20Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "occurrence": "Operator travel waiver for Dec 14–15, no actual cancellations established.",
       "root_cause": "Protective action; forecast weather.",
@@ -9322,7 +9374,9 @@
       "continuity_impact": "Review itinerary flexibility and avoid assumed losses.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "not established",
-      "decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
+      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "publication_ref": "/us-readiness/2026-12-14/",
+      "prior_decision": "Integrated into private Dec 14 structured register; not published. Source-bounded provisional classification."
     },
     {
       "candidate_id": "US-CAND-20261212-LA-OPTIMUM",
@@ -11190,27 +11244,17 @@
     }
   },
   "latest_release": {
-    "issue_date": "2026-12-10",
-    "verified_at": "2026-12-10T08:28:26-05:00",
+    "issue_date": "2026-12-14",
+    "verified_at": "2026-12-14",
     "publication_commit": "b2aa0a01e9a8409f4839c2834e12a5df619fa162",
-    "pages_deploy_run": 48556538426,
-    "site_standard_run": 48556538552,
     "public_verification_run": 49403180254,
     "incident_count": 147,
     "source_coverage": "NC",
     "pdf_sha256": "17c78a24c686b80f73ab78ad6a690d8795d883fdcdfabded0036ffc0b2350dc7",
-    "published_incident_ids": [
-      "US26-0154",
-      "US26-0155",
-      "US26-0156"
-    ],
-    "published_readiness_ids": [
-      "US26-RDY-REDSKY-TT1118072",
-      "US26-RDY-REDSKY-TT1118948"
-    ],
-    "note": "Source-bounded release; prior archive, manifest and exact public PDF checksum verified. Readiness candidates excluded from incident denominators.",
+    "note": "Dec 14 late source-bounded release verified by public verification job; prior date-specific verification metadata superseded. Format certification remains incomplete.",
     "date": "2026-12-14",
-    "status": "published-review; not full V2 format certified"
+    "status": "published-review; not full V2 format certified",
+    "pages": 114
   },
   "dec15_checkpoint": {
     "date": "2026-12-15",
@@ -11236,6 +11280,8 @@
       "US26-0185",
       "US26-0186"
     ],
-    "note": "No new onset on Dec 15 established in this bounded sweep. Current integrated clean-copy Word/PDF and JPEG derivative remain outstanding."
+    "note": "No new onset on Dec 15 established in this bounded sweep. Current integrated clean-copy Word/PDF and JPEG derivative remain outstanding.",
+    "document_status": "Integrated 117-page master and both Word derivatives generated; R2 current dashboard and image table correction pending final all-page/readable-size and external-link gate; no public release.",
+    "prior_stale_dispositions_corrected": 27
   }
 }
