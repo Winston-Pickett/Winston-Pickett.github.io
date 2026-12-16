@@ -1,0 +1,24 @@
+{
+  "edition_date": "2026-12-16",
+  "revision": "r1",
+  "supersedes": "editorial-worker-r1-blocked.json",
+  "stage": "snapshot_integrity_verified_editorial_blocked",
+  "status": "critical_exception",
+  "deadline_status": "not_yet_evaluated",
+  "snapshot_path": "european-readiness/production/research/2026-12-16/r1/snapshot.json",
+  "snapshot_sha256": "202fc876efc0a16c56537328dd34c2af5c591f8a34bf1daca12208b0c5840de2",
+  "checkpoint_script_git_blob": "d79aa3ff1bd8ec4c184302a5a6bc451d49a13f92",
+  "integrity_passed": true,
+  "collection_mode": "blocked",
+  "release_status": "not_evaluated",
+  "editorial_exceptions": [
+    "DEC16-CYBER-LEADS",
+    "DEC16-MARITIME-OPEN"
+  ],
+  "candidate_pointer": "not submitted because material editorial review is incomplete; preserve blocked snapshot without freezing an unaccepted candidate",
+  "word_generation": "not completed",
+  "public_verified": false,
+  "approved_package": false,
+  "prior_public_edition": "2026-12-14",
+  "notes": "Direct DNS failure was recovered using byte-exact repository script transfer; script git blob hash matched, audit-register, freeze and validate ran successfully. Further source openings after the R1 cutoff corroborate New Look and Spain ONT; do not backdate review or rewrite R1. Further finance cyber and maritime leads require separately versioned adjudication."
+}
