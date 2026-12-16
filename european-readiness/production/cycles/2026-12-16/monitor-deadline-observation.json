@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "publication": "Europe Readiness Daily",
+  "edition_date": "2026-12-16",
+  "observation_started_at": "2026-12-16T09:59:44-05:00",
+  "deadline_eastern": "2026-12-16T10:00:00-05:00",
+  "status": "critical_publication_exception",
+  "verified": false,
+  "verified_by_deadline": false,
+  "failed_stage": "editorial_materiality_adjudication_and_approved_package_handoff",
+  "details": "R1 snapshot integrity passed but collection mode is blocked by DEC16-CYBER-LEADS and DEC16-MARITIME-OPEN. Candidate pointer intentionally not submitted; current Word/PDF and derivatives not completed; ready pointer still December 14. Both release attempts rejected the stale package. Independent public verifier confirmed missing date; independent homepage and archive still December 14. Recorded checkpoint/release timestamps are much earlier than configured Eastern target times; trigger timing discrepancy requires investigation, not assumed cause.",
+  "checkpoint": "european-readiness/production/cycles/2026-12-16/editorial-worker-r1-snapshot-validated-blocked.json",
+  "supplemental_review": "european-readiness/production/cycles/2026-12-16/editorial-worker-r1-supplemental-source-review.json",
+  "snapshot": "european-readiness/production/research/2026-12-16/r1/snapshot.json",
+  "snapshot_sha256": "202fc876efc0a16c56537328dd34c2af5c591f8a34bf1daca12208b0c5840de2",
+  "research_cutoff": "2026-12-16T09:03:25.027192+00:00",
+  "counts": {
+    "incident": 192,
+    "readiness": 37,
+    "strategic": 130,
+    "nonadditive": 159,
+    "identities": 518
+  },
+  "counts_status": "working_not_release_certified",
+  "collection": "blocked",
+  "approved_pdf_sha256": null,
+  "public_pdf_sha256": null,
+  "checkpoint_runs": [
+    "49730163009",
+    "49731477376",
+    "49737210894"
+  ],
+  "release_runs": [
+    "49739015719",
+    "49739463315"
+  ],
+  "independent_verifier": {
+    "run": "49817362660",
+    "checked_at_utc": "2026-12-16T14:17:31.965604+00:00",
+    "status": "failed",
+    "stage": "public_manifest",
+    "code": "expected_edition_missing",
+    "attempts": 4,
+    "latest": "2026-12-14"
+  },
+  "independent_monitor": {
+    "homepage": "latest_and_first_archive_2026-12-14",
+    "expected_reader": "retrieval_unsuccessful",
+    "expected_pdf": "retrieval_unsuccessful",
+    "manifest_direct_web": "retrieval_unsuccessful; GitHub verifier retrieved live manifest",
+    "local_verifier": "script and direct public HTTPS retrieval failed DNS; direct check attempted through 10:00:08 Eastern"
+  },
+  "last_verified_public_edition": "2026-12-14",
+  "last_verified_receipt": "european-readiness/production/cycles/2026-12-14/49409949404-1-release.json",
+  "retry": "No unchanged approved December 16 package; no deployment retry. Resolve recorded materiality exceptions using separate revision, preserve R1, complete Word-first artifacts and mandatory QA; only then recover release per contract.",
+  "private_word_generation_inside_github": "not operational; private template authentication and pinned renderer unverified",
+  "full_unattended_production_operational": false,
+  "monitor_cycle": 2
+}
