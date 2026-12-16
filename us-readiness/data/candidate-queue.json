@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T18:07:19.597Z",
+  "updated_at": "2026-12-16T08:52:42-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -8684,13 +8684,24 @@
       "first_public_source": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-15T13:55:20Z",
+      "last_review": "2026-12-16T08:52:42-05:00",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "decision": "Existing US26-0166 updated; SEC Dec 15 filing confirms core account access and retirement transactions restored, overall recovery and investigation ongoing; no new incident. Issuer does not expect material financial impact, subject to ongoing investigation.",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete.",
+      "dec16_prior": {
+        "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+        "additional_sources": null
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/tm2631884d1_8k.htm",
+          "date": "2026-12-15",
+          "status": "opened"
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261209-BEEBE",
@@ -9192,13 +9203,24 @@
       "first_public_source": "https://dysruptionhub.com/incidents/profiles/bothwell-regional-health-center-2026-01/",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
-      "last_review": "2026-12-15T13:55:20Z",
+      "last_review": "2026-12-16T08:52:42-05:00",
       "review_checkpoint": "2026-12-13T08:49:58-05:00",
       "window_status": "dated operational reference; initiating intrusion onset not established",
       "foreign_warfare_attribution": "unknown",
-      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "decision": "Existing US26-0175 updated from primary Dec 15 statement; potential cyber threat, protective shutdown, portal and scheduling phone service offline, clinical operations continuing. No proven data compromise or attacker.",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending.",
+      "dec16_prior": {
+        "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+        "additional_sources": null
+      },
+      "additional_sources": [
+        {
+          "url": "https://www.brhc.org/about/news-events/bothwell-hospital-and-clinics-remain-open-during-cybersecurity-investigation/",
+          "date": "2026-12-15",
+          "status": "opened"
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261009-FL-ISAIAS-OVERLAP",
@@ -9751,7 +9773,7 @@
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-16T08:52:42-05:00",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261211-VA-LEESBURG-WATER",
@@ -9774,19 +9796,39 @@
         "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4362605",
         "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/43625d6"
       ],
-      "occurrence": "Town confirmed major main break affecting entire town, conservation request and townwide boil advisory; Dec12 confirmed pipe failure. Expected Dec14 lifting conditional on tests; no rescission retrieved.",
-      "root_cause": "Pipe failure confirmed by town; detailed initiating failure cause unknown.",
+      "occurrence": "Town confirmed Dec 11 townwide water main break and advisory; Dec 13 19:45 EST lifted after testing.",
+      "root_cause": "Initiating mechanism unresolved; no malicious evidence established.",
       "operational_status": "unknown/stale; advisory last verified Dec12, forecast lifting not proof of active outage or restoration",
-      "continuity_impact": "Food preparation, hospitality, water-dependent businesses and sanitation; town facilities remained open Dec12. No measured losses.",
+      "continuity_impact": "Townwide water conservation and precautionary boil advisory, now resolved; no measured losses.",
       "duplicate_check": "No Leesburg match in 225-record queue, Dec14 public PDF or Dec15 private R2 PDF text; separate from Virginia electric outage. Permanent ID pending full production reconciliation.",
       "review_status": "Qualified pre-cutoff historical omission; official dated bulletins; seek rescission",
-      "decision": "Integrate once, verify test clearance; retain historical onset and do not assert ongoing outage."
+      "decision": "Integrated in Dec 16 provisional structured checkpoint D2/S3; retain historical impact; no new onset.",
+      "dec16_prior": {
+        "proposed_incident_id": null,
+        "status": "qualified_unpublished",
+        "occurrence": "Town confirmed major main break affecting entire town, conservation request and townwide boil advisory; Dec12 confirmed pipe failure. Expected Dec14 lifting conditional on tests; no rescission retrieved.",
+        "root_cause": "Pipe failure confirmed by town; detailed initiating failure cause unknown.",
+        "continuity_impact": "Food preparation, hospitality, water-dependent businesses and sanitation; town facilities remained open Dec12. No measured losses.",
+        "decision": "Integrate once, verify test clearance; retain historical onset and do not assert ongoing outage.",
+        "additional_sources": null
+      },
+      "proposed_incident_id": "US26-0187",
+      "additional_sources": [
+        {
+          "url": "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361f66",
+          "date": "2026-12-11"
+        },
+        {
+          "url": "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4363db7",
+          "date": "2026-12-13"
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-16T08:52:42-05:00",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261210-FL-G20-READINESS",
@@ -9815,7 +9857,23 @@
       "continuity_impact": "Travel and delivery schedule risk; no independent realized disruption quantified.",
       "duplicate_check": "No G20 match in queue, Dec14 public or Dec15 private R2 PDF text. Separate from Florida weather aviation incident.",
       "review_status": "Qualified readiness; official amendment page visually inspected; actual closure impact not verified",
-      "decision": "Include separate readiness record; do not count as incident; verify imposed closure if independently material."
+      "decision": "Integrated as readiness, not incident, in private checkpoint; county and airport official Dec 10 notices identify planned traffic and airspace controls; realized material delay unverified.",
+      "dec16_prior": {
+        "proposed_incident_id": null,
+        "decision": "Include separate readiness record; do not count as incident; verify imposed closure if independently material.",
+        "additional_sources": null
+      },
+      "proposed_incident_id": "US26-RDY-FL-G20-2026-12-10",
+      "additional_sources": [
+        {
+          "url": "https://www.miamidade.gov/global/release.page?Mduid_release=rel1796913401322248",
+          "date": "2026-12-10"
+        },
+        {
+          "url": "https://www.miamidade.gov/global/release.page?Mduid_release=rel1796922902520102",
+          "date": "2026-12-10"
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -9981,6 +10039,33 @@
       "duplicate_check": "No matching new statewide Dec15 record in queue; potential overlap with local market or storm aggregates must be checked.",
       "review_status": "Conflicting secondary aggregate, no usable direct utility evidence",
       "decision": "Nonadditive watch; obtain DTE/Consumers primary snapshots."
+    },
+    {
+      "candidate_id": "US-CAND-20261211-RADNET-DEEPHEALTH-DEC",
+      "event_name": "RadNet / DeepHealth cloud cybersecurity-related clinical workflow interruption",
+      "event_date_local": "December 2026; exact day unknown, effects described by Dec 11",
+      "location": "U.S. imaging operations; exact affected centers not disclosed",
+      "sector": "Healthcare & public health",
+      "region": "National",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0188",
+      "first_public_source": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm",
+      "source_date": "2026-12-11",
+      "first_discovery_date": "2026-12-16",
+      "first_discovery_time": null,
+      "last_review": "2026-12-16T08:52:42-05:00",
+      "occurrence": "confirmed operator-described containment disruption",
+      "root_cause": "Cybersecurity incident; initiating mechanism under investigation",
+      "malicious_evidence": "suspected, specific December mechanism unconfirmed",
+      "foreign_warfare_attribution": "not established",
+      "continuity_impact": "Limited customer and clinical workflows interrupted, issuer says no material impact on overall operations; exact footprint and data exposure unresolved",
+      "decision": "Integrated H2/S3 as documented in-window operational effects with unknown onset; non-new-onset overlap. Earlier Oct and Nov disclosures separate nonadditive leads.",
+      "additional_sources": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-2026-12-11/",
+          "date": "2026-12-11"
+        }
+      ]
     }
   ],
   "scan_log": [
@@ -11538,6 +11623,19 @@
       "publication_gap": "Dec15 unreleased, Dec14 source-bounded review latest public. Dec11–13 absent from archive. Dec14 page5 map has real boundaries, scale, legend, attribution, but late US26-0181 explicitly unplotted; dated page top cutoff conflicts with detailed cutoff (08:11:02 vs 08:11:29). No map release certification.",
       "reconciliation": "One qualified incident historical omission (Leesburg), one qualified readiness, five nonadditive candidates; no revised denominator certified or age-off claimed. Dec15 private comparison based on full extracted PDF keyword searches and existing queue, not independent record-level age-off audit.",
       "decision": "Incorporate Leesburg after stable ID reservation in production; G20 readiness separately; carry recoveries, verify Gwinville, Michigan, US cloud footprint and market impacts; complete map and full gates before release."
+    },
+    {
+      "date": "2026-12-16",
+      "cutoff": "2026-12-16T08:52:42-05:00",
+      "scope": "Bounded recovery; SEC, Bothwell, Leesburg, Pacific Surfliner, DOE, county protective notices, FAA and regional news; not complete 72-hour operator or territorial coverage",
+      "qualified_unpublished": [
+        "US26-0187",
+        "US26-0188",
+        "US26-RDY-FL-G20-2026-12-10"
+      ],
+      "coverage": "NC",
+      "unassessed": "Remaining nationwide telecom/911, territory operator, industrial, emergency declaration, CISA/FBI/HHS, pipeline and operator-history sources and open candidates",
+      "release": "withheld"
     }
   ],
   "latest_review": {
@@ -11682,5 +11780,36 @@
     "note": "No new onset on Dec 15 established in this bounded sweep. Current integrated clean-copy Word/PDF and JPEG derivative remain outstanding.",
     "document_status": "Integrated 117-page master and both Word derivatives generated; R2 current dashboard and image table correction pending final all-page/readable-size and external-link gate; no public release.",
     "prior_stale_dispositions_corrected": 27
+  },
+  "dec16_checkpoint": {
+    "date": "2026-12-16",
+    "source_cutoff": "2026-12-16T08:52:42-05:00",
+    "window_start": "2026-10-18",
+    "status": "QA_PENDING_NOT_RELEASED",
+    "prior_private": 152,
+    "provisional_incidents": 154,
+    "dated": 145,
+    "overlap": 9,
+    "classes": {
+      "H1": 20,
+      "H2": 32,
+      "D1": 56,
+      "D2": 46
+    },
+    "severity": {
+      "S5": 1,
+      "S4": 32,
+      "S3": 98,
+      "S2": 19,
+      "S1": 1,
+      "NR": 3
+    },
+    "readiness": 24,
+    "strategic": 5,
+    "date_limited": 12,
+    "coverage": "NC",
+    "private_register_sha256": "4fcdb5ac3339a6ced0c671dc3641169635fcf0c87b790cdaead3f5441884a50e",
+    "private_register_file": "US_Domestic_Readiness_Daily_2026-12-16_REGISTER_QA_PENDING.json",
+    "review": "Two additions, three boundary cases moved to overlap with evidence, no incident removed. Current primary source updates and queue leads preserved; outstanding collection and document integration/QA; previous public Dec 14."
   }
 }
