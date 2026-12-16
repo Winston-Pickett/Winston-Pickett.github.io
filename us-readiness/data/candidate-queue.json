@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T09:03:21-05:00",
+  "updated_at": "2026-12-16T09:14:35-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -9816,7 +9816,7 @@
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-16T08:52:42-05:00",
+      "last_review": "2026-12-16T09:14:35-05:00",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261211-VA-LEESBURG-WATER",
@@ -9837,15 +9837,16 @@
         "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361c0c",
         "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361f66",
         "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4362605",
-        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/43625d6"
+        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/43625d6",
+        "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4363d3f"
       ],
       "occurrence": "Town confirmed Dec 11 townwide water main break and advisory; Dec 13 19:45 EST lifted after testing.",
-      "root_cause": "Initiating mechanism unresolved; no malicious evidence established.",
-      "operational_status": "unknown/stale; advisory last verified Dec12, forecast lifting not proof of active outage or restoration",
+      "root_cause": "Town's Dec 12 original identifies pipe failure; underlying engineering failure mode unknown. No malicious evidence established.",
+      "operational_status": "resolved: official clearance effective Dec 13 19:45 EST",
       "continuity_impact": "Townwide water conservation and precautionary boil advisory, now resolved; no measured losses.",
       "duplicate_check": "No Leesburg match in 225-record queue, Dec14 public PDF or Dec15 private R2 PDF text; separate from Virginia electric outage. Permanent ID pending full production reconciliation.",
-      "review_status": "Qualified pre-cutoff historical omission; official dated bulletins; seek rescission",
-      "decision": "Integrated in Dec 16 provisional structured checkpoint D2/S3; retain historical impact; no new onset.",
+      "review_status": "Qualified unpublished; primary-source recovery and classification correction",
+      "decision": "R3 correction of same stable US26-0187 from D2 to D1, mechanism 15 to 08; no additive incident; S3 unchanged. Dec 12 pipe failure and Dec 13 clearance originals opened; prior clearance URL inaccessible on recheck, alternative official release recovered.",
       "dec16_prior": {
         "proposed_incident_id": null,
         "status": "qualified_unpublished",
@@ -9865,7 +9866,20 @@
           "url": "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4363db7",
           "date": "2026-12-13"
         }
-      ]
+      ],
+      "dec16_r3_prior": {
+        "root_cause": "Initiating mechanism unresolved; no malicious evidence established.",
+        "operational_status": "unknown/stale; advisory last verified Dec12, forecast lifting not proof of active outage or restoration",
+        "decision": "Integrated in Dec 16 provisional structured checkpoint D2/S3; retain historical impact; no new onset.",
+        "proposed_class": "D1",
+        "primary_mechanism": "08",
+        "source_urls": [
+          "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361c0c",
+          "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361f66",
+          "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4362605",
+          "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/43625d6"
+        ]
+      }
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -11772,6 +11786,20 @@
         "US26-0156"
       ],
       "release": "withheld"
+    },
+    {
+      "date": "2026-12-16",
+      "cutoff": "2026-12-16T09:14:35-05:00",
+      "scope": "Bounded recovery of pre-cutoff evidence: original Leesburg pipe failure and clearance, CT DOL, RadNet SEC, Dosher, B&N Press, Bothwell; broad regional/sector search yielded incomplete coverage. Existing research cutoffs preserved.",
+      "reclassified": [
+        "US26-0187"
+      ],
+      "metadata_correction": [
+        "US26-0156"
+      ],
+      "coverage": "NC",
+      "release": "withheld",
+      "unassessed": "Full operator histories, geographic and sector sweep, historic external-source destination QA, unresolved queue leads"
     }
   ],
   "latest_review": {
@@ -11967,6 +11995,30 @@
     "r2_overlap": 9,
     "r2_register_sha256": "d2628d245ab605457a9407425d1547dd7b769889e81e012d711c13d509d08ddc",
     "r2_register_file": "US_Domestic_Readiness_Daily_2026-12-16_REGISTER_QA_PENDING_R2.json",
-    "r2_document_status": "121-page integrated Word-derived PDF, 156 incident identities and metadata reconciled, derivatives generated; full readable-size QA, historical link destinations, LinkedIn length and reader-facing editorial certification pending; release withheld."
+    "r2_document_status": "121-page integrated Word-derived PDF, 156 incident identities and metadata reconciled, derivatives generated; full readable-size QA, historical link destinations, LinkedIn length and reader-facing editorial certification pending; release withheld.",
+    "r3_recovery": {
+      "review_at": "2026-12-16T09:14:35-05:00",
+      "provisional_incidents": 156,
+      "classes": {
+        "H1": 23,
+        "H2": 32,
+        "D1": 57,
+        "D2": 44
+      },
+      "severity": {
+        "S5": 1,
+        "S4": 32,
+        "S3": 99,
+        "S2": 20,
+        "S1": 1,
+        "NR": 3
+      },
+      "dated": 147,
+      "overlap": 9,
+      "register_file": "US_Domestic_Readiness_Daily_2026-12-16_REGISTER_QA_PENDING_R3.json",
+      "register_sha256": "5b95cd13c51ce636308d1d9be87525f7ad258d3361c4f2e9743e9e6e06c1918e",
+      "status": "QA_PENDING_NOT_RELEASED",
+      "document_mismatch": "Actual Drive full Word, abbreviated, LinkedIn and 120-page PDF recovered and inspected; all still show 154 records and omit US26-0189/0190. No R2 integrated master recovered. Complete R3 integration and all release gates. Prior public Dec14."
+    }
   }
 }
