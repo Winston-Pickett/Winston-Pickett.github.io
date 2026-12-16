@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T09:14:35-05:00",
+  "updated_at": "2026-12-16T17:59:29.988Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -892,13 +892,13 @@
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "last_review": "2026-11-29T08:39:18-05:00",
+      "last_review": "2026-12-16T17:59:29.988Z",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
-      "foreign_warfare_attribution": "none established",
-      "duplicate_check": "No match in Nov24 Rev2 live full PDF, Nov25 Drive full review text or existing candidate queue; reconcile latest full register again before permanent ID assignment.",
+      "foreign_warfare_attribution": "not established",
+      "duplicate_check": "US26-0070 confirmed in Dec14 public full PDF and Dec16 private 120-page PDF; same historical occurrence; preserve original date reference and earliest report metadata.",
       "candidate_id": "US-CAND-20261123-ALLSTATE",
       "event_name": "Allstate nationwide digital service disruption",
-      "event_date_local": "2026-11-23 morning reported, exact onset not confirmed",
+      "event_date_local": "2026-11-18 suspicious activity began per issuer; November 23 disruption reference retained; first exact service outage onset unknown",
       "location": "United States, national insurer",
       "region": "National/multiregion",
       "sector": "Banking/payments and insurance digital services",
@@ -911,18 +911,84 @@
         "https://www.allstate.com/claims/file-track"
       ],
       "occurrence": "TechCrunch verified site/app failure and quoted insurer restoration banner; agent reports Nov24. Formal company cause statement not obtained.",
-      "root_cause": "Unknown",
-      "malicious_evidence": "None established; do not infer cyberattack from outage",
-      "continuity_impact": "Digital claims, premiums and account access affected; holiday claims workload and possible processing delay; phone/agent availability not fully verified, no confirmed payment-rail outage.",
-      "decision": "Included in November 26 full private supplement; release pending. Preserve assigned ID.",
+      "root_cause": "Issuer believes suspicious activity was AI-driven cyberattack; deliberate defensive application suspension caused documented disruption. Technical mechanism and scope under investigation.",
+      "malicious_evidence": "Issuer reports suspected cyberattacks; CEO describes attacks, filing qualifies belief; independent forensics not released.",
+      "continuity_impact": "Customer service, agent support and new sales interrupted; backup claims/roadside services; late fee/coverage remediation. Issuer does not expect material financial impact based on current evidence.",
+      "decision": "Preserve published US26-0070; recommend D2/NR to H2/S3, mechanism 04 provisional, no new incident; reconcile with R3 before changing totals.",
       "previous_disposition": {
         "status": "qualified_unpublished",
         "decision": "Add as provisional D2, subject to register review; verify direct status and alternative channels; no duplicate ID.",
         "last_review": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented"
       },
       "incident_id": "US26-0070",
-      "proposed_class": "D2",
-      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it."
+      "proposed_class": "H2",
+      "publication_qualification": "November 27 published-review, not format-certified; 72 actual unique register headers reconciled from retrieved full Word. Live dated page retrieved November 29; PDF web re-fetch inaccessible, prior November 28 scan retrieved it.",
+      "primary_sector": "06",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "provisional_severity": "S3",
+      "business_relevance": "R3",
+      "occurrence_evidence": "E2 issuer SEC disclosure; cause/AI characterization attributed to issuer, not independently verified",
+      "operational_status": "unknown/stale as to full recovery; temporary interruptions and backup operations documented; open investigation is not proof of active outage",
+      "review_status": "Dec15 SEC 8-K accepted 17:01:33 EST; primary corporate customer statement reviewed Dec16; pre-morning-cutoff evidence omitted in recovered 154-record PDF. R3 structured contents not independently recovered.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+        "https://www.allstate.com/serviceupdate"
+      ],
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-16T17:59:29.988Z",
+          "previous_fields": {
+            "event_date_local": "2026-11-23 morning reported, exact onset not confirmed",
+            "primary_sector": null,
+            "primary_mechanism": null,
+            "register_class": null,
+            "proposed_class": "D2",
+            "provisional_severity": null,
+            "business_relevance": null,
+            "occurrence_evidence": null,
+            "root_cause": "Unknown",
+            "malicious_evidence": "None established; do not infer cyberattack from outage",
+            "foreign_warfare_attribution": "none established",
+            "operational_status": null,
+            "continuity_impact": "Digital claims, premiums and account access affected; holiday claims workload and possible processing delay; phone/agent availability not fully verified, no confirmed payment-rail outage.",
+            "review_status": null,
+            "decision": "Included in November 26 full private supplement; release pending. Preserve assigned ID.",
+            "duplicate_check": "No match in Nov24 Rev2 live full PDF, Nov25 Drive full review text or existing candidate queue; reconcile latest full register again before permanent ID assignment."
+          },
+          "prior_last_review": "2026-11-29T08:39:18-05:00",
+          "changes": {
+            "event_date_local": "2026-11-18 suspicious activity began per issuer; November 23 disruption reference retained; first exact service outage onset unknown",
+            "primary_sector": "06",
+            "primary_mechanism": "04",
+            "register_class": "incident",
+            "proposed_class": "H2",
+            "provisional_severity": "S3",
+            "business_relevance": "R3",
+            "occurrence_evidence": "E2 issuer SEC disclosure; cause/AI characterization attributed to issuer, not independently verified",
+            "root_cause": "Issuer believes suspicious activity was AI-driven cyberattack; deliberate defensive application suspension caused documented disruption. Technical mechanism and scope under investigation.",
+            "malicious_evidence": "Issuer reports suspected cyberattacks; CEO describes attacks, filing qualifies belief; independent forensics not released.",
+            "foreign_warfare_attribution": "not established",
+            "operational_status": "unknown/stale as to full recovery; temporary interruptions and backup operations documented; open investigation is not proof of active outage",
+            "continuity_impact": "Customer service, agent support and new sales interrupted; backup claims/roadside services; late fee/coverage remediation. Issuer does not expect material financial impact based on current evidence.",
+            "review_status": "Dec15 SEC 8-K accepted 17:01:33 EST; primary corporate customer statement reviewed Dec16; pre-morning-cutoff evidence omitted in recovered 154-record PDF. R3 structured contents not independently recovered.",
+            "decision": "Preserve published US26-0070; recommend D2/NR to H2/S3, mechanism 04 provisional, no new incident; reconcile with R3 before changing totals.",
+            "duplicate_check": "US26-0070 confirmed in Dec14 public full PDF and Dec16 private 120-page PDF; same historical occurrence; preserve original date reference and earliest report metadata."
+          },
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+            "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+            "https://www.allstate.com/serviceupdate"
+          ],
+          "reason": "Material cause and business-impact correction, not new onset.",
+          "discovery_interval": {
+            "start": "2026-12-16T12:57:36-05:00",
+            "end": "2026-12-16T17:59:29.988Z",
+            "individual_retrieval_times": null
+          }
+        }
+      ]
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
@@ -1832,8 +1898,8 @@
         "https://viconsortium.com/vi-wapa/virgin-islands-wapa-expects-to-scale-back-monday-s-outages-on-st--thomas-and-st--john-as-two-generators-come-online"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-15T18:07:19.597Z",
-      "decision": "Retain US26-0082, verify actual feeder restoration before stand-down.",
+      "last_review": "2026-12-16T17:59:29.988Z",
+      "decision": "Retain US26-0082 historical classification; verify actual site service and inspection outcome before stand-down.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
@@ -1883,7 +1949,7 @@
           "review": "WAPA Nov 19 districtwide event supports S4 rather than NR; December 3 temporary-generation tests/repairs not commissioned capacity."
         }
       ],
-      "review_status": "Dec13 WAPA statement and Dec14 attributed CEO interview reviewed; trackers disagree and have stale records; no full restoration verified.",
+      "review_status": "Dec15 original operator statement opened; two secondary Dec16 monitors disagree on active versus stale records; no verified customer outage total.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
@@ -2010,7 +2076,7 @@
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "recovering; WAPA CEO interview Dec14 night reports second Cummins generator added 2.5 MW; expects remaining rotations to end within days, not confirmed",
+      "operational_status": "recovering per Dec15 operator update; two of four temporary generators operational, additional generation and daytime solar contributing; temporary rotations may increase during Dec16 planned inspection; actual inspection completion and full recovery unverified",
       "severity": "S4",
       "source_urls": [
         "https://usvinetwork.com/power",
@@ -2023,7 +2089,9 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives",
         "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
-        "https://viconsortium.com/mobile/vi-wapa/virgin-islands-wapa-ceo-says-end-to-rotating-outages-on-st--thomas-and-st--john-is-days-away"
+        "https://viconsortium.com/mobile/vi-wapa/virgin-islands-wapa-ceo-says-end-to-rotating-outages-on-st--thomas-and-st--john-is-days-away",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+        "https://wapavi.org/outages/"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
@@ -2052,6 +2120,31 @@
           ],
           "prior_last_review": "2026-12-14T08:11:29-05:00",
           "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)"
+        },
+        {
+          "review_checkpoint": "2026-12-16T17:59:29.988Z",
+          "previous_fields": {
+            "operational_status": "recovering; WAPA CEO interview Dec14 night reports second Cummins generator added 2.5 MW; expects remaining rotations to end within days, not confirmed",
+            "review_status": "Dec13 WAPA statement and Dec14 attributed CEO interview reviewed; trackers disagree and have stale records; no full restoration verified.",
+            "decision": "Retain US26-0082, verify actual feeder restoration before stand-down."
+          },
+          "prior_last_review": "2026-12-15T18:07:19.597Z",
+          "changes": {
+            "operational_status": "recovering per Dec15 operator update; two of four temporary generators operational, additional generation and daytime solar contributing; temporary rotations may increase during Dec16 planned inspection; actual inspection completion and full recovery unverified",
+            "review_status": "Dec15 original operator statement opened; two secondary Dec16 monitors disagree on active versus stale records; no verified customer outage total.",
+            "decision": "Retain US26-0082 historical classification; verify actual site service and inspection outcome before stand-down."
+          },
+          "source_urls": [
+            "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+            "https://usvinetwork.com/power",
+            "https://wapavi.org/outages/"
+          ],
+          "reason": "Operator recovery corroborates incremental progress; no new incident or all-clear.",
+          "discovery_interval": {
+            "start": "2026-12-16T12:57:36-05:00",
+            "end": "2026-12-16T17:59:29.988Z",
+            "individual_retrieval_times": null
+          }
         }
       ]
     },
@@ -9936,7 +10029,7 @@
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-16T17:59:29.988Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261214-BW-DAYTON-328",
@@ -9958,17 +10051,42 @@
       ],
       "occurrence": "Operator market 328 calling impairment and carrier repair notice.",
       "root_cause": "Carrier identified cause internally, details not disclosed.",
-      "operational_status": "unknown/stale after latest retrieved update; restoration unverified",
+      "operational_status": "resolved 2026-12-15 05:52 EST per operator",
       "continuity_impact": "Potential calling interruption; actual failed 911 calls and downstream materiality not established.",
       "duplicate_check": "Distinct market; no matching name in queue or either compared master text.",
-      "review_status": "Operator indexed history only; seek direct detail and restoration",
-      "decision": "Nonadditive watch."
+      "review_status": "Direct operator history recovered; downstream business impact and failed emergency calls not established.",
+      "decision": "Resolved historical nonadditive watch; preserve candidate ID.",
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-16T17:59:29.988Z",
+          "previous_fields": {
+            "operational_status": "unknown/stale after latest retrieved update; restoration unverified",
+            "review_status": "Operator indexed history only; seek direct detail and restoration",
+            "decision": "Nonadditive watch."
+          },
+          "prior_last_review": "2026-12-15T18:07:19.597Z",
+          "changes": {
+            "operational_status": "resolved 2026-12-15 05:52 EST per operator",
+            "review_status": "Direct operator history recovered; downstream business impact and failed emergency calls not established.",
+            "decision": "Resolved historical nonadditive watch; preserve candidate ID."
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/"
+          ],
+          "reason": "Direct source restoration correction.",
+          "discovery_interval": {
+            "start": "2026-12-16T12:57:36-05:00",
+            "end": "2026-12-16T17:59:29.988Z",
+            "individual_retrieval_times": null
+          }
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-16T17:59:29.988Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261215-BW-PROVIDENCE-130",
@@ -9990,11 +10108,36 @@
       ],
       "occurrence": "Operator market 130 calling impairment and carrier repair notice.",
       "root_cause": "Carrier identified cause internally, details not disclosed.",
-      "operational_status": "unknown/stale after latest retrieved update; restoration unverified",
+      "operational_status": "resolved 2026-12-15 05:50 EST per operator",
       "continuity_impact": "Potential calling interruption; actual failed 911 calls and downstream materiality not established.",
       "duplicate_check": "Distinct market; no matching name in queue or either compared master text.",
-      "review_status": "Operator indexed history only; seek direct detail and restoration",
-      "decision": "Nonadditive watch."
+      "review_status": "Direct operator history recovered; downstream business impact and failed emergency calls not established.",
+      "decision": "Resolved historical nonadditive watch; preserve candidate ID.",
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-16T17:59:29.988Z",
+          "previous_fields": {
+            "operational_status": "unknown/stale after latest retrieved update; restoration unverified",
+            "review_status": "Operator indexed history only; seek direct detail and restoration",
+            "decision": "Nonadditive watch."
+          },
+          "prior_last_review": "2026-12-15T18:07:19.597Z",
+          "changes": {
+            "operational_status": "resolved 2026-12-15 05:50 EST per operator",
+            "review_status": "Direct operator history recovered; downstream business impact and failed emergency calls not established.",
+            "decision": "Resolved historical nonadditive watch; preserve candidate ID."
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/"
+          ],
+          "reason": "Direct source restoration correction.",
+          "discovery_interval": {
+            "start": "2026-12-16T12:57:36-05:00",
+            "end": "2026-12-16T17:59:29.988Z",
+            "individual_retrieval_times": null
+          }
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -10084,7 +10227,7 @@
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-16T17:59:29.988Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261215-MI-ELECTRIC-TRACKER",
@@ -10104,15 +10247,45 @@
       "source_urls": [
         "https://theoutagedesk.com/",
         "https://power-outage.org/",
-        "https://massoutage.com/"
+        "https://massoutage.com/",
+        "https://weatheralertsmap.com/power-outages/dte",
+        "https://theoutagedesk.com/power/dte/"
       ],
-      "occurrence": "Outage Desk indicates 252,873 Michigan peak; different national tracker observations and lack of operator corroboration prevent reliable event footprint.",
+      "occurrence": "Two secondary DTE-feed aggregators report Dec15 peak ~253k accounts, and Dec16 snapshots 223/254 accounts at different times; shared data origin, not independent utility confirmation.",
       "root_cause": "Unverified",
-      "operational_status": "unknown/stale",
+      "operational_status": "reported substantially recovered by Dec16 secondary tracker snapshots; actual event footprint unverified",
       "continuity_impact": "Potential regional power interruption; no verified aggregate loss or operator event.",
       "duplicate_check": "No matching new statewide Dec15 record in queue; potential overlap with local market or storm aggregates must be checked.",
-      "review_status": "Conflicting secondary aggregate, no usable direct utility evidence",
-      "decision": "Nonadditive watch; obtain DTE/Consumers primary snapshots."
+      "review_status": "Secondary evidence convergence; direct historic utility notice and event/cause reconciliation outstanding.",
+      "decision": "Retain needs_recheck nonadditive; no certified aggregate or cause until primary and duplicate reconciliation.",
+      "revision_history": [
+        {
+          "review_checkpoint": "2026-12-16T17:59:29.988Z",
+          "previous_fields": {
+            "occurrence": "Outage Desk indicates 252,873 Michigan peak; different national tracker observations and lack of operator corroboration prevent reliable event footprint.",
+            "review_status": "Conflicting secondary aggregate, no usable direct utility evidence",
+            "operational_status": "unknown/stale",
+            "decision": "Nonadditive watch; obtain DTE/Consumers primary snapshots."
+          },
+          "prior_last_review": "2026-12-15T18:07:19.597Z",
+          "changes": {
+            "occurrence": "Two secondary DTE-feed aggregators report Dec15 peak ~253k accounts, and Dec16 snapshots 223/254 accounts at different times; shared data origin, not independent utility confirmation.",
+            "review_status": "Secondary evidence convergence; direct historic utility notice and event/cause reconciliation outstanding.",
+            "operational_status": "reported substantially recovered by Dec16 secondary tracker snapshots; actual event footprint unverified",
+            "decision": "Retain needs_recheck nonadditive; no certified aggregate or cause until primary and duplicate reconciliation."
+          },
+          "source_urls": [
+            "https://weatheralertsmap.com/power-outages/dte",
+            "https://theoutagedesk.com/power/dte/"
+          ],
+          "reason": "Secondary retrospective lead strengthened but not qualified.",
+          "discovery_interval": {
+            "start": "2026-12-16T12:57:36-05:00",
+            "end": "2026-12-16T17:59:29.988Z",
+            "individual_retrieval_times": null
+          }
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261211-RADNET-DEEPHEALTH-DEC",
@@ -10201,6 +10374,84 @@
       "first_discovery_date": "2026-12-16",
       "first_discovery_time": null,
       "last_review": "2026-12-16T09:03:21-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261215-BW-ROCHESTER-974",
+      "event_name": "Bandwidth Rochester local market calling impairment",
+      "event_date_local": "2026-12-15 first operator notice; actual onset unknown",
+      "location": "Rochester, New York",
+      "region": "Northeast",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "business_relevance": "R2",
+      "occurrence_evidence": "E2 operator status history",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "first_public_report_timestamp": "2026-12-15 23:56 EST",
+      "first_public_report_utc": "2026-12-16T04:56:00.000Z",
+      "first_discovery_date": "2026-12-16",
+      "first_discovery_time": null,
+      "discovery_interval": {
+        "start": "2026-12-16T12:57:36-05:00",
+        "end": "2026-12-16T17:59:29.988Z",
+        "individual_retrieval_times": null
+      },
+      "last_review": "2026-12-16T17:59:29.988Z",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Operator reported potential impairment to a portion of calls; carrier repairs completed.",
+      "root_cause": "Carrier identified cause internally; details not disclosed.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "operational_status": "resolved December 16 09:42 EST",
+      "continuity_impact": "Potential local calling degradation; actual downstream interruption, emergency-call failure and materiality not established.",
+      "duplicate_check": "No matching named candidate in existing queue or exact market name in recovered Dec16 120-page PDF; final R3 reconciliation pending. Common upstream cause not established.",
+      "review_status": "Direct history reviewed; first notice pre-cutoff and resolution after 08:52:42 EST; precise per-source discovery instant not recorded.",
+      "decision": "Nonadditive resolved watch; retain for audit, no incident ID assigned.",
+      "window_status": "Within Oct18–Dec16 reference date; not qualified for additive count."
+    },
+    {
+      "candidate_id": "US-CAND-20261215-BW-FREDERICK-240",
+      "event_name": "Bandwidth Frederick local market calling impairment",
+      "event_date_local": "2026-12-15 first operator notice; actual onset unknown",
+      "location": "Frederick, Maryland",
+      "region": "Southeast",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "business_relevance": "R2",
+      "occurrence_evidence": "E2 operator status history",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "first_public_report_timestamp": "2026-12-15 23:57 EST",
+      "first_public_report_utc": "2026-12-16T04:57:00.000Z",
+      "first_discovery_date": "2026-12-16",
+      "first_discovery_time": null,
+      "discovery_interval": {
+        "start": "2026-12-16T12:57:36-05:00",
+        "end": "2026-12-16T17:59:29.988Z",
+        "individual_retrieval_times": null
+      },
+      "last_review": "2026-12-16T17:59:29.988Z",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Operator reported potential impairment to a portion of calls; carrier repairs completed.",
+      "root_cause": "Carrier identified cause internally; details not disclosed.",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "not established",
+      "operational_status": "resolved December 16 09:32 EST",
+      "continuity_impact": "Potential local calling degradation; actual downstream interruption, emergency-call failure and materiality not established.",
+      "duplicate_check": "No matching named candidate in existing queue or exact market name in recovered Dec16 120-page PDF; final R3 reconciliation pending. Common upstream cause not established.",
+      "review_status": "Direct history reviewed; first notice pre-cutoff and resolution after 08:52:42 EST; precise per-source discovery instant not recorded.",
+      "decision": "Nonadditive resolved watch; retain for audit, no incident ID assigned.",
+      "window_status": "Within Oct18–Dec16 reference date; not qualified for additive count."
     }
   ],
   "scan_log": [
@@ -11800,6 +12051,143 @@
       "coverage": "NC",
       "release": "withheld",
       "unassessed": "Full operator histories, geographic and sector sweep, historic external-source destination QA, unresolved queue leads"
+    },
+    {
+      "date": "2026-12-16",
+      "cutoff": "2026-12-16T17:59:29.988Z",
+      "scope": "Afternoon exception review: 72-hour and seven-day retrospective search attempted; category and named operators; NC, no exhaustive claim.",
+      "window_start": "2026-10-18",
+      "window_end": "2026-12-16",
+      "discovery_interval": {
+        "start": "2026-12-16T12:57:36-05:00",
+        "end": "2026-12-16T17:59:29.988Z",
+        "individual_retrieval_times": null
+      },
+      "morning_cutoff": "2026-12-16T08:52:42-05:00",
+      "prior_public": "2026-12-14, 147 provisional incidents; homepage, manifest and full 114-page PDF reopened",
+      "private_comparison": "Dec16 120-page PDF retrieved, confirms 154 records and Allstate D2/NR; R3 metadata 156, native R3 register not recovered by Drive search; do not certify updated totals.",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": {
+          "status": "NC",
+          "detail": "partial HHS PHE index, Beebe primary search; hospital coverage incomplete"
+        },
+        "11": {
+          "status": "NC",
+          "detail": "partial industrial retrospective search; CSP prior notice, no full facility coverage"
+        },
+        "12": {
+          "status": "NC",
+          "detail": "FSIS inaccessible; other food/agriculture sources not adequately assessed"
+        },
+        "13": {
+          "status": "NC",
+          "detail": "partial PHMSA newsroom; NRC National Response Center release data not retrieved"
+        },
+        "14": {
+          "status": "NC",
+          "detail": "broad search only; insufficient facility coverage"
+        },
+        "15": {
+          "status": "NC",
+          "detail": "broad emergency/closure search; local agencies incomplete"
+        },
+        "16": {
+          "status": "NC",
+          "detail": "broad protective-action search; FEMA inaccessible; jurisdictions incomplete"
+        },
+        "17": {
+          "status": "NC",
+          "detail": "not independently assessed"
+        },
+        "18": {
+          "status": "NC",
+          "detail": "partial aggregate discrepancy screening"
+        },
+        "01": {
+          "status": "NC",
+          "detail": "partial: SNG notices, WAPA, GPA index, DTE secondary; PHMSA newsroom not case-level"
+        },
+        "02": {
+          "status": "NC",
+          "detail": "partial: CUC index, regional searches; no comprehensive utilities"
+        },
+        "03": {
+          "status": "NC",
+          "detail": "NRC nuclear event page inaccessible; NC"
+        },
+        "04": {
+          "status": "NC",
+          "detail": "partial: direct Bandwidth and RedSky status history; other carriers incomplete"
+        },
+        "05": {
+          "status": "NC",
+          "detail": "partial: DonorPerfect status; AWS unreadable, CISA inaccessible"
+        },
+        "06": {
+          "status": "NC",
+          "detail": "partial: Allstate SEC and issuer; Stripe loading only"
+        },
+        "07": {
+          "status": "NC",
+          "detail": "partial FAA operations advisory; no complete history or materiality assessment"
+        },
+        "08": {
+          "status": "NC",
+          "detail": "USCG inaccessible; NC"
+        },
+        "09": {
+          "status": "NC",
+          "detail": "partial Pacific Surfliner; Brightline inaccessible; rail/road search incomplete"
+        }
+      },
+      "region_coverage": {
+        "Northeast": "partial Bandwidth Rochester/Providence; regional search",
+        "Southeast": "partial Frederick, Florida/regional transport searches",
+        "Midwest": "partial Allstate national/IL, Dayton, DTE, CSP search",
+        "South/Central": "partial SNG listing and regional search",
+        "West": "partial Pacific Surfliner and broad regional search; AK/HI insufficient",
+        "National/multiregion": "partial SEC, cloud, HHS, FAA, telecom",
+        "Territories": "partial WAPA, GPA, CUC; Puerto Rico and American Samoa not independently covered"
+      },
+      "revised": [
+        "US-CAND-20261123-ALLSTATE",
+        "US-CAND-20261118-VI-STT-STJ",
+        "US-CAND-20261214-BW-DAYTON-328",
+        "US-CAND-20261215-BW-PROVIDENCE-130",
+        "US-CAND-20261215-MI-ELECTRIC-TRACKER"
+      ],
+      "added": [
+        "US-CAND-20261215-BW-ROCHESTER-974",
+        "US-CAND-20261215-BW-FREDERICK-240"
+      ],
+      "qualified_new": [],
+      "historical_discoveries": "Allstate material historical correction (Dec15 primary disclosure); two resolved nonadditive telecom notices first dated Dec15; no new qualifying additive incident certified.",
+      "release": "withheld; public Dec14, Dec15/16 not published; map page5 visible real basemap but late US26-0181 omitted as labeled, full certification open; no release action",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+        "https://www.allstate.com/serviceupdate",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+        "https://bandwidth.statuspage.io/",
+        "https://redskytechnologies.statuspage.io/",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.fema.gov/disaster/declarations",
+        "https://www.news.uscg.mil/Press-Releases/",
+        "https://www.brightline.com/service-alerts",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://status.stripe.com/",
+        "https://health.aws.amazon.com/health/status",
+        "https://status.donorperfect.com/",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.fsis.usda.gov/recalls",
+        "https://cucgov.org/news-and-events/",
+        "https://www.guampowerauthority.com/news-and-media"
+      ]
     }
   ],
   "latest_review": {
@@ -11902,6 +12290,143 @@
       "coverage": "NC",
       "baseline_cutoff": "2026-12-15T08:42:07-05:00",
       "publication_status": "Dec15 not released; Dec14 public"
+    },
+    "afternoon_exception_20261216": {
+      "date": "2026-12-16",
+      "cutoff": "2026-12-16T17:59:29.988Z",
+      "scope": "Afternoon exception review: 72-hour and seven-day retrospective search attempted; category and named operators; NC, no exhaustive claim.",
+      "window_start": "2026-10-18",
+      "window_end": "2026-12-16",
+      "discovery_interval": {
+        "start": "2026-12-16T12:57:36-05:00",
+        "end": "2026-12-16T17:59:29.988Z",
+        "individual_retrieval_times": null
+      },
+      "morning_cutoff": "2026-12-16T08:52:42-05:00",
+      "prior_public": "2026-12-14, 147 provisional incidents; homepage, manifest and full 114-page PDF reopened",
+      "private_comparison": "Dec16 120-page PDF retrieved, confirms 154 records and Allstate D2/NR; R3 metadata 156, native R3 register not recovered by Drive search; do not certify updated totals.",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": {
+          "status": "NC",
+          "detail": "partial HHS PHE index, Beebe primary search; hospital coverage incomplete"
+        },
+        "11": {
+          "status": "NC",
+          "detail": "partial industrial retrospective search; CSP prior notice, no full facility coverage"
+        },
+        "12": {
+          "status": "NC",
+          "detail": "FSIS inaccessible; other food/agriculture sources not adequately assessed"
+        },
+        "13": {
+          "status": "NC",
+          "detail": "partial PHMSA newsroom; NRC National Response Center release data not retrieved"
+        },
+        "14": {
+          "status": "NC",
+          "detail": "broad search only; insufficient facility coverage"
+        },
+        "15": {
+          "status": "NC",
+          "detail": "broad emergency/closure search; local agencies incomplete"
+        },
+        "16": {
+          "status": "NC",
+          "detail": "broad protective-action search; FEMA inaccessible; jurisdictions incomplete"
+        },
+        "17": {
+          "status": "NC",
+          "detail": "not independently assessed"
+        },
+        "18": {
+          "status": "NC",
+          "detail": "partial aggregate discrepancy screening"
+        },
+        "01": {
+          "status": "NC",
+          "detail": "partial: SNG notices, WAPA, GPA index, DTE secondary; PHMSA newsroom not case-level"
+        },
+        "02": {
+          "status": "NC",
+          "detail": "partial: CUC index, regional searches; no comprehensive utilities"
+        },
+        "03": {
+          "status": "NC",
+          "detail": "NRC nuclear event page inaccessible; NC"
+        },
+        "04": {
+          "status": "NC",
+          "detail": "partial: direct Bandwidth and RedSky status history; other carriers incomplete"
+        },
+        "05": {
+          "status": "NC",
+          "detail": "partial: DonorPerfect status; AWS unreadable, CISA inaccessible"
+        },
+        "06": {
+          "status": "NC",
+          "detail": "partial: Allstate SEC and issuer; Stripe loading only"
+        },
+        "07": {
+          "status": "NC",
+          "detail": "partial FAA operations advisory; no complete history or materiality assessment"
+        },
+        "08": {
+          "status": "NC",
+          "detail": "USCG inaccessible; NC"
+        },
+        "09": {
+          "status": "NC",
+          "detail": "partial Pacific Surfliner; Brightline inaccessible; rail/road search incomplete"
+        }
+      },
+      "region_coverage": {
+        "Northeast": "partial Bandwidth Rochester/Providence; regional search",
+        "Southeast": "partial Frederick, Florida/regional transport searches",
+        "Midwest": "partial Allstate national/IL, Dayton, DTE, CSP search",
+        "South/Central": "partial SNG listing and regional search",
+        "West": "partial Pacific Surfliner and broad regional search; AK/HI insufficient",
+        "National/multiregion": "partial SEC, cloud, HHS, FAA, telecom",
+        "Territories": "partial WAPA, GPA, CUC; Puerto Rico and American Samoa not independently covered"
+      },
+      "revised": [
+        "US-CAND-20261123-ALLSTATE",
+        "US-CAND-20261118-VI-STT-STJ",
+        "US-CAND-20261214-BW-DAYTON-328",
+        "US-CAND-20261215-BW-PROVIDENCE-130",
+        "US-CAND-20261215-MI-ELECTRIC-TRACKER"
+      ],
+      "added": [
+        "US-CAND-20261215-BW-ROCHESTER-974",
+        "US-CAND-20261215-BW-FREDERICK-240"
+      ],
+      "qualified_new": [],
+      "historical_discoveries": "Allstate material historical correction (Dec15 primary disclosure); two resolved nonadditive telecom notices first dated Dec15; no new qualifying additive incident certified.",
+      "release": "withheld; public Dec14, Dec15/16 not published; map page5 visible real basemap but late US26-0181 omitted as labeled, full certification open; no release action",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+        "https://www.allstate.com/serviceupdate",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+        "https://bandwidth.statuspage.io/",
+        "https://redskytechnologies.statuspage.io/",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.fema.gov/disaster/declarations",
+        "https://www.news.uscg.mil/Press-Releases/",
+        "https://www.brightline.com/service-alerts",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://status.stripe.com/",
+        "https://health.aws.amazon.com/health/status",
+        "https://status.donorperfect.com/",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.fsis.usda.gov/recalls",
+        "https://cucgov.org/news-and-events/",
+        "https://www.guampowerauthority.com/news-and-media"
+      ]
     }
   },
   "latest_release": {
