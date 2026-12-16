@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T08:52:42-05:00",
+  "updated_at": "2026-12-16T09:03:21-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -7626,7 +7626,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-13T08:49:58-05:00",
+      "last_review": "2026-12-16T09:03:21-05:00",
       "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-MULTISTATE-UI",
@@ -7659,7 +7659,7 @@
       "operational_status": "ABC News December 10 09:26 EST observed seven named states with unavailable or maintenance-limited portals; Texas and Wisconsin benefit processing reported continuing. No state-by-state all-clear.",
       "continuity_impact": "HR/payroll verify state-specific claimant and employer deadlines, alternate channels and account changes; CFO track backlog and administration, not assumed payments loss.",
       "duplicate_check": "No previous candidate matching unemployment system or prior published register name; one grouped provisional incident; no multiplication by state until distinct occurrences verified.",
-      "decision": "Integrate in full next validated master; not marked published.",
+      "decision": "Existing grouped US26-0156 updated H2 to H1/S4 after direct Connecticut confirmation; do not infer common actor or malicious nature of each state outage. State-level independent deduplication incomplete; no separate additive state records.",
       "previous_release_disposition": {
         "status": "qualified_unpublished",
         "decision": "Integrate in full next validated master; not marked published.",
@@ -7703,7 +7703,27 @@
         }
       ],
       "latest_operational_review": "Maryland Dec 11 emergency declaration confirms continuing UI interruption; official characterization not independent attribution.",
-      "dec13_review": "AP Dec 13: SSA suspended selected state data connections; KS, MD, MO and TX offline as of Dec 12 afternoon; NJ and WI restored. No blanket payment stoppage established."
+      "dec13_review": "AP Dec 13: SSA suspended selected state data connections; KS, MD, MO and TX offline as of Dec 12 afternoon; NJ and WI restored. No blanket payment stoppage established.",
+      "dec16_supplement_prior": {
+        "decision": "Integrate in full next validated master; not marked published.",
+        "additional_sources": null
+      },
+      "additional_sources": [
+        {
+          "url": "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-update-on-reemployct-cyberattack",
+          "date": "2026-12-15",
+          "status": "opened"
+        },
+        {
+          "url": "https://www.dol.gov/newsroom/releases/osec/osec20261211-0",
+          "date": "2026-12-11",
+          "status": "indexed; original unavailable"
+        },
+        {
+          "url": "https://www.wlbt.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/",
+          "date": "2026-12-14"
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -9693,17 +9713,40 @@
       "candidate_id": "US-CAND-20261214-NE-OMAHA-GOV",
       "proposed_incident_id": "US26-0184",
       "event_name": "Omaha/Douglas County government network interruption",
-      "event_date_local": "2026-12-14",
+      "event_date_local": "2026-12-13 (official-attributed Dec 15 briefing)",
       "location": "Omaha, Nebraska",
       "sector": "Government/public services",
       "status": "qualified_unpublished",
       "first_public_source": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
       "source_date": "2026-12-14",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-16T09:03:21-05:00",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Official-attributed local reporting: nonemergency services and vehicle registrations affected; 911 functional, cause unresolved, full restoration unverified.",
-      "decision": "D2/S3; preserve stable ID, no foreign attribution established."
+      "decision": "Existing US26-0184 revised D2 to H1/S3, no duplicate; 911 remains available, restoration uncertain; included in private R2.",
+      "dec16_supplement_prior": {
+        "event_date_local": "2026-12-14",
+        "occurrence": null,
+        "root_cause": null,
+        "malicious_evidence": null,
+        "foreign_warfare_attribution": null,
+        "decision": "D2/S3; preserve stable ID, no foreign attribution established.",
+        "additional_sources": null
+      },
+      "occurrence": "confirmed via two official-attributed local reports",
+      "root_cause": "cyberattack confirmed by attributed official briefing; forensic mechanism unresolved",
+      "malicious_evidence": "confirmed by attributed government briefing",
+      "foreign_warfare_attribution": "not established",
+      "additional_sources": [
+        {
+          "url": "https://www.1011now.com/2026/12/15/officials-confirm-omaha-douglas-county-system-outage-caused-by-cyberattack/",
+          "date": "2026-12-15"
+        },
+        {
+          "url": "https://www.ketv.com/article/omaha-douglas-county-cyberattack-system-outage/74711652",
+          "date": "2026-12-15"
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261214-IN-SILVER-CREEK",
@@ -9943,7 +9986,7 @@
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-16T09:03:21-05:00",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
@@ -9957,7 +10000,7 @@
       "proposed_class": "D2",
       "severity": "NR",
       "occurrence_evidence": "E2 listing; E3 mirror detail",
-      "status": "needs_recheck",
+      "status": "watch_only",
       "first_public_source": "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
       "first_public_report_timestamp": "2026-12-14 16:14:38 operator portal time (zone unverified)",
       "source_urls": [
@@ -9971,7 +10014,24 @@
       "continuity_impact": "Possible interruptible/out-of-path gas nominations restricted; actual deliveries or losses not established.",
       "duplicate_check": "No Gwinville in queue or compared PDFs; distinct segment/notice from York US26-0063; check connection to prior capacity restrictions.",
       "review_status": "Direct notice detail inaccessible; operator list and reproduction match notice ID",
-      "decision": "Nonadditive pending actual material constraint, verify Dec17 return."
+      "decision": "Primary index and mirror confirm announced capacity derate; downstream actual nomination curtailment/material business impact unverified; nonadditive pending operator return and impact evidence.",
+      "dec16_supplement_prior": {
+        "status": "needs_recheck",
+        "decision": "Nonadditive pending actual material constraint, verify Dec17 return.",
+        "additional_sources": null
+      },
+      "additional_sources": [
+        {
+          "url": "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=P",
+          "date": "2026-12-14",
+          "status": "opened index"
+        },
+        {
+          "url": "https://charlie.piperiv.com/feed/notice/southern/712746/57858",
+          "date": "2026-12-14",
+          "status": "opened notice reproduction"
+        }
+      ]
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -10066,6 +10126,67 @@
           "date": "2026-12-11"
         }
       ]
+    },
+    {
+      "candidate_id": "US-CAND-20261214-BN-PRESS",
+      "event_name": "Barnes & Noble Press publishing portal interruption",
+      "event_date_local": "2026-12-14 operational reference",
+      "location": "National publishing platform",
+      "region": "National",
+      "sector": "Commercial facilities & retail",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0189",
+      "first_public_source": "https://help-press.barnesandnoble.com/hc/en-us/articles/60102254333851-Update-Regarding-the-BN-Press-Website",
+      "source_date": "2026-12-14",
+      "occurrence": "confirmed operator-reported portal shutdown after partner compromise",
+      "root_cause": "partner cyber compromise; precise mechanism unresolved",
+      "malicious_evidence": "confirmed partner compromise per operator",
+      "foreign_warfare_attribution": "not established",
+      "continuity_impact": "Publisher account and new projects/reports unavailable; existing title sales, printing and payments continue per operator.",
+      "decision": "H1/S3; included in private R2, no final release.",
+      "first_discovery_date": "2026-12-16",
+      "first_discovery_time": null,
+      "last_review": "2026-12-16T09:03:21-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261214-NC-DOSHER",
+      "event_name": "Dosher Memorial Hospital cybersecurity-related communications interruption",
+      "event_date_local": "2026-12-14 operational reference",
+      "location": "Southport, North Carolina",
+      "region": "Southeast",
+      "sector": "Healthcare & public health",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0190",
+      "first_public_source": "https://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital",
+      "source_date": "2026-12-14",
+      "occurrence": "confirmed operator-reported network and email interruption",
+      "root_cause": "cybersecurity incident under investigation",
+      "malicious_evidence": "suspected; initiating mechanism unknown",
+      "foreign_warfare_attribution": "not established",
+      "continuity_impact": "Email unavailable; patient care continuing under downtime procedures.",
+      "decision": "H2/S2; included in private R2; no final release.",
+      "first_discovery_date": "2026-12-16",
+      "first_discovery_time": null,
+      "last_review": "2026-12-16T09:03:21-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-GU-YONA-WATER",
+      "event_name": "Guam Yona emergency water line repair",
+      "event_date_local": "2026-12-16 Guam local",
+      "location": "Yona, Guam",
+      "region": "Territories",
+      "sector": "Water & wastewater",
+      "status": "watch_only",
+      "first_public_source": "https://guamheadlines.com/outages",
+      "source_date": "2026-12-16",
+      "occurrence": "aggregator relays GWA notice; original not independently opened",
+      "root_cause": "reported main water line repair",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "not established",
+      "decision": "Distinct date from US26-0155; localized repair, footprint and materiality not established; nonadditive pending direct notice.",
+      "first_discovery_date": "2026-12-16",
+      "first_discovery_time": null,
+      "last_review": "2026-12-16T09:03:21-05:00"
     }
   ],
   "scan_log": [
@@ -11636,6 +11757,21 @@
       "coverage": "NC",
       "unassessed": "Remaining nationwide telecom/911, territory operator, industrial, emergency declaration, CISA/FBI/HHS, pipeline and operator-history sources and open candidates",
       "release": "withheld"
+    },
+    {
+      "date": "2026-12-16",
+      "cutoff": "2026-12-16T09:03:21-05:00",
+      "scope": "Supplemental pre-cutoff evidence recovery: B&N Press, Dosher, CT DOL, Omaha official-attributed reports, federal DOL indexed release inaccessible original; Gwinville notice and Guam localized repair watch.",
+      "coverage": "NC",
+      "qualified_unpublished": [
+        "US26-0189",
+        "US26-0190"
+      ],
+      "reclassified": [
+        "US26-0184",
+        "US26-0156"
+      ],
+      "release": "withheld"
     }
   ],
   "latest_review": {
@@ -11810,6 +11946,27 @@
     "coverage": "NC",
     "private_register_sha256": "4fcdb5ac3339a6ced0c671dc3641169635fcf0c87b790cdaead3f5441884a50e",
     "private_register_file": "US_Domestic_Readiness_Daily_2026-12-16_REGISTER_QA_PENDING.json",
-    "review": "Two additions, three boundary cases moved to overlap with evidence, no incident removed. Current primary source updates and queue leads preserved; outstanding collection and document integration/QA; previous public Dec 14."
+    "review": "Two additions, three boundary cases moved to overlap with evidence, no incident removed. Current primary source updates and queue leads preserved; outstanding collection and document integration/QA; previous public Dec 14.",
+    "supplemental_review_cutoff": "2026-12-16T09:03:21-05:00",
+    "r2_provisional_incidents": 156,
+    "r2_classes": {
+      "H1": 23,
+      "H2": 32,
+      "D1": 56,
+      "D2": 45
+    },
+    "r2_severity": {
+      "S5": 1,
+      "S4": 32,
+      "S3": 99,
+      "S2": 20,
+      "S1": 1,
+      "NR": 3
+    },
+    "r2_dated": 147,
+    "r2_overlap": 9,
+    "r2_register_sha256": "d2628d245ab605457a9407425d1547dd7b769889e81e012d711c13d509d08ddc",
+    "r2_register_file": "US_Domestic_Readiness_Daily_2026-12-16_REGISTER_QA_PENDING_R2.json",
+    "r2_document_status": "121-page integrated Word-derived PDF, 156 incident identities and metadata reconciled, derivatives generated; full readable-size QA, historical link destinations, LinkedIn length and reader-facing editorial certification pending; release withheld."
   }
 }
