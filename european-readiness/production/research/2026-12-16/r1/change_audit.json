@@ -1,0 +1,836 @@
+{
+  "cutoff": "2026-12-16T09:03:25.027192+00:00",
+  "bridge": {
+    "previous_edition": "2026-12-15",
+    "previous_counts": {
+      "Readiness": 38,
+      "Strategic": 128,
+      "Incident": 183
+    },
+    "current_counts": {
+      "Strategic": 130,
+      "Incident": 192,
+      "Readiness": 37
+    },
+    "prior_ids": 504,
+    "new_ids": [
+      "GBR-STRATFORD-RAIL-20261215",
+      "GBR-NORWOOD-RAIL-20261215",
+      "GBR-BIRMINGHAMINT-RAIL-20261215",
+      "ESP-REDSYS-CYBER-20261130",
+      "ESP-NUEK-CYBER-20261215",
+      "LUX-IGSS-CYBER-20261209",
+      "UKR-ENERGY-PORTS-20261214-15",
+      "UKR-KYIV-HEATING-20261215",
+      "GBR-NEWLOOK-CYBER-20261214",
+      "ESP-ONT-CYBER-20261211",
+      "GBR-SAINSBURY-CYBER-DISCLOSURE-20261215",
+      "NATO-EU-NACPSC-HYBRID-20261215",
+      "UKR-POW-EXCHANGE-20261215",
+      "POL-LVA-DIPLOMACY-20261215"
+    ],
+    "identities": 518,
+    "nonadditive": 159,
+    "age_offs": [
+      "BLR-CSTO-ARRIVAL-20261009",
+      "ROU-AIR-20261017",
+      "UKR-GRAIN-TRANSIT-20261017"
+    ],
+    "severity": {
+      "NR": 62,
+      "S3": 70,
+      "S2": 36,
+      "S1": 3,
+      "S4": 16,
+      "S5": 5
+    },
+    "cause": {
+      "H2": 57,
+      "D2": 81,
+      "H1": 37,
+      "D1": 17
+    },
+    "overlaps": {
+      "Incident": 5,
+      "Strategic": 3,
+      "Readiness": 2
+    }
+  },
+  "changes": [
+    {
+      "id": "BLR-CSTO-ARRIVAL-20261009",
+      "type": "age_off",
+      "before": {
+        "eligibility": "overlap",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Retained on cumulative dated evidence in the appropriate register; prior incomplete reopening was not a substantive exclusion basis.",
+        "overlap_basis": "CSTO October 17 account documents implemented exercise activity with Russian participation. No inference of present operational deployment."
+      },
+      "after": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0,
+        "release_disposition": "nonadditive",
+        "release_reason": "The official CSTO October 17 notice documents final exercise stages; no subsequent qualifying activity is established after October 17.",
+        "overlap_basis": "The official CSTO October 17 notice documents final exercise stages; no subsequent qualifying activity is established after October 17."
+      },
+      "reason": "The official CSTO October 17 notice documents final exercise stages; no subsequent qualifying activity is established after October 17."
+    },
+    {
+      "id": "ROU-AIR-20261017",
+      "type": "age_off",
+      "before": {
+        "eligibility": "dated",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+        "overlap_basis": ""
+      },
+      "after": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0,
+        "release_disposition": "nonadditive",
+        "release_reason": "October 17 event; October 19 reporting updates classification, not evidence of a new operational effect after October 17.",
+        "overlap_basis": "October 17 event; October 19 reporting updates classification, not evidence of a new operational effect after October 17."
+      },
+      "reason": "October 17 event; October 19 reporting updates classification, not evidence of a new operational effect after October 17."
+    },
+    {
+      "id": "UKR-GRAIN-TRANSIT-20261017",
+      "type": "age_off",
+      "before": {
+        "eligibility": "dated",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved.",
+        "overlap_basis": ""
+      },
+      "after": {
+        "eligibility": "excluded historical",
+        "count_contribution": 0,
+        "release_disposition": "nonadditive",
+        "release_reason": "October 17 policy statement; no separately supported implementation after October 17 established in this record.",
+        "overlap_basis": "October 17 policy statement; no separately supported implementation after October 17 established in this record."
+      },
+      "reason": "October 17 policy statement; no separately supported implementation after October 17 established in this record."
+    },
+    {
+      "id": "GBR-STRATFORD-RAIL-20261215",
+      "type": "addition",
+      "record": {
+        "id": "GBR-STRATFORD-RAIL-20261215",
+        "loc": "United Kingdom - London Stratford",
+        "date": "2026-12-15",
+        "primary_register": "Incident",
+        "sector": "Rail, road & logistics",
+        "mechanism": "Equipment or mechanical failure",
+        "cause_class": "D1 substantiated non-hostile",
+        "severity": "S3 Material",
+        "operational_state": "resolved",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "release_finding": "National Rail reported a broken-down freight train on December 15; lines reopened and normal service was reported at 21:33 UK local time.",
+        "release_limitations": "Exact financial loss and underlying intent unverified.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated operator notice",
+        "relevance": "R3 management review",
+        "classification_basis": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Exact financial loss and underlying intent unverified.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/stratford-20261215/"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nationalrail.co.uk/disruptions/stratford-20261215/"
+          ]
+        ],
+        "narrative": "National Rail reported a broken-down freight train on December 15; lines reopened and normal service was reported at 21:33 UK local time. Exact financial loss and underlying intent unverified.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "GBR-NORWOOD-RAIL-20261215",
+      "type": "addition",
+      "record": {
+        "id": "GBR-NORWOOD-RAIL-20261215",
+        "loc": "United Kingdom - London Bridge / Norwood Junction",
+        "date": "2026-12-15",
+        "primary_register": "Incident",
+        "sector": "Rail, road & logistics",
+        "mechanism": "Equipment or mechanical failure",
+        "cause_class": "D1 substantiated non-hostile",
+        "severity": "S3 Material",
+        "operational_state": "resolved",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "release_finding": "National Rail reported a points failure on December 15. Lines reopened and normal service was reported at 23:51 UK local time.",
+        "release_limitations": "Exact financial loss and underlying intent unverified.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated operator notice",
+        "relevance": "R3 management review",
+        "classification_basis": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Exact financial loss and underlying intent unverified.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261215/"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nationalrail.co.uk/disruptions/norwood-junction-20261215/"
+          ]
+        ],
+        "narrative": "National Rail reported a points failure on December 15. Lines reopened and normal service was reported at 23:51 UK local time. Exact financial loss and underlying intent unverified.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "GBR-BIRMINGHAMINT-RAIL-20261215",
+      "type": "addition",
+      "record": {
+        "id": "GBR-BIRMINGHAMINT-RAIL-20261215",
+        "loc": "United Kingdom - Birmingham New Street / Birmingham International",
+        "date": "2026-12-15",
+        "primary_register": "Incident",
+        "sector": "Rail, road & logistics",
+        "mechanism": "Unresolved cause",
+        "cause_class": "D2 unresolved cause",
+        "severity": "S3 Material",
+        "operational_state": "resolved",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "release_finding": "National Rail reported an interruption on December 15 affecting five operators. It reported normal service at 02:17 UK local time December 16 after emergency services dealt with an incident near the railway.",
+        "release_limitations": "Exact financial loss and underlying intent unverified.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated operator notice",
+        "relevance": "R3 management review",
+        "classification_basis": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Historical discovery; distinct operator notice and localized route suspension; no evidence of systemic shutdown.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Exact financial loss and underlying intent unverified.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/birmingham-international-20261215/"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nationalrail.co.uk/disruptions/birmingham-international-20261215/"
+          ]
+        ],
+        "narrative": "National Rail reported an interruption on December 15 affecting five operators. It reported normal service at 02:17 UK local time December 16 after emergency services dealt with an incident near the railway. Exact financial loss and underlying intent unverified.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "ESP-REDSYS-CYBER-20261130",
+      "type": "addition",
+      "record": {
+        "id": "ESP-REDSYS-CYBER-20261130",
+        "loc": "Spain - electronic payments",
+        "date": "2026-11-30",
+        "primary_register": "Incident",
+        "sector": "Banking & financial services",
+        "mechanism": "Cyberattack",
+        "cause_class": "H1 confirmed malicious",
+        "severity": "S3 Material",
+        "operational_state": "unknown/stale",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct historical discovery; consequential potential payment-card exposure, not national payment shutdown.",
+        "release_finding": "Redsys said its November 30 cyberattack potentially affected approximately 500,000 cards. Reuters reported no detected associated fraud and no broad restriction of payments.",
+        "release_limitations": "Potential exposure is not confirmed theft or fraud; exact losses and full restoration not established.",
+        "release_date_basis": "Documented event or operational effect on 2026-11-30; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-11-30",
+        "publication_date": "2026-12-15",
+        "evidence": "E3 credible Reuters reporting quoting issuer",
+        "relevance": "R3 management review",
+        "classification_basis": "Distinct historical discovery; consequential potential payment-card exposure, not national payment shutdown.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Distinct historical discovery; consequential potential payment-card exposure, not national payment shutdown.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Potential exposure is not confirmed theft or fraud; exact losses and full restoration not established.",
+        "release_sources": [
+          "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.reuters.com/legal/litigation/spains-redsys-says-cyberattack-affected-500000-bank-cards-2026-12-15/"
+          ]
+        ],
+        "narrative": "Redsys said its November 30 cyberattack potentially affected approximately 500,000 cards. Reuters reported no detected associated fraud and no broad restriction of payments. Potential exposure is not confirmed theft or fraud; exact losses and full restoration not established.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "ESP-NUEK-CYBER-20261215",
+      "type": "addition",
+      "record": {
+        "id": "ESP-NUEK-CYBER-20261215",
+        "loc": "Spain - Nuek payment services",
+        "date": "2026-12-15",
+        "primary_register": "Incident",
+        "sector": "Banking & financial services",
+        "mechanism": "Cyberattack",
+        "cause_class": "H1 confirmed malicious",
+        "severity": "S3 Material",
+        "operational_state": "resolved",
+        "eligibility": "overlap",
+        "overlap_basis": "Documented December 15 service suspension and restoration; initiating intrusion onset unknown.",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct enterprise service impairment with documented December 15 operating effects.",
+        "release_finding": "Nuek reported payment service availability problems for some customers and precautionary suspension. On December 15 it reported affected systems operational following security checks.",
+        "release_limitations": "Initiating intrusion onset and customer count unknown. No sensitive-data theft established; investigation continues.",
+        "release_date_basis": "Actual service impairment and restoration documented December 15; initiating intrusion onset unknown. Exclude from new-onset frequency.",
+        "event_date_basis": "Actual service impairment and restoration documented December 15; initiating intrusion onset unknown. Exclude from new-onset frequency.",
+        "publication_date": "2026-12-15",
+        "evidence": "E3 EFE and RTVE reporting quoting issuer",
+        "relevance": "R3 management review",
+        "classification_basis": "Distinct enterprise service impairment with documented December 15 operating effects.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Distinct enterprise service impairment with documented December 15 operating effects.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Initiating intrusion onset and customer count unknown. No sensitive-data theft established; investigation continues.",
+        "release_sources": [
+          "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/",
+          "https://www.rtve.es/noticias/20261215/nuek-filial-pagos-indra-restablece-plataforma-ciberataque-sin-indicios-robo-datos/17359353.shtml"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://efe.com/economia/2026-12-15/division-medios-pago-nuek-indra-sufre-ciberataque-afecta-servicios/"
+          ],
+          [
+            "Source 2",
+            "https://www.rtve.es/noticias/20261215/nuek-filial-pagos-indra-restablece-plataforma-ciberataque-sin-indicios-robo-datos/17359353.shtml"
+          ]
+        ],
+        "narrative": "Nuek reported payment service availability problems for some customers and precautionary suspension. On December 15 it reported affected systems operational following security checks. Initiating intrusion onset and customer count unknown. No sensitive-data theft established; investigation continues.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "LUX-IGSS-CYBER-20261209",
+      "type": "addition",
+      "record": {
+        "id": "LUX-IGSS-CYBER-20261209",
+        "loc": "Luxembourg - government social security administration",
+        "date": "2026-12-09",
+        "primary_register": "Incident",
+        "sector": "Government & public services",
+        "mechanism": "Cyberattack",
+        "cause_class": "H1 confirmed malicious",
+        "severity": "S3 Material",
+        "operational_state": "recovering",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Historical discovery; consequential government enterprise system compromise.",
+        "release_finding": "Government confirmed a December 9 intrusion extending across administration servers and into a government network server. Containment included isolation and reinstallation.",
+        "release_limitations": "No confirmed nationwide public-service outage or quantified data loss; investigation continues.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-09; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-09",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated government notice",
+        "relevance": "R3 management review",
+        "classification_basis": "Historical discovery; consequential government enterprise system compromise.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Historical discovery; consequential government enterprise system compromise.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "No confirmed nationwide public-service outage or quantified data loss; investigation continues.",
+        "release_sources": [
+          "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/15-reunion-cerc.html"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/15-reunion-cerc.html"
+          ]
+        ],
+        "narrative": "Government confirmed a December 9 intrusion extending across administration servers and into a government network server. Containment included isolation and reinstallation. No confirmed nationwide public-service outage or quantified data loss; investigation continues.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "UKR-ENERGY-PORTS-20261214-15",
+      "type": "addition",
+      "record": {
+        "id": "UKR-ENERGY-PORTS-20261214-15",
+        "loc": "Ukraine - multiple regions",
+        "date": "2026-12-15",
+        "primary_register": "Incident",
+        "sector": "Multi-sector / undetermined",
+        "mechanism": "Military or kinetic action",
+        "cause_class": "H2 suspected hostile",
+        "severity": "S4 Major",
+        "operational_state": "recovering",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct overnight episode from earlier December 14 localized records; meaningful multi-region operational disruption.",
+        "release_finding": "Ukraine’s prime minister reported an overnight December 14–15 attack episode affecting electricity, port, rail and commercial infrastructure across multiple regions. Repair work was underway.",
+        "release_limitations": "Occurrence and attribution reported by Ukrainian officials; independently verified facility losses and discrete event-unit boundaries incomplete. Grouped conservatively as one multi-sector operating episode.",
+        "release_date_basis": "Reported overnight December 14–15 local-date range; grouped using documented December 15 impact, not asserted precise onset.",
+        "event_date_basis": "Reported overnight December 14–15 local-date range; grouped using documented December 15 impact, not asserted precise onset.",
+        "publication_date": "2026-12-15",
+        "evidence": "E3 credible reporting quoting Ukrainian prime minister",
+        "relevance": "R3 management review",
+        "classification_basis": "Distinct overnight episode from earlier December 14 localized records; meaningful multi-region operational disruption.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Distinct overnight episode from earlier December 14 localized records; meaningful multi-region operational disruption.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Occurrence and attribution reported by Ukrainian officials; independently verified facility losses and discrete event-unit boundaries incomplete. Grouped conservatively as one multi-sector operating episode.",
+        "release_sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/15/8067831/index.amp",
+          "https://interfax.com.ua/news/general/1252351.html"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.pravda.com.ua/eng/news/2026/12/15/8067831/index.amp"
+          ],
+          [
+            "Source 2",
+            "https://interfax.com.ua/news/general/1252351.html"
+          ]
+        ],
+        "narrative": "Ukraine’s prime minister reported an overnight December 14–15 attack episode affecting electricity, port, rail and commercial infrastructure across multiple regions. Repair work was underway. Occurrence and attribution reported by Ukrainian officials; independently verified facility losses and discrete event-unit boundaries incomplete. Grouped conservatively as one multi-sector operating episode.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "UKR-KYIV-HEATING-20261215",
+      "type": "addition",
+      "record": {
+        "id": "UKR-KYIV-HEATING-20261215",
+        "loc": "Ukraine - Kyiv",
+        "date": "2026-12-15",
+        "primary_register": "Incident",
+        "sector": "Energy, electricity & fuel",
+        "mechanism": "Military or kinetic action",
+        "cause_class": "H2 suspected hostile",
+        "severity": "S5 Critical",
+        "operational_state": "unknown/stale",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Separate evening episode with immediate major life-safety exposure.",
+        "release_finding": "Reuters reported separate December 15 evening strikes in Kyiv with serious civilian harm and damage to part of the heating network.",
+        "release_limitations": "Reported attribution; exact service footprint and restoration unverified. Other regional reports not automatically counted separately.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-16",
+        "evidence": "E3 Reuters reporting quoting city authorities",
+        "relevance": "R4 action consideration",
+        "classification_basis": "Separate evening episode with immediate major life-safety exposure.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Separate evening episode with immediate major life-safety exposure.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Reported attribution; exact service footprint and restoration unverified. Other regional reports not automatically counted separately.",
+        "release_sources": [
+          "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+          ]
+        ],
+        "narrative": "Reuters reported separate December 15 evening strikes in Kyiv with serious civilian harm and damage to part of the heating network. Reported attribution; exact service footprint and restoration unverified. Other regional reports not automatically counted separately.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "GBR-NEWLOOK-CYBER-20261214",
+      "type": "addition",
+      "record": {
+        "id": "GBR-NEWLOOK-CYBER-20261214",
+        "loc": "United Kingdom - New Look e-commerce",
+        "date": "2026-12-14",
+        "primary_register": "Incident",
+        "sector": "Commercial facilities & retail",
+        "mechanism": "Cyberattack",
+        "cause_class": "D2 unresolved cause",
+        "severity": "S3 Material",
+        "operational_state": "degraded",
+        "eligibility": "overlap",
+        "overlap_basis": "December 14–15 documented online trading suspension; initiating intrusion onset unknown.",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Documented in-window operating impairment; initiating intrusion onset unknown.",
+        "release_finding": "New Look confirmed online trading paused while it investigates a cyber incident; physical stores remained open. The December 15 FAQ still described the online pause.",
+        "release_limitations": "Exact attack mechanism and onset, customer exposure and actual lost sales unknown.",
+        "release_date_basis": "December 14 documented service interruption, continued December 15; initiating intrusion onset unknown. Exclude from frequency.",
+        "event_date_basis": "December 14 documented service interruption, continued December 15; initiating intrusion onset unknown. Exclude from frequency.",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated issuer notice and E3 ITV",
+        "relevance": "R3 management review",
+        "classification_basis": "Documented in-window operating impairment; initiating intrusion onset unknown.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Documented in-window operating impairment; initiating intrusion onset unknown.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Exact attack mechanism and onset, customer exposure and actual lost sales unknown.",
+        "release_sources": [
+          "https://help-uk.newlook.com/hc/en-gb/articles/41369329379741-Incident-FAQs",
+          "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://help-uk.newlook.com/hc/en-gb/articles/41369329379741-Incident-FAQs"
+          ],
+          [
+            "Source 2",
+            "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down"
+          ]
+        ],
+        "narrative": "New Look confirmed online trading paused while it investigates a cyber incident; physical stores remained open. The December 15 FAQ still described the online pause. Exact attack mechanism and onset, customer exposure and actual lost sales unknown.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "ESP-ONT-CYBER-20261211",
+      "type": "addition",
+      "record": {
+        "id": "ESP-ONT-CYBER-20261211",
+        "loc": "Spain - National Transplant Organisation",
+        "date": "2026-12-11",
+        "primary_register": "Incident",
+        "sector": "Healthcare & public health",
+        "mechanism": "Cyberattack",
+        "cause_class": "H1 confirmed malicious",
+        "severity": "S2 Limited",
+        "operational_state": "unknown/stale",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Historical discovery; contained information-system impact with essential clinical services reported continuing.",
+        "release_finding": "Spain’s transplant agency reported a December 11 cybersecurity incident affecting its information systems, without interruption of organ donation or transplant operations.",
+        "release_limitations": "Exact severity and full recovery remain unverified; no evidence of interrupted clinical activity.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-11; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-11",
+        "publication_date": "2026-12-11",
+        "evidence": "E3 RTVE quoting agency director",
+        "relevance": "R3 management review",
+        "classification_basis": "Historical discovery; contained information-system impact with essential clinical services reported continuing.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Historical discovery; contained information-system impact with essential clinical services reported continuing.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Exact severity and full recovery remain unverified; no evidence of interrupted clinical activity.",
+        "release_sources": [
+          "https://www.rtve.es/noticias/20261211/organizacion-nacional-trasplantes-sufre-ciberataque-pero-no-paraliza-donaciones/17354196.shtml"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.rtve.es/noticias/20261211/organizacion-nacional-trasplantes-sufre-ciberataque-pero-no-paraliza-donaciones/17354196.shtml"
+          ]
+        ],
+        "narrative": "Spain’s transplant agency reported a December 11 cybersecurity incident affecting its information systems, without interruption of organ donation or transplant operations. Exact severity and full recovery remain unverified; no evidence of interrupted clinical activity.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "GBR-SAINSBURY-CYBER-DISCLOSURE-20261215",
+      "type": "addition",
+      "record": {
+        "id": "GBR-SAINSBURY-CYBER-DISCLOSURE-20261215",
+        "loc": "United Kingdom - Sainsbury Food to Order",
+        "date": null,
+        "primary_register": "Incident",
+        "sector": "Commercial facilities & retail",
+        "mechanism": "Cyberattack",
+        "cause_class": "H1 confirmed malicious",
+        "severity": "NR Not rated",
+        "operational_state": "resolved",
+        "eligibility": "unknown onset disclosure",
+        "overlap_basis": "",
+        "count_contribution": 0,
+        "release_disposition": "nonadditive",
+        "release_reason": "Explicit unknown-onset disclosure; not included in dated incident denominator.",
+        "release_finding": "Sainsbury’s reported a recently discovered cyber incident with potential exposure of customer contact information. It said orders were unaffected and the affected site was secure.",
+        "release_limitations": "Exact onset and affected population not established.",
+        "release_date_basis": "Exact initiating date not established.",
+        "event_date_basis": "Unknown initiating date.",
+        "publication_date": "2026-12-15",
+        "evidence": "E3 ITV quoting issuer",
+        "relevance": "R3 management review",
+        "classification_basis": "Explicit unknown-onset disclosure; not included in dated incident denominator.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Explicit unknown-onset disclosure; not included in dated incident denominator.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "Exact onset and affected population not established.",
+        "release_sources": [
+          "https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"
+          ]
+        ],
+        "narrative": "Sainsbury’s reported a recently discovered cyber incident with potential exposure of customer contact information. It said orders were unaffected and the affected site was secure. Exact onset and affected population not established.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "NATO-EU-NACPSC-HYBRID-20261215",
+      "type": "addition",
+      "record": {
+        "id": "NATO-EU-NACPSC-HYBRID-20261215",
+        "loc": "Belgium / NATO and EU",
+        "date": "2026-12-15",
+        "primary_register": "Strategic",
+        "sector": "Defence & military",
+        "mechanism": "NA",
+        "cause_class": "NA",
+        "severity": "NA",
+        "operational_state": "planned/preventive",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct strategic consultation; no incident count.",
+        "release_finding": "NATO and EU representatives met to discuss attributed Russian malign activity and shared security concerns.",
+        "release_limitations": "No new operational deployment, sanction or attack established by the meeting.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated NATO statement",
+        "relevance": "R3 management review",
+        "classification_basis": "Distinct strategic consultation; no incident count.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Not in incident population.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "No new operational deployment, sanction or attack established by the meeting.",
+        "release_sources": [
+          "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/nato-and-eu-discuss-russias-hostile-actions"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/nato-and-eu-discuss-russias-hostile-actions"
+          ]
+        ],
+        "narrative": "NATO and EU representatives met to discuss attributed Russian malign activity and shared security concerns. No new operational deployment, sanction or attack established by the meeting.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "UKR-POW-EXCHANGE-20261215",
+      "type": "addition",
+      "record": {
+        "id": "UKR-POW-EXCHANGE-20261215",
+        "loc": "Ukraine / Russia",
+        "date": "2026-12-15",
+        "primary_register": "Strategic",
+        "sector": "Government & public services",
+        "mechanism": "NA",
+        "cause_class": "NA",
+        "severity": "NA",
+        "operational_state": "active",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct humanitarian diplomatic action and relevant counterevidence, not a reduction in incident counts.",
+        "release_finding": "Ukraine reported that 500 Ukrainian defenders returned in the first phase of a prisoner exchange. Further phases were expected.",
+        "release_limitations": "The future phases and separate prospective ceasefire implementation were not established.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated Ukrainian government and presidential statements",
+        "relevance": "R3 management review",
+        "classification_basis": "Distinct humanitarian diplomatic action and relevant counterevidence, not a reduction in incident counts.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Not in incident population.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "The future phases and separate prospective ceasefire implementation were not established.",
+        "release_sources": [
+          "https://www.kmu.gov.ua/en/news/serhii-koretskyi-sohodni-z-rosiiskoho-polonu-povernulysia-500-ukrainskykh-zakhysnykiv-tse-pershyi-etap-masshtabnoho-obminu",
+          "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.kmu.gov.ua/en/news/serhii-koretskyi-sohodni-z-rosiiskoho-polonu-povernulysia-500-ukrainskykh-zakhysnykiv-tse-pershyi-etap-masshtabnoho-obminu"
+          ],
+          [
+            "Source 2",
+            "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837"
+          ]
+        ],
+        "narrative": "Ukraine reported that 500 Ukrainian defenders returned in the first phase of a prisoner exchange. Further phases were expected. The future phases and separate prospective ceasefire implementation were not established.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "POL-LVA-DIPLOMACY-20261215",
+      "type": "addition",
+      "record": {
+        "id": "POL-LVA-DIPLOMACY-20261215",
+        "loc": "Poland / Latvia",
+        "date": "2026-12-15",
+        "primary_register": "Strategic",
+        "sector": "Defence & military",
+        "mechanism": "NA",
+        "cause_class": "NA",
+        "severity": "NA",
+        "operational_state": "planned/preventive",
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct bilateral strategic consultation.",
+        "release_finding": "Polish and Latvian foreign ministers discussed eastern-flank security, border challenges and support for Ukraine on December 15.",
+        "release_limitations": "No newly implemented force deployment or border restriction established.",
+        "release_date_basis": "Documented event or operational effect on 2026-12-15; not inferred from publication.",
+        "event_date_basis": "Source-supported event or operating date 2026-12-15",
+        "publication_date": "2026-12-15",
+        "evidence": "E2 authenticated Polish foreign ministry",
+        "relevance": "R3 management review",
+        "classification_basis": "Distinct bilateral strategic consultation.",
+        "classification_confidence": "Bounded assessment; limitations explicitly retained.",
+        "severity_rationale": "Not in incident population.",
+        "severity_as_of": "2026-12-16",
+        "source_review_scope": "December 16 bounded original or attributed source review.",
+        "first_discovered": "2026-12-16",
+        "first_included": "2026-12-16",
+        "accepted_at": "2026-12-16T09:03:25.025585+00:00",
+        "last_material_update": "2026-12-16",
+        "counting_review_date": "2026-12-16",
+        "publication_note": "No newly implemented force deployment or border restriction established.",
+        "release_sources": [
+          "https://www.gov.pl/web/diplomacy/polands-and-latvias-top-diplomats-meet"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.gov.pl/web/diplomacy/polands-and-latvias-top-diplomats-meet"
+          ]
+        ],
+        "narrative": "Polish and Latvian foreign ministers discussed eastern-flank security, border challenges and support for Ukraine on December 15. No newly implemented force deployment or border restriction established.",
+        "parent_event_id": null
+      }
+    },
+    {
+      "id": "UKR-WEATHER-POWER-DISCLOSURE-20261213",
+      "type": "material_update",
+      "source": "https://interfax.com.ua/news/general/1252351.html",
+      "finding": "December 15 ministry-attributed reporting identifies 36 Zakarpattia settlements still without power due to adverse weather; onset and relation to prior weather disclosure unresolved. Preserve nonadditive."
+    },
+    {
+      "id": "RUS-KALININGRAD-ASSESSMENT-20261210",
+      "type": "material_update",
+      "source": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
+      "finding": "December 15 ISW assessment cites unverified reports of Russian personnel movements toward Kaliningrad. ISW expressly could not independently verify claims. Prior Lithuanian rotation counterevidence remains relevant. No independently verified newly assigned combat-ready formation established."
+    }
+  ]
+}

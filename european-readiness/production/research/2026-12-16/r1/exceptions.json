@@ -1,0 +1,22 @@
+[
+  {
+    "id": "DEC16-CYBER-LEADS",
+    "kind": "supplementary_research",
+    "status": "open",
+    "materiality": "unknown",
+    "assessment": "Secondary leads about AJ Bell, Hargreaves Lansdown, HyperJar, Finnish Customs, Swiss agriculture and aviation, German public services and retail need distinct source/date/impact and duplicate adjudication; cannot certify omission nonmaterial.",
+    "reviewer": "Editorial worker",
+    "disclosure": "Additional reported cyber incidents not adjudicated; no complete sector scan.",
+    "next_action": "Open original issuer/authority statements, establish occurrence dates and impact; preserve separate identities only where supported."
+  },
+  {
+    "id": "DEC16-MARITIME-OPEN",
+    "kind": "supplementary_research",
+    "status": "open",
+    "materiality": "unknown",
+    "assessment": "Earlier named Black Sea vessel disclosures and new Odesa operational details remain unresolved; not a verified all-clear.",
+    "reviewer": "Editorial worker",
+    "disclosure": "No independent current vessel or port restoration review.",
+    "next_action": "Reconcile operator and port notices, verify event separation."
+  }
+]

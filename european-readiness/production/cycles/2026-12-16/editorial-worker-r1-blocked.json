@@ -1,0 +1,24 @@
+{
+  "edition_date": "2026-12-16",
+  "revision": "r1",
+  "actual_research_cutoff": "2026-12-16T09:03:25.027192+00:00",
+  "status": "critical_exception",
+  "stage": "research_and_editorial_validation",
+  "deadline_status": "not_yet_evaluated",
+  "prior_identities": 504,
+  "identities": 518,
+  "counts": {
+    "incident": 192,
+    "readiness": 37,
+    "strategic": 130,
+    "nonadditive": 159
+  },
+  "register_sha256": "9a922b3d4863b93bd163e8e8e7b6063cc322a83313315e929668843fff7c6c66",
+  "research_directory": "european-readiness/production/research/2026-12-16/r1/",
+  "official_snapshot_validated": false,
+  "reason": "Materiality unresolved for additional cyber and maritime leads; several secondary reports not independently opened before cutoff. Local continuity and arithmetic assertions passed, not the official validator. Direct repository download from rendering container failed DNS. Current Word/PDF and derivative artifacts not generated or certified.",
+  "release_approved": false,
+  "public_verified": false,
+  "prior_public_edition": "2026-12-14",
+  "email_sent": false
+}

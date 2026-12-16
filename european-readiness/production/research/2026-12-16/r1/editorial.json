@@ -1,0 +1,39 @@
+{
+  "edition_date": "2026-12-16",
+  "research_cutoff": "2026-12-16T09:03:25.027192+00:00",
+  "status": "working evidence, not final editorial approval",
+  "summary": "Documented UK rail restorations, payment cybersecurity and recovery in Spain, Luxembourg government intrusion, Ukrainian infrastructure and civilian safety, and NATO/EU diplomacy and prisoner exchange. No independently verified new assigned Russian combat-ready formation in limited review.",
+  "records": [
+    "GBR-STRATFORD-RAIL-20261215",
+    "GBR-NORWOOD-RAIL-20261215",
+    "GBR-BIRMINGHAMINT-RAIL-20261215",
+    "ESP-REDSYS-CYBER-20261130",
+    "ESP-NUEK-CYBER-20261215",
+    "LUX-IGSS-CYBER-20261209",
+    "UKR-ENERGY-PORTS-20261214-15",
+    "UKR-KYIV-HEATING-20261215",
+    "GBR-NEWLOOK-CYBER-20261214",
+    "ESP-ONT-CYBER-20261211",
+    "GBR-SAINSBURY-CYBER-DISCLOSURE-20261215",
+    "NATO-EU-NACPSC-HYBRID-20261215",
+    "UKR-POW-EXCHANGE-20261215",
+    "POL-LVA-DIPLOMACY-20261215"
+  ],
+  "limitations": [
+    {
+      "scope": "UK rail; Spain payments and transplant administration; Luxembourg public services; Ukrainian energy, logistics and safety; NATO/EU and Poland/Latvia diplomacy",
+      "what_was_not_assessed": "Full country-by-sector source census, exact loss and restoration for all incidents",
+      "reason": "Bounded public-source review, not comprehensive surveillance."
+    },
+    {
+      "scope": "All other European countries and all other common sectors, including water, nuclear, telecom, aviation, maritime, agriculture, manufacturing, chemical and emergency services",
+      "what_was_not_assessed": "Systematic country-sector coverage and original-source rechecks",
+      "reason": "Not completed in current collection; prior records retained without claiming current review."
+    },
+    {
+      "scope": "Russia/Belarus and NATO northern, Baltic, Polish and Black Sea approaches",
+      "what_was_not_assessed": "Independently verified armor, personnel, garrisons, fuel/ammunition/rail/medical sustainment, air/naval posture; independent confirmation of reported Kaliningrad movements",
+      "reason": "Limited public reporting; no comprehensive posture finding."
+    }
+  ]
+}

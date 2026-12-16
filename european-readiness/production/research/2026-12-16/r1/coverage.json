@@ -1,0 +1,20 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "UK rail; Spain payments and transplant administration; Luxembourg public services; Ukrainian energy, logistics and safety; NATO/EU and Poland/Latvia diplomacy",
+      "what_was_not_assessed": "Full country-by-sector source census, exact loss and restoration for all incidents",
+      "reason": "Bounded public-source review, not comprehensive surveillance."
+    },
+    {
+      "scope": "All other European countries and all other common sectors, including water, nuclear, telecom, aviation, maritime, agriculture, manufacturing, chemical and emergency services",
+      "what_was_not_assessed": "Systematic country-sector coverage and original-source rechecks",
+      "reason": "Not completed in current collection; prior records retained without claiming current review."
+    },
+    {
+      "scope": "Russia/Belarus and NATO northern, Baltic, Polish and Black Sea approaches",
+      "what_was_not_assessed": "Independently verified armor, personnel, garrisons, fuel/ammunition/rail/medical sustainment, air/naval posture; independent confirmation of reported Kaliningrad movements",
+      "reason": "Limited public reporting; no comprehensive posture finding."
+    }
+  ]
+}
