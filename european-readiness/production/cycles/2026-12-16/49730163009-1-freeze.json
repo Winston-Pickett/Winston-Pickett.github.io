@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-16",
+  "phase": "freeze",
+  "recorded_at": "2026-12-16T05:54:08+00:00",
+  "publication_verified": false,
+  "status": "blocked",
+  "errors": [
+    "RESEARCH_HANDOFF_MISSING: no timestamped European candidate snapshot was submitted"
+  ]
+}
