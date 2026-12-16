@@ -1,0 +1,49 @@
+{
+  "edition_date": "2026-12-16",
+  "checkpoint_at": "2026-12-16T09:08:56Z",
+  "original_cutoff": "2026-12-16T09:03:25.027192+00:00",
+  "status": "post_cutoff_evidence_not_incorporated",
+  "source_review_window": "After R1 cutoff and before this supplemental checkpoint; no invented individual retrieval timestamps.",
+  "reviews": [
+    {
+      "subject": "New Look online trading",
+      "source": "https://help-uk.newlook.com/hc/en-gb/articles/41369329379741-Incident-FAQs",
+      "finding": "Issuer FAQ dated December 15 confirms site/app trading paused as precaution, stores open, restoration time unknown; customer-data impact under investigation.",
+      "record": "GBR-NEWLOOK-CYBER-20261214"
+    },
+    {
+      "subject": "New Look and AJ Bell",
+      "source": "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down",
+      "finding": "December 14 report quotes New Look and AJ Bell. AJ Bell says some customer information accessed, assets secure, services restored. Distinct finance incident requires record-level adjudication."
+    },
+    {
+      "subject": "Spanish transplant agency",
+      "source": "https://www.rtve.es/noticias/20261211/organizacion-nacional-trasplantes-sufre-ciberataque-pero-no-paraliza-donaciones/17354196.shtml",
+      "finding": "December 11 director confirms remote access disconnected, contingency workflows continuing, reduced speed, no established sensitive-information compromise.",
+      "record": "ESP-ONT-CYBER-20261211"
+    }
+  ],
+  "additional_indexed_leads": [
+    {
+      "source": "https://www.reuters.com/business/finance/hargreaves-lansdown-delays-new-wealthy-client-service-plan-after-cyberattack-ft-2026-12-15/",
+      "finding": "Reported December 9 breach and postponement of planned service rollout; open and reconcile independently."
+    },
+    {
+      "source": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+      "finding": "Reported service recovery and limited customer exposure, no established asset loss; open issuer and reconcile dates."
+    },
+    {
+      "source": "https://lab.globaltradealert.org/cyber-incidents",
+      "finding": "Secondary list of additional cases; source and individual incident verification pending."
+    },
+    {
+      "source": "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+      "finding": "Union-attributed reports identify distinct Mira and Aurelia damage; require primary confirmation and date/identity reconciliation."
+    },
+    {
+      "source": "https://crew-board.net/news/black-sea-drone-attacks-turkish-cargo-ships-mira-aurelia-bafra",
+      "finding": "Reported subsequent recovery of Lider Ilyas; original authority/operator evidence still required."
+    }
+  ],
+  "disposition": "Do not amend R1 in place. Preserve materiality exceptions; add or update records in next accepted revision only after adjudication."
+}
