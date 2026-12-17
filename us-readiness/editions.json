@@ -6,6 +6,20 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-17",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-17/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-17_FULL.pdf",
+      "status": "published-review",
+      "revision": "R4 with December 17 afternoon evidence supplement",
+      "pages": 123,
+      "bytes": 2616189,
+      "sha256": "e1d417266eeee45916ca96522adbf5770ab15ff3a9333a59bc507c1f0f581cca",
+      "format_certified": false,
+      "research_cutoff": "December 17, 2026, 8:46:07 a.m. EST with supplements at 9:12:36 a.m. and 1:06 p.m. EST",
+      "note": "October 19 through December 17 covers 159 provisional incidents, including 149 dated operational references and ten documented overlaps. H1 23, H2 33, D1 58 and D2 45. Severity totals are S5 1, S4 33, S3 102, S2 20, S1 1 and NR 2. The 12 date-limited disclosures, 24 readiness records and five strategic records are separate. The New England storm counts once. The afternoon supplement adds Channelview and Frederiksted. Collection remains incomplete. Historical source access varies."
+    },
+    {
       "date": "2026-12-14",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-14/",
