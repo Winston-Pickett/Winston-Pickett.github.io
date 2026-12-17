@@ -1,0 +1,1897 @@
+{
+  "analysis": {
+    "bridge": {
+      "current_identities": 537,
+      "missing_ids": [],
+      "new_ids": [
+        "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+        "CHE-FENACO-CYBER-EFFECT-20261211",
+        "CHE-NCSC-CYBER-ASSESSMENT-20261216",
+        "CHE-NESTLE-CYBER-DISCLOSURE-20261210",
+        "CHE-ROCHE-CYBER-LEAD-20261216",
+        "DEU-MUNICHRE-CYBER-LEAD-20261214",
+        "DEU-STGEORGEN-CYBER-LEAD-20261215",
+        "DNK-FE-THREAT-ASSESSMENT-20261216",
+        "EU-COUNCIL-UKRAINE-20261216",
+        "EU-IRAN-CYBER-SANCTIONS-20261214",
+        "FRA-ARKEA-CYBER-EFFECT-20261104",
+        "GBR-AJBELL-CYBER-DISCLOSURE-20261214",
+        "GBR-BIGGLESWADE-RAIL-20261216",
+        "GBR-ELEPHANTCASTLE-RAIL-20261216",
+        "GBR-HARGREAVES-CYBER-20261209",
+        "GBR-PENMAENMAWR-RAIL-20261216",
+        "RUS-RYAZAN-RAIL-LEAD-20261217",
+        "TUR-AURELIA-MARITIME-EFFECT-20261212",
+        "TUR-MIRA-MARITIME-EFFECT-20261212"
+      ],
+      "populations": {
+        "Incident": {
+          "additions": [
+            "CHE-FENACO-CYBER-EFFECT-20261211",
+            "FRA-ARKEA-CYBER-EFFECT-20261104",
+            "GBR-AJBELL-CYBER-DISCLOSURE-20261214",
+            "GBR-BIGGLESWADE-RAIL-20261216",
+            "GBR-ELEPHANTCASTLE-RAIL-20261216",
+            "GBR-HARGREAVES-CYBER-20261209",
+            "GBR-PENMAENMAWR-RAIL-20261216",
+            "TUR-AURELIA-MARITIME-EFFECT-20261212",
+            "TUR-MIRA-MARITIME-EFFECT-20261212"
+          ],
+          "current": 199,
+          "exclusions": [
+            "LTU-UAS-20261018",
+            "RUS-VK-DATA-20261018"
+          ],
+          "previous": 192
+        },
+        "Readiness": {
+          "additions": [],
+          "current": 36,
+          "exclusions": [
+            "FRA-ROU-MAR-PATROL-20261018"
+          ],
+          "previous": 37
+        },
+        "Strategic": {
+          "additions": [
+            "CHE-NCSC-CYBER-ASSESSMENT-20261216",
+            "DNK-FE-THREAT-ASSESSMENT-20261216",
+            "EU-COUNCIL-UKRAINE-20261216",
+            "EU-IRAN-CYBER-SANCTIONS-20261214"
+          ],
+          "current": 132,
+          "exclusions": [
+            "RUS-USA-CHN-SUMMIT-20261019",
+            "USA-UKR-INTEL-20261018"
+          ],
+          "previous": 130
+        }
+      },
+      "previous_edition": "2026-12-16",
+      "previous_identities": 518,
+      "retained_previous_ids": 518,
+      "transitions": [
+        {
+          "from": "New identity",
+          "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+          "reason": "No defensible dated incident contribution; preserve and disclose, monitor operational changes.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "CHE-FENACO-CYBER-EFFECT-20261211",
+          "reason": "Material localized digital-service exposure, continuity of physical deliveries limits severity.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "CHE-NCSC-CYBER-ASSESSMENT-20261216",
+          "reason": "Distinct strategic development, separate from incidents/readiness.",
+          "to": "Strategic"
+        },
+        {
+          "from": "New identity",
+          "id": "CHE-NESTLE-CYBER-DISCLOSURE-20261210",
+          "reason": "Retain material data exposure outside precise denominator pending onset/operational-effect verification.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "CHE-ROCHE-CYBER-LEAD-20261216",
+          "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "DEU-MUNICHRE-CYBER-LEAD-20261214",
+          "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "DEU-STGEORGEN-CYBER-LEAD-20261215",
+          "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "DNK-FE-THREAT-ASSESSMENT-20261216",
+          "reason": "Distinct strategic development, separate from incidents/readiness.",
+          "to": "Strategic"
+        },
+        {
+          "from": "New identity",
+          "id": "EU-COUNCIL-UKRAINE-20261216",
+          "reason": "Distinct strategic development, separate from incidents/readiness.",
+          "to": "Strategic"
+        },
+        {
+          "from": "New identity",
+          "id": "EU-IRAN-CYBER-SANCTIONS-20261214",
+          "reason": "Distinct strategic development, separate from incidents/readiness.",
+          "to": "Strategic"
+        },
+        {
+          "from": "New identity",
+          "id": "FRA-ARKEA-CYBER-EFFECT-20261104",
+          "reason": "Material financial loss estimate and banking interruption justify S4; no systemic or client-asset loss claim. Historical effect, not December 17 onset.",
+          "to": "Incident"
+        },
+        {
+          "from": "Readiness",
+          "id": "FRA-ROU-MAR-PATROL-20261018",
+          "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-AJBELL-CYBER-DISCLOSURE-20261214",
+          "reason": "Consequential customer-data exposure with dated in-window response; overlap only, not a new-onset count.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-BIGGLESWADE-RAIL-20261216",
+          "reason": "Contained service disruption; no evidenced broader system failure.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-ELEPHANTCASTLE-RAIL-20261216",
+          "reason": "Contained service disruption; no evidenced broader system failure.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-HARGREAVES-CYBER-20261209",
+          "reason": "Distinct financial-services exposure; consequential enterprise/data effects but no established systemic outage.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "GBR-PENMAENMAWR-RAIL-20261216",
+          "reason": "Contained service disruption; no evidenced broader system failure.",
+          "to": "Incident"
+        },
+        {
+          "from": "Incident",
+          "id": "LTU-UAS-20261018",
+          "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "RUS-RYAZAN-RAIL-LEAD-20261217",
+          "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Strategic",
+          "id": "RUS-USA-CHN-SUMMIT-20261019",
+          "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "Incident",
+          "id": "RUS-VK-DATA-20261018",
+          "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+          "to": "Nonadditive"
+        },
+        {
+          "from": "New identity",
+          "id": "TUR-AURELIA-MARITIME-EFFECT-20261212",
+          "reason": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+          "to": "Incident"
+        },
+        {
+          "from": "New identity",
+          "id": "TUR-MIRA-MARITIME-EFFECT-20261212",
+          "reason": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+          "to": "Incident"
+        },
+        {
+          "from": "Strategic",
+          "id": "USA-UKR-INTEL-20261018",
+          "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+          "to": "Nonadditive"
+        }
+      ]
+    },
+    "counts": {
+      "Incident": 199,
+      "Readiness": 36,
+      "Strategic": 132
+    },
+    "dated_incident_ids": [
+      "BEL-EC-INTERNAL-IT-20261203",
+      "BEL-REFRIG-CYBER-20261102",
+      "BGR-BETUL8-SINK-20261116",
+      "BGR-CONTSHIP-JET-20261028",
+      "BGR-GASHUSKY-SINK-20261117",
+      "CZE-INTERIOR-CYBER-20261210",
+      "DEU-HOCHFRANKEN-112-20261202",
+      "DEU-JENA-POWER-20261204",
+      "DEU-SULZBACH-POWER-20261205",
+      "ESP-ONT-CYBER-20261211",
+      "ESP-REDSYS-CYBER-20261130",
+      "EST-REFRIG-CYBER-20261102",
+      "EST-THREOD-ARSON-20261114",
+      "EUR-AVIATION-HOAX-20261103",
+      "EUR-AVIATION-HOAX-20261105",
+      "EUR-AVIATION-HOAX-20261106",
+      "EUR-PORT-LABOR-20261030",
+      "FIN-HELI-AIRSPACE-20261121",
+      "FIN-REFRIG-CYBER-20261102",
+      "FIN-RUS-WARSHIP-20261111",
+      "FIN-SPARTAII-GULF-20261121",
+      "FRA-ARLES-RAIL-VANDALISM-20261206",
+      "FRA-BORDEAUX-RAIL-POWER-20261208",
+      "FRA-EFS-PLASMA-20261102",
+      "FRA-LYON-METRO-IT-20261207",
+      "FRA-TRESOR-CYBER-20261210",
+      "GBR-APEXX-AIRLINE-CYBER-20261203",
+      "GBR-BEDFORD-LUTON-RAIL-20261204",
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-BIGGLESWADE-RAIL-20261216",
+      "GBR-BIRMINGHAMINT-RAIL-20261215",
+      "GBR-CHARINGCROSS-SIGNAL-20261208",
+      "GBR-CHINLEY-RAIL-20261214",
+      "GBR-DULLINGHAM-RAIL-20261213",
+      "GBR-EDINBURGH-RAIL-20261213",
+      "GBR-ELEPHANTCASTLE-RAIL-20261216",
+      "GBR-HARGREAVES-CYBER-20261209",
+      "GBR-HIGH-WYCOMBE-RAIL-20261213",
+      "GBR-LEEDS-RAIL-20261210",
+      "GBR-MOORGATE-POWER-20261210",
+      "GBR-NATIONALRAIL-DIGITAL-20261213",
+      "GBR-NORWOOD-RAIL-20261214",
+      "GBR-NORWOOD-RAIL-20261215",
+      "GBR-PENMAENMAWR-RAIL-20261216",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "GBR-REDHILL-RAIL-20261214",
+      "GBR-SMETHWICK-RAIL-20261214",
+      "GBR-STRATFORD-RAIL-20261215",
+      "GBR-UKAEA-IT-20261210",
+      "GBR-WARRINGTON-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GRC-CROWNIRIS-HOAX-20261103",
+      "GRC-REFRIG-CYBER-20261103",
+      "HUN-UKR-RAIL-SUSP-20261117",
+      "HUN-WIZZAIR-CYBER-20261210",
+      "IRL-REFRIG-CYBER-20261102",
+      "IRL-RTE-THREAT-20261106",
+      "ITA-TRANSIT-STRIKE-20261204",
+      "LUX-IGSS-CYBER-20261209",
+      "LUX-REFRIG-CYBER-20261102",
+      "LUX-THIONVILLE-BETTEMBOURG-RAIL-20261206",
+      "LVA-AIR-20261127",
+      "LVA-UAS-20261101",
+      "LVA-UAS-20261103",
+      "LVA-UAS-INC-20261111",
+      "NLD-HSL-STRANDED-20261209",
+      "NLD-REFRIG-CYBER-20261102",
+      "POL-AIRSPACE-20261120",
+      "POL-BIZNES-PORTAL-CYBER-20261211",
+      "POL-DRONE-20261123",
+      "POL-KRAKOW-SHOOTING-20261107",
+      "ROU-ALI-NAJAFOV-20261114",
+      "ROU-EVIA-PETROL-V-20261114",
+      "ROU-KHORYV-SINKING-20261023",
+      "ROU-LARISSA1-20261113",
+      "ROU-MARSOL-20261114",
+      "RUS-BASHKORTOSTAN-IND-20261117",
+      "RUS-BELGOROD-20261025",
+      "RUS-BELGOROD-20261107",
+      "RUS-BRYANSK-DRONE-20261024",
+      "RUS-EMERG-APP-CYBER-20261102",
+      "RUS-KARELIA-FUEL-20261108",
+      "RUS-KERCH-BRIDGE-20261116",
+      "RUS-KERCH-BRIDGE-20261117",
+      "RUS-KERCH-RAIL-20261119",
+      "RUS-LENINGRAD-AVIATION-20261127",
+      "RUS-MERKURY-BENGHAZI-20261122",
+      "RUS-MOSCOW-BOMB-20261113",
+      "RUS-MOSCOW-FLIGHTS-20261124",
+      "RUS-MOSCOW-UAS-20261021",
+      "RUS-MOSCOW-UAS-20261029",
+      "RUS-NIZHNEKAMSK-INDUSTRIAL-20261115",
+      "RUS-NNOV-INDUSTRY-20261101",
+      "RUS-NOVOROSSIYSK-20261127",
+      "RUS-ORYOL-20261107",
+      "RUS-ORYOL-STRIKE-20261023",
+      "RUS-OZON-LOGISTICS-20261104",
+      "RUS-ROSTOV-SUBSTATIONS-20261115",
+      "RUS-RYAZAN-OIL-20261105",
+      "RUS-SARATOV-20261107",
+      "RUS-STPETERSBURG-BOMB-20261112",
+      "RUS-TATARSTAN-OIL-20261119",
+      "RUS-USTLUGA-FIRE-20261111",
+      "RUS-VOLGOGRAD-20261113",
+      "RUS-VORONEZH-DRONE-20261026",
+      "RUS-YAROSLAVL-REFINERY-20261103",
+      "SRB-BARIC-INDUSTRIAL-20261212",
+      "SWE-REFRIG-CYBER-20261102",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "UKR-ALERT-APP-CYBER-20261101",
+      "UKR-BILATSERKVA-20261125",
+      "UKR-CHERNIHIV-20261029",
+      "UKR-CHERNIHIV-COMMERCIAL-20261202",
+      "UKR-CHERNIHIV-LOGISTICS-20261205",
+      "UKR-CHERNIHIV-POWER-20261202",
+      "UKR-CHERNIHIV-POWER-20261208",
+      "UKR-CHERNIHIV-POWER-20261212-13",
+      "UKR-CHERNIHIV-STRIKE-20261026",
+      "UKR-CHORNOMORSK-GRID-20261115",
+      "UKR-CRIMEA-POWER-20261024",
+      "UKR-DNIPRO-BUSINESS-20261214",
+      "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+      "UKR-DNIPRO-LOGISTICS-20261213",
+      "UKR-DNIPRO-POWER-20261208",
+      "UKR-DNIPRO-POWER-20261214",
+      "UKR-DNIPRO-RAIL-20261029",
+      "UKR-DNP-SYNELNYKOVE-20261024",
+      "UKR-DRONE-STRIKES-20261105",
+      "UKR-DRONE-WAVE-20261101",
+      "UKR-DTEK-THERMAL-20261125",
+      "UKR-DYMER-STRIKE-20261122",
+      "UKR-ENERGY-20261019",
+      "UKR-ENERGY-20261021",
+      "UKR-ENERGY-20261103",
+      "UKR-ENERGY-20261204",
+      "UKR-ENERGY-20261205",
+      "UKR-ENERGY-20261211",
+      "UKR-ENERGY-ATTACK-20261130",
+      "UKR-ENERGY-OUTAGES-20261031",
+      "UKR-ENERGY-PORTS-20261214-15",
+      "UKR-ENERHODAR-WORKER-20261111",
+      "UKR-GRID-OUTAGES-20261106",
+      "UKR-KHARKIV-20261126",
+      "UKR-KHARKIV-ATTACKS-20261102",
+      "UKR-KHARKIV-DRONE-20261028",
+      "UKR-KHARKIV-EDU-20261029",
+      "UKR-KHARKIV-STRIKES-20261026",
+      "UKR-KHARKIV-TRANSIT-20261202",
+      "UKR-KHERSON-ATTACKS-20261102",
+      "UKR-KOMYSHUVAKHA-20261102",
+      "UKR-KREMENCHUK-20261029",
+      "UKR-KRYVYI-POWER-20261110",
+      "UKR-KYIV-20261021-22",
+      "UKR-KYIV-ATTACK-20261026-27",
+      "UKR-KYIV-BARRAGE-20261107",
+      "UKR-KYIV-BRIDGES-20261117",
+      "UKR-KYIV-COMMERCIAL-20261125-26",
+      "UKR-KYIV-COMMERCIAL-20261203",
+      "UKR-KYIV-ENERGY-20261112",
+      "UKR-KYIV-EXPLOSION-20261211",
+      "UKR-KYIV-HEATING-20261215",
+      "UKR-KYIV-HOSPITAL-20261113",
+      "UKR-KYIV-KINETIC-20261201",
+      "UKR-KYIV-STRIKE-20261029",
+      "UKR-MASS-STRIKES-20261120",
+      "UKR-NAFTOGAZ-POLTAVA-20261125",
+      "UKR-NIZHYN-ENTERPRISE-20261127",
+      "UKR-ODESA-ASSETS-20261125",
+      "UKR-ODESA-ATTACKS-20261102",
+      "UKR-ODESA-COMMERCIAL-20261204",
+      "UKR-ODESA-GRAIN-20261126",
+      "UKR-ODESA-HOUSING-20261113",
+      "UKR-ODESA-MARKET-20261111",
+      "UKR-POLTAVA-FUEL-20261202",
+      "UKR-POWER-NOV10-20261110",
+      "UKR-SUMY-20261023",
+      "UKR-SUMY-FARM-20261024",
+      "UKR-TERNOPIL-POWER-20261210",
+      "UKR-ZAP-GLIDEBOMB-20261124",
+      "UKR-ZAP-HOUSING-20261125",
+      "UKR-ZAP-RESIDENTIAL-20261201",
+      "UKR-ZAP-RESIDENTIAL-20261202",
+      "UKR-ZAPORIZHZHIA-20261113",
+      "UKR-ZAPORIZHZHIA-20261115",
+      "UKR-ZAPORIZHZHIA-ATTACK-20261130",
+      "UKR-ZAPORIZHZHIA-BUSES-20261029",
+      "UKR-ZAPORIZHZHIA-PUBLIC-TRANSIT-20261211",
+      "UKR-ZAPORIZHZHIA-STRIKE-20261026",
+      "UKR-ZNPP-EXTERNAL-20261125"
+    ],
+    "edition": "2026-12-17",
+    "eligibility_counts": {
+      "dated": 352,
+      "excluded historical": 120,
+      "linked follow-up (nonadditive)": 2,
+      "nonadditive_pending": 19,
+      "overlap": 15,
+      "status observation": 7,
+      "unknown onset disclosure": 9,
+      "unverified disclosure": 13
+    },
+    "errors": [],
+    "identity_count": 537,
+    "integrity_passed": true,
+    "mechanism_matrix": {
+      "Cyberattack": {
+        "D1": 0,
+        "D2": 1,
+        "H1": 16,
+        "H2": 6
+      },
+      "Electronic interference": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Equipment or mechanical failure": {
+        "D1": 11,
+        "D2": 1,
+        "H1": 0,
+        "H2": 0
+      },
+      "Espionage and hybrid activity": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Financial distress": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Human or contractor error": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Malicious operational technology interference": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 1
+      },
+      "Military or kinetic action": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 24,
+        "H2": 46
+      },
+      "Physical sabotage": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 2
+      },
+      "Severe weather and natural hazards": {
+        "D1": 1,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Software or technical failure": {
+        "D1": 4,
+        "D2": 1,
+        "H1": 0,
+        "H2": 0
+      },
+      "Supply-chain interruption": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Terrorism and deliberate violence": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 1,
+        "H2": 3
+      },
+      "Unresolved cause": {
+        "D1": 0,
+        "D2": 78,
+        "H1": 0,
+        "H2": 0
+      },
+      "Workforce or capacity constraints": {
+        "D1": 3,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      }
+    },
+    "nonadditive": 170,
+    "notice": "Arithmetic and structure only; editorial evidence and document certification remain separate.",
+    "overlap_ids": [
+      "CHE-FENACO-CYBER-EFFECT-20261211",
+      "DEU-INIT-TICKETING-20261129",
+      "ESP-NUEK-CYBER-20261215",
+      "FRA-ARKEA-CYBER-EFFECT-20261104",
+      "GBR-AJBELL-CYBER-DISCLOSURE-20261214",
+      "GBR-NEWLOOK-CYBER-20261214",
+      "ITA-TAJANI-CYBER-20261107",
+      "MDA-ENERGY-WATER-EMERG-20260922",
+      "POL-BORDER-20260925",
+      "SWE-POL-GRIPEN-20260930",
+      "TUR-AURELIA-MARITIME-EFFECT-20261212",
+      "TUR-MIRA-MARITIME-EFFECT-20261212",
+      "UKR-WEATHER-POWER-20261209",
+      "USA-OFAC-LUKOIL-128D-20261015",
+      "USA-OFAC-LUKOIL-130B-20261015"
+    ],
+    "severity_matrix": {
+      "Aviation & airspace": {
+        "NR": 8,
+        "S1": 1,
+        "S2": 2,
+        "S3": 3,
+        "S4": 0,
+        "S5": 0
+      },
+      "Banking & financial services": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 5,
+        "S4": 1,
+        "S5": 0
+      },
+      "Chemical & hazardous materials": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 1
+      },
+      "Commercial facilities & retail": {
+        "NR": 11,
+        "S1": 0,
+        "S2": 0,
+        "S3": 4,
+        "S4": 0,
+        "S5": 1
+      },
+      "Defence & military": {
+        "NR": 1,
+        "S1": 1,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Emergency services & civil protection": {
+        "NR": 2,
+        "S1": 0,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Energy, electricity & fuel": {
+        "NR": 11,
+        "S1": 0,
+        "S2": 4,
+        "S3": 10,
+        "S4": 12,
+        "S5": 1
+      },
+      "Food & agriculture": {
+        "NR": 5,
+        "S1": 0,
+        "S2": 4,
+        "S3": 2,
+        "S4": 0,
+        "S5": 0
+      },
+      "Government & public services": {
+        "NR": 2,
+        "S1": 0,
+        "S2": 2,
+        "S3": 3,
+        "S4": 1,
+        "S5": 0
+      },
+      "Healthcare & public health": {
+        "NR": 0,
+        "S1": 1,
+        "S2": 1,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Information technology & data": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 3,
+        "S4": 0,
+        "S5": 0
+      },
+      "Manufacturing & industrial": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 1,
+        "S3": 4,
+        "S4": 0,
+        "S5": 0
+      },
+      "Maritime, shipping & ports": {
+        "NR": 4,
+        "S1": 0,
+        "S2": 4,
+        "S3": 8,
+        "S4": 0,
+        "S5": 0
+      },
+      "Multi-sector / undetermined": {
+        "NR": 6,
+        "S1": 0,
+        "S2": 7,
+        "S3": 9,
+        "S4": 2,
+        "S5": 0
+      },
+      "Nuclear facilities & safety": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 1,
+        "S5": 0
+      },
+      "Rail, road & logistics": {
+        "NR": 10,
+        "S1": 0,
+        "S2": 14,
+        "S3": 21,
+        "S4": 0,
+        "S5": 2
+      },
+      "Telecommunications": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0
+      },
+      "Water & wastewater": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0
+      }
+    },
+    "window_end": "2026-12-17",
+    "window_start": "2026-10-19"
+  },
+  "audit": [
+    {
+      "after": {
+        "count_contribution": 0,
+        "eligibility": "excluded historical",
+        "overlap_basis": "",
+        "release_disposition": "nonadditive",
+        "release_reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration."
+      },
+      "id": "LTU-UAS-20261018",
+      "prior": {
+        "count_contribution": 1,
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "release_disposition": "included",
+        "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained."
+      },
+      "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+      "reviewed_at": "2026-12-17T09:03:51.181745+00:00"
+    },
+    {
+      "after": {
+        "count_contribution": 0,
+        "eligibility": "excluded historical",
+        "overlap_basis": "",
+        "release_disposition": "nonadditive",
+        "release_reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration."
+      },
+      "id": "FRA-ROU-MAR-PATROL-20261018",
+      "prior": {
+        "count_contribution": 1,
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "release_disposition": "included",
+        "release_reason": "Retained on cumulative dated evidence in the appropriate register; prior incomplete reopening was not a substantive exclusion basis."
+      },
+      "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+      "reviewed_at": "2026-12-17T09:03:51.181844+00:00"
+    },
+    {
+      "after": {
+        "count_contribution": 0,
+        "eligibility": "excluded historical",
+        "overlap_basis": "",
+        "release_disposition": "nonadditive",
+        "release_reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration."
+      },
+      "id": "RUS-VK-DATA-20261018",
+      "prior": {
+        "count_contribution": 1,
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "release_disposition": "included",
+        "release_reason": "Retained on cumulative dated occurrence evidence with bounded E3 limitations; incomplete prior reopening was not an exclusion basis."
+      },
+      "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+      "reviewed_at": "2026-12-17T09:03:51.181903+00:00"
+    },
+    {
+      "after": {
+        "count_contribution": 0,
+        "eligibility": "excluded historical",
+        "overlap_basis": "",
+        "release_disposition": "nonadditive",
+        "release_reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration."
+      },
+      "id": "RUS-USA-CHN-SUMMIT-20261019",
+      "prior": {
+        "count_contribution": 1,
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "release_disposition": "included",
+        "release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved."
+      },
+      "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+      "reviewed_at": "2026-12-17T09:03:51.181920+00:00"
+    },
+    {
+      "after": {
+        "count_contribution": 0,
+        "eligibility": "excluded historical",
+        "overlap_basis": "",
+        "release_disposition": "nonadditive",
+        "release_reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration."
+      },
+      "id": "USA-UKR-INTEL-20261018",
+      "prior": {
+        "count_contribution": 1,
+        "eligibility": "dated",
+        "overlap_basis": "",
+        "release_disposition": "included",
+        "release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved."
+      },
+      "reason": "Underlying date before October 19; no independently verified qualifying effect after October 18 established in this review. Retain identity; not evidence of restoration.",
+      "reviewed_at": "2026-12-17T09:03:51.181970+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182020+00:00",
+        "cause_class": "H1 confirmed malicious",
+        "classification_basis": "Consequential customer-data exposure with dated in-window response; overlap only, not a new-onset count.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-14",
+        "eligibility": "overlap",
+        "event_date_basis": "December 14 dated recovery and customer-exposure reporting; exact intrusion onset unresolved.",
+        "evidence": "E3 credible named-source reporting; indexed text, direct current article access limited",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "GBR-AJBELL-CYBER-DISCLOSURE-20261214",
+        "last_material_update": "2026-12-17",
+        "loc": "United Kingdom - AJ Bell investment platform",
+        "mechanism": "Cyberattack",
+        "narrative": "Company-attributed December 14 reporting confirms unauthorized customer-information access over the preceding weekend; assets reported secure, with recovery and customer notification underway. Exact initiating date, final affected population and full financial impact not established. Do not infer asset theft or shared perpetrator.",
+        "operational_state": "recovering",
+        "overlap_basis": "December 14 company-attributed confirmation and recovery in-window; exact intrusion onset not established.",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-14",
+        "publication_note": "Exact initiating date, final affected population and full financial impact not established. Do not infer asset theft or shared perpetrator.",
+        "release_date_basis": "December 14 dated recovery and customer-exposure reporting; exact intrusion onset unresolved.",
+        "release_disposition": "included",
+        "release_finding": "Company-attributed December 14 reporting confirms unauthorized customer-information access over the preceding weekend; assets reported secure, with recovery and customer notification underway.",
+        "release_limitations": "Exact initiating date, final affected population and full financial impact not established. Do not infer asset theft or shared perpetrator.",
+        "release_reason": "Consequential customer-data exposure with dated in-window response; overlap only, not a new-onset count.",
+        "release_sources": [
+          "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+          "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+          "https://www.ft.com/content/36fb060d-0837-4387-87a8-8ddd108de413"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Banking & financial services",
+        "severity": "S3 Material",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Consequential customer-data exposure with dated in-window response; overlap only, not a new-onset count.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+          ],
+          [
+            "Source 2",
+            "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"
+          ],
+          [
+            "Source 3",
+            "https://www.ft.com/content/36fb060d-0837-4387-87a8-8ddd108de413"
+          ]
+        ]
+      },
+      "id": "GBR-AJBELL-CYBER-DISCLOSURE-20261214",
+      "prior": null,
+      "reason": "Consequential customer-data exposure with dated in-window response; overlap only, not a new-onset count.",
+      "reviewed_at": "2026-12-17T09:03:51.182020+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182054+00:00",
+        "cause_class": "H1 confirmed malicious",
+        "classification_basis": "Distinct financial-services exposure; consequential enterprise/data effects but no established systemic outage.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-09",
+        "eligibility": "dated",
+        "event_date_basis": "Reuters explicitly identifies December 9 as the reported occurrence date.",
+        "evidence": "E3 credible named-source reporting; indexed text, direct current article access limited",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "GBR-HARGREAVES-CYBER-20261209",
+        "last_material_update": "2026-12-17",
+        "loc": "United Kingdom - Hargreaves Lansdown investment platform",
+        "mechanism": "Cyberattack",
+        "narrative": "Reuters on December 15, citing the FT, reports a December 9 cyberattack and postponement of work on a planned service; company-attributed reporting indicates customer information exposure. Final scope and financial cost unverified; customer investments reported secure. Direct current company privacy notice open returned an older April version; current indexed notice and reporting retained with caveats.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-15",
+        "publication_note": "Final scope and financial cost unverified; customer investments reported secure. Direct current company privacy notice open returned an older April version; current indexed notice and reporting retained with caveats.",
+        "release_date_basis": "Reuters explicitly identifies December 9 as the reported occurrence date.",
+        "release_disposition": "included",
+        "release_finding": "Reuters on December 15, citing the FT, reports a December 9 cyberattack and postponement of work on a planned service; company-attributed reporting indicates customer information exposure.",
+        "release_limitations": "Final scope and financial cost unverified; customer investments reported secure. Direct current company privacy notice open returned an older April version; current indexed notice and reporting retained with caveats.",
+        "release_reason": "Distinct financial-services exposure; consequential enterprise/data effects but no established systemic outage.",
+        "release_sources": [
+          "https://www.reuters.com/business/finance/hargreaves-lansdown-delays-new-wealthy-client-service-plan-after-cyberattack-ft-2026-12-15/",
+          "https://www.hl.co.uk/privacy-policy",
+          "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Banking & financial services",
+        "severity": "S3 Material",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct financial-services exposure; consequential enterprise/data effects but no established systemic outage.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.reuters.com/business/finance/hargreaves-lansdown-delays-new-wealthy-client-service-plan-after-cyberattack-ft-2026-12-15/"
+          ],
+          [
+            "Source 2",
+            "https://www.hl.co.uk/privacy-policy"
+          ],
+          [
+            "Source 3",
+            "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+          ]
+        ]
+      },
+      "id": "GBR-HARGREAVES-CYBER-20261209",
+      "prior": null,
+      "reason": "Distinct financial-services exposure; consequential enterprise/data effects but no established systemic outage.",
+      "reviewed_at": "2026-12-17T09:03:51.182054+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182150+00:00",
+        "cause_class": "H1 confirmed malicious",
+        "classification_basis": "Material financial loss estimate and banking interruption justify S4; no systemic or client-asset loss claim. Historical effect, not December 17 onset.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-11-04",
+        "eligibility": "overlap",
+        "event_date_basis": "November 4 bank release documents temporary transfer suspension and resumption; initiating date not precise.",
+        "evidence": "E3 Reuters reporting with indexed issuer confirmation",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "FRA-ARKEA-CYBER-EFFECT-20261104",
+        "last_material_update": "2026-12-17",
+        "loc": "France - Crédit Mutuel Arkéa banking operations",
+        "mechanism": "Cyberattack",
+        "narrative": "Bank reported fraudulent transactions, temporary suspension of certain transfers and phased resumption on November 4; Reuters reported an approximately EUR100 million missing-funds estimate on November 5. Final loss net of recovery unknown; bank says customer assets unaffected, disruptions limited and capital/liquidity not materially undermined. Exact first days of November onset unresolved; bank PDF only indexed, not directly retrieved.",
+        "operational_state": "recovering",
+        "overlap_basis": "November 4 documented transfer suspension/resumption; exact initiating onset within early November unestablished.",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-11-04",
+        "publication_note": "Final loss net of recovery unknown; bank says customer assets unaffected, disruptions limited and capital/liquidity not materially undermined. Exact first days of November onset unresolved; bank PDF only indexed, not directly retrieved.",
+        "release_date_basis": "November 4 bank release documents temporary transfer suspension and resumption; initiating date not precise.",
+        "release_disposition": "included",
+        "release_finding": "Bank reported fraudulent transactions, temporary suspension of certain transfers and phased resumption on November 4; Reuters reported an approximately EUR100 million missing-funds estimate on November 5.",
+        "release_limitations": "Final loss net of recovery unknown; bank says customer assets unaffected, disruptions limited and capital/liquidity not materially undermined. Exact first days of November onset unresolved; bank PDF only indexed, not directly retrieved.",
+        "release_reason": "Material financial loss estimate and banking interruption justify S4; no systemic or client-asset loss claim. Historical effect, not December 17 onset.",
+        "release_sources": [
+          "https://live.euronext.com/en/financial-news/french-bank-credit-mutuel-arkea-says-eu100-million-missing-after-cyberattack",
+          "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf",
+          "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/cm_arkea_-_investor_presentation_november_2026.pdf"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Banking & financial services",
+        "severity": "S4 Major",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Material financial loss estimate and banking interruption justify S4; no systemic or client-asset loss claim. Historical effect, not December 17 onset.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://live.euronext.com/en/financial-news/french-bank-credit-mutuel-arkea-says-eu100-million-missing-after-cyberattack"
+          ],
+          [
+            "Source 2",
+            "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf"
+          ],
+          [
+            "Source 3",
+            "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/cm_arkea_-_investor_presentation_november_2026.pdf"
+          ]
+        ]
+      },
+      "id": "FRA-ARKEA-CYBER-EFFECT-20261104",
+      "prior": null,
+      "reason": "Material financial loss estimate and banking interruption justify S4; no systemic or client-asset loss claim. Historical effect, not December 17 onset.",
+      "reviewed_at": "2026-12-17T09:03:51.182150+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182164+00:00",
+        "cause_class": "H1 confirmed malicious",
+        "classification_basis": "Material localized digital-service exposure, continuity of physical deliveries limits severity.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-11",
+        "eligibility": "overlap",
+        "event_date_basis": "December 11 and 15 documented in-window operational impairment, exact initiating date unknown.",
+        "evidence": "E3 credible named-source reporting; indexed text, direct current article access limited",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "CHE-FENACO-CYBER-EFFECT-20261211",
+        "last_material_update": "2026-12-17",
+        "loc": "Switzerland - Fenaco group UFA and Melior feed supply services",
+        "mechanism": "Cyberattack",
+        "narrative": "December 11 and 15 trade reporting quoting Fenaco describes interrupted digital ordering and agricultural advisory applications. Telephone/email alternatives maintained ordering and deliveries. Exact intrusion onset only reported as early December; final loss, data exfiltration and complete restoration unverified. One group-level incident, not two subsidiary counts.",
+        "operational_state": "degraded",
+        "overlap_basis": "December 11 and 15 reports of affected operational ordering systems; exact onset not established.",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-11",
+        "publication_note": "Exact intrusion onset only reported as early December; final loss, data exfiltration and complete restoration unverified. One group-level incident, not two subsidiary counts.",
+        "release_date_basis": "December 11 and 15 documented in-window operational impairment, exact initiating date unknown.",
+        "release_disposition": "included",
+        "release_finding": "December 11 and 15 trade reporting quoting Fenaco describes interrupted digital ordering and agricultural advisory applications. Telephone/email alternatives maintained ordering and deliveries.",
+        "release_limitations": "Exact intrusion onset only reported as early December; final loss, data exfiltration and complete restoration unverified. One group-level incident, not two subsidiary counts.",
+        "release_reason": "Material localized digital-service exposure, continuity of physical deliveries limits severity.",
+        "release_sources": [
+          "https://www.bauernzeitung.ch/artikel/organisationen-firmen/hackerangriff-auf-melior-und-ufa",
+          "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Food & agriculture",
+        "severity": "S3 Material",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Material localized digital-service exposure, continuity of physical deliveries limits severity.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.bauernzeitung.ch/artikel/organisationen-firmen/hackerangriff-auf-melior-und-ufa"
+          ],
+          [
+            "Source 2",
+            "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco"
+          ]
+        ]
+      },
+      "id": "CHE-FENACO-CYBER-EFFECT-20261211",
+      "prior": null,
+      "reason": "Material localized digital-service exposure, continuity of physical deliveries limits severity.",
+      "reviewed_at": "2026-12-17T09:03:51.182164+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182171+00:00",
+        "cause_class": "H1 confirmed malicious",
+        "classification_basis": "Retain material data exposure outside precise denominator pending onset/operational-effect verification.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 0,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-10",
+        "eligibility": "unknown onset disclosure",
+        "event_date_basis": "December 10 disclosure is not the attack date.",
+        "evidence": "E3 Reuters and indexed issuer statement",
+        "first_discovered": "2026-12-17",
+        "first_included": null,
+        "id": "CHE-NESTLE-CYBER-DISCLOSURE-20261210",
+        "last_material_update": "2026-12-17",
+        "loc": "Switzerland - Nestlé global business",
+        "mechanism": "Cyberattack",
+        "narrative": "Nestlé December 10 disclosure confirms unauthorized access to certain employee, consumer and partner data, with containment and investigations; operations reported unaffected. Precise intrusion onset and independently documented material operational overlap remain unestablished; internal restrictions reported separately, not yet verified. No claimant attribution accepted.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-10",
+        "publication_note": "Precise intrusion onset and independently documented material operational overlap remain unestablished; internal restrictions reported separately, not yet verified. No claimant attribution accepted.",
+        "release_date_basis": "December 10 disclosure is not the attack date.",
+        "release_disposition": "nonadditive",
+        "release_finding": "Nestlé December 10 disclosure confirms unauthorized access to certain employee, consumer and partner data, with containment and investigations; operations reported unaffected.",
+        "release_limitations": "Precise intrusion onset and independently documented material operational overlap remain unestablished; internal restrictions reported separately, not yet verified. No claimant attribution accepted.",
+        "release_reason": "Retain material data exposure outside precise denominator pending onset/operational-effect verification.",
+        "release_sources": [
+          "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
+          "https://www.reuters.com/business/retail-consumer/nestle-says-employee-consumer-data-accessed-cybersecurity-incident-2026-12-10/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Food & agriculture",
+        "severity": "NR Not rated",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Retain material data exposure outside precise denominator pending onset/operational-effect verification.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nestle.com/media/news/cyber-security-incident-december-2026"
+          ],
+          [
+            "Source 2",
+            "https://www.reuters.com/business/retail-consumer/nestle-says-employee-consumer-data-accessed-cybersecurity-incident-2026-12-10/"
+          ]
+        ]
+      },
+      "id": "CHE-NESTLE-CYBER-DISCLOSURE-20261210",
+      "prior": null,
+      "reason": "Retain material data exposure outside precise denominator pending onset/operational-effect verification.",
+      "reviewed_at": "2026-12-17T09:03:51.182171+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182178+00:00",
+        "cause_class": "H1 confirmed malicious",
+        "classification_basis": "No defensible dated incident contribution; preserve and disclose, monitor operational changes.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 0,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "unknown onset disclosure",
+        "event_date_basis": "December 16 statement is disclosure, not verified onset.",
+        "evidence": "E3 indexed operator statement",
+        "first_discovered": "2026-12-17",
+        "first_included": null,
+        "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "Switzerland - Axpo energy operations",
+        "mechanism": "Cyberattack",
+        "narrative": "Axpo December 16 statement says it is responding to a cyberattack; grids and generation facilities continue normally. Exact intrusion onset, enterprise-system effects and total impact not established; no electricity interruption reported. Direct retrieval unavailable, indexed issuer statement retained.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-16",
+        "publication_note": "Exact intrusion onset, enterprise-system effects and total impact not established; no electricity interruption reported. Direct retrieval unavailable, indexed issuer statement retained.",
+        "release_date_basis": "December 16 statement is disclosure, not verified onset.",
+        "release_disposition": "nonadditive",
+        "release_finding": "Axpo December 16 statement says it is responding to a cyberattack; grids and generation facilities continue normally.",
+        "release_limitations": "Exact intrusion onset, enterprise-system effects and total impact not established; no electricity interruption reported. Direct retrieval unavailable, indexed issuer statement retained.",
+        "release_reason": "No defensible dated incident contribution; preserve and disclose, monitor operational changes.",
+        "release_sources": [
+          "https://www.axpo.com/ch/en/newsroom/media-releases/2026/axpo-reagiert-auf-cyberangriff---infrastruktur-und-stromversorgung.html"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Energy, electricity & fuel",
+        "severity": "NR Not rated",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "No defensible dated incident contribution; preserve and disclose, monitor operational changes.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.axpo.com/ch/en/newsroom/media-releases/2026/axpo-reagiert-auf-cyberangriff---infrastruktur-und-stromversorgung.html"
+          ]
+        ]
+      },
+      "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+      "prior": null,
+      "reason": "No defensible dated incident contribution; preserve and disclose, monitor operational changes.",
+      "reviewed_at": "2026-12-17T09:03:51.182178+00:00"
+    },
+    {
+      "after": {
+        "release_limitations": "Independent authority or operator confirmation and exact onset/attribution unresolved. Individual reported in-window recovery and damage only.",
+        "release_reason": "Combined parent disclosure remains nonadditive; two individually named child vessel effects below, no duplicate contribution."
+      },
+      "id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+      "prior": {
+        "release_limitations": "Material shipping exposure disclosed. Exact initiating dates and attack-event separation remain uncertain; no direct original carrier or authority corroboration obtained. Retain both vessel names without inflating independent event counts; no attribution established. No inference from publication date.",
+        "release_reason": "Material candidate; explicitly outside additive counts pending individual date/unit adjudication; do not hide reported damage."
+      },
+      "reason": "Separate named vessels under existing nonadditive disclosure; direct independent confirmation remains open.",
+      "reviewed_at": "2026-12-17T09:03:51.182188+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182244+00:00",
+        "cause_class": "H2 suspected hostile",
+        "classification_basis": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-12",
+        "eligibility": "overlap",
+        "event_date_basis": "December 12 trade accounts document vessel-specific in-window reported operating effects, exact onset not established.",
+        "evidence": "E3 credible trade reporting; shared-source limitations",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "TUR-MIRA-MARITIME-EFFECT-20261212",
+        "last_material_update": "2026-12-17",
+        "loc": "Black Sea / Türkiye - commercial vessel Mira",
+        "mechanism": "Military or kinetic action",
+        "narrative": "Trade reporting describes damage to Mira and return to Turkish waters with crew injuries reported. Final crew outcome, extent of repair, cargo loss and perpetrator remain unverified. Sources are union/local-trade attributed, not independent authority confirmation; no precise attack position or timing inferred.",
+        "operational_state": "recovering",
+        "overlap_basis": "Reported December 12 return/recovery effects; uncertain initiating onset across December 11–12.",
+        "parent_event_id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+        "primary_register": "Incident",
+        "publication_date": "2026-12-13",
+        "publication_note": "Final crew outcome, extent of repair, cargo loss and perpetrator remain unverified. Sources are union/local-trade attributed, not independent authority confirmation; no precise attack position or timing inferred.",
+        "release_date_basis": "December 12 trade accounts document vessel-specific in-window reported operating effects, exact onset not established.",
+        "release_disposition": "included",
+        "release_finding": "Trade reporting describes damage to Mira and return to Turkish waters with crew injuries reported.",
+        "release_limitations": "Final crew outcome, extent of repair, cargo loss and perpetrator remain unverified. Sources are union/local-trade attributed, not independent authority confirmation; no precise attack position or timing inferred.",
+        "release_reason": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+        "release_sources": [
+          "https://news.maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+          "https://turkishyards.com/news/mira-aurelia-drone-attacks-black-sea/",
+          "https://vtweb.vtprod.vesseltracker.com/en/Ships/Aurelia-9121895.html"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Maritime, shipping & ports",
+        "severity": "S3 Material",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://news.maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea"
+          ],
+          [
+            "Source 2",
+            "https://turkishyards.com/news/mira-aurelia-drone-attacks-black-sea/"
+          ],
+          [
+            "Source 3",
+            "https://vtweb.vtprod.vesseltracker.com/en/Ships/Aurelia-9121895.html"
+          ]
+        ]
+      },
+      "id": "TUR-MIRA-MARITIME-EFFECT-20261212",
+      "prior": null,
+      "reason": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+      "reviewed_at": "2026-12-17T09:03:51.182244+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182256+00:00",
+        "cause_class": "H2 suspected hostile",
+        "classification_basis": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-12",
+        "eligibility": "overlap",
+        "event_date_basis": "December 12 trade accounts document vessel-specific in-window reported operating effects, exact onset not established.",
+        "evidence": "E3 credible trade reporting; shared-source limitations",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "TUR-AURELIA-MARITIME-EFFECT-20261212",
+        "last_material_update": "2026-12-17",
+        "loc": "Black Sea / Türkiye - commercial vessel Aurelia",
+        "mechanism": "Military or kinetic action",
+        "narrative": "Trade reporting describes damage to Aurelia and return to Turkish waters under own power. Crew status, damage extent, full restoration, cargo loss and perpetrator remain unverified. Sources are union/local-trade attributed, not independent authority confirmation; no precise attack position or timing inferred.",
+        "operational_state": "recovering",
+        "overlap_basis": "Reported December 12 return/recovery effects; uncertain initiating onset across December 11–12.",
+        "parent_event_id": "TUR-MIRA-AURELIA-MARITIME-DISCLOSURE-20261213",
+        "primary_register": "Incident",
+        "publication_date": "2026-12-13",
+        "publication_note": "Crew status, damage extent, full restoration, cargo loss and perpetrator remain unverified. Sources are union/local-trade attributed, not independent authority confirmation; no precise attack position or timing inferred.",
+        "release_date_basis": "December 12 trade accounts document vessel-specific in-window reported operating effects, exact onset not established.",
+        "release_disposition": "included",
+        "release_finding": "Trade reporting describes damage to Aurelia and return to Turkish waters under own power.",
+        "release_limitations": "Crew status, damage extent, full restoration, cargo loss and perpetrator remain unverified. Sources are union/local-trade attributed, not independent authority confirmation; no precise attack position or timing inferred.",
+        "release_reason": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+        "release_sources": [
+          "https://news.maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+          "https://turkishyards.com/news/mira-aurelia-drone-attacks-black-sea/",
+          "https://vtweb.vtprod.vesseltracker.com/en/Ships/Aurelia-9121895.html"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Maritime, shipping & ports",
+        "severity": "S3 Material",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://news.maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea"
+          ],
+          [
+            "Source 2",
+            "https://turkishyards.com/news/mira-aurelia-drone-attacks-black-sea/"
+          ],
+          [
+            "Source 3",
+            "https://vtweb.vtprod.vesseltracker.com/en/Ships/Aurelia-9121895.html"
+          ]
+        ]
+      },
+      "id": "TUR-AURELIA-MARITIME-EFFECT-20261212",
+      "prior": null,
+      "reason": "Distinct vessel exposure supported at bounded E3 level, not confirmed attribution. Do not count strike reports separately.",
+      "reviewed_at": "2026-12-17T09:03:51.182256+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182269+00:00",
+        "cause_class": "D1 substantiated non-hostile",
+        "classification_basis": "Contained service disruption; no evidenced broader system failure.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "dated",
+        "event_date_basis": "Operator identifies December 16 occurrence.",
+        "evidence": "E3 indexed operator notice",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "GBR-ELEPHANTCASTLE-RAIL-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "United Kingdom - London rail services",
+        "mechanism": "Equipment or mechanical failure",
+        "narrative": "National Rail December 16 notice documents signalling failure and partial reopening. Final restoration not verified. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-16",
+        "publication_note": "Final restoration not verified. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "release_date_basis": "Operator identifies December 16 occurrence.",
+        "release_disposition": "included",
+        "release_finding": "National Rail December 16 notice documents signalling failure and partial reopening.",
+        "release_limitations": "Final restoration not verified. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "release_reason": "Contained service disruption; no evidenced broader system failure.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/elephant-castle-20261216/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Rail, road & logistics",
+        "severity": "S2 Limited",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Contained service disruption; no evidenced broader system failure.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nationalrail.co.uk/disruptions/elephant-castle-20261216/"
+          ]
+        ]
+      },
+      "id": "GBR-ELEPHANTCASTLE-RAIL-20261216",
+      "prior": null,
+      "reason": "Contained service disruption; no evidenced broader system failure.",
+      "reviewed_at": "2026-12-17T09:03:51.182269+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182276+00:00",
+        "cause_class": "D1 substantiated non-hostile",
+        "classification_basis": "Contained service disruption; no evidenced broader system failure.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "dated",
+        "event_date_basis": "Operator identifies December 16 occurrence.",
+        "evidence": "E3 indexed operator notice",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "GBR-BIGGLESWADE-RAIL-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "United Kingdom - Hitchin/Peterborough railway corridor",
+        "mechanism": "Equipment or mechanical failure",
+        "narrative": "National Rail December 16 reports points failure and partial route disruption. An earlier failed freight train is not separately counted without independent effect adjudication; actual recovery not verified. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-16",
+        "publication_note": "An earlier failed freight train is not separately counted without independent effect adjudication; actual recovery not verified. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "release_date_basis": "Operator identifies December 16 occurrence.",
+        "release_disposition": "included",
+        "release_finding": "National Rail December 16 reports points failure and partial route disruption.",
+        "release_limitations": "An earlier failed freight train is not separately counted without independent effect adjudication; actual recovery not verified. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "release_reason": "Contained service disruption; no evidenced broader system failure.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/biggleswade-20261216/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Rail, road & logistics",
+        "severity": "S2 Limited",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Contained service disruption; no evidenced broader system failure.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nationalrail.co.uk/disruptions/biggleswade-20261216/"
+          ]
+        ]
+      },
+      "id": "GBR-BIGGLESWADE-RAIL-20261216",
+      "prior": null,
+      "reason": "Contained service disruption; no evidenced broader system failure.",
+      "reviewed_at": "2026-12-17T09:03:51.182276+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182283+00:00",
+        "cause_class": "D2 unresolved cause",
+        "classification_basis": "Contained service disruption; no evidenced broader system failure.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "dated",
+        "event_date_basis": "Operator identifies December 16 occurrence.",
+        "evidence": "E3 indexed operator notice",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "GBR-PENMAENMAWR-RAIL-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "United Kingdom - Llandudno Junction/Holyhead railway corridor",
+        "mechanism": "Unresolved cause",
+        "narrative": "National Rail December 16 reports urgent track repairs and revised services. Underlying reason for repairs and restoration not established. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": "2026-12-16",
+        "publication_note": "Underlying reason for repairs and restoration not established. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "release_date_basis": "Operator identifies December 16 occurrence.",
+        "release_disposition": "included",
+        "release_finding": "National Rail December 16 reports urgent track repairs and revised services.",
+        "release_limitations": "Underlying reason for repairs and restoration not established. Indexed original notice retrieved; direct open unavailable. No malicious attribution.",
+        "release_reason": "Contained service disruption; no evidenced broader system failure.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/penmaenmawr-20261216/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Rail, road & logistics",
+        "severity": "S2 Limited",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Contained service disruption; no evidenced broader system failure.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.nationalrail.co.uk/disruptions/penmaenmawr-20261216/"
+          ]
+        ]
+      },
+      "id": "GBR-PENMAENMAWR-RAIL-20261216",
+      "prior": null,
+      "reason": "Contained service disruption; no evidenced broader system failure.",
+      "reviewed_at": "2026-12-17T09:03:51.182283+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182292+00:00",
+        "cause_class": "NA",
+        "classification_basis": "Distinct strategic development, separate from incidents/readiness.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "dated",
+        "event_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "evidence": "E3 indexed official statement and/or named-source reporting",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "CHE-NCSC-CYBER-ASSESSMENT-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "Switzerland - national cyber assessment",
+        "mechanism": "NA",
+        "narrative": "Swiss NCSC December 16 reports 101 mandatory cyber incident reports in first two weeks of December, compared with 82 in November and a typical 40 per month; some involved AI agents. Reports are not a count of newly adjudicated occurrences; national critical infrastructure reported operational; no attack-caused outage established by NCSC, precautionary disconnections and data leaks noted. No inference of common attribution.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Strategic",
+        "publication_date": "2026-12-16",
+        "publication_note": "Reports are not a count of newly adjudicated occurrences; national critical infrastructure reported operational; no attack-caused outage established by NCSC, precautionary disconnections and data leaks noted. No inference of common attribution.",
+        "release_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "release_disposition": "included",
+        "release_finding": "Swiss NCSC December 16 reports 101 mandatory cyber incident reports in first two weeks of December, compared with 82 in November and a typical 40 per month; some involved AI agents.",
+        "release_limitations": "Reports are not a count of newly adjudicated occurrences; national critical infrastructure reported operational; no attack-caused outage established by NCSC, precautionary disconnections and data leaks noted. No inference of common attribution.",
+        "release_reason": "Distinct strategic development, separate from incidents/readiness.",
+        "release_sources": [
+          "https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk",
+          "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Information technology & data",
+        "severity": "NA",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct strategic development, separate from incidents/readiness.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk"
+          ],
+          [
+            "Source 2",
+            "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/"
+          ]
+        ]
+      },
+      "id": "CHE-NCSC-CYBER-ASSESSMENT-20261216",
+      "prior": null,
+      "reason": "Distinct strategic development, separate from incidents/readiness.",
+      "reviewed_at": "2026-12-17T09:03:51.182292+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182300+00:00",
+        "cause_class": "NA",
+        "classification_basis": "Distinct strategic development, separate from incidents/readiness.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "dated",
+        "event_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "evidence": "E3 indexed official statement and/or named-source reporting",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "DNK-FE-THREAT-ASSESSMENT-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "Denmark - national strategic threat assessment",
+        "mechanism": "NA",
+        "narrative": "Danish defence intelligence service December 16 public threat assessment describes intensified Russian military and hybrid pressure and technology-dependency risks. This is an official assessment rather than newly documented combat-ready deployment or predicted imminent NATO conflict. Full report not retrieved.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Strategic",
+        "publication_date": "2026-12-16",
+        "publication_note": "This is an official assessment rather than newly documented combat-ready deployment or predicted imminent NATO conflict. Full report not retrieved.",
+        "release_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "release_disposition": "included",
+        "release_finding": "Danish defence intelligence service December 16 public threat assessment describes intensified Russian military and hybrid pressure and technology-dependency risks.",
+        "release_limitations": "This is an official assessment rather than newly documented combat-ready deployment or predicted imminent NATO conflict. Full report not retrieved.",
+        "release_reason": "Distinct strategic development, separate from incidents/readiness.",
+        "release_sources": [
+          "https://www.fe-ddis.dk/da/nyheder/2026/trusselsbillede2026/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Defence & military",
+        "severity": "NA",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct strategic development, separate from incidents/readiness.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.fe-ddis.dk/da/nyheder/2026/trusselsbillede2026/"
+          ]
+        ]
+      },
+      "id": "DNK-FE-THREAT-ASSESSMENT-20261216",
+      "prior": null,
+      "reason": "Distinct strategic development, separate from incidents/readiness.",
+      "reviewed_at": "2026-12-17T09:03:51.182300+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182306+00:00",
+        "cause_class": "NA",
+        "classification_basis": "Distinct strategic development, separate from incidents/readiness.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-14",
+        "eligibility": "dated",
+        "event_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "evidence": "E3 indexed official statement and/or named-source reporting",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "EU-IRAN-CYBER-SANCTIONS-20261214",
+        "last_material_update": "2026-12-17",
+        "loc": "European Union - cyber sanctions decision",
+        "mechanism": "NA",
+        "narrative": "EU Council announced adoption of restrictive measures on December 14 against three Iranian individuals and one entity for malicious cyber activity. Historical underlying French refrigeration disruption already exists as an aged-off record; no new incident counted. Separate hydroelectric allegations require event-level dating before any addition. Exact legal text and current direct full page not reviewed.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Strategic",
+        "publication_date": "2026-12-14",
+        "publication_note": "Historical underlying French refrigeration disruption already exists as an aged-off record; no new incident counted. Separate hydroelectric allegations require event-level dating before any addition. Exact legal text and current direct full page not reviewed.",
+        "release_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "release_disposition": "included",
+        "release_finding": "EU Council announced adoption of restrictive measures on December 14 against three Iranian individuals and one entity for malicious cyber activity.",
+        "release_limitations": "Historical underlying French refrigeration disruption already exists as an aged-off record; no new incident counted. Separate hydroelectric allegations require event-level dating before any addition. Exact legal text and current direct full page not reviewed.",
+        "release_reason": "Distinct strategic development, separate from incidents/readiness.",
+        "release_sources": [
+          "https://www.consilium.europa.eu/en/policies/sanctions-against-cyber-attacks/timeline-sanctions-cyber-attacks/",
+          "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Government & public services",
+        "severity": "NA",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct strategic development, separate from incidents/readiness.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.consilium.europa.eu/en/policies/sanctions-against-cyber-attacks/timeline-sanctions-cyber-attacks/"
+          ],
+          [
+            "Source 2",
+            "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/"
+          ]
+        ]
+      },
+      "id": "EU-IRAN-CYBER-SANCTIONS-20261214",
+      "prior": null,
+      "reason": "Distinct strategic development, separate from incidents/readiness.",
+      "reviewed_at": "2026-12-17T09:03:51.182306+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182312+00:00",
+        "cause_class": "NA",
+        "classification_basis": "Distinct strategic development, separate from incidents/readiness.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 1,
+        "counting_review_date": "2026-12-17",
+        "date": "2026-12-16",
+        "eligibility": "dated",
+        "event_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "evidence": "E3 indexed official statement and/or named-source reporting",
+        "first_discovered": "2026-12-17",
+        "first_included": "2026-12-17",
+        "id": "EU-COUNCIL-UKRAINE-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "European Union - European Council meeting",
+        "mechanism": "NA",
+        "narrative": "European Council meeting on December 16 reaffirmed support for Ukraine; European Union reporting describes support for opening remaining accession negotiating clusters for Ukraine and Moldova by year-end. Opening of negotiating clusters, legal changes and actual implementation not established. No incident or readiness contribution.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Strategic",
+        "publication_date": "2026-12-16",
+        "publication_note": "Opening of negotiating clusters, legal changes and actual implementation not established. No incident or readiness contribution.",
+        "release_date_basis": "Dated official assessment or policy statement; not evidence of a new attack.",
+        "release_disposition": "included",
+        "release_finding": "European Council meeting on December 16 reaffirmed support for Ukraine; European Union reporting describes support for opening remaining accession negotiating clusters for Ukraine and Moldova by year-end.",
+        "release_limitations": "Opening of negotiating clusters, legal changes and actual implementation not established. No incident or readiness contribution.",
+        "release_reason": "Distinct strategic development, separate from incidents/readiness.",
+        "release_sources": [
+          "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
+          "https://euneighbourseast.eu/news/latest-news/eu-leaders-affirm-support-to-kyiv-and-for-opening-remaining-negotiating-clusters-for-ukraine-and-moldova-by-the-end-of-the-year/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Government & public services",
+        "severity": "NA",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Distinct strategic development, separate from incidents/readiness.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+          ],
+          [
+            "Source 2",
+            "https://euneighbourseast.eu/news/latest-news/eu-leaders-affirm-support-to-kyiv-and-for-opening-remaining-negotiating-clusters-for-ukraine-and-moldova-by-the-end-of-the-year/"
+          ]
+        ]
+      },
+      "id": "EU-COUNCIL-UKRAINE-20261216",
+      "prior": null,
+      "reason": "Distinct strategic development, separate from incidents/readiness.",
+      "reviewed_at": "2026-12-17T09:03:51.182312+00:00"
+    },
+    {
+      "after": {
+        "release_finding": "Ukraine’s prime minister reported an overnight December 14–15 attack episode affecting electricity, port, rail and commercial infrastructure across multiple regions. Repair work was underway. December 16 Ukrenergo-attributed schedule indicates planned restrictions for December 17; December 17 indexed reporting identifies residual outages in seven regions. This is aggregate continuing status; no independent new event unit inferred.",
+        "release_limitations": "Occurrence and attribution reported by Ukrainian officials; independently verified facility losses and discrete event-unit boundaries incomplete. Grouped conservatively as one multi-sector operating episode. Additional localized December 16–17 incidents not independently reconciled; current aggregate notices do not establish all outage onsets.",
+        "release_sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/15/8067831/index.amp",
+          "https://interfax.com.ua/news/general/1252351.html",
+          "https://www.ukrinform.ua/rubric-economy/4196061-grafiki-vidklucen-u-cetver-diatimut-u-bilsosti-oblastej.html",
+          "https://unn.ua/en/news/part-of-seven-regions-without-power-after-russian-attacks-where-outages-are-occurring-on-december-17"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.pravda.com.ua/eng/news/2026/12/15/8067831/index.amp"
+          ],
+          [
+            "Source 2",
+            "https://interfax.com.ua/news/general/1252351.html"
+          ],
+          [
+            "December 16 restrictions notice",
+            "https://www.ukrinform.ua/rubric-economy/4196061-grafiki-vidklucen-u-cetver-diatimut-u-bilsosti-oblastej.html"
+          ],
+          [
+            "December 17 reported status",
+            "https://unn.ua/en/news/part-of-seven-regions-without-power-after-russian-attacks-where-outages-are-occurring-on-december-17"
+          ]
+        ]
+      },
+      "id": "UKR-ENERGY-PORTS-20261214-15",
+      "prior": {
+        "release_finding": "Ukraine’s prime minister reported an overnight December 14–15 attack episode affecting electricity, port, rail and commercial infrastructure across multiple regions. Repair work was underway.",
+        "release_limitations": "Occurrence and attribution reported by Ukrainian officials; independently verified facility losses and discrete event-unit boundaries incomplete. Grouped conservatively as one multi-sector operating episode.",
+        "release_sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/15/8067831/index.amp",
+          "https://interfax.com.ua/news/general/1252351.html"
+        ],
+        "urls": [
+          [
+            "Source 1",
+            "https://www.pravda.com.ua/eng/news/2026/12/15/8067831/index.amp"
+          ],
+          [
+            "Source 2",
+            "https://interfax.com.ua/news/general/1252351.html"
+          ]
+        ]
+      },
+      "reason": "Continuing energy restrictions and residual aggregate status; no duplicate event or assumed additional attack.",
+      "reviewed_at": "2026-12-17T09:03:51.182329+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182334+00:00",
+        "cause_class": "D2 unresolved cause",
+        "classification_basis": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 0,
+        "counting_review_date": "2026-12-17",
+        "date": null,
+        "eligibility": "nonadditive_pending",
+        "event_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "evidence": "E4 preliminary/attributed report",
+        "first_discovered": "2026-12-17",
+        "first_included": null,
+        "id": "CHE-ROCHE-CYBER-LEAD-20261216",
+        "last_material_update": "2026-12-17",
+        "loc": "Switzerland - Roche",
+        "mechanism": "Unresolved cause",
+        "narrative": "Reuters reports response procedures after possible attack; exact occurrence and impact unconfirmed. Not a verified event for the current additive population.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": null,
+        "publication_note": "Not a verified event for the current additive population.",
+        "release_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "release_disposition": "nonadditive",
+        "release_finding": "Reuters reports response procedures after possible attack; exact occurrence and impact unconfirmed.",
+        "release_limitations": "Not a verified event for the current additive population.",
+        "release_reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "release_sources": [
+          "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Healthcare & public health",
+        "severity": "NR Not rated",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/"
+          ]
+        ]
+      },
+      "id": "CHE-ROCHE-CYBER-LEAD-20261216",
+      "prior": null,
+      "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+      "reviewed_at": "2026-12-17T09:03:51.182334+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182377+00:00",
+        "cause_class": "D2 unresolved cause",
+        "classification_basis": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 0,
+        "counting_review_date": "2026-12-17",
+        "date": null,
+        "eligibility": "nonadditive_pending",
+        "event_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "evidence": "E4 preliminary/attributed report",
+        "first_discovered": "2026-12-17",
+        "first_included": null,
+        "id": "DEU-MUNICHRE-CYBER-LEAD-20261214",
+        "last_material_update": "2026-12-17",
+        "loc": "Germany - Munich Re",
+        "mechanism": "Unresolved cause",
+        "narrative": "Reuters reports precautionary disconnection of internet-facing systems; date, scope and recovery unconfirmed. Not a verified event for the current additive population.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": null,
+        "publication_note": "Not a verified event for the current additive population.",
+        "release_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "release_disposition": "nonadditive",
+        "release_finding": "Reuters reports precautionary disconnection of internet-facing systems; date, scope and recovery unconfirmed.",
+        "release_limitations": "Not a verified event for the current additive population.",
+        "release_reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "release_sources": [
+          "https://www.reuters.com/legal/government/global-finance-industry-grapples-with-surge-cyberattacks-2026-12-14/"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Banking & financial services",
+        "severity": "NR Not rated",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://www.reuters.com/legal/government/global-finance-industry-grapples-with-surge-cyberattacks-2026-12-14/"
+          ]
+        ]
+      },
+      "id": "DEU-MUNICHRE-CYBER-LEAD-20261214",
+      "prior": null,
+      "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+      "reviewed_at": "2026-12-17T09:03:51.182377+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182390+00:00",
+        "cause_class": "D2 unresolved cause",
+        "classification_basis": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 0,
+        "counting_review_date": "2026-12-17",
+        "date": null,
+        "eligibility": "nonadditive_pending",
+        "event_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "evidence": "E4 preliminary/attributed report",
+        "first_discovered": "2026-12-17",
+        "first_included": null,
+        "id": "DEU-STGEORGEN-CYBER-LEAD-20261215",
+        "last_material_update": "2026-12-17",
+        "loc": "Germany - St. Georgen commercial enterprise",
+        "mechanism": "Unresolved cause",
+        "narrative": "Secondary observatory describes a prevented ransomware incident and temporary precautionary shutdown; original evidence not verified. Not a verified event for the current additive population.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": null,
+        "publication_note": "Not a verified event for the current additive population.",
+        "release_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "release_disposition": "nonadditive",
+        "release_finding": "Secondary observatory describes a prevented ransomware incident and temporary precautionary shutdown; original evidence not verified.",
+        "release_limitations": "Not a verified event for the current additive population.",
+        "release_reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "release_sources": [
+          "https://lab.globaltradealert.org/cyber-incidents"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Commercial facilities & retail",
+        "severity": "NR Not rated",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://lab.globaltradealert.org/cyber-incidents"
+          ]
+        ]
+      },
+      "id": "DEU-STGEORGEN-CYBER-LEAD-20261215",
+      "prior": null,
+      "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+      "reviewed_at": "2026-12-17T09:03:51.182390+00:00"
+    },
+    {
+      "after": {
+        "accepted_at": "2026-12-17T09:03:51.182397+00:00",
+        "cause_class": "D2 unresolved cause",
+        "classification_basis": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "classification_confidence": "Bounded source review; qualifications retained.",
+        "count_contribution": 0,
+        "counting_review_date": "2026-12-17",
+        "date": null,
+        "eligibility": "nonadditive_pending",
+        "event_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "evidence": "E4 preliminary/attributed report",
+        "first_discovered": "2026-12-17",
+        "first_included": null,
+        "id": "RUS-RYAZAN-RAIL-LEAD-20261217",
+        "last_material_update": "2026-12-17",
+        "loc": "Russia - Ryazan region railway infrastructure",
+        "mechanism": "Unresolved cause",
+        "narrative": "Preliminary attributed reporting of possible rail-power damage; operator confirmation and realized service impact absent. Not a verified event for the current additive population.",
+        "operational_state": "unknown/stale",
+        "overlap_basis": "",
+        "parent_event_id": null,
+        "primary_register": "Incident",
+        "publication_date": null,
+        "publication_note": "Not a verified event for the current additive population.",
+        "release_date_basis": "No sufficiently supported exact occurrence or qualifying operating effect.",
+        "release_disposition": "nonadditive",
+        "release_finding": "Preliminary attributed reporting of possible rail-power damage; operator confirmation and realized service impact absent.",
+        "release_limitations": "Not a verified event for the current additive population.",
+        "release_reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "release_sources": [
+          "https://english.nv.ua/nation/drone-attack-on-ryazan-blast-near-rail-substation-flashes-at-oil-refinery-50668778.html"
+        ],
+        "relevance": "R3 management review",
+        "sector": "Rail, road & logistics",
+        "severity": "NR Not rated",
+        "severity_as_of": "2026-12-17",
+        "severity_rationale": "Preserve lead and explicitly flag follow-up; no additive count.",
+        "source_review_scope": "December 17 bounded source review; indexed primary/operator or credible named-source text; full-page retrieval limitations disclosed.",
+        "urls": [
+          [
+            "Source 1",
+            "https://english.nv.ua/nation/drone-attack-on-ryazan-blast-near-rail-substation-flashes-at-oil-refinery-50668778.html"
+          ]
+        ]
+      },
+      "id": "RUS-RYAZAN-RAIL-LEAD-20261217",
+      "prior": null,
+      "reason": "Preserve lead and explicitly flag follow-up; no additive count.",
+      "reviewed_at": "2026-12-17T09:03:51.182397+00:00"
+    }
+  ],
+  "cutoff": "2026-12-17T09:03:51.182402+00:00",
+  "edition": "2026-12-17"
+}

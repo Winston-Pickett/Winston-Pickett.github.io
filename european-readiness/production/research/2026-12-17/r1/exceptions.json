@@ -1,0 +1,32 @@
+[
+  {
+    "assessment": "Several material leads adjudicated, but Roche/Munich Re and remaining government/industry leads need occurrence and effect adjudication; avoid implying all European cyber cases covered.",
+    "disclosure": "Provisional counts exclude unresolved leads and unknown-onset disclosures.",
+    "id": "DEC17-CYBER-REMAINING",
+    "kind": "unsupported_material_claim",
+    "materiality": "material",
+    "next_action": "Obtain primary issuer/authority evidence and check overlaps before release.",
+    "reviewer": "Editorial worker",
+    "status": "open"
+  },
+  {
+    "assessment": "Two separately named vessel operating-effect records provisionally separated; independent authority confirmation and Lider Ilyas recovery/other vessel reports remain unresolved.",
+    "disclosure": "Union/trade attributed, no precise onset/attribution or full restoration claimed.",
+    "id": "DEC17-MARITIME-REMAINING",
+    "kind": "unsupported_material_claim",
+    "materiality": "material",
+    "next_action": "Review operator/authority sources and resolve materiality and classification before release.",
+    "reviewer": "Editorial worker",
+    "status": "open"
+  },
+  {
+    "assessment": "Current aggregate Ukrainian restrictions and seven-region effects reviewed but localized new occurrence and duplicate adjudication incomplete.",
+    "disclosure": "Aggregate status linked nonadditively; no inference of zero new attacks.",
+    "id": "DEC17-UKR-NEW-EPISODES",
+    "kind": "unsupported_material_claim",
+    "materiality": "unassessed",
+    "next_action": "Bounded check of dated regional operator/authority notices.",
+    "reviewer": "Editorial worker",
+    "status": "open"
+  }
+]

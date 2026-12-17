@@ -1,0 +1,28 @@
+{
+  "edition_date": "2026-12-17",
+  "revision": "r1",
+  "snapshot_path": "european-readiness/production/research/2026-12-17/r1/snapshot.json",
+  "snapshot_sha256": "61d2ba2ab36d8b270e0e7f70f2b71abe2c67dc957204ca983d265c0b9f7d303a",
+  "research_cutoff": "2026-12-17T09:03:51.182402+00:00",
+  "integrity_passed": true,
+  "release_status": "blocked",
+  "stage": "editorial",
+  "exceptions": [
+    "DEC17-CYBER-REMAINING",
+    "DEC17-MARITIME-REMAINING",
+    "DEC17-UKR-NEW-EPISODES"
+  ],
+  "candidate_submitted": false,
+  "word_pdf_generated": false,
+  "mandatory_release_gate": "not evaluated",
+  "public_verified": false,
+  "counts": {
+    "incidents": 199,
+    "readiness": 36,
+    "strategic": 132,
+    "nonadditive": 170,
+    "identities": 537
+  },
+  "previous_public_edition": "2026-12-14",
+  "note": "No accepted candidate or ready pointer. Preserve existing publication. Source review incomplete and current Word/PDF/derivatives and mandatory QA not completed. Deadline not yet elapsed at research cutoff."
+}

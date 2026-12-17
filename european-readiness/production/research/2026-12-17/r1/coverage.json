@@ -1,0 +1,30 @@
+{
+  "disclosures": [
+    {
+      "reason": "Bounded current review; direct retrieval repeatedly returned errors or stale snapshots; retained indexed original and corroborating reporting with qualifications.",
+      "scope": "European cyber incidents and third-party exposure",
+      "what_was_not_assessed": "Complete source-by-source reconciliation of all enterprise, government, healthcare, manufacturing, agriculture and finance cases, including Roche, Munich Re and remaining observatory cases; exact initiating dates and operational impacts for disclosures."
+    },
+    {
+      "reason": "Trade and union-derived evidence supports provisional individually named operating effects; independent confirmation incomplete.",
+      "scope": "Black Sea maritime",
+      "what_was_not_assessed": "Direct operator and authority verification of Mira/Aurelia exact onset, attribution, damage and full recovery; complete Lider Ilyas recovery and other vessel reports."
+    },
+    {
+      "reason": "Bounded current sweep; aggregate restriction notices are not incident counts.",
+      "scope": "Ukraine energy, rail and Europe-wide incident coverage",
+      "what_was_not_assessed": "Independent local outage event separation, complete restoration, broad country-by-sector collection across all 18 sectors, including water, nuclear, telecommunications, aviation, healthcare, industrial, chemical and emergency services."
+    },
+    {
+      "reason": "Danish official strategic statement indexed; comprehensive independent corroboration and full report retrieval incomplete.",
+      "scope": "Russia/NATO strategic and readiness posture",
+      "what_was_not_assessed": "Full country/capability collection across Finland, Norway, Baltics, Poland/Kaliningrad, Belarus and Black Sea; verified armor, staffed formations, logistics, aviation, naval and mobilization changes."
+    },
+    {
+      "reason": "Continuity and exact arithmetic audit completed; not universal factual certification.",
+      "scope": "Historical register",
+      "what_was_not_assessed": "Universal re-verification of historical external sources, legacy ancillary claims and NR severity."
+    }
+  ],
+  "status": "limited"
+}
