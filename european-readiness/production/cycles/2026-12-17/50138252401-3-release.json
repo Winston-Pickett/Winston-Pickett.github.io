@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-17",
+  "recorded_at": "2026-12-17T19:30:56+00:00",
+  "status": "critical_exception",
+  "execution_status": "failure",
+  "verified": false,
+  "failed_stage": "committed_site_export",
+  "details": {
+    "stage": "committed_site_export",
+    "code": "main_advanced",
+    "message": "MAIN_ADVANCED: retry the same approved package from current main; do not deploy an older checkout"
+  },
+  "publication_commit": "38cf025e53592ae13d77104db09fb20e33bafde6",
+  "workflow_run": "50138252401",
+  "verified_by_deadline": false,
+  "public_verification": null,
+  "recovery_instruction": "Preserve the last valid public edition. Retry the failed stage with the same approved package. Do not restart research or relabel an old edition."
+}
