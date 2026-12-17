@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T09:12:36-05:00",
+  "updated_at": "2026-12-17T18:06:00.991Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -5799,7 +5799,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-05 12:56:19–12:57:57 EST (run window through logged checkpoint; exact individual instant unavailable)",
       "review_checkpoint": "2026-12-11T12:58:24-05:00",
-      "last_review": "2026-12-15T18:07:19.597Z",
+      "last_review": "2026-12-17T18:06:00.991Z",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated",
       "duplicate_check": "Compared names and alternate names against December 5 morning cumulative structured register (125 incident-origin records plus separate readiness/strategic/context and pending entries) and current discovery queue; no corresponding record located. Related component alerts not separately counted.",
@@ -5816,7 +5816,7 @@
       "occurrence_evidence": "E2",
       "business_relevance": "R4",
       "status": "published",
-      "operational_status": "recovering; Dec14 15:21 EST DonorSearch/APIANT restored; Dec15 08:51 ReadySetAuction restored, 11 partner integrations; DP Mobile and others remain under repair",
+      "operational_status": "recovering: Dec17 noon EST correction confirms Clickbid restored, DPText and DP Giving Meter only partially restored, DP Mobile and other integrations still impaired; 12 integrations listed fully restored",
       "first_public_source": "https://status.donorperfect.com/",
       "source_date": "November 10, 2026, 20:16 EST operator platform shutdown notice; earlier reporting issues November 2 and 6 not proven part of same security incident",
       "earliest_public_timestamp": "2026-11-10T20:16:00-05:00",
@@ -5831,7 +5831,7 @@
       "continuity_impact": "Nonprofits validate integration reconnection, gift-to-ledger completeness and year-end reconciliation.",
       "cause": "Unauthorized activity confirmed by president; exact access method and actor unknown; protective shutdown documented. H1 provisional on confirmed unauthorized activity, not foreign direction.",
       "malicious_evidence": "Operator confirms unauthorized activity; no verified specific attacker or data theft.",
-      "decision": "Retain historical US26-0135; reconcile partner data and backlog; no new incident.",
+      "decision": "Retain US26-0135 H1/S3; reconcile year-end receipts, gift-to-ledger and integration backlogs; no new incident.",
       "exception_revision_history": [
         {
           "review_date": "2026-12-06",
@@ -5875,6 +5875,23 @@
           "source_urls": [
             "https://status.donorperfect.com/"
           ]
+        },
+        {
+          "review_checkpoint": "2026-12-17T18:06:00.991Z",
+          "previous": {
+            "operational_status": "recovering; Dec14 15:21 EST DonorSearch/APIANT restored; Dec15 08:51 ReadySetAuction restored, 11 partner integrations; DP Mobile and others remain under repair",
+            "review_status": "Direct vendor history corrects prior Dec8 attribution: Dec8 14:11 posting restored DP Address Updater, Sage Intacct, VolunteerMatrix (confirmed history); latest updates postdate prior review and Dec15 08:51 postdates morning cutoff.",
+            "decision": "Retain historical US26-0135; reconcile partner data and backlog; no new incident."
+          },
+          "prior_last_review": "2026-12-15T18:07:19.597Z",
+          "changes": {
+            "operational_status": "recovering: Dec17 noon EST correction confirms Clickbid restored, DPText and DP Giving Meter only partially restored, DP Mobile and other integrations still impaired; 12 integrations listed fully restored",
+            "review_status": "Dec17 12:00 EST operator correction supersedes Dec16 16:54 claim of full restoration of three connections.",
+            "decision": "Retain US26-0135 H1/S3; reconcile year-end receipts, gift-to-ledger and integration backlogs; no new incident."
+          },
+          "source_urls": [
+            "https://status.donorperfect.com/"
+          ]
         }
       ],
       "incident_id": "US26-0135",
@@ -5889,7 +5906,7 @@
       "latest_review_sources": [
         "https://status.donorperfect.com/"
       ],
-      "review_status": "Direct vendor history corrects prior Dec8 attribution: Dec8 14:11 posting restored DP Address Updater, Sage Intacct, VolunteerMatrix (confirmed history); latest updates postdate prior review and Dec15 08:51 postdates morning cutoff.",
+      "review_status": "Dec17 12:00 EST operator correction supersedes Dec16 16:54 claim of full restoration of three connections.",
       "review_history": [
         {
           "date": "2026-12-12T08:17:52-05:00",
@@ -10153,7 +10170,7 @@
       "first_discovery_date": "2026-12-15",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)",
-      "last_review": "2026-12-16T09:03:21-05:00",
+      "last_review": "2026-12-17T18:06:00.991Z",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
       "candidate_id": "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
@@ -10166,22 +10183,23 @@
       "register_class": "incident",
       "proposed_class": "D2",
       "severity": "NR",
-      "occurrence_evidence": "E2 listing; E3 mirror detail",
+      "occurrence_evidence": "E2 direct original notice 712746 now recovered; 24 MDth/d reduction from 234 MDth/d (~10.3%) announced; target-unit typo in original, avoid exact absolute target",
       "status": "watch_only",
       "first_public_source": "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
       "first_public_report_timestamp": "2026-12-14 16:14:38 operator portal time (zone unverified)",
       "source_urls": [
         "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
         "https://www.piperiv.com/feed/notice/southern/712746/57858",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746"
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712758"
       ],
       "occurrence": "Critical listing confirms unscheduled unit outage; reproduced notice says 24 MDth/d reduction from 234 MDth/d (~10.3%) Dec15 evening through Dec16, expected return Dec17. Mirror target capacity unit inconsistent; do not repeat as precise absolute.",
       "root_cause": "Unscheduled unit outage; detailed cause not specified.",
-      "operational_status": "unit outage confirmed in notice; scheduled capacity impact and actual flow not verified",
+      "operational_status": "Dec17 listing 712758 reports completion of unscheduled segment 400 outage; detailed notice unavailable, specific unit linkage and actual deliveries unverified",
       "continuity_impact": "Possible interruptible/out-of-path gas nominations restricted; actual deliveries or losses not established.",
       "duplicate_check": "No Gwinville in queue or compared PDFs; distinct segment/notice from York US26-0063; check connection to prior capacity restrictions.",
-      "review_status": "Direct notice detail inaccessible; operator list and reproduction match notice ID",
-      "decision": "Primary index and mirror confirm announced capacity derate; downstream actual nomination curtailment/material business impact unverified; nonadditive pending operator return and impact evidence.",
+      "review_status": "Direct initial notice and completion listing retrieved; detail 712758 inaccessible",
+      "decision": "Retain watch-only; verify same-unit restoration and actual nomination impact before qualifying.",
       "dec16_supplement_prior": {
         "status": "needs_recheck",
         "decision": "Nonadditive pending actual material constraint, verify Dec17 return.",
@@ -10197,6 +10215,29 @@
           "url": "https://charlie.piperiv.com/feed/notice/southern/712746/57858",
           "date": "2026-12-14",
           "status": "opened notice reproduction"
+        }
+      ],
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-17T18:06:00.991Z",
+          "previous": {
+            "occurrence_evidence": "E2 listing; E3 mirror detail",
+            "operational_status": "unit outage confirmed in notice; scheduled capacity impact and actual flow not verified",
+            "review_status": "Direct notice detail inaccessible; operator list and reproduction match notice ID",
+            "decision": "Primary index and mirror confirm announced capacity derate; downstream actual nomination curtailment/material business impact unverified; nonadditive pending operator return and impact evidence."
+          },
+          "prior_last_review": "2026-12-16T09:03:21-05:00",
+          "changes": {
+            "occurrence_evidence": "E2 direct original notice 712746 now recovered; 24 MDth/d reduction from 234 MDth/d (~10.3%) announced; target-unit typo in original, avoid exact absolute target",
+            "operational_status": "Dec17 listing 712758 reports completion of unscheduled segment 400 outage; detailed notice unavailable, specific unit linkage and actual deliveries unverified",
+            "review_status": "Direct initial notice and completion listing retrieved; detail 712758 inaccessible",
+            "decision": "Retain watch-only; verify same-unit restoration and actual nomination impact before qualifying."
+          },
+          "source_urls": [
+            "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+            "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746",
+            "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712758"
+          ]
         }
       ]
     },
@@ -10526,14 +10567,34 @@
       "status": "watch_only",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
-      "last_review": "2026-12-17T08:46:07-05:00",
+      "last_review": "2026-12-17T18:06:00.991Z",
       "source_urls": [
-        "https://bandwidth.statuspage.io/"
+        "https://bandwidth.statuspage.io/",
+        "https://pingoru.io/providers/bandwidth/outage-history"
       ],
       "first_public_source": "https://bandwidth.statuspage.io/",
-      "decision": "Resolved operator-reported possible impairment; no verified downstream material interruption or failed emergency calls. Nonadditive.",
+      "decision": "Retain nonadditive watch, no actual material downstream impact or failed 911 calls established; reconcile source freshness.",
       "foreign_warfare_attribution": "not established",
-      "window_status": "nonadditive; material realized effect not established"
+      "window_status": "nonadditive; material realized effect not established",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-17T18:06:00.991Z",
+          "previous": {
+            "operational_status": null,
+            "decision": "Resolved operator-reported possible impairment; no verified downstream material interruption or failed emergency calls. Nonadditive."
+          },
+          "prior_last_review": "2026-12-17T08:46:07-05:00",
+          "changes": {
+            "operational_status": "primary indexed history shows monitoring 04:34 EST; secondary status-history reproduction shows resolved 07:19 EST Dec17; morning record already reflects latter; direct latest resolution retrieval not independently confirmed",
+            "decision": "Retain nonadditive watch, no actual material downstream impact or failed 911 calls established; reconcile source freshness."
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/",
+            "https://pingoru.io/providers/bandwidth/outage-history"
+          ]
+        }
+      ],
+      "operational_status": "primary indexed history shows monitoring 04:34 EST; secondary status-history reproduction shows resolved 07:19 EST Dec17; morning record already reflects latter; direct latest resolution retrieval not independently confirmed"
     },
     {
       "candidate_id": "US-CAND-20261216-BW-MANCHESTER-NH",
@@ -10596,16 +10657,161 @@
       "status": "qualified_unpublished",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
-      "last_review": "2026-12-17T09:12:36-05:00",
+      "last_review": "2026-12-17T18:06:00.991Z",
       "source_urls": [
         "https://theoutagedesk.com/storms/new-hampshire-2026-12-16/",
-        "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987"
+        "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
+        "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
+        "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather"
       ],
       "first_public_source": "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
-      "decision": "Utility-feed aggregator reports 47,470 affected customer accounts at 10:15 p.m. EST December 16 and 30,153 at 8:40 a.m. EST December 17. Local reporting indexed wet winter conditions; direct original access unavailable. Weather plausible but initiating cause not established. No reported malicious evidence or foreign attribution. Included in private R4; not released.",
+      "decision": "Retain US26-0191; recommend provisional D1/mechanism 11 subject to production evidence adjudication; S4 unchanged. Keep source-specific counts and reconcile adjacent Maine storm footprint before counting separately.",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated; additive provisional",
-      "next_action": "Verify direct utility cause, outage totals and restoration; preserve source-specific timestamps."
+      "next_action": "Verify direct utility cause, outage totals and restoration; preserve source-specific timestamps.",
+      "exception_revision_history": [
+        {
+          "review_checkpoint": "2026-12-17T18:06:00.991Z",
+          "previous": {
+            "operational_status": null,
+            "root_cause": null,
+            "decision": "Utility-feed aggregator reports 47,470 affected customer accounts at 10:15 p.m. EST December 16 and 30,153 at 8:40 a.m. EST December 17. Local reporting indexed wet winter conditions; direct original access unavailable. Weather plausible but initiating cause not established. No reported malicious evidence or foreign attribution. Included in private R4; not released.",
+            "review_status": null
+          },
+          "prior_last_review": "2026-12-17T09:12:36-05:00",
+          "changes": {
+            "operational_status": "recovering: Dec17 10:02 EST report says approximately 14,000 remain after peak ~47,000; source-specific observation time not exact; full restoration unverified",
+            "root_cause": "NHPR reports heavy wet snow and gusty winds brought trees down on power lines; weather mechanism supported by credible local reporting, direct utility cause confirmation unavailable.",
+            "decision": "Retain US26-0191; recommend provisional D1/mechanism 11 subject to production evidence adjudication; S4 unchanged. Keep source-specific counts and reconcile adjacent Maine storm footprint before counting separately.",
+            "review_status": "Post-cutoff restoration evidence; no new onset. Direct primary confirmation still outstanding."
+          },
+          "source_urls": [
+            "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
+            "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather"
+          ]
+        }
+      ],
+      "operational_status": "recovering: Dec17 10:02 EST report says approximately 14,000 remain after peak ~47,000; source-specific observation time not exact; full restoration unverified",
+      "root_cause": "NHPR reports heavy wet snow and gusty winds brought trees down on power lines; weather mechanism supported by credible local reporting, direct utility cause confirmation unavailable.",
+      "review_status": "Post-cutoff restoration evidence; no new onset. Direct primary confirmation still outstanding."
+    },
+    {
+      "candidate_id": "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+      "event_name": "Channelview petrochemical facility fire and temporary protective restrictions",
+      "event_date_local": "2026-12-16 CST",
+      "location": "Channelview, Texas",
+      "region": "South/Central",
+      "primary_sector": "13",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E3; credible independent reporting citing company and local authorities; direct statement not retrieved",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+      "first_public_report_timestamp": "2026-12-16 18:39 displayed by ABC7; timezone not confirmed; earlier public notice probable but not located",
+      "source_urls": [
+        "https://www.reuters.com/business/energy/fire-breaks-out-lyondellbasell-channelview-texas-facility-north-plant-2026-12-16/",
+        "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/",
+        "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/"
+      ],
+      "occurrence": "Company quoted by Reuters confirms fire extinguished Dec 16, no reported injuries or offsite air-quality impact; local reports confirm temporary school shelter restrictions lifted.",
+      "root_cause": "Operational mishap reported by authorities; precise initiating cause unverified.",
+      "operational_status": "Fire extinguished; protective restrictions lifted per local reporting; production restart unverified",
+      "continuity_impact": "Petrochemical supply continuity, local workforce access, potential inventory and procurement contingency; actual output loss unverified.",
+      "duplicate_check": "No Channelview/Lyondell match in existing candidate names or Dec14 full PDF or Dec17 R4 full PDF; reconcile related protective restrictions as one occurrence. No permanent incident ID assigned.",
+      "review_status": "Historical pre-cutoff omission; company confirmation via Reuters and local coverage; qualified provisional.",
+      "decision": "Include once in next reconciled master; verify production status and root cause.",
+      "window_status": "dated; eligible Oct19-Dec17",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-17T13:01:41-05:00",
+        "end": "2026-12-17T18:06:00.991Z",
+        "qualifier": "actual scan interval; individual first-retrieval instant not instrumented"
+      },
+      "last_review": "2026-12-17T18:06:00.991Z",
+      "malicious_evidence": "No malicious evidence established in reviewed sources.",
+      "foreign_warfare_attribution": "not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261103-VI-FREDERIKSTED-WATER",
+      "event_name": "Frederiksted drinking-water E. coli violation and delayed public notification",
+      "event_date_local": "2026-11-03 AST sample; resolved 2026-12-15 per WAPA",
+      "location": "Frederiksted, St. Croix, U.S. Virgin Islands",
+      "region": "Territories",
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "occurrence_evidence": "E2 primary utility Tier 1 notice",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern",
+      "first_public_report_timestamp": "2026-12-16 AST; exact publication time unavailable; earliest retrieved",
+      "source_urls": [
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern"
+      ],
+      "occurrence": "WAPA confirmed E. coli drinking-water maximum contaminant level violation and separate late notification violation, with water quality reported resolved Dec15.",
+      "root_cause": "Low pressure identified as possible contamination pathway, not confirmed initiating cause.",
+      "operational_status": "resolved as of Dec15 per utility; separate notification compliance deficiency",
+      "continuity_impact": "Water safety assurance, hospitality and food-service continuity, regulatory compliance; illness, customer footprint and actual business losses not established.",
+      "duplicate_check": "No Frederiksted match in queue or Dec17 R4 full PDF; distinct from St Thomas/St John electricity and Rota water. Notification violation linked, not counted separately. Permanent ID pending.",
+      "review_status": "In-window historical discovery; pre-morning disclosure, direct primary notice.",
+      "decision": "Include as one resolved historical incident, verify regulatory follow-up, no active water outage inferred.",
+      "window_status": "dated; eligible Oct19-Dec17",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-17T13:01:41-05:00",
+        "end": "2026-12-17T18:06:00.991Z",
+        "qualifier": "actual scan interval; individual first-retrieval instant not instrumented"
+      },
+      "last_review": "2026-12-17T18:06:00.991Z",
+      "malicious_evidence": "No malicious evidence established in reviewed sources.",
+      "foreign_warfare_attribution": "not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-ME-STORM-POWER",
+      "event_name": "Maine storm-related electricity interruption (linked Northeast storm)",
+      "event_date_local": "2026-12-16 EST",
+      "location": "Maine statewide utility footprint",
+      "region": "Northeast",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4 provisional",
+      "occurrence_evidence": "E3 local news quotes CMP operator statement and counts",
+      "business_relevance": "R4",
+      "status": "needs_recheck",
+      "first_public_source": "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
+      "first_public_report_timestamp": "2026-12-16 22:10 EST WABI initial publication; CMP statement 21:00 quoted",
+      "source_urls": [
+        "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
+        "https://wgme.com/news/local/rain-snow-powerful-winds-knock-out-power-to-thousands-of-mainers"
+      ],
+      "occurrence": "CMP reported 40,551 accounts without electricity at 21:57 Dec16; operator attributed outages to wet snow and wind; Versant 376 at 22:05. Not summed.",
+      "root_cause": "Wet snow/wind according to CMP statement quoted by WABI.",
+      "operational_status": "unknown/stale; no complete direct restoration snapshot",
+      "continuity_impact": "Site power/heating and staffing; validate restoration and backup power needs.",
+      "duplicate_check": "Maine distinct utility footprint but storm potentially same parent as US26-0191 New Hampshire; no matching candidate name; private PDF had no identified Maine storm match in bounded search. Hold nonadditive until parent-event and incident-count reconciliation.",
+      "review_status": "Verified material occurrence via operator-quoted local report; independent direct operator retrieval not obtained.",
+      "decision": "Link to US26-0191 for reconciliation; do not increment denominator until regional parent decision.",
+      "window_status": "dated, pending nonadditive duplicate review",
+      "related_incident_id": "US26-0191",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-17T13:01:41-05:00",
+        "end": "2026-12-17T18:06:00.991Z",
+        "qualifier": "actual scan interval; individual first-retrieval instant not instrumented"
+      },
+      "last_review": "2026-12-17T18:06:00.991Z",
+      "malicious_evidence": "No malicious evidence established in reviewed sources.",
+      "foreign_warfare_attribution": "not established"
     }
   ],
   "scan_log": [
@@ -12415,6 +12621,156 @@
       ],
       "unassessed": "Direct NH utility incident-level cause and restoration; complete national/territorial and historical source certification remain incomplete.",
       "release": "withheld; December 14 remains public; 157 provisional records in private R4"
+    },
+    {
+      "date": "2026-12-17",
+      "cutoff": "2026-12-17T18:06:00.991Z",
+      "scope": "Afternoon 72-hour operator notices and seven-day retrospective category and named-source review; bounded, incomplete",
+      "window_start": "2026-10-19",
+      "window_end": "2026-12-17",
+      "discovery_interval": {
+        "start": "2026-12-17T13:01:41-05:00",
+        "end": "2026-12-17T18:06:00.991Z",
+        "individual_retrieval_times": null
+      },
+      "morning_cutoff": "2026-12-17T08:46:07-05:00",
+      "supplement_cutoff": "2026-12-17T09:12:36-05:00",
+      "prior_public": "Dec14 public homepage and manifest agree, 114-page full PDF retrieved; 147 provisional incidents",
+      "private_comparison": "Actual Dec17 R4 full PDF recovered, 121 pages per title/footer, 157 provisional incidents; targeted duplicate search, not full historical recertification",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": {
+          "status": "NC",
+          "detail": "HHS ASPR declarations and hospital category search; hospital direct histories not reviewed"
+        },
+        "11": {
+          "status": "NC",
+          "detail": "Industrial category search and Channelview reporting; production losses unverified"
+        },
+        "12": {
+          "status": "NC",
+          "detail": "FSIS inaccessible, no independent agriculture collection"
+        },
+        "13": {
+          "status": "NC",
+          "detail": "PHMSA listing, Channelview company-quoted report; NRC spill feed not retrieved"
+        },
+        "14": {
+          "status": "NC",
+          "detail": "Not independently assessed beyond broad searches"
+        },
+        "15": {
+          "status": "NC",
+          "detail": "Emergency category searches and Maryland reporting, jurisdictional coverage incomplete"
+        },
+        "16": {
+          "status": "NC",
+          "detail": "FEMA inaccessible; Harris County restrictions via reports, incomplete declarations"
+        },
+        "17": {
+          "status": "NC",
+          "detail": "Not independently assessed"
+        },
+        "18": {
+          "status": "NC",
+          "detail": "Partial weather aggregate and shared-parent reconciliation"
+        },
+        "01": {
+          "status": "NC",
+          "detail": "SNG primary notices, NH/Maine local, Midwest tracker, PHMSA index; direct utility and case-level gap"
+        },
+        "02": {
+          "status": "NC",
+          "detail": "WAPA Tier1, CUC index, broad water searches and Puerto Rico aggregator; local utilities incomplete"
+        },
+        "03": {
+          "status": "NC",
+          "detail": "NRC nuclear event page inaccessible; National Response Center case feed not reviewed"
+        },
+        "04": {
+          "status": "NC",
+          "detail": "RedSky and Bandwidth histories, third party mirror; broader carriers incomplete"
+        },
+        "05": {
+          "status": "NC",
+          "detail": "DonorPerfect primary, AWS current status; CISA inaccessible, US cloud history incomplete"
+        },
+        "06": {
+          "status": "NC",
+          "detail": "Stripe loading shell; category search only, insufficient payment history"
+        },
+        "07": {
+          "status": "NC",
+          "detail": "FAA current plan, no full retrospective advisory or actual delay impact"
+        },
+        "08": {
+          "status": "NC",
+          "detail": "USCG inaccessible; port/operator coverage inadequate"
+        },
+        "09": {
+          "status": "NC",
+          "detail": "Pacific Surfliner current advisory; Brightline inaccessible; rail and road coverage incomplete"
+        }
+      },
+      "region_coverage": {
+        "Northeast": "NH/Maine source recovery, Maryland related readiness already in queue; partial",
+        "Southeast": "category search, FAA Florida notices, SNG MS; local emergency coverage incomplete",
+        "Midwest": "regional electricity trackers, category search; local primary coverage incomplete",
+        "South/Central": "Channelview and SNG, Bandwidth; incomplete",
+        "West": "Pacific Surfliner, regional category search; AK/HI inadequate",
+        "National/multiregion": "AWS, DonorPerfect, RedSky/Bandwidth, HHS/FAA, agency attempts; incomplete",
+        "Territories": "WAPA, CUC/GPA index, Puerto Rico aggregator; American Samoa not independently assessed"
+      },
+      "added": [
+        "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+        "US-CAND-20261103-VI-FREDERIKSTED-WATER",
+        "US-CAND-20261216-ME-STORM-POWER"
+      ],
+      "qualified_new": [
+        "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+        "US-CAND-20261103-VI-FREDERIKSTED-WATER"
+      ],
+      "revised": [
+        "US-CAND-20261216-NH-POWER",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+        "US-CAND-20261216-BW-WICHITA-FALLS"
+      ],
+      "historical_discoveries": "Channelview Dec16, Frederiksted Nov3 disclosed Dec16, Maine Dec16 held nonadditive pending storm parent reconciliation; NH and DonorPerfect post-cutoff updates",
+      "source_urls": [
+        "https://www.reuters.com/business/energy/fire-breaks-out-lyondellbasell-channelview-texas-facility-north-plant-2026-12-16/",
+        "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/",
+        "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern",
+        "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
+        "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
+        "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
+        "https://status.donorperfect.com/",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712758",
+        "https://bandwidth.statuspage.io/",
+        "https://pingoru.io/providers/bandwidth/outage-history",
+        "https://redskytechnologies.statuspage.io/history",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.fema.gov/disaster/declarations",
+        "https://www.news.uscg.mil/Press-Releases/",
+        "https://status.stripe.com/",
+        "https://www.gobrightline.com/train-status",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://health.aws.amazon.com/health/status",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://cucgov.org/advisories/",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.fsis.usda.gov/recalls",
+        "https://luz.pr/en/",
+        "https://outage-pro.com/outages/region/great-lakes",
+        "https://outage-pro.com/outages/region/midwest"
+      ],
+      "release": "withheld; Dec15–17 unpublished; map page5 of Dec14 visually inspected actual basemap with labels, boundaries, scale, legend, attribution and noted US26-0181 omission; private R4 map not independently rendered or certified; no release action"
     }
   ],
   "latest_review": {
@@ -12654,6 +13010,156 @@
         "https://cucgov.org/news-and-events/",
         "https://www.guampowerauthority.com/news-and-media"
       ]
+    },
+    "afternoon_exception_20261217": {
+      "date": "2026-12-17",
+      "cutoff": "2026-12-17T18:06:00.991Z",
+      "scope": "Afternoon 72-hour operator notices and seven-day retrospective category and named-source review; bounded, incomplete",
+      "window_start": "2026-10-19",
+      "window_end": "2026-12-17",
+      "discovery_interval": {
+        "start": "2026-12-17T13:01:41-05:00",
+        "end": "2026-12-17T18:06:00.991Z",
+        "individual_retrieval_times": null
+      },
+      "morning_cutoff": "2026-12-17T08:46:07-05:00",
+      "supplement_cutoff": "2026-12-17T09:12:36-05:00",
+      "prior_public": "Dec14 public homepage and manifest agree, 114-page full PDF retrieved; 147 provisional incidents",
+      "private_comparison": "Actual Dec17 R4 full PDF recovered, 121 pages per title/footer, 157 provisional incidents; targeted duplicate search, not full historical recertification",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": {
+          "status": "NC",
+          "detail": "HHS ASPR declarations and hospital category search; hospital direct histories not reviewed"
+        },
+        "11": {
+          "status": "NC",
+          "detail": "Industrial category search and Channelview reporting; production losses unverified"
+        },
+        "12": {
+          "status": "NC",
+          "detail": "FSIS inaccessible, no independent agriculture collection"
+        },
+        "13": {
+          "status": "NC",
+          "detail": "PHMSA listing, Channelview company-quoted report; NRC spill feed not retrieved"
+        },
+        "14": {
+          "status": "NC",
+          "detail": "Not independently assessed beyond broad searches"
+        },
+        "15": {
+          "status": "NC",
+          "detail": "Emergency category searches and Maryland reporting, jurisdictional coverage incomplete"
+        },
+        "16": {
+          "status": "NC",
+          "detail": "FEMA inaccessible; Harris County restrictions via reports, incomplete declarations"
+        },
+        "17": {
+          "status": "NC",
+          "detail": "Not independently assessed"
+        },
+        "18": {
+          "status": "NC",
+          "detail": "Partial weather aggregate and shared-parent reconciliation"
+        },
+        "01": {
+          "status": "NC",
+          "detail": "SNG primary notices, NH/Maine local, Midwest tracker, PHMSA index; direct utility and case-level gap"
+        },
+        "02": {
+          "status": "NC",
+          "detail": "WAPA Tier1, CUC index, broad water searches and Puerto Rico aggregator; local utilities incomplete"
+        },
+        "03": {
+          "status": "NC",
+          "detail": "NRC nuclear event page inaccessible; National Response Center case feed not reviewed"
+        },
+        "04": {
+          "status": "NC",
+          "detail": "RedSky and Bandwidth histories, third party mirror; broader carriers incomplete"
+        },
+        "05": {
+          "status": "NC",
+          "detail": "DonorPerfect primary, AWS current status; CISA inaccessible, US cloud history incomplete"
+        },
+        "06": {
+          "status": "NC",
+          "detail": "Stripe loading shell; category search only, insufficient payment history"
+        },
+        "07": {
+          "status": "NC",
+          "detail": "FAA current plan, no full retrospective advisory or actual delay impact"
+        },
+        "08": {
+          "status": "NC",
+          "detail": "USCG inaccessible; port/operator coverage inadequate"
+        },
+        "09": {
+          "status": "NC",
+          "detail": "Pacific Surfliner current advisory; Brightline inaccessible; rail and road coverage incomplete"
+        }
+      },
+      "region_coverage": {
+        "Northeast": "NH/Maine source recovery, Maryland related readiness already in queue; partial",
+        "Southeast": "category search, FAA Florida notices, SNG MS; local emergency coverage incomplete",
+        "Midwest": "regional electricity trackers, category search; local primary coverage incomplete",
+        "South/Central": "Channelview and SNG, Bandwidth; incomplete",
+        "West": "Pacific Surfliner, regional category search; AK/HI inadequate",
+        "National/multiregion": "AWS, DonorPerfect, RedSky/Bandwidth, HHS/FAA, agency attempts; incomplete",
+        "Territories": "WAPA, CUC/GPA index, Puerto Rico aggregator; American Samoa not independently assessed"
+      },
+      "added": [
+        "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+        "US-CAND-20261103-VI-FREDERIKSTED-WATER",
+        "US-CAND-20261216-ME-STORM-POWER"
+      ],
+      "qualified_new": [
+        "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+        "US-CAND-20261103-VI-FREDERIKSTED-WATER"
+      ],
+      "revised": [
+        "US-CAND-20261216-NH-POWER",
+        "US-CAND-20261110-DONORPERFECT-CYBER",
+        "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+        "US-CAND-20261216-BW-WICHITA-FALLS"
+      ],
+      "historical_discoveries": "Channelview Dec16, Frederiksted Nov3 disclosed Dec16, Maine Dec16 held nonadditive pending storm parent reconciliation; NH and DonorPerfect post-cutoff updates",
+      "source_urls": [
+        "https://www.reuters.com/business/energy/fire-breaks-out-lyondellbasell-channelview-texas-facility-north-plant-2026-12-16/",
+        "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/",
+        "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern",
+        "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
+        "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
+        "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
+        "https://status.donorperfect.com/",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746",
+        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712758",
+        "https://bandwidth.statuspage.io/",
+        "https://pingoru.io/providers/bandwidth/outage-history",
+        "https://redskytechnologies.statuspage.io/history",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.fema.gov/disaster/declarations",
+        "https://www.news.uscg.mil/Press-Releases/",
+        "https://status.stripe.com/",
+        "https://www.gobrightline.com/train-status",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://health.aws.amazon.com/health/status",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://cucgov.org/advisories/",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.fsis.usda.gov/recalls",
+        "https://luz.pr/en/",
+        "https://outage-pro.com/outages/region/great-lakes",
+        "https://outage-pro.com/outages/region/midwest"
+      ],
+      "release": "withheld; Dec15–17 unpublished; map page5 of Dec14 visually inspected actual basemap with labels, boundaries, scale, legend, attribution and noted US26-0181 omission; private R4 map not independently rendered or certified; no release action"
     }
   },
   "latest_release": {
