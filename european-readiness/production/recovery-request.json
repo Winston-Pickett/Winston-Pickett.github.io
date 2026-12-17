@@ -1,1 +1,6 @@
-{"kind":"correction","edition_date":"2026-12-17","ready_sha256":"6d4a33e53d1aedadf2057618a46e62a8c40fff556665805ef81305ebfac22c79"}
+{
+  "kind": "correction",
+  "edition_date": "2026-12-17",
+  "ready_sha256": "6d4a33e53d1aedadf2057618a46e62a8c40fff556665805ef81305ebfac22c79",
+  "reason": "Reverify public bytes after overlapping site deployments and duplicate Pages artifacts on rerun. Approved content unchanged."
+}
