@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T08:46:07-05:00",
+  "updated_at": "2026-12-17T09:12:36-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -10580,6 +10580,32 @@
       "decision": "Resolved operator-reported possible impairment; no verified downstream material interruption or failed emergency calls. Nonadditive.",
       "foreign_warfare_attribution": "not established",
       "window_status": "nonadditive; material realized effect not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-NH-POWER",
+      "proposed_stable_id": "US26-0191",
+      "event_name": "New Hampshire regional electricity interruption",
+      "event_date_local": "2026-12-16; continuing 2026-12-17",
+      "location": "New Hampshire (statewide aggregate)",
+      "region": "Northeast",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S4",
+      "status": "qualified_unpublished",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "last_review": "2026-12-17T09:12:36-05:00",
+      "source_urls": [
+        "https://theoutagedesk.com/storms/new-hampshire-2026-12-16/",
+        "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987"
+      ],
+      "first_public_source": "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
+      "decision": "Utility-feed aggregator reports 47,470 affected customer accounts at 10:15 p.m. EST December 16 and 30,153 at 8:40 a.m. EST December 17. Local reporting indexed wet winter conditions; direct original access unavailable. Weather plausible but initiating cause not established. No reported malicious evidence or foreign attribution. Included in private R4; not released.",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "dated; additive provisional",
+      "next_action": "Verify direct utility cause, outage totals and restoration; preserve source-specific timestamps."
     }
   ],
   "scan_log": [
@@ -12364,6 +12390,31 @@
       ],
       "unassessed": "Complete operator and geographic-sector coverage; NRC, CISA, FSIS, USCG inaccessible; Stripe shell, MDOT JS-only; territorial review partial; historical source recertification incomplete.",
       "release": "withheld; Dec14 remains public; 156 structured provisional IDs, no new additive incident established"
+    },
+    {
+      "date": "2026-12-17",
+      "cutoff": "2026-12-17T09:12:36-05:00",
+      "scope": "Supplemental source and continuity review; initial 08:46:07 EST checkpoint retained",
+      "coverage": "NC",
+      "window_start": "2026-10-19",
+      "window_end": "2026-12-17",
+      "added": [
+        "US-CAND-20261216-NH-POWER"
+      ],
+      "qualified_new": [
+        "US-CAND-20261216-NH-POWER"
+      ],
+      "revised": [],
+      "source_urls": [
+        "https://theoutagedesk.com/storms/new-hampshire-2026-12-16/",
+        "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+        "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+        "https://bandwidth.statuspage.io/"
+      ],
+      "unassessed": "Direct NH utility incident-level cause and restoration; complete national/territorial and historical source certification remain incomplete.",
+      "release": "withheld; December 14 remains public; 157 provisional records in private R4"
     }
   ],
   "latest_review": {
@@ -12726,18 +12777,18 @@
     "date": "2026-12-17",
     "status": "QA_PENDING",
     "prior": 156,
-    "current": 156,
-    "dated": 146,
+    "current": 157,
+    "dated": 147,
     "overlap": 10,
     "classes": {
       "H1": 23,
       "H2": 33,
       "D1": 57,
-      "D2": 43
+      "D2": 44
     },
     "severity": {
       "S5": 1,
-      "S4": 32,
+      "S4": 33,
       "S3": 100,
       "S2": 20,
       "S1": 1,
@@ -12747,6 +12798,6 @@
     "strategic": 5,
     "date_limited": 12,
     "coverage": "NC",
-    "note": "Actual R3 register recovered; corrected matrices in structured checkpoint. Word/PDF not release-certified."
+    "note": "R4 late supplement included US26-0191 in same-day structured record and synchronized private Word/PDF/derivatives; final visual and source certification incomplete; not public."
   }
 }
