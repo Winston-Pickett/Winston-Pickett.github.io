@@ -1,0 +1,807 @@
+{
+  "review": "Reviewed all rendered pages, using matching page bodies for common sections and separate inspection of changed pages. 144 dpi contrast, bounds, overlap, footer and page checks clear. Corrected trend header in image derivative. Register entries remain together.",
+  "snapshot_sha256": "e1b64c2d31bc6ccc73fb6e62a8e26cfa7c27d952559d91fa077b78da7f197b6e",
+  "observations": {
+    "scans/B3-1": {
+      "rgb144": "d8da9591ff984dd28181bf1862d4e5521728784b5ff4dbf8d6e23e8d42df57f2",
+      "body": "aeac79b46d3462797b6779f198691d6ae0a1ffd7e17bd07e94cae4c9a05bcdec",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 23,
+      "first": "Verified preparations, escalation signals, and fact checks",
+      "last": "describe documented occurrences in the reviewed sources."
+    },
+    "scans/B3-2": {
+      "rgb144": "c24091c305af9a0d0115a155041f9b28e4b83d6a3d615929df8548741a298d4f",
+      "body": "5fa58ffe8a3cb51f5ca2d6a96ba201d102712045537674e3ae10cfca1aa0087a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 126,
+      "first": "Common rolling 60-day threat-mechanism matrix",
+      "last": "A report, discovery, continuing effect or recovery does not restart th"
+    },
+    "scans/B3-3": {
+      "rgb144": "a6d7359652bc9f78224483e001212761dbf29e28193eee3790ca73863bbac482",
+      "body": "a18993af556687ebe29a7c50cffb86b512ce1dcc37f7bb6a61da298a31d0df70",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 169,
+      "first": "Common rolling 60-day sector severity heatmap",
+      "last": "to a U.S. count as a national incident rate without coverage-matched c"
+    },
+    "scans/B3-4": {
+      "rgb144": "d4a92eaf3a3aa1480acfbaaf74b495b4387a3873b65156c625d64942df31461d",
+      "body": "1a9c5703551de88338063b8994acf07696d3e520c84ea954376462e340b73fbd",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 24,
+      "first": "Incident frequency and trend analysis",
+      "last": "Sources | UKR-DNIPRO-POWER-20261214   \u2022   UKR-ENERGY-PORTS-20261214-15"
+    },
+    "scans/B3-5": {
+      "rgb144": "9e0cea00fe167a5e90ccd2ac622931441b4efda511749dc2573e1f561a4c84a5",
+      "body": "d86cde3bea35b57bcad504bdd6294c1a0f20a8362234a4da9cd90ecdf1fa892c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 24,
+      "first": "Geographic exposure assessment and location evidence",
+      "last": "Verify actual vendor exposure."
+    },
+    "scans/B3-6": {
+      "rgb144": "d1a8c5878260a41d7d9f19fd7debb47d850a641c4b50bb3daa959f146edf8829",
+      "body": "5a1388cdef92e27bf2468109ddd924a0d70d56497b4ad87cc7deb162a860c402",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 55,
+      "first": "Area",
+      "last": "restoration."
+    },
+    "scans/B3-7": {
+      "rgb144": "64975b729c26ba8349a77d614ddbf86e87e132efd4fad5963485fac12ec5d48c",
+      "body": "f23b11642f378ded85799556421f70fa1594a38e1fcf4a29dc8d3633c2d5d51e",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "CEO / Board | decision rights and monitoring",
+      "last": "Confirm legal implementation before changing screening or operating pr"
+    },
+    "scans/B3-8": {
+      "rgb144": "b5a99c11c4a4ed826d2b41c494660a9e59907033b7703f3fcb6453f224763de2",
+      "body": "d6958c02a951d8ce712633f91b52f494dbe50d85a524efca4396058cdd9f763b",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "Sources | DNK-FE-THREAT-ASSESSMENT-20261216   \u2022   EU-IRAN-CYBER-SANCTI",
+      "last": "Sources | FIN-ARMY-ASSESSMENT-20261212   \u2022   DNK-FE-THREAT-ASSESSMENT-"
+    },
+    "scans/B3-9": {
+      "rgb144": "4742b71b89b043442e5ef1e9bea8d0c9b58f888345b8917b3cf1592d4ead2aca",
+      "body": "bb4b051b47a0ed0a7faeefb0183b51e6ba0957b6e4e1db43b9a845986627f160",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 37,
+      "first": "Troops and readiness",
+      "last": "Sources | FRA-TRESOR-CYBER-20261210   \u2022   GBR-HARGREAVES-CYBER-2026120"
+    },
+    "scans/B3-10": {
+      "rgb144": "a56c9e7c5836383905a7d1922c7c6f428eca727aac74380e0fc9bc0e7d52dafb",
+      "body": "88724827496c8e55c60ffb76b97a452ad54f242ece2e793cc2c368e231e84e04",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 57,
+      "first": "Diplomacy",
+      "last": "Confirm availability before switching suppliers. Schweizer Bauer"
+    },
+    "scans/B3-11": {
+      "rgb144": "63e4af6e9481c698ad77c0355879c1cf962316250375fa967801af21fd216695",
+      "body": "642329d0ca316c1747764744a02dc7ce12e29b13394ee32a24e557c0ad5ff7f5",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "Appendix A | Incident register",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-12": {
+      "rgb144": "af2b3ccf5b09b1434b3bea3cd0ef6b523ab1062683132c4ea4ef6ba696a3e30b",
+      "body": "01cfd86734bf9fa198a041d7eb1d2434f1c8a6ac4b5c55e4d953522c2c3f1fec",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "006. UKR-ENERGY-PORTS-20261214-15 | Ukraine - multiple regions",
+      "last": "Sources   [1]   [2]   [3]   [4]   [5]"
+    },
+    "scans/B3-13": {
+      "rgb144": "7aa45f2541e23464efd962cc8822dd76a5b0dfd4beadda5e08cec72b188f88a4",
+      "body": "dbf969dbc09494eb7cdfb1b3ae02ea998d73f3715e648f41234007d0ca3437df",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "011. UKR-DNIPRO-COMMUTER-RAIL-20261214 | Ukraine - Dnipropetrovsk regi",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-14": {
+      "rgb144": "fe38bb1a7c04ff50b21256260e97e2381bfcc453f598fb8e44dfa650d68aabee",
+      "body": "2e6ab2dbaf76bf344ab4f289ffa1e9b2d31f03aa50f250a18451d155b662f33f",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 45,
+      "first": "017. GBR-NORWOOD-RAIL-20261214 | United Kingdom - Norwood Junction, Gr",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-15": {
+      "rgb144": "5883536e8caed8d38193bd571e9788de67d0eb27e0af72e1afae5a707ef3bf77",
+      "body": "3ddc9d6ba58ed8a3dc324002e75beffbac248f6e1f136cacefa095ac10a726ba",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "023. GBR-HIGH-WYCOMBE-RAIL-20261213 | United Kingdom - High Wycombe / ",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-16": {
+      "rgb144": "02ba4683a7ac50dbb32da17d95173bc98c5554ebf82ea58de6300826f7808321",
+      "body": "9e308cb9504c478e82807fc56295bf17e1c57437d4a6e1701447d9d77a11750f",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "029. UKR-KYIV-EXPLOSION-20261211 | Ukraine - Kyiv",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-17": {
+      "rgb144": "4dc8668c7dd1ee60bd8cad4629a666168f1c108c7d5e318e5cf27a6bbf4628bb",
+      "body": "1da3d17479477369816019fd71e8223bd4dba55fc6746f765649fc34d3eea9ff",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "034. GBR-UKAEA-IT-20261210 | United Kingdom - UKAEA (enterprise IT)",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-18": {
+      "rgb144": "5d8f6d442ac62d1667efef81226c17b6c53f1fb9ac9968e187164b588ba84c7c",
+      "body": "b37ac37814f76193bc497ce12aff214dca0d3e3d616a2c12c2cd09e9e5ee7214",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "039. NLD-HSL-STRANDED-20261209 | Netherlands - Rotterdam high-speed co",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-19": {
+      "rgb144": "ef783f673237f18fe1852a5b24307fb3674276cce7006bbde656d805f79d1870",
+      "body": "db88c1e1d673a7b5e2696787a635c89bcd52d8690aff4450de6835e795ed2ba2",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "044. GBR-CHARINGCROSS-SIGNAL-20261208 | United Kingdom - London Charin",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-20": {
+      "rgb144": "87f55a12a3aa5150dfb65989f7c1610376239100fe3cba2381c19e34e179527f",
+      "body": "573b70afe5908e3bf5b12b74e6892c84f48ae28c1709ffe52ea861dbd3e1dce4",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "049. FRA-ARLES-RAIL-VANDALISM-20261206 | France - Arles/Miramas rail c",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-21": {
+      "rgb144": "da13f2b34eefae5b8ee08f338ea0f6a0f9f3b16b299d68cbf3960e18bb47178c",
+      "body": "3fccfbd1d9319dd76418ebbfc3fb14bfa674b9975ff1251bd9d48c2ecb9fabe0",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "054. UKR-ENERGY-20261204 | Ukraine - multiple regions, electricity ser",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-22": {
+      "rgb144": "7be49279b4d18a7d35ed8ab0f3c5399d16b8937c0ce1a9841599b12340998b1a",
+      "body": "21b1539d5db0882f513f627a356d774893b672d8f94595be371222dc82aeca16",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 40,
+      "first": "059. GBR-APEXX-AIRLINE-CYBER-20261203 | United Kingdom / Ireland - APE",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-23": {
+      "rgb144": "8e17ea2d70ea1dac700df809566bb6a5a765962487fb013f16bf66420d2acc48",
+      "body": "f2f433eea18ce37135c1f247564b79e43b34ab0a43c6e898229faaaae513f3ae",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "065. UKR-CHERNIHIV-COMMERCIAL-20261202 | Ukraine - Chernihiv, commerci",
+      "last": "Sources   [1]   [2]   [3]   [4]   [5]"
+    },
+    "scans/B3-24": {
+      "rgb144": "6b2933bbf12836c212e120af98f9a983ac31df8043b95610086cd1cf650a89ae",
+      "body": "e859a61e19d8ba2e1916e2301df275f8c7bee34b45624b908c3cf71a53715859",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "071. ESP-REDSYS-CYBER-20261130 | Spain - electronic payments",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-25": {
+      "rgb144": "ec51be70949b650d1903daf9974ea1274670dfd01e253739b3eaac8b0281f915",
+      "body": "04a48d537448d620d2e1bdf8b6dff29d0b3b7b08a8727c9808a19137ccb05e39",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "076. UKR-ODESA-GRAIN-20261126 | Ukraine - Odesa region, commercial shi",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-26": {
+      "rgb144": "42ed0309a4e9def609a60d51d401f893ec6bc93872dccc7ca0420527f1268925",
+      "body": "641296910d606a5531b10c84eb0d1869438d6d2b3e26cb1c2221221e133bb9cf",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 37,
+      "first": "082. UKR-KYIV-COMMERCIAL-20261125-26 | Ukraine - Kyiv, civilian commer",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-27": {
+      "rgb144": "7d026ab5be374e45df6b0e5a9cd5c82dafe7a04e544f8d3f075323b7f94f7c02",
+      "body": "5237b43aefba5f49d12efe885fb2a977155de03b62239cca5226b5197135ea04",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 40,
+      "first": "087. POL-DRONE-20261123 | Poland - Lublin approach / Nov 23 drone incu",
+      "last": "Sources   [1]   [2]   [3]   [4]   [5]"
+    },
+    "scans/B3-28": {
+      "rgb144": "054a4f645abd2ddfacbd4854840a72c831891c506f0e5fa5db434c1b24ddd2a2",
+      "body": "24c69ce66ca23505d78bcfa942991d09370da2eecb0eed671b7e11014ab3795f",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "092. UKR-MASS-STRIKES-20261120 | Ukraine - Kyiv, Lviv and western regi",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-29": {
+      "rgb144": "03e2e472fd02aa577b15e0b219f60a329eaa2e183c4d7c9a8917c0ff63581ef2",
+      "body": "62f9ae1e881dd078f6124796b696e97bd458ca9119b484ac03fa8a613922e87d",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "097. RUS-BASHKORTOSTAN-IND-20261117 | Russia - Bashkortostan, Ufa and ",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-30": {
+      "rgb144": "778d28e043f53bc1c6276311a76effe5b3b5a65f030363d08e87af71ecbdc9ce",
+      "body": "cfd2e6d0455723a57fb09e97ec29c0c22e032abb425a8e0dccdb3d051e2fda04",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 41,
+      "first": "103. UKR-CHORNOMORSK-GRID-20261115 | Ukraine - Odesa region, Chornomor",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-31": {
+      "rgb144": "43b3b29fb2bdd197f0755c16e13413a2a0bf83773ebfa0be6d6b8ff754e9c37c",
+      "body": "63f7d5fc84c5e1c4d390abe633b3d62eedcddc14c6048cc1db9d30ae00ed7b97",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "108. ROU-EVIA-PETROL-V-20261114 | Romania - Black Sea, Sulina / Evia P",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-32": {
+      "rgb144": "b4a34f1be2313de567a2d44261cfb61af7c9d8bfd0d7b6ee13dfc68d81049cb2",
+      "body": "2fa384ad3d1fc365f509d3d4a95bde8a37c8c83390643344ac49e2b81b34390c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "113. UKR-KYIV-HOSPITAL-20261113 | Ukraine - Kyiv medical centre",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-33": {
+      "rgb144": "84939b8a0263eb7e60da50c196571420915ab9d3f3c605cb929a8d41dfd86055",
+      "body": "21736eab143160a7198fd0f0dfad3b0430c773ee97fefa89c66e391ef2d08f63",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 48,
+      "first": "118. RUS-STPETERSBURG-BOMB-20261112 | Russia - St Petersburg",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-34": {
+      "rgb144": "627cfdc80cb45e44a17d958602047fa683e00f93007ef44f89925fdff8f2cfec",
+      "body": "f78960ed8e2aa7de684844f66fd221bc8dcb7dde1a55c368b23b3529afedad0e",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "123. UKR-POWER-NOV10-20261110 | Ukraine - ten regions / power substati",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-35": {
+      "rgb144": "765f8dc4e5c1f261d0f410a20a55adc0ec3b15aeda7ad6e4e73d1186d9a49131",
+      "body": "b434c3fbb03f307ff9825cd5e58948bf12a24cd498e0bdb3ed1002e6544b52a4",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "129. RUS-ORYOL-20261107 | Russia - Oryol / commercial warehouses and i",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-36": {
+      "rgb144": "88d1131a375c15e0c35bd636dbff0e655d3e524da6c3fa3c2e6047e9f18de360",
+      "body": "1bfbbfe3ee7b8b0e55bbc29c6b76df4ca5084fe0a6cbd9e0bd90412eb3044c5e",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 37,
+      "first": "134. EUR-AVIATION-HOAX-20261106 | Europe - cross-border aviation route",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-37": {
+      "rgb144": "21e3b3afdee541267bb9425f1f4a811c8f9d369a83b81af9798d4c63d2882e89",
+      "body": "cf4920c8ba0ae99e0c36ae60ebb729301bfc408ff33b599c7225e6ed3748e1cc",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "139. UKR-ENERGY-20261103 | Ukraine - national power and rail network",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-38": {
+      "rgb144": "0038e13eb4320d04fbf929f4f55e1cbc5c94d66ee42895476d6397c32d7c879b",
+      "body": "dce8314c4096c970b427a62a2ec736b7bf5adaaa18c0436383e350bbdf98774b",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "144. EUR-AVIATION-HOAX-20261103 | European countries - Warsaw Sofia Ro",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-39": {
+      "rgb144": "f259506428cb9bbe7698620c0655eda339c886e0e3eb2c3856d0c22ce86953ad",
+      "body": "b4f6cdee53870241f0f1879591652d2c27a578fcaf5076995d2ab455a7c5a00f",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 40,
+      "first": "150. RUS-EMERG-APP-CYBER-20261102 | Russia - Emergency Ministry mobile",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-40": {
+      "rgb144": "d75ce143818fb68a467877b17b4f2235c512eaf55512052748130b4bad27e4da",
+      "body": "82a82d5098655dd82679f52a7d4fa217c4a91d7c5b67983701c790c5c12609cd",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "156. EST-REFRIG-CYBER-20261102 | Estonia - Selver and refrigeration su",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-41": {
+      "rgb144": "6edf01de35bcbecd728db09e20ae4d622d42f83ca3934ef1d7ba60ba4bfe761e",
+      "body": "7a6b752254b7cb34c15835a603481a7056b83ddbcafd33c6c7ad159c9cd231a7",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "162. UKR-ENERGY-OUTAGES-20261031 | Ukraine - national power grid, Kyiv",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-42": {
+      "rgb144": "b65b55af4f4faf0de318a2ff8088dfca21710267de6305e0efcf4c9e14c189c2",
+      "body": "7fc98788395eecba044dafb2de847be756619a1cde2c87c8148195a11ef0f7e2",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 45,
+      "first": "168. UKR-DNIPRO-RAIL-20261029 | Ukraine - Dnipro / main railway statio",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-43": {
+      "rgb144": "6e6b8abd41154c41942772ee55200d3f85bcbbcbfbd70b757c2888bb11a92cc2",
+      "body": "35db15658380e470fd830ed270e09d7c89e1ee0e03268968a8a4197f22b5088f",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 45,
+      "first": "174. UKR-KYIV-ATTACK-20261026-27 | Ukraine - Kyiv / Southern Bridge / ",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-44": {
+      "rgb144": "2de9f8b1a682729a8866cebb32ae01743deb0329b340a2e6ba7e0f7f82c1aa12",
+      "body": "f3ce98eb3b66610e6f4c4bca8b884bf50b9b64c905230b2a5943b375506e4a26",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "179. UKR-SUMY-FARM-20261024 | Ukraine - Sumy region",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-45": {
+      "rgb144": "daff7646cd433d9fd4017be4aab63ed435393e59b914a05a43cfd1e61480a71b",
+      "body": "2b70fadb56f7e47a66ace53a9b8a6c333fb87e5aeff7e398b80fede41b598bd8",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 45,
+      "first": "184. RUS-ORYOL-STRIKE-20261023 | Russia - Oryol / unidentified enterpr",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-46": {
+      "rgb144": "a248908b0531be74fbf40f327977a7730d2f6f7c5447e775680cd4a8b71c7d5e",
+      "body": "efe0b786a70d74f4d45bd7fccecbd3210a608c4334678e53ac310a099c8b966a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "Appendix B | Readiness register",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-47": {
+      "rgb144": "f247656b2efa71bc385ba114d79aee23caffc7ec49aea2fd8fb7e25bcf158e7e",
+      "body": "d4acbdb899462e3fca8fd98a84c1407fed5c0f00574edff5285a0cd151614146",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 40,
+      "first": "195. NATO-LTU-AWACS-20261130 | Lithuania - \u0160iauliai Air Base and easte",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-48": {
+      "rgb144": "cc95b6993c05756c6f39b2bf6f8c5afbbedcceb994a27ce267c7791e603193e6",
+      "body": "f97878674f3013c4ff4ab051544e06f6e4f62e3f090b658d2f23ce05f24e040c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "203. RUS-KALININGRAD-ALERT-20261121 | Russia - Kaliningrad region, Nem",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-49": {
+      "rgb144": "596734d635c6297f7717491bcc08e9c9449e716c24bd804e9985403288c2bce3",
+      "body": "63aea19b99ed891515bc958a9bf25701f6072e2ff9206a305d5d3fa47a0de72a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "211. SWE-DYNAMICMERLIN-20261109 | Sweden - Stockholm approaches / Balt",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-50": {
+      "rgb144": "2eae009b3376966b2f444e928bddd0af4ea25649c821a2dc5a4e30d1ebbb71ea",
+      "body": "c0673f5a427a416f81343ab8f0026ad8152f44700685f429b38a36f899811f16",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 22,
+      "first": "218. ROU-AIR-RADAR-20261027 | Romania - national aviation procurement",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-51": {
+      "rgb144": "556acb7ae2ecc07165f25b804cce9e9bf40401a0fc58d29705fdd0a845d203a6",
+      "body": "1b755c03b79c8012fec43c31f594713b9018dc6547ae1f41b094831c764995ea",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 37,
+      "first": "Appendix C | Strategic register",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-52": {
+      "rgb144": "1eb8b7e300320ccefd56703b5fecf765203549c65192dddc22ef5495719e6a3a",
+      "body": "a59053bf7743c16234da733c45311dd4182de047f9472764c37979b36b9663aa",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "228. GBR-POL-FSB-ATTRIBUTION-SANCTIONS-20261214 | United Kingdom / Pol",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-53": {
+      "rgb144": "82f7044b8de6b5030186af6345da285fbf7d144541b4f3300475096e58d428bb",
+      "body": "5e4092d80d69c55047f3da9ac927a5aa8b9ff3df7cb62af35241f0700589b68b",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "234. RUS-KALININGRAD-ASSESSMENT-20261210 | Russia - Kaliningrad / Lith",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-54": {
+      "rgb144": "59abcf8e9b376fdcd3add34aff27b685d65e71d0696fb97528885f06ddf82e1e",
+      "body": "e3f36cf842f230a74a4749dde95a33f7a84c4559987faeb5e9455551ca301d11",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "241. GBR-SIS-CYBER-ASSESS-20261205 | United Kingdom - national strateg",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-55": {
+      "rgb144": "78d84b9c7406a00ea04d71c7f5fd15ae93c74eefe1c93bb6298b7e46b52ab88d",
+      "body": "bde8f37714f428fd4985f5d2fc4eb33459723442803ae8707f755d39bd651386",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "248. UK-RUS-SANCTIONS-20261202 | United Kingdom - sanctions and compli",
+      "last": "Sources   [1]   [2]   [3]   [4]"
+    },
+    "scans/B3-56": {
+      "rgb144": "daa1833a9baf5bec687d6e489a5d15ed6ddceb4b2c3672dda681af8469871805",
+      "body": "5d4bfe93d45f8fcd37d3ab524bf1f02aa0eb4ef29a69fe442e799668895998f1",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 41,
+      "first": "255. UKR-EU-USA-KYIV-20261130 | Ukraine - Kyiv / European Union and NA",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-57": {
+      "rgb144": "383f6cfa5d1e89cfc5b6a6b421e928b72342e5311e2b5391062cdd24c6406ae0",
+      "body": "3068813122a59ff7c162d57350502e73a298f5f2acb6f5cb009fa7a503499e00",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "263. FIN-JOINT-ARMOUR-20261126 | Finland - Multinational European proc",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-58": {
+      "rgb144": "ac9df09e2d3fe256bca168d64819b7eb6f3114305154dd934885bea26242dd3d",
+      "body": "cfc98adc3a9f99940294e14c73d62130c8044b2e2dee6166a8230380b3e1df8a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "270. INT-OPCW-JOINT-20261125 | International - OPCW diplomatic stateme",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-59": {
+      "rgb144": "bf36530de3e5359ca4643b4911eda033cdf931926a3718d20f15915993f375a8",
+      "body": "77a1c755e772e44fe2818a104278d158b297c1df2bd51fe357b6aedb056a7f2c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "277. NATO-BERLIN-NPA-20261123 | NATO - Berlin Parliamentary Assembly",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-60": {
+      "rgb144": "e21e2c9887a06f596979cffe582ebac93e24e55bdb324ae3a9dc7508e1f87aa6",
+      "body": "5d95ceee1d260033409de99f2e889301aa783cb42091d0ce7ac5a1739e9d860b",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 40,
+      "first": "284. EU-UKR-LOAN-20261118 | European Union - Brussels / Ukraine",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-61": {
+      "rgb144": "b4f46b76c3f877c5b5d6ad96dcd042932ae3be8b2273c84a57800949d6917a5d",
+      "body": "92122aaa9af0db173899c58448cde6efee783ae157b3f50b7875d23a25d77b78",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "292. UKR-STARSHIELD-20261112 | Ukraine - national military satellite c",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-62": {
+      "rgb144": "d251a6a4efa05b5b3d3fc9de28ed71616f30baf35a80b4106929a5f2a7e764bb",
+      "body": "24ec54a3528afc9b1c8a31899fb5486807eb88d99004c21d48824594699fc3de",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 41,
+      "first": "299. USA-ABUDHABI-ASSESSMENT-20261109 | United States - Ukraine / Russ",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-63": {
+      "rgb144": "01f2d576a113b37c3787d29ebb6fa977f4d9eb06e0501cfbb776fd417f26a1f7",
+      "body": "3eca82be21f4dc1aa8286b7953f1d6b5e6bc2cd0822558dc685d74bd1147a01c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "307. UKR-ZELENSKY-WARNING-20261106 | Ukraine - nationwide / presidenti",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-64": {
+      "rgb144": "66fbd37dc068bf25cd267c85faa2759e43ab2b1261f7ca533e48b9a41c246961",
+      "body": "9b604158f2f51910d9a6344324ce69c1e7834b998c4a10404bd9230d20844888",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "314. USA-TUR-BLACKSEA-DIPLOMACY-20261031 | United States / Ukraine / T",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-65": {
+      "rgb144": "36fa3b6082f5cac7ae2d35d1fe02d2f03b5fdaddecaad217c319d967bb2d1671",
+      "body": "bb669fc347f1c74a04d572894713a8e9ee50fc4e8266812150fe533e7e9a4663",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 40,
+      "first": "321. ROU-BGR-TUR-MIN-20261028 | Bulgaria - Sofia / regional Black Sea",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-66": {
+      "rgb144": "f4708b950cacd5106f7f66d4c27bed704f33be95df6a21cfd201ec275f6512cc",
+      "body": "4fc369652fda324af4da829f4cd5d801abf7400112d528c76370fe7862fecaf2",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 42,
+      "first": "329. EU-EPF-DECISIONS-20261026 | European Union - Brussels / member st",
+      "last": "Sources   [1]"
+    },
+    "scans/B3-67": {
+      "rgb144": "0f8cba59d3e67a6fec0492dbbb040e9371569240798391cbd114afb1694d8fb0",
+      "body": "2a57850e7909334a9da187c233d153aab9f51adf050bfb47dda3b5738324f32a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "337. DNK-MISSILES-20261022 | Denmark - national long-range precision w",
+      "last": "Sources   [1]   [2]"
+    },
+    "scans/B3-68": {
+      "rgb144": "7353f697dafc23f7b14d780e152a25da97b295035748e962e6fb97133ebf04f8",
+      "body": "16909a67692107ccf04dc613b824fccdba5d2c302f006eb5a7c376ef722e13a4",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 22,
+      "first": "344. NOR-OSLO-DIPLOMACY-20261020 | Norway - Oslo / multinational Ukrai",
+      "last": "Sources   [1]   [2]   [3]"
+    },
+    "scans/B3-69": {
+      "rgb144": "35b6694736726c2048260efd5735ca549a310fab32f61515df86cb288118d321",
+      "body": "c05159cc627efc338ae601556de93d50e2be67e12d3a34a937e066f53b8cba38",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 26,
+      "first": "Appendix D | Sources and method",
+      "last": "Reference links   Natural Earth    NATO    UN General Assembly"
+    },
+    "scans/B2-1": {
+      "rgb144": "3180ffc2f75b070f53e99d970966a133bc2c2a341655244a6f0382286d84263f",
+      "body": "aeac79b46d3462797b6779f198691d6ae0a1ffd7e17bd07e94cae4c9a05bcdec",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 23,
+      "first": "Verified preparations, escalation signals, and fact checks",
+      "last": "describe documented occurrences in the reviewed sources."
+    },
+    "scans/B2-2": {
+      "rgb144": "94074ede78b749b9410068650451761285ee506fc4f072d4dcdd8a1800bb68fe",
+      "body": "5fa58ffe8a3cb51f5ca2d6a96ba201d102712045537674e3ae10cfca1aa0087a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 126,
+      "first": "Common rolling 60-day threat-mechanism matrix",
+      "last": "A report, discovery, continuing effect or recovery does not restart th"
+    },
+    "scans/B2-3": {
+      "rgb144": "717dbc93e470fea9c43d57cc1efdbbe7b235f05372a3359e6304124ac9f77efc",
+      "body": "a18993af556687ebe29a7c50cffb86b512ce1dcc37f7bb6a61da298a31d0df70",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 169,
+      "first": "Common rolling 60-day sector severity heatmap",
+      "last": "to a U.S. count as a national incident rate without coverage-matched c"
+    },
+    "scans/B2-4": {
+      "rgb144": "e85e40d2730104e24abc7e0a0fc942e23945c521ea5d5eb65449deafe17454f2",
+      "body": "1c7a7447afbc3aefde59c4b2480b8bc33e32277eec038b6f29ccb50dfd690d08",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 24,
+      "first": "Incident frequency and trend analysis",
+      "last": "Sources | UKR-DNIPRO-POWER-20261214   \u2022   UKR-ENERGY-PORTS-20261214-15"
+    },
+    "scans/B2-5": {
+      "rgb144": "8520a887407a59352dac01551488e9a6acdb3ce41f2c26153ec551679d01e89d",
+      "body": "d86cde3bea35b57bcad504bdd6294c1a0f20a8362234a4da9cd90ecdf1fa892c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 24,
+      "first": "Geographic exposure assessment and location evidence",
+      "last": "Verify actual vendor exposure."
+    },
+    "scans/B2-6": {
+      "rgb144": "58dfe038bf16190fa526e3b45f884e503a60a0617ed7907b0bee111de2859464",
+      "body": "5a1388cdef92e27bf2468109ddd924a0d70d56497b4ad87cc7deb162a860c402",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 55,
+      "first": "Area",
+      "last": "restoration."
+    },
+    "scans/B2-7": {
+      "rgb144": "c0f867dbfc739c04b9f1172be50bea0930578fff117ea3081245842fa9e4de47",
+      "body": "f23b11642f378ded85799556421f70fa1594a38e1fcf4a29dc8d3633c2d5d51e",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 43,
+      "first": "CEO / Board | decision rights and monitoring",
+      "last": "Confirm legal implementation before changing screening or operating pr"
+    },
+    "scans/B2-8": {
+      "rgb144": "90dbea0d7613a0061027c61722e4f40c101871668ca012d3864f44bdc8a5d3be",
+      "body": "d6958c02a951d8ce712633f91b52f494dbe50d85a524efca4396058cdd9f763b",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 38,
+      "first": "Sources | DNK-FE-THREAT-ASSESSMENT-20261216   \u2022   EU-IRAN-CYBER-SANCTI",
+      "last": "Sources | FIN-ARMY-ASSESSMENT-20261212   \u2022   DNK-FE-THREAT-ASSESSMENT-"
+    },
+    "scans/B2-9": {
+      "rgb144": "6f3cce51c8b8cc1efcab32de798d246ccf1e07edf5621e63ec7cc9c27ecc0d47",
+      "body": "bb4b051b47a0ed0a7faeefb0183b51e6ba0957b6e4e1db43b9a845986627f160",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 37,
+      "first": "Troops and readiness",
+      "last": "Sources | FRA-TRESOR-CYBER-20261210   \u2022   GBR-HARGREAVES-CYBER-2026120"
+    },
+    "scans/B2-10": {
+      "rgb144": "f78f91fcb60f41e2646cbff52f39683f4b9779de7505fb81b06d5712c39365b2",
+      "body": "04692210bb1679e3559d63764e9d4ead1fa1b39b9179ba983408576b79f9afc9",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 58,
+      "first": "Diplomacy",
+      "last": "|  Full edition and registers"
+    },
+    "scans/B1-1": {
+      "rgb144": "cbe3d3b90c2236d3f2f14622a2a5839193eed05035e300e52006d94427cf7499",
+      "body": "7246fb45238144e3e976c800db1924d0ecd2607ecb8c6984768db766b9dc212e",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 17,
+      "first": "Verified preparations, escalation signals, and fact checks",
+      "last": "describe documented occurrences in the reviewed sources."
+    },
+    "scans/B1-2": {
+      "rgb144": "c9023dc52d179f3cbfc7b7d96ed75fb962361f5d46f76621fde910c63c534cb3",
+      "body": "12c5e884815c94a963b77d5759897d11058c37f442d07b0bebe5aadafc28bd20",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 8,
+      "first": "Common rolling 60-day threat-mechanism matrix",
+      "last": "A report, discovery, continuing effect or recovery does not restart th"
+    },
+    "scans/B1-3": {
+      "rgb144": "ef1e1cf90b5f80e741e10468556f04a63d32a6dfcabe91211622073ab812f378",
+      "body": "5c44b63d650597bdc8ae5c95f1f4205e75d6fcf1b49e7cbd591cc7e48a958a1e",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 10,
+      "first": "Common rolling 60-day sector severity heatmap",
+      "last": "to a U.S. count as a national incident rate without coverage-matched c"
+    },
+    "scans/B1-4": {
+      "rgb144": "8f5a0afe9a481de19c4e681d6e951c27553a52c6611e662af6c8dc9cb23e4a9e",
+      "body": "41677fe96d15b54114c590436b724158bb95fdde2dbe49938e241574b56aa45a",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 9,
+      "first": "Incident frequency and trend analysis",
+      "last": "Sources | UKR-DNIPRO-POWER-20261214   \u2022   UKR-ENERGY-PORTS-20261214-15"
+    },
+    "scans/B1-5": {
+      "rgb144": "f77f05276443e6c768612ada9538292e12e15088d7e493b88912da0fb8489c64",
+      "body": "6db7320180fdcfa1937910e0c224dd47d371fb7eb79bd7b38f8403ee85b9bded",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 8,
+      "first": "Geographic exposure assessment and location evidence",
+      "last": "A/RES/68/262). The map label review postdates the research cutoff."
+    },
+    "scans/B1-6": {
+      "rgb144": "ee886406f8a9558a71e994e9e930a37814b1389b7a7aa27f8bb6f202d451233e",
+      "body": "ec954a754753055b43087e5e5aed04dc24d2ebd460b5c7bea47e0148d9258238",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 31,
+      "first": "Sources | GBR-HARGREAVES-CYBER-20261209   \u2022   GBR-ELEPHANTCASTLE-RAIL-",
+      "last": "delays; stand down on authenticated safe restoration."
+    },
+    "scans/B1-7": {
+      "rgb144": "5f298a1fe0b6b20043f1ac2d6e9f5f67ed0bf727f4838271810678460e4b9e9c",
+      "body": "3a64c54f5c83318f2da00072e730957a3f47813adb4baa1e4593a55553af762c",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 44,
+      "first": "CISO / Security | supply-chain and hybrid resilience",
+      "last": "Sources | FRA-TRESOR-CYBER-20261210   \u2022   TUR-LIDER-ILYAS-MARITIME-202"
+    },
+    "scans/B1-8": {
+      "rgb144": "3f3407c471d8d655828e4f81df86d80d0f7c0507aaaf7f1b44099f802273ddfe",
+      "body": "3ce377ce7cec16224a95697b147860276a470f71ccc4a72eb374e0565cd8ae47",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 41,
+      "first": "European Union | Regulatory and strategic decisions",
+      "last": "Sources | FIN-ARMY-ASSESSMENT-20261212   \u2022   DNK-FE-THREAT-ASSESSMENT-"
+    },
+    "scans/B1-9": {
+      "rgb144": "6f3cce51c8b8cc1efcab32de798d246ccf1e07edf5621e63ec7cc9c27ecc0d47",
+      "body": "bb4b051b47a0ed0a7faeefb0183b51e6ba0957b6e4e1db43b9a845986627f160",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 37,
+      "first": "Troops and readiness",
+      "last": "Sources | FRA-TRESOR-CYBER-20261210   \u2022   GBR-HARGREAVES-CYBER-2026120"
+    },
+    "scans/B1-10": {
+      "rgb144": "423be00ba0d3d36c2e9c7bc88e597f6d854169ce67d6e12794d0fbc7bdb30ebd",
+      "body": "dd74126e149dccafc0202bba85f9d7982c9e62f643b5c80759ff4af5127c6dbf",
+      "low_contrast_or_margin": [],
+      "overlap": [],
+      "lines": 39,
+      "first": "Diplomacy",
+      "last": "|  Full edition and registers"
+    }
+  }
+}

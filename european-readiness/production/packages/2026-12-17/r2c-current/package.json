@@ -1,0 +1,41 @@
+{
+  "edition_date": "2026-12-17",
+  "evidence_root": "european-readiness/production/packages/2026-12-17/r2c-current/evidence",
+  "gate_receipt": {
+    "bytes": 3376,
+    "path": "european-readiness/production/packages/2026-12-17/r2c-current/gate.json",
+    "sha256": "d58411e9889ede6d7510c541218da59a226dfa7afad1ec18a6bef6fb2dc2c6a2"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "European cyber incidents and third-party exposure: Universal cyber coverage, financial losses and final restoration. Disclosure dates alone do not establish incident dates. Reason: Bounded current review; direct retrieval repeatedly returned errors or stale snapshots; retained indexed original and corroborating reporting with qualifications.",
+      "Black Sea maritime: Complete vessel movements, responsibility for the reported attack on Lider Ilyas and subsequent return to service. Reason: The reported December 6 incident and later vessel status are distinguished. Only dated occurrences count.",
+      "Ukraine energy, rail and Europe-wide incident coverage: Full local outage/event separation and restoration across Europe; other unconfirmed local strike or transport leads not counted. DTEK and Zaporizhzhia reviewed, aggregate restrictions not counted as distinct incidents. Reason: Bounded current sweep; aggregate restriction notices are not incident counts.",
+      "Russia/NATO strategic and readiness posture: Full country/capability collection across Finland, Norway, Baltics, Poland/Kaliningrad, Belarus and Black Sea; verified armor, staffed formations, logistics, aviation, naval and mobilization changes. Reason: Danish official strategic statement indexed; comprehensive independent corroboration and full report retrieval incomplete.",
+      "Occurrence and evidence review: Independent reconfirmation of every earlier source or ancillary detail. Unrated consequences remain NR. Reason: Continuity and exact arithmetic audit completed; not universal factual certification."
+    ],
+    "publication_type": "correction",
+    "recovery_disclosure": "December 17 afternoon recovery after the missed 10 a.m. Eastern deadline. R2C applies the dated counts and separate continuing impact rule to R2B. Research closed at 04:13:16 EST. The original cutoff has not been extended.",
+    "rendering_environment": "LibreOffice Writer headless PDF export",
+    "research_cutoff": "2026-12-17T09:13:16.606570+00:00",
+    "summary": "Power and workplace access in Ukraine, service interruptions and customer data exposure in Europe. The 60-day review counts 188 incidents and tracks continuing effects separately.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2148369,
+    "path": "european-readiness/production/packages/2026-12-17/r2c-current/payload.pdf",
+    "sha256": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 13261,
+    "path": "european-readiness/production/packages/2026-12-17/r2c-current/qa.json",
+    "sha256": "bb32af9ae1a31dde83b21d72e12862468cb2e245839c880e86c24616d124f0a3"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 21591,
+    "path": "european-readiness/production/research/2026-12-17/r2c-current/snapshot.json",
+    "sha256": "e1b64c2d31bc6ccc73fb6e62a8e26cfa7c27d952559d91fa077b78da7f197b6e"
+  }
+}

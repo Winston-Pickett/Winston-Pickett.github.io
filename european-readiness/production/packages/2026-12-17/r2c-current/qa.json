@@ -1,0 +1,316 @@
+{
+  "snapshot_sha256": "e1b64c2d31bc6ccc73fb6e62a8e26cfa7c27d952559d91fa077b78da7f197b6e",
+  "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+  "artifacts": {
+    "master_docx": {
+      "path": "B3.docx",
+      "sha256": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+      "bytes": 3851417
+    },
+    "pdf": {
+      "path": "B3.pdf",
+      "sha256": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+      "bytes": 2148369
+    },
+    "abbreviated_docx": {
+      "path": "B2.docx",
+      "sha256": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+      "bytes": 3757611
+    },
+    "abbreviated_pdf": {
+      "path": "B2.pdf",
+      "sha256": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+      "bytes": 961707
+    },
+    "linkedin_docx": {
+      "path": "B1.docx",
+      "sha256": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+      "bytes": 5289860
+    },
+    "linkedin_pdf": {
+      "path": "B1.pdf",
+      "sha256": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175",
+      "bytes": 1781170
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Reviewed dates, operational claims and qualifications. Separate continuing effects reference EBRD on Chornobyl and December 15 Fenaco reporting. Source access and geographic coverage remain incomplete. No trend inference.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "7f7c28f764602f032bc94dff67efee73d4539320653dc85f7b76aeba2a4c70cf",
+        "bytes": 814
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "538 identities preserved. 188 dated incidents, 33 readiness and 126 strategic entries matched. Both tables checked cell by cell. 191 records outside the counts.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "70378e27e9e670d479252f0c834881bcfba9f64d86b2db9885b62eed36c78ec6",
+        "bytes": 753
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Executive assessment, matrices, trend limitations, exposure map, roles, posture, indicators, recovery, coverage and three dated registers plus method are present.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "ab5f53d6ae8543a49b5f736ce91dcc88b15ac39431d03c97ca1fb0366b8c0952",
+        "bytes": 755
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "No missing substantive Word paragraphs in PDF extraction. All dated identities and register source targets carried through.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "01f7d1ce918e33c55571cd99a7a0039d659a0de926bb3697478ccebd6a4d087e",
+        "bytes": 716
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Reviewed all rendered pages, using matching page bodies for common sections and separate inspection of changed pages. 144 dpi contrast, bounds, overlap, footer and page checks clear. Corrected trend header in image derivative. Register entries remain together.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "f6cae5420a22cbbfc605d1cf0c8fcda866c99df4ec49bacd0ead5d3e0ff6f13f",
+        "bytes": 35760
+      },
+      "pdf_page_count": 69,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "abbreviated_page_count": 10,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "linkedin_page_count": 10,
+      "linkedin_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Seven geographic references matched to text. UK, France, Germany, Ukraine and Black Sea in red. Switzerland and Denmark in blue. NATO outline, occupied Crimea, scale and source legend visible.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "de05d3e123bda76608a73e86ecb8e08286f7ceab31738b34b1fd736a812e24f1",
+        "bytes": 785
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "All 676 distinct full source destinations reproduced after URL normalization. Seven internal links in range. Derivatives retain 22 distinct external destinations and three internal links. Destination parity does not guarantee current server availability.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "97c0c17beedf6d9b0f6e277d4d6d41ee095fac2fed02c5964d017227e693f84f",
+        "bytes": 847
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "All three Word ZIP integrity tests and three PDF parser checks passed. All pages numbered and nonblank.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "88e2b1fefd6815be2fc259a204e4d6f7d14d1431d742eaee1a33587e907f819e",
+        "bytes": 696
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Both ten-page versions agree on coverage and counts. Six JPEG tables in LinkedIn replace six native tables. Continuing impacts and full edition link on page ten.",
+      "completed_at": "2026-12-17T19:26:21+00:00",
+      "artifact_sha256": {
+        "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+        "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+        "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+        "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+        "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+        "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175"
+      },
+      "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "332a025b9bbb353e9eefa3c6198b73ce086a172e0bdf505438557a351d59b6ca",
+        "bytes": 754
+      }
+    }
+  }
+}

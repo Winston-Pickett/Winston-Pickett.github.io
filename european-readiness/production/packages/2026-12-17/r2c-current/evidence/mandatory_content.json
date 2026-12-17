@@ -1,0 +1,30 @@
+{
+  "review": "Executive assessment, matrices, trend limitations, exposure map, roles, posture, indicators, recovery, coverage and three dated registers plus method are present.",
+  "snapshot_sha256": "e1b64c2d31bc6ccc73fb6e62a8e26cfa7c27d952559d91fa077b78da7f197b6e",
+  "observations": {
+    "B1": {
+      "pages": 10,
+      "paragraphs": 151,
+      "unmatched": 0,
+      "unique_external": 22,
+      "internal": 3,
+      "tables": 0
+    },
+    "B2": {
+      "pages": 10,
+      "paragraphs": 145,
+      "unmatched": 0,
+      "unique_external": 22,
+      "internal": 3,
+      "tables": 6
+    },
+    "B3": {
+      "pages": 69,
+      "paragraphs": 2088,
+      "unmatched": 0,
+      "unique_external": 676,
+      "internal": 7,
+      "tables": 6
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "artifact_observations": {
+    "abbreviated_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 10,
+      "parse": "passed"
+    },
+    "master_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "pdf": {
+      "page_count": 69,
+      "parse": "passed"
+    }
+  },
+  "artifact_sha256": {
+    "abbreviated_docx": "0a7f396d990de4944d1affb4abbadada331573503968d9e58babbf9a5725cdfa",
+    "abbreviated_pdf": "ae1ab0b5e102700364f19ecc35111c716b450e2ff5ebd2aec7490c0a23713153",
+    "linkedin_docx": "32f84b13f832e989014a5371cb6aff41e5120ff01ae60e05ddfa09bfea27ec64",
+    "linkedin_pdf": "41b7801a17abaef08d14b49d94615000f3ebfd7a9f9a3a798e4639751a162175",
+    "master_docx": "8aa30fcd9ffa0051c9e109b57c8cf06e271c20c1cddfc348673886e3ec4b025f",
+    "pdf": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c"
+  },
+  "checked_at": "2026-12-17T19:26:21+00:00",
+  "collection_disclosures": [
+    {
+      "reason": "Bounded current review; direct retrieval repeatedly returned errors or stale snapshots; retained indexed original and corroborating reporting with qualifications.",
+      "scope": "European cyber incidents and third-party exposure",
+      "what_was_not_assessed": "Universal cyber coverage, financial losses and final restoration. Disclosure dates alone do not establish incident dates."
+    },
+    {
+      "reason": "The reported December 6 incident and later vessel status are distinguished. Only dated occurrences count.",
+      "scope": "Black Sea maritime",
+      "what_was_not_assessed": "Complete vessel movements, responsibility for the reported attack on Lider Ilyas and subsequent return to service."
+    },
+    {
+      "reason": "Bounded current sweep; aggregate restriction notices are not incident counts.",
+      "scope": "Ukraine energy, rail and Europe-wide incident coverage",
+      "what_was_not_assessed": "Full local outage/event separation and restoration across Europe; other unconfirmed local strike or transport leads not counted. DTEK and Zaporizhzhia reviewed, aggregate restrictions not counted as distinct incidents."
+    },
+    {
+      "reason": "Danish official strategic statement indexed; comprehensive independent corroboration and full report retrieval incomplete.",
+      "scope": "Russia/NATO strategic and readiness posture",
+      "what_was_not_assessed": "Full country/capability collection across Finland, Norway, Baltics, Poland/Kaliningrad, Belarus and Black Sea; verified armor, staffed formations, logistics, aviation, naval and mobilization changes."
+    },
+    {
+      "reason": "Continuity and exact arithmetic audit completed; not universal factual certification.",
+      "scope": "Occurrence and evidence review",
+      "what_was_not_assessed": "Independent reconfirmation of every earlier source or ancillary detail. Unrated consequences remain NR."
+    }
+  ],
+  "dataset_sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+  "edition_date": "2026-12-17",
+  "errors": [],
+  "public_verification": "not_performed",
+  "qa_sha256": "bb32af9ae1a31dde83b21d72e12862468cb2e245839c880e86c24616d124f0a3",
+  "release_approved": true,
+  "release_mode": "limited-collection",
+  "schema_version": 1,
+  "snapshot_sha256": "e1b64c2d31bc6ccc73fb6e62a8e26cfa7c27d952559d91fa077b78da7f197b6e"
+}

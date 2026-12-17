@@ -172,7 +172,18 @@ def validate_ready(root, ready_path, expected_date=None, *, preflight=False):
     import pymupdf
     with pymupdf.open(paths["pdf"]) as pdf:
         text = re.sub(r"\s*-\s*", "-", "\n".join(page.get_text() for page in pdf))
-    records = core.load_json(core.within(root, snapshot["files"]["register"]["path"]))["records"]
+    register = core.load_json(core.within(root, snapshot["files"]["register"]["path"]))
+    records = register["records"]
+    if register.get("public_scope") == "dated_with_continuing_impacts":
+        dated = [r for r in records if r["eligibility"] == "dated"]
+        require(all(bool(r["count_contribution"]) == (r["eligibility"] == "dated") for r in records),
+                "Only dated occurrences may contribute to totals")
+        require(all(snapshot["analysis"]["window_start"] <= r["date"] <= snapshot["analysis"]["window_end"] for r in dated),
+                "Occurrence outside reporting window")
+        require(not any(re.search(r"(?<![\w-])" + re.escape(r["id"]) + r"(?![\w-])", text)
+                        for r in records if r["eligibility"] != "dated"),
+                "Non-counted identities must stay outside dated registers")
+        records = dated
     missing = [r["id"] for r in records if not re.search(r"(?<![\w-])" + re.escape(r["id"]) + r"(?![\w-])", text)]
     require(not missing, "PDF omits preserved register identities: " + ", ".join(missing[:12]))
     meta = package.get("metadata", {})
@@ -226,7 +237,7 @@ def page_main(entry, meta):
 <div class="er-edition-meta"><span>Prepared by Winston Pickett</span><span>{metrics}</span><span>Actual research cutoff: {escape(entry['research_cutoff'])}</span></div>
 <div class="er-actions"><a class="er-button er-button-gold" id="pdf-open" href="{entry['pdf']}" target="_blank" rel="noopener">Open complete PDF ↗</a><a class="er-link-light" href="{entry['pdf']}" download>Download this edition ↓</a></div></div></section>
 <section class="er-shell er-edition-intro"><div><p class="er-eyebrow">Inside this edition</p><h2>Verified developments and business exposure.</h2></div><div><p>{escape(meta['summary'])}</p>{timing}{disclosure}
-<p>Rolling window: {entry['window_start']} through {entry['window_end']}, inclusive. {entry['historical_identities']} stable identities preserved, including {entry['nonadditive_records']} nonadditive records. Collection counts are not a continental incident rate.</p></div></section>
+<p>Rolling window: {entry['window_start']} through {entry['window_end']}, inclusive. {entry['retained_records']} entries counted. The research archive retains {entry['nonadditive_records']} other records outside the totals. Collection counts are not a continental incident rate.</p></div></section>
 <section class="er-shell er-report-section" aria-labelledby="report-title"><div class="er-report-heading"><h2 id="report-title">Read the complete report</h2><a href="{entry['pdf']}" target="_blank" rel="noopener">Open PDF in a new tab ↗</a></div>
 <p class="er-viewer-help">The complete {entry['pages']}-page Word-derived PDF is embedded below. If the reader is unavailable, open or download the PDF.</p>
 <object class="er-pdf" data="{entry['pdf']}#view=FitH" type="application/pdf" aria-label="{TITLE} {d}"><div class="er-pdf-fallback"><a class="er-button" href="{entry['pdf']}">Open full PDF ↗</a></div></object></section>
@@ -264,7 +275,7 @@ def update_home(home, entry, meta, is_latest):
         d = date.fromisoformat(entry["date"])
         label = edition_label(entry["date"])
         limitation = " Limited-collection edition." if entry["status"] == "limited-collection" else ""
-        card = f'<article class="er-latest-card"><div class="er-date-tile" aria-label="{label}"><span>{d.strftime("%B")}</span><strong>{d.day}</strong><span>{d.year}</span></div><div class="er-card-copy"><p class="er-label">{TITLE}</p><h3><a href="{entry["page"]}">{label}</a></h3><p>{escape(meta["summary"])}{limitation}</p><p class="er-meta">{entry["pages"]} pages · {entry["incident_records"]} incidents · {entry["historical_identities"]} preserved identities</p></div><div class="er-card-actions"><a class="er-button" href="{entry["page"]}">Read this edition →</a><a class="er-download" href="{entry["pdf"]}" download>Download PDF ↓</a></div></article>'
+        card = f'<article class="er-latest-card"><div class="er-date-tile" aria-label="{label}"><span>{d.strftime("%B")}</span><strong>{d.day}</strong><span>{d.year}</span></div><div class="er-card-copy"><p class="er-label">{TITLE}</p><h3><a href="{entry["page"]}">{label}</a></h3><p>{escape(meta["summary"])}{limitation}</p><p class="er-meta">{entry["pages"]} pages · {entry["incident_records"]} incidents · {entry["retained_records"]} entries counted</p></div><div class="er-card-actions"><a class="er-button" href="{entry["page"]}">Read this edition →</a><a class="er-download" href="{entry["pdf"]}" download>Download PDF ↓</a></div></article>'
         home = replace_once(r'<article class="er-latest-card"[^>]*>.*?</article>', card, home, "latest card")
     def archive(match):
         opening, body, closing = match.groups()
