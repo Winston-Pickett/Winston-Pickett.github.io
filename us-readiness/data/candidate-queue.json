@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T17:59:29.988Z",
+  "updated_at": "2026-12-17T08:46:07-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -892,7 +892,7 @@
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
-      "last_review": "2026-12-16T17:59:29.988Z",
+      "last_review": "2026-12-17T08:46:07-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "not established",
       "duplicate_check": "US26-0070 confirmed in Dec14 public full PDF and Dec16 private 120-page PDF; same historical occurrence; preserve original date reference and earliest report metadata.",
@@ -988,7 +988,9 @@
             "individual_retrieval_times": null
           }
         }
-      ]
+      ],
+      "dec17_review": "Direct Dec 15 SEC filing supports H2/S3 and mechanism 04 provisional; issuer believes cyberattack, no material financial effect expected. Nov 23 operational reference retained, Nov 18 suspicious activity distinct. No new incident.",
+      "severity": "S3"
     },
     {
       "first_discovery_time": "2026-11-25 afternoon scan, begun 13:00:18 EST (18:00:18 UTC); exact individual retrieval time not instrumented",
@@ -1502,7 +1504,7 @@
       "decision": "Retain existing US26-0078, no additional count; update travel contingencies.",
       "review_status": "Operator current travel advisory opened; extension previously reported Dec 12 but not persisted.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-13T18:02:16.981Z",
+      "last_review": "2026-12-17T08:46:07-05:00",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1600,7 +1602,8 @@
       ],
       "latest_review_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
-      ]
+      ],
+      "dec17_review": "Current operator advisory extends bus substitution through Dec 21; no confirmed restoration."
     },
     {
       "candidate_id": "US-CAND-20261126-MD-WSSC-CONSERVATION",
@@ -1898,7 +1901,7 @@
         "https://viconsortium.com/vi-wapa/virgin-islands-wapa-expects-to-scale-back-monday-s-outages-on-st--thomas-and-st--john-as-two-generators-come-online"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-16T17:59:29.988Z",
+      "last_review": "2026-12-17T08:46:07-05:00",
       "decision": "Retain US26-0082 historical classification; verify actual site service and inspection outcome before stand-down.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
@@ -2146,7 +2149,8 @@
             "individual_retrieval_times": null
           }
         }
-      ]
+      ],
+      "dec17_review": "Dec 15 two standby units online; full rotations end not established, existing D1 record."
     },
     {
       "candidate_id": "US-CAND-20261118-VI-STX",
@@ -3294,7 +3298,7 @@
       "root_cause": "Hostile involvement suspected, not confirmed; precautionary shutdown is documented proximate mechanism. No foreign attribution.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-17T08:46:07-05:00",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Qualifying retrospective candidate; not a Dec 1 new onset. Include in revised master and reconcile matrices; preserve ID.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
@@ -3314,7 +3318,11 @@
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "source_urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/parkview-restores-mychart-following-network-outage/"
+      ],
+      "dec17_review": "Oct 18 notice now prior to current window, Oct 22 billing/video visits still unavailable. Retain as overlap, not new onset."
     },
     {
       "candidate_id": "US26-0097",
@@ -7719,7 +7727,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-16T09:03:21-05:00",
+      "last_review": "2026-12-17T08:46:07-05:00",
       "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-MULTISTATE-UI",
@@ -7731,7 +7739,7 @@
       "primary_sector": "15",
       "primary_mechanism": "04",
       "register_class": "incident",
-      "proposed_class": "H2",
+      "proposed_class": "H1",
       "severity": "S4 provisional",
       "occurrence_evidence": "E3",
       "business_relevance": "R4",
@@ -7744,7 +7752,8 @@
         "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
         "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
         "https://governor.maryland.gov/media/1165",
-        "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930"
+        "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+        "https://www.mdes.ms.gov/information-center/important-mdes-system-update/"
       ],
       "occurrence": "AP and Reuters report protective portal shutdowns; AP attributes 17 targeted and seven taken offline to unnamed official; AP observed nine unavailable and Reuters observed eight, at different times. Maryland indexed official notice describes suspension of new claims and employer account access; directly opened version does not reproduce banner. Wisconsin spokesperson reports ongoing claims processing. Do not infer statewide or national payment stoppage.",
       "root_cause": "Suspected cyber activity; common mechanism, use of AI, initiating date and perpetrator not independently established.",
@@ -7816,7 +7825,8 @@
           "url": "https://www.wlbt.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/",
           "date": "2026-12-14"
         }
-      ]
+      ],
+      "dec17_review": "MDES primary agency confirmation of cybersecurity-related service shutdown; retain one grouped H1/S4 record pending individual deduplication, no common actor inferred."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -10452,6 +10462,124 @@
       "review_status": "Direct history reviewed; first notice pre-cutoff and resolution after 08:52:42 EST; precise per-source discovery instant not recorded.",
       "decision": "Nonadditive resolved watch; retain for audit, no incident ID assigned.",
       "window_status": "Within Oct18–Dec16 reference date; not qualified for additive count."
+    },
+    {
+      "candidate_id": "US-CAND-20261216-DOJ-LEGACY-ALERT",
+      "event_name": "DOJ legacy alert platform cybersecurity investigation",
+      "event_date_local": "Dec 16 report; initiating date unknown",
+      "location": "National",
+      "region": "National",
+      "primary_sector": "15",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "NR",
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "last_review": "2026-12-17T08:46:07-05:00",
+      "source_urls": [
+        "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/",
+        "https://tollbit.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+      ],
+      "first_public_source": "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/",
+      "decision": "DOJ attributed statement says legacy platform decommissioned and no significant disruption. Data impact and cause under investigation. No demonstrated emergency alert failure; materiality pending.",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "nonadditive; material realized effect not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261213-MDOT-CYBER",
+      "event_name": "Mississippi DOT cybersecurity investigation",
+      "event_date_local": "Dec 13 agency statement; onset unknown",
+      "location": "Mississippi",
+      "region": "Southeast",
+      "primary_sector": "09",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "NR",
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "last_review": "2026-12-17T08:46:07-05:00",
+      "source_urls": [
+        "https://mdot.ms.gov/portal/news_release_view/2909",
+        "https://www.mississippifreepress.org/cyberattacks-force-mississippi-employment-services-to-take-unemployment-systems-offline/",
+        "https://www.wlbt.com/2026/12/15/state-agencies-targeted-with-cyber-attacks/"
+      ],
+      "first_public_source": "https://mdot.ms.gov/portal/news_release_view/2909",
+      "decision": "Agency notice indexed, direct page JS-only; local reporting says systems operational. Material realized effect not established; no shared actor inferred.",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "nonadditive; material realized effect not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-BW-WICHITA-FALLS",
+      "event_name": "Bandwidth local calling impairment, Wichita Falls, Texas",
+      "event_date_local": "Dec 16 notice; Dec 17 07:19 EST resolved",
+      "location": "Wichita Falls, Texas",
+      "region": "South/Central",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "last_review": "2026-12-17T08:46:07-05:00",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "decision": "Resolved operator-reported possible impairment; no verified downstream material interruption or failed emergency calls. Nonadditive.",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "nonadditive; material realized effect not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-BW-MANCHESTER-NH",
+      "event_name": "Bandwidth local calling impairment, Manchester, New Hampshire",
+      "event_date_local": "Dec 16 notice; Dec 17 04:30 EST resolved",
+      "location": "Manchester, New Hampshire",
+      "region": "Northeast",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "last_review": "2026-12-17T08:46:07-05:00",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "decision": "Resolved operator-reported possible impairment; no verified downstream material interruption or failed emergency calls. Nonadditive.",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "nonadditive; material realized effect not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-BW-LONGVIEW",
+      "event_name": "Bandwidth local calling impairment, Longview, Texas",
+      "event_date_local": "Dec 16 notice and resolution",
+      "location": "Longview, Texas",
+      "region": "South/Central",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "status": "watch_only",
+      "first_discovery_date": "2026-12-17",
+      "first_discovery_time": null,
+      "last_review": "2026-12-17T08:46:07-05:00",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "decision": "Resolved operator-reported possible impairment; no verified downstream material interruption or failed emergency calls. Nonadditive.",
+      "foreign_warfare_attribution": "not established",
+      "window_status": "nonadditive; material realized effect not established"
     }
   ],
   "scan_log": [
@@ -12188,6 +12316,54 @@
         "https://cucgov.org/news-and-events/",
         "https://www.guampowerauthority.com/news-and-media"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "cutoff": "2026-12-17T08:46:07-05:00",
+      "scope": "Bounded daily sweep: regional and sector category searches, selected 72-hour operator notices and seven-day retrospective searches. Incomplete collection.",
+      "coverage": "NC",
+      "window_start": "2026-10-19",
+      "window_end": "2026-12-17",
+      "added": [
+        "US-CAND-20261216-DOJ-LEGACY-ALERT",
+        "US-CAND-20261213-MDOT-CYBER",
+        "US-CAND-20261216-BW-WICHITA-FALLS",
+        "US-CAND-20261216-BW-MANCHESTER-NH",
+        "US-CAND-20261216-BW-LONGVIEW"
+      ],
+      "qualified_new": [],
+      "revised": [
+        "US26-0070",
+        "US26-0096",
+        "US26-0082",
+        "US26-0156",
+        "US26-0078",
+        "US26-0015"
+      ],
+      "source_urls": [
+        "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/",
+        "https://tollbit.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+        "https://mdot.ms.gov/portal/news_release_view/2909",
+        "https://www.mississippifreepress.org/cyberattacks-force-mississippi-employment-services-to-take-unemployment-systems-offline/",
+        "https://www.wlbt.com/2026/12/15/state-agencies-targeted-with-cyber-attacks/",
+        "https://bandwidth.statuspage.io/",
+        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/parkview-restores-mychart-following-network-outage/",
+        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+        "https://www.mdes.ms.gov/information-center/important-mdes-system-update/",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://security.loxone.com/enus/",
+        "https://redskytechnologies.statuspage.io/",
+        "https://www.energy.gov/ceser/2026-doe-202c-orders",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://cucgov.org/advisories/"
+      ],
+      "unassessed": "Complete operator and geographic-sector coverage; NRC, CISA, FSIS, USCG inaccessible; Stripe shell, MDOT JS-only; territorial review partial; historical source recertification incomplete.",
+      "release": "withheld; Dec14 remains public; 156 structured provisional IDs, no new additive incident established"
     }
   ],
   "latest_review": {
@@ -12545,5 +12721,32 @@
       "status": "QA_PENDING_NOT_RELEASED",
       "document_mismatch": "Actual Drive full Word, abbreviated, LinkedIn and 120-page PDF recovered and inspected; all still show 154 records and omit US26-0189/0190. No R2 integrated master recovered. Complete R3 integration and all release gates. Prior public Dec14."
     }
+  },
+  "dec17_checkpoint": {
+    "date": "2026-12-17",
+    "status": "QA_PENDING",
+    "prior": 156,
+    "current": 156,
+    "dated": 146,
+    "overlap": 10,
+    "classes": {
+      "H1": 23,
+      "H2": 33,
+      "D1": 57,
+      "D2": 43
+    },
+    "severity": {
+      "S5": 1,
+      "S4": 32,
+      "S3": 100,
+      "S2": 20,
+      "S1": 1,
+      "NR": 2
+    },
+    "readiness": 24,
+    "strategic": 5,
+    "date_limited": 12,
+    "coverage": "NC",
+    "note": "Actual R3 register recovered; corrected matrices in structured checkpoint. Word/PDF not release-certified."
   }
 }
