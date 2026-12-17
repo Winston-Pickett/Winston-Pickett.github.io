@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T18:06:00.991Z",
+  "updated_at": "2026-12-17T18:40:01Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -9693,7 +9693,7 @@
       "proposed_class": "D1",
       "severity": "S4",
       "occurrence_evidence": "E1",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://health.atp.azure.com/en-us/status/",
       "first_public_report_timestamp": "2026-12-13 20:18 UTC operator status update (earliest timestamped public operator update retrieved; first posting may be earlier)",
       "source_urls": [
@@ -9710,7 +9710,7 @@
       "continuity_impact": "R4 for dependent firms: failed reads/writes, latency, application and database availability; reconcile queued transactions, recovery and SLA claims; no quantified US customer losses established.",
       "duplicate_check": "No corresponding December 13 Azure Storage event in December 10 released structured register, December 14 146-record private checkpoint, or pre-write queue. Distinct from Nov Microsoft 365 US26-0027. One parent event; do not count each service separately. Proposed ID follows existing reserved 0181; final cross-edition confirmation required.",
       "review_status": "Operator incident history and downstream status opened Dec 15; integrated privately US26-0182 D1/S4; 11h10m, technical mechanism, precise trigger pending; no verified universal recovery.",
-      "decision": "Include in next validated register as one material incident; verify tenant-level restoration and map only source-supported broad US regional scope.",
+      "decision": "Published as US26-0182 on December 17, 2026.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
@@ -9727,7 +9727,9 @@
           "url": "https://statuspage.incident.io/tungstencloud/americas/incidents/01M9RH0C7ENCFQ106J0Y7S9YVB",
           "status": "opened"
         }
-      ]
+      ],
+      "pre_release_decision_20261217": "Include in next validated register as one material incident; verify tenant-level restoration and map only source-supported broad US regional scope.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261214-FL-AVIATION-WX",
@@ -9742,7 +9744,7 @@
       "proposed_class": "D1",
       "severity": "S3",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.fly.faa.gov/ois/oisedit/adv_oisedit_dis?day=12142026&gdp=-1&gstop=196238&number=034",
       "first_public_report_timestamp": "2026-12-14 13:17 UTC (08:17 EST advisory 034; earliest retrieved specific stop)",
       "source_urls": [
@@ -9757,13 +9759,15 @@
       "continuity_impact": "R3 travel/cargo schedule delays, missed connections, staffing and expedited freight; review actual flight and carrier schedules.",
       "duplicate_check": "No matching Dec14 Florida aviation weather incident in queue or Dec10/Dec14 registers reviewed; Dec13 Delta waiver is readiness, separate nonadditive response; reconcile one weather/aviation parent not separate airport counts. Distinct from Dec13 Florida power record. Proposed ID pending final cross-edition reconciliation.",
       "review_status": "FAA advisories opened; integrated privately US26-0183 D1/S3, assigned average delay not observed passenger delay, restoration unverified.",
-      "decision": "Include as one provisional aviation incident; verify subsequent cancellation and materiality before finalization.",
+      "decision": "Published as US26-0183 on December 17, 2026.",
       "first_discovery_date": "2026-12-14",
       "first_discovery_time": null,
       "discovery_interval": "2026-12-14 12:58:40–13:01:53 EST (17:58:40–18:01:53 UTC), observed run interval; exact individual discovery timestamps not captured",
       "last_review": "2026-12-15T13:42:07Z",
       "malicious_evidence": "none established",
-      "foreign_warfare_attribution": "none established"
+      "foreign_warfare_attribution": "none established",
+      "pre_release_decision_20261217": "Include as one provisional aviation incident; verify subsequent cancellation and materiality before finalization.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261213-FL-IMPERIAL-TERRACE-WATER",
@@ -9836,14 +9840,14 @@
       "event_date_local": "2026-12-13 (official-attributed Dec 15 briefing)",
       "location": "Omaha, Nebraska",
       "sector": "Government/public services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
       "source_date": "2026-12-14",
       "first_discovery_time": "2026-12-15T13:42:07Z",
       "last_review": "2026-12-16T09:03:21-05:00",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Official-attributed local reporting: nonemergency services and vehicle registrations affected; 911 functional, cause unresolved, full restoration unverified.",
-      "decision": "Existing US26-0184 revised D2 to H1/S3, no duplicate; 911 remains available, restoration uncertain; included in private R2.",
+      "decision": "Published as US26-0184 on December 17, 2026.",
       "dec16_supplement_prior": {
         "event_date_local": "2026-12-14",
         "occurrence": null,
@@ -9866,7 +9870,9 @@
           "url": "https://www.ketv.com/article/omaha-douglas-county-cyberattack-system-outage/74711652",
           "date": "2026-12-15"
         }
-      ]
+      ],
+      "pre_release_decision_20261217": "Existing US26-0184 revised D2 to H1/S3, no duplicate; 911 remains available, restoration uncertain; included in private R2.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261214-IN-SILVER-CREEK",
@@ -9875,14 +9881,16 @@
       "event_date_local": "2026-12-14",
       "location": "Sellersburg, Indiana",
       "sector": "Government/public services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.wdrbwave.com/2026/12/14/cyber-security-incident-causes-silver-creek-school-corporation-go-e-learning/?outputType=amp",
       "source_date": "2026-12-14",
       "first_discovery_time": "2026-12-15T13:42:07Z",
       "last_review": "2026-12-15T13:42:07Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "District-attributed report; e-learning Dec14/15; exact initiating cause and attribution unverified.",
-      "decision": "H2/S3; preserve stable ID, no foreign attribution established."
+      "decision": "Published as US26-0185 on December 17, 2026.",
+      "pre_release_decision_20261217": "H2/S3; preserve stable ID, no foreign attribution established.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261215-TRUSTAGE-OVERLAP",
@@ -9891,14 +9899,16 @@
       "event_date_local": "2026-07-11",
       "location": "National",
       "sector": "Banking/financial services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.trustage.com/outage",
       "source_date": "2026-07-11",
       "first_discovery_time": "2026-12-15T13:42:07Z",
       "last_review": "2026-12-15T13:42:07Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
-      "decision": "H1/S4; preserve stable ID, no foreign attribution established."
+      "decision": "Published as US26-0186 on December 17, 2026.",
+      "pre_release_decision_20261217": "H1/S4; preserve stable ID, no foreign attribution established.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261214-DOE-TVA-CUMBERLAND",
@@ -9907,14 +9917,16 @@
       "event_date_local": "2026-12-14",
       "location": "Tennessee",
       "sector": "Energy",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.energy.gov/ceser/federal-power-act-section-202c-tva-order-no-202-26-55",
       "source_date": "2026-12-14",
       "first_discovery_time": "2026-12-15T13:42:07Z",
       "last_review": "2026-12-15T13:42:07Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Effective Dec15 through Mar14; preventive generation measure, not actual outage.",
-      "decision": "readiness; preserve stable ID, no foreign attribution established."
+      "decision": "Published as US26-RDY-DOE-202-26-55 on December 17, 2026.",
+      "pre_release_decision_20261217": "readiness; preserve stable ID, no foreign attribution established.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261214-DOJ-AKIRA",
@@ -9923,14 +9935,16 @@
       "event_date_local": "2026-12-14",
       "location": "National",
       "sector": "Information technology",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
       "source_date": "2026-12-14",
       "first_discovery_time": "2026-12-15T13:42:07Z",
       "last_review": "2026-12-15T13:42:07Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Enforcement/protective action; cumulative historical attack counts not additive to 60-day incidents.",
-      "decision": "readiness; preserve stable ID, no foreign attribution established."
+      "decision": "Published as US26-RDY-DOJ-AKIRA-2026-12-14 on December 17, 2026.",
+      "pre_release_decision_20261217": "readiness; preserve stable ID, no foreign attribution established.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -9950,7 +9964,7 @@
       "proposed_class": "D1",
       "severity": "S3",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4361c0c",
       "first_public_report_timestamp": "2026-12-11T18:49:00-05:00 (earliest retrieved; exact seconds unknown)",
       "source_urls": [
@@ -9966,7 +9980,7 @@
       "continuity_impact": "Townwide water conservation and precautionary boil advisory, now resolved; no measured losses.",
       "duplicate_check": "No Leesburg match in 225-record queue, Dec14 public PDF or Dec15 private R2 PDF text; separate from Virginia electric outage. Permanent ID pending full production reconciliation.",
       "review_status": "Qualified unpublished; primary-source recovery and classification correction",
-      "decision": "R3 correction of same stable US26-0187 from D2 to D1, mechanism 15 to 08; no additive incident; S3 unchanged. Dec 12 pipe failure and Dec 13 clearance originals opened; prior clearance URL inaccessible on recheck, alternative official release recovered.",
+      "decision": "Published as US26-0187 on December 17, 2026.",
       "dec16_prior": {
         "proposed_incident_id": null,
         "status": "qualified_unpublished",
@@ -9999,7 +10013,9 @@
           "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/4362605",
           "https://content.govdelivery.com/accounts/VALEESBURG/bulletins/43625d6"
         ]
-      }
+      },
+      "pre_release_decision_20261217": "R3 correction of same stable US26-0187 from D2 to D1, mechanism 15 to 08; no additive incident; S3 unchanged. Dec 12 pipe failure and Dec 13 clearance originals opened; prior clearance URL inaccessible on recheck, alternative official release recovered.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -10019,7 +10035,7 @@
       "proposed_class": "NA",
       "severity": "NA",
       "occurrence_evidence": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.miamidade.gov/g20/",
       "first_public_report_timestamp": "2026-12-08 (advance traffic advisory); declaration Dec10, exact publication time unknown",
       "source_urls": [
@@ -10034,7 +10050,7 @@
       "continuity_impact": "Travel and delivery schedule risk; no independent realized disruption quantified.",
       "duplicate_check": "No G20 match in queue, Dec14 public or Dec15 private R2 PDF text. Separate from Florida weather aviation incident.",
       "review_status": "Qualified readiness; official amendment page visually inspected; actual closure impact not verified",
-      "decision": "Integrated as readiness, not incident, in private checkpoint; county and airport official Dec 10 notices identify planned traffic and airspace controls; realized material delay unverified.",
+      "decision": "Published as US26-RDY-FL-G20-2026-12-10 on December 17, 2026.",
       "dec16_prior": {
         "proposed_incident_id": null,
         "decision": "Include separate readiness record; do not count as incident; verify imposed closure if independently material.",
@@ -10050,7 +10066,9 @@
           "url": "https://www.miamidade.gov/global/release.page?Mduid_release=rel1796922902520102",
           "date": "2026-12-10"
         }
-      ]
+      ],
+      "pre_release_decision_20261217": "Integrated as readiness, not incident, in private checkpoint; county and airport official Dec 10 notices identify planned traffic and airspace controls; realized material delay unverified.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "first_discovery_date": "2026-12-15",
@@ -10345,7 +10363,7 @@
       "location": "U.S. imaging operations; exact affected centers not disclosed",
       "sector": "Healthcare & public health",
       "region": "National",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0188",
       "first_public_source": "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm",
       "source_date": "2026-12-11",
@@ -10357,13 +10375,15 @@
       "malicious_evidence": "suspected, specific December mechanism unconfirmed",
       "foreign_warfare_attribution": "not established",
       "continuity_impact": "Limited customer and clinical workflows interrupted, issuer says no material impact on overall operations; exact footprint and data exposure unresolved",
-      "decision": "Integrated H2/S3 as documented in-window operational effects with unknown onset; non-new-onset overlap. Earlier Oct and Nov disclosures separate nonadditive leads.",
+      "decision": "Published as US26-0188 on December 17, 2026.",
       "additional_sources": [
         {
           "url": "https://www.reuters.com/legal/litigation/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-2026-12-11/",
           "date": "2026-12-11"
         }
-      ]
+      ],
+      "pre_release_decision_20261217": "Integrated H2/S3 as documented in-window operational effects with unknown onset; non-new-onset overlap. Earlier Oct and Nov disclosures separate nonadditive leads.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261214-BN-PRESS",
@@ -10372,7 +10392,7 @@
       "location": "National publishing platform",
       "region": "National",
       "sector": "Commercial facilities & retail",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0189",
       "first_public_source": "https://help-press.barnesandnoble.com/hc/en-us/articles/60102254333851-Update-Regarding-the-BN-Press-Website",
       "source_date": "2026-12-14",
@@ -10381,10 +10401,12 @@
       "malicious_evidence": "confirmed partner compromise per operator",
       "foreign_warfare_attribution": "not established",
       "continuity_impact": "Publisher account and new projects/reports unavailable; existing title sales, printing and payments continue per operator.",
-      "decision": "H1/S3; included in private R2, no final release.",
+      "decision": "Published as US26-0189 on December 17, 2026.",
       "first_discovery_date": "2026-12-16",
       "first_discovery_time": null,
-      "last_review": "2026-12-16T09:03:21-05:00"
+      "last_review": "2026-12-16T09:03:21-05:00",
+      "pre_release_decision_20261217": "H1/S3; included in private R2, no final release.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261214-NC-DOSHER",
@@ -10393,7 +10415,7 @@
       "location": "Southport, North Carolina",
       "region": "Southeast",
       "sector": "Healthcare & public health",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0190",
       "first_public_source": "https://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital",
       "source_date": "2026-12-14",
@@ -10402,10 +10424,12 @@
       "malicious_evidence": "suspected; initiating mechanism unknown",
       "foreign_warfare_attribution": "not established",
       "continuity_impact": "Email unavailable; patient care continuing under downtime procedures.",
-      "decision": "H2/S2; included in private R2; no final release.",
+      "decision": "Published as US26-0190 on December 17, 2026.",
       "first_discovery_date": "2026-12-16",
       "first_discovery_time": null,
-      "last_review": "2026-12-16T09:03:21-05:00"
+      "last_review": "2026-12-16T09:03:21-05:00",
+      "pre_release_decision_20261217": "H2/S2; included in private R2; no final release.",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261216-GU-YONA-WATER",
@@ -10650,11 +10674,11 @@
       "location": "New Hampshire (statewide aggregate)",
       "region": "Northeast",
       "primary_sector": "01",
-      "primary_mechanism": "15",
+      "primary_mechanism": "11",
       "register_class": "incident",
-      "proposed_class": "D2",
+      "proposed_class": "D1",
       "severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
       "last_review": "2026-12-17T18:06:00.991Z",
@@ -10665,7 +10689,7 @@
         "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather"
       ],
       "first_public_source": "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
-      "decision": "Retain US26-0191; recommend provisional D1/mechanism 11 subject to production evidence adjudication; S4 unchanged. Keep source-specific counts and reconcile adjacent Maine storm footprint before counting separately.",
+      "decision": "Published as US26-0191 on December 17, 2026. Regional weather evidence supports D1/S4. Maine included in same parent, counts not summed.",
       "foreign_warfare_attribution": "not established",
       "window_status": "dated; additive provisional",
       "next_action": "Verify direct utility cause, outage totals and restoration; preserve source-specific timestamps.",
@@ -10693,7 +10717,10 @@
       ],
       "operational_status": "recovering: Dec17 10:02 EST report says approximately 14,000 remain after peak ~47,000; source-specific observation time not exact; full restoration unverified",
       "root_cause": "NHPR reports heavy wet snow and gusty winds brought trees down on power lines; weather mechanism supported by credible local reporting, direct utility cause confirmation unavailable.",
-      "review_status": "Post-cutoff restoration evidence; no new onset. Direct primary confirmation still outstanding."
+      "review_status": "Post-cutoff restoration evidence; no new onset. Direct primary confirmation still outstanding.",
+      "pre_release_decision_20261217": "Retain US26-0191; recommend provisional D1/mechanism 11 subject to production evidence adjudication; S4 unchanged. Keep source-specific counts and reconcile adjacent Maine storm footprint before counting separately.",
+      "proposed_incident_id": "US26-0191",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261216-TX-LYB-CHANNELVIEW",
@@ -10708,7 +10735,7 @@
       "severity": "S3",
       "occurrence_evidence": "E3; credible independent reporting citing company and local authorities; direct statement not retrieved",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
       "first_public_report_timestamp": "2026-12-16 18:39 displayed by ABC7; timezone not confirmed; earlier public notice probable but not located",
       "source_urls": [
@@ -10722,7 +10749,7 @@
       "continuity_impact": "Petrochemical supply continuity, local workforce access, potential inventory and procurement contingency; actual output loss unverified.",
       "duplicate_check": "No Channelview/Lyondell match in existing candidate names or Dec14 full PDF or Dec17 R4 full PDF; reconcile related protective restrictions as one occurrence. No permanent incident ID assigned.",
       "review_status": "Historical pre-cutoff omission; company confirmation via Reuters and local coverage; qualified provisional.",
-      "decision": "Include once in next reconciled master; verify production status and root cause.",
+      "decision": "Published as US26-0192 on December 17, 2026.",
       "window_status": "dated; eligible Oct19-Dec17",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
@@ -10733,7 +10760,10 @@
       },
       "last_review": "2026-12-17T18:06:00.991Z",
       "malicious_evidence": "No malicious evidence established in reviewed sources.",
-      "foreign_warfare_attribution": "not established"
+      "foreign_warfare_attribution": "not established",
+      "pre_release_decision_20261217": "Include once in next reconciled master; verify production status and root cause.",
+      "proposed_incident_id": "US26-0192",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261103-VI-FREDERIKSTED-WATER",
@@ -10748,7 +10778,7 @@
       "severity": "S3",
       "occurrence_evidence": "E2 primary utility Tier 1 notice",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern",
       "first_public_report_timestamp": "2026-12-16 AST; exact publication time unavailable; earliest retrieved",
       "source_urls": [
@@ -10760,7 +10790,7 @@
       "continuity_impact": "Water safety assurance, hospitality and food-service continuity, regulatory compliance; illness, customer footprint and actual business losses not established.",
       "duplicate_check": "No Frederiksted match in queue or Dec17 R4 full PDF; distinct from St Thomas/St John electricity and Rota water. Notification violation linked, not counted separately. Permanent ID pending.",
       "review_status": "In-window historical discovery; pre-morning disclosure, direct primary notice.",
-      "decision": "Include as one resolved historical incident, verify regulatory follow-up, no active water outage inferred.",
+      "decision": "Published as US26-0193 on December 17, 2026.",
       "window_status": "dated; eligible Oct19-Dec17",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
@@ -10771,7 +10801,10 @@
       },
       "last_review": "2026-12-17T18:06:00.991Z",
       "malicious_evidence": "No malicious evidence established in reviewed sources.",
-      "foreign_warfare_attribution": "not established"
+      "foreign_warfare_attribution": "not established",
+      "pre_release_decision_20261217": "Include as one resolved historical incident, verify regulatory follow-up, no active water outage inferred.",
+      "proposed_incident_id": "US26-0193",
+      "publication_ref": "/us-readiness/2026-12-17/"
     },
     {
       "candidate_id": "US-CAND-20261216-ME-STORM-POWER",
@@ -10786,7 +10819,7 @@
       "severity": "S4 provisional",
       "occurrence_evidence": "E3 local news quotes CMP operator statement and counts",
       "business_relevance": "R4",
-      "status": "needs_recheck",
+      "status": "watch_only",
       "first_public_source": "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
       "first_public_report_timestamp": "2026-12-16 22:10 EST WABI initial publication; CMP statement 21:00 quoted",
       "source_urls": [
@@ -10799,7 +10832,7 @@
       "continuity_impact": "Site power/heating and staffing; validate restoration and backup power needs.",
       "duplicate_check": "Maine distinct utility footprint but storm potentially same parent as US26-0191 New Hampshire; no matching candidate name; private PDF had no identified Maine storm match in bounded search. Hold nonadditive until parent-event and incident-count reconciliation.",
       "review_status": "Verified material occurrence via operator-quoted local report; independent direct operator retrieval not obtained.",
-      "decision": "Link to US26-0191 for reconciliation; do not increment denominator until regional parent decision.",
+      "decision": "Included as nonadditive regional evidence for US26-0191. No independent increment.",
       "window_status": "dated, pending nonadditive duplicate review",
       "related_incident_id": "US26-0191",
       "first_discovery_date": "2026-12-17",
@@ -10811,7 +10844,8 @@
       },
       "last_review": "2026-12-17T18:06:00.991Z",
       "malicious_evidence": "No malicious evidence established in reviewed sources.",
-      "foreign_warfare_attribution": "not established"
+      "foreign_warfare_attribution": "not established",
+      "publication_ref": "/us-readiness/2026-12-17/"
     }
   ],
   "scan_log": [
@@ -12774,406 +12808,413 @@
     }
   ],
   "latest_review": {
-    "date": "2026-12-14",
-    "checkpoint": "2026-12-14T08:11:29-05:00",
-    "status": "QA_PENDING_NOT_PUBLISHED",
-    "working_incident_count": 146,
+    "date": "2026-12-17",
+    "checkpoint": "2026-12-17T18:40:01Z",
+    "status": "published-review",
+    "working_incident_count": 159,
     "source_coverage": "NC",
     "prior_review": {
-      "date": "2026-12-13",
-      "checkpoint": "2026-12-13T08:49:58-05:00",
+      "date": "2026-12-14",
+      "checkpoint": "2026-12-14T08:11:29-05:00",
+      "status": "QA_PENDING_NOT_PUBLISHED",
+      "working_incident_count": 146,
+      "source_coverage": "NC",
       "prior_review": {
-        "date": "2026-12-12",
-        "checkpoint": "2026-12-12T08:17:52-05:00",
+        "date": "2026-12-13",
+        "checkpoint": "2026-12-13T08:49:58-05:00",
         "prior_review": {
-          "date": "2026-12-11",
-          "checkpoint": "2026-12-11T12:58:24-05:00",
+          "date": "2026-12-12",
+          "checkpoint": "2026-12-12T08:17:52-05:00",
           "prior_review": {
             "date": "2026-12-11",
-            "checkpoint": "2026-12-11T08:49:46-05:00",
-            "qualified_unpublished": 8,
-            "status": "private structured reconciliation QA_PENDING; not published",
+            "checkpoint": "2026-12-11T12:58:24-05:00",
             "prior_review": {
-              "date": "2026-12-10",
-              "checkpoint": "2026-12-10T13:02:46-05:00",
-              "qualified_unpublished": 2,
-              "status": "afternoon partial exception scan; no publication",
+              "date": "2026-12-11",
+              "checkpoint": "2026-12-11T08:49:46-05:00",
+              "qualified_unpublished": 8,
+              "status": "private structured reconciliation QA_PENDING; not published",
               "prior_review": {
                 "date": "2026-12-10",
-                "checkpoint": "2026-12-10T08:08:40-05:00",
-                "qualified_unpublished": 0,
-                "status": "source-bounded release verified; underlying evidence limitations retained"
+                "checkpoint": "2026-12-10T13:02:46-05:00",
+                "qualified_unpublished": 2,
+                "status": "afternoon partial exception scan; no publication",
+                "prior_review": {
+                  "date": "2026-12-10",
+                  "checkpoint": "2026-12-10T08:08:40-05:00",
+                  "qualified_unpublished": 0,
+                  "status": "source-bounded release verified; underlying evidence limitations retained"
+                },
+                "additions": 4,
+                "updates": 6
               },
-              "additions": 4,
-              "updates": 6
+              "working_incident_count": 133
             },
-            "working_incident_count": 133
+            "status": "afternoon bounded exception scan; publication gap remains; no release",
+            "additions": 4,
+            "updates": 7,
+            "qualified_unpublished": 8,
+            "qualified_readiness_pending": 1,
+            "working_incident_count": 133,
+            "working_count_qualification": "morning checkpoint only; not recertified"
           },
-          "status": "afternoon bounded exception scan; publication gap remains; no release",
-          "additions": 4,
-          "updates": 7,
-          "qualified_unpublished": 8,
-          "qualified_readiness_pending": 1,
-          "working_incident_count": 133,
-          "working_count_qualification": "morning checkpoint only; not recertified"
+          "status": "QA_PENDING_NOT_PUBLISHED",
+          "working_incident_count": 136,
+          "qualified_unpublished": 11,
+          "source_coverage": "NC"
         },
         "status": "QA_PENDING_NOT_PUBLISHED",
-        "working_incident_count": 136,
-        "qualified_unpublished": 11,
+        "working_incident_count": 141,
+        "qualified_unpublished_incident_count": 18,
         "source_coverage": "NC"
       },
-      "status": "QA_PENDING_NOT_PUBLISHED",
-      "working_incident_count": 141,
-      "qualified_unpublished_incident_count": 18,
-      "source_coverage": "NC"
-    },
-    "supplemental_recovery": {
-      "date": "2026-12-14",
-      "additional_qualified_unpublished": [
-        "US-CAND-20261212-LA-OPTIMUM"
-      ],
-      "checkpoint_count": 146,
-      "status": "additional candidate not yet integrated; release withheld"
-    },
-    "afternoon_exception_20261214": {
-      "checkpoint": "2026-12-14T18:01:53Z",
-      "new_candidates": [
-        "US-CAND-20261213-AZURE-YG6T-SK8",
-        "US-CAND-20261214-FL-AVIATION-WX",
-        "US-CAND-20261213-FL-IMPERIAL-TERRACE-WATER",
-        "US-CAND-20261213-BW-SPRINGFIELD-374"
-      ],
-      "updated_candidates": [
-        "US-CAND-20261122-AL-PIPELINE",
-        "US-CAND-20261210-BW-ROCKYMOUNT-951",
-        "US-CAND-20261211-BW-DETROIT-340",
-        "US-CAND-20261212-LA-OPTIMUM"
-      ],
-      "coverage": "NC",
-      "publication_status": "not released",
-      "baseline_cutoff": "2026-12-14T08:11:29-05:00"
-    },
-    "afternoon_exception_20261215": {
-      "checkpoint": "2026-12-15T18:07:19.597Z",
-      "new_candidates": [
-        "US-CAND-20261211-VA-LEESBURG-WATER",
-        "US-CAND-20261210-FL-G20-READINESS",
-        "US-CAND-20261214-BW-DAYTON-328",
-        "US-CAND-20261215-BW-PROVIDENCE-130",
-        "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
-        "US-CAND-20261214-MS365-MO1591835",
-        "US-CAND-20261215-MI-ELECTRIC-TRACKER"
-      ],
-      "updated_candidates": [
-        "US-CAND-20261210-BW-ROCKYMOUNT-951",
-        "US-CAND-20261110-DONORPERFECT-CYBER",
-        "US-CAND-20261202-GU-GPA-LOADSHED",
-        "US-CAND-20261118-VI-STT-STJ"
-      ],
-      "coverage": "NC",
-      "baseline_cutoff": "2026-12-15T08:42:07-05:00",
-      "publication_status": "Dec15 not released; Dec14 public"
-    },
-    "afternoon_exception_20261216": {
-      "date": "2026-12-16",
-      "cutoff": "2026-12-16T17:59:29.988Z",
-      "scope": "Afternoon exception review: 72-hour and seven-day retrospective search attempted; category and named operators; NC, no exhaustive claim.",
-      "window_start": "2026-10-18",
-      "window_end": "2026-12-16",
-      "discovery_interval": {
-        "start": "2026-12-16T12:57:36-05:00",
-        "end": "2026-12-16T17:59:29.988Z",
-        "individual_retrieval_times": null
+      "supplemental_recovery": {
+        "date": "2026-12-14",
+        "additional_qualified_unpublished": [
+          "US-CAND-20261212-LA-OPTIMUM"
+        ],
+        "checkpoint_count": 146,
+        "status": "additional candidate not yet integrated; release withheld"
       },
-      "morning_cutoff": "2026-12-16T08:52:42-05:00",
-      "prior_public": "2026-12-14, 147 provisional incidents; homepage, manifest and full 114-page PDF reopened",
-      "private_comparison": "Dec16 120-page PDF retrieved, confirms 154 records and Allstate D2/NR; R3 metadata 156, native R3 register not recovered by Drive search; do not certify updated totals.",
-      "coverage": "NC",
-      "sector_coverage": {
-        "10": {
-          "status": "NC",
-          "detail": "partial HHS PHE index, Beebe primary search; hospital coverage incomplete"
-        },
-        "11": {
-          "status": "NC",
-          "detail": "partial industrial retrospective search; CSP prior notice, no full facility coverage"
-        },
-        "12": {
-          "status": "NC",
-          "detail": "FSIS inaccessible; other food/agriculture sources not adequately assessed"
-        },
-        "13": {
-          "status": "NC",
-          "detail": "partial PHMSA newsroom; NRC National Response Center release data not retrieved"
-        },
-        "14": {
-          "status": "NC",
-          "detail": "broad search only; insufficient facility coverage"
-        },
-        "15": {
-          "status": "NC",
-          "detail": "broad emergency/closure search; local agencies incomplete"
-        },
-        "16": {
-          "status": "NC",
-          "detail": "broad protective-action search; FEMA inaccessible; jurisdictions incomplete"
-        },
-        "17": {
-          "status": "NC",
-          "detail": "not independently assessed"
-        },
-        "18": {
-          "status": "NC",
-          "detail": "partial aggregate discrepancy screening"
-        },
-        "01": {
-          "status": "NC",
-          "detail": "partial: SNG notices, WAPA, GPA index, DTE secondary; PHMSA newsroom not case-level"
-        },
-        "02": {
-          "status": "NC",
-          "detail": "partial: CUC index, regional searches; no comprehensive utilities"
-        },
-        "03": {
-          "status": "NC",
-          "detail": "NRC nuclear event page inaccessible; NC"
-        },
-        "04": {
-          "status": "NC",
-          "detail": "partial: direct Bandwidth and RedSky status history; other carriers incomplete"
-        },
-        "05": {
-          "status": "NC",
-          "detail": "partial: DonorPerfect status; AWS unreadable, CISA inaccessible"
-        },
-        "06": {
-          "status": "NC",
-          "detail": "partial: Allstate SEC and issuer; Stripe loading only"
-        },
-        "07": {
-          "status": "NC",
-          "detail": "partial FAA operations advisory; no complete history or materiality assessment"
-        },
-        "08": {
-          "status": "NC",
-          "detail": "USCG inaccessible; NC"
-        },
-        "09": {
-          "status": "NC",
-          "detail": "partial Pacific Surfliner; Brightline inaccessible; rail/road search incomplete"
-        }
+      "afternoon_exception_20261214": {
+        "checkpoint": "2026-12-14T18:01:53Z",
+        "new_candidates": [
+          "US-CAND-20261213-AZURE-YG6T-SK8",
+          "US-CAND-20261214-FL-AVIATION-WX",
+          "US-CAND-20261213-FL-IMPERIAL-TERRACE-WATER",
+          "US-CAND-20261213-BW-SPRINGFIELD-374"
+        ],
+        "updated_candidates": [
+          "US-CAND-20261122-AL-PIPELINE",
+          "US-CAND-20261210-BW-ROCKYMOUNT-951",
+          "US-CAND-20261211-BW-DETROIT-340",
+          "US-CAND-20261212-LA-OPTIMUM"
+        ],
+        "coverage": "NC",
+        "publication_status": "not released",
+        "baseline_cutoff": "2026-12-14T08:11:29-05:00"
       },
-      "region_coverage": {
-        "Northeast": "partial Bandwidth Rochester/Providence; regional search",
-        "Southeast": "partial Frederick, Florida/regional transport searches",
-        "Midwest": "partial Allstate national/IL, Dayton, DTE, CSP search",
-        "South/Central": "partial SNG listing and regional search",
-        "West": "partial Pacific Surfliner and broad regional search; AK/HI insufficient",
-        "National/multiregion": "partial SEC, cloud, HHS, FAA, telecom",
-        "Territories": "partial WAPA, GPA, CUC; Puerto Rico and American Samoa not independently covered"
+      "afternoon_exception_20261215": {
+        "checkpoint": "2026-12-15T18:07:19.597Z",
+        "new_candidates": [
+          "US-CAND-20261211-VA-LEESBURG-WATER",
+          "US-CAND-20261210-FL-G20-READINESS",
+          "US-CAND-20261214-BW-DAYTON-328",
+          "US-CAND-20261215-BW-PROVIDENCE-130",
+          "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+          "US-CAND-20261214-MS365-MO1591835",
+          "US-CAND-20261215-MI-ELECTRIC-TRACKER"
+        ],
+        "updated_candidates": [
+          "US-CAND-20261210-BW-ROCKYMOUNT-951",
+          "US-CAND-20261110-DONORPERFECT-CYBER",
+          "US-CAND-20261202-GU-GPA-LOADSHED",
+          "US-CAND-20261118-VI-STT-STJ"
+        ],
+        "coverage": "NC",
+        "baseline_cutoff": "2026-12-15T08:42:07-05:00",
+        "publication_status": "Dec15 not released; Dec14 public"
       },
-      "revised": [
-        "US-CAND-20261123-ALLSTATE",
-        "US-CAND-20261118-VI-STT-STJ",
-        "US-CAND-20261214-BW-DAYTON-328",
-        "US-CAND-20261215-BW-PROVIDENCE-130",
-        "US-CAND-20261215-MI-ELECTRIC-TRACKER"
-      ],
-      "added": [
-        "US-CAND-20261215-BW-ROCHESTER-974",
-        "US-CAND-20261215-BW-FREDERICK-240"
-      ],
-      "qualified_new": [],
-      "historical_discoveries": "Allstate material historical correction (Dec15 primary disclosure); two resolved nonadditive telecom notices first dated Dec15; no new qualifying additive incident certified.",
-      "release": "withheld; public Dec14, Dec15/16 not published; map page5 visible real basemap but late US26-0181 omitted as labeled, full certification open; no release action",
-      "source_urls": [
-        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
-        "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
-        "https://www.allstate.com/serviceupdate",
-        "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
-        "https://bandwidth.statuspage.io/",
-        "https://redskytechnologies.statuspage.io/",
-        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-        "https://www.phmsa.dot.gov/newsroom",
-        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
-        "https://www.cisa.gov/news-events/cybersecurity-advisories",
-        "https://www.fema.gov/disaster/declarations",
-        "https://www.news.uscg.mil/Press-Releases/",
-        "https://www.brightline.com/service-alerts",
-        "https://www.fly.faa.gov/adv/adv_spt",
-        "https://status.stripe.com/",
-        "https://health.aws.amazon.com/health/status",
-        "https://status.donorperfect.com/",
-        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
-        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
-        "https://www.fsis.usda.gov/recalls",
-        "https://cucgov.org/news-and-events/",
-        "https://www.guampowerauthority.com/news-and-media"
-      ]
-    },
-    "afternoon_exception_20261217": {
-      "date": "2026-12-17",
-      "cutoff": "2026-12-17T18:06:00.991Z",
-      "scope": "Afternoon 72-hour operator notices and seven-day retrospective category and named-source review; bounded, incomplete",
-      "window_start": "2026-10-19",
-      "window_end": "2026-12-17",
-      "discovery_interval": {
-        "start": "2026-12-17T13:01:41-05:00",
-        "end": "2026-12-17T18:06:00.991Z",
-        "individual_retrieval_times": null
+      "afternoon_exception_20261216": {
+        "date": "2026-12-16",
+        "cutoff": "2026-12-16T17:59:29.988Z",
+        "scope": "Afternoon exception review: 72-hour and seven-day retrospective search attempted; category and named operators; NC, no exhaustive claim.",
+        "window_start": "2026-10-18",
+        "window_end": "2026-12-16",
+        "discovery_interval": {
+          "start": "2026-12-16T12:57:36-05:00",
+          "end": "2026-12-16T17:59:29.988Z",
+          "individual_retrieval_times": null
+        },
+        "morning_cutoff": "2026-12-16T08:52:42-05:00",
+        "prior_public": "2026-12-14, 147 provisional incidents; homepage, manifest and full 114-page PDF reopened",
+        "private_comparison": "Dec16 120-page PDF retrieved, confirms 154 records and Allstate D2/NR; R3 metadata 156, native R3 register not recovered by Drive search; do not certify updated totals.",
+        "coverage": "NC",
+        "sector_coverage": {
+          "10": {
+            "status": "NC",
+            "detail": "partial HHS PHE index, Beebe primary search; hospital coverage incomplete"
+          },
+          "11": {
+            "status": "NC",
+            "detail": "partial industrial retrospective search; CSP prior notice, no full facility coverage"
+          },
+          "12": {
+            "status": "NC",
+            "detail": "FSIS inaccessible; other food/agriculture sources not adequately assessed"
+          },
+          "13": {
+            "status": "NC",
+            "detail": "partial PHMSA newsroom; NRC National Response Center release data not retrieved"
+          },
+          "14": {
+            "status": "NC",
+            "detail": "broad search only; insufficient facility coverage"
+          },
+          "15": {
+            "status": "NC",
+            "detail": "broad emergency/closure search; local agencies incomplete"
+          },
+          "16": {
+            "status": "NC",
+            "detail": "broad protective-action search; FEMA inaccessible; jurisdictions incomplete"
+          },
+          "17": {
+            "status": "NC",
+            "detail": "not independently assessed"
+          },
+          "18": {
+            "status": "NC",
+            "detail": "partial aggregate discrepancy screening"
+          },
+          "01": {
+            "status": "NC",
+            "detail": "partial: SNG notices, WAPA, GPA index, DTE secondary; PHMSA newsroom not case-level"
+          },
+          "02": {
+            "status": "NC",
+            "detail": "partial: CUC index, regional searches; no comprehensive utilities"
+          },
+          "03": {
+            "status": "NC",
+            "detail": "NRC nuclear event page inaccessible; NC"
+          },
+          "04": {
+            "status": "NC",
+            "detail": "partial: direct Bandwidth and RedSky status history; other carriers incomplete"
+          },
+          "05": {
+            "status": "NC",
+            "detail": "partial: DonorPerfect status; AWS unreadable, CISA inaccessible"
+          },
+          "06": {
+            "status": "NC",
+            "detail": "partial: Allstate SEC and issuer; Stripe loading only"
+          },
+          "07": {
+            "status": "NC",
+            "detail": "partial FAA operations advisory; no complete history or materiality assessment"
+          },
+          "08": {
+            "status": "NC",
+            "detail": "USCG inaccessible; NC"
+          },
+          "09": {
+            "status": "NC",
+            "detail": "partial Pacific Surfliner; Brightline inaccessible; rail/road search incomplete"
+          }
+        },
+        "region_coverage": {
+          "Northeast": "partial Bandwidth Rochester/Providence; regional search",
+          "Southeast": "partial Frederick, Florida/regional transport searches",
+          "Midwest": "partial Allstate national/IL, Dayton, DTE, CSP search",
+          "South/Central": "partial SNG listing and regional search",
+          "West": "partial Pacific Surfliner and broad regional search; AK/HI insufficient",
+          "National/multiregion": "partial SEC, cloud, HHS, FAA, telecom",
+          "Territories": "partial WAPA, GPA, CUC; Puerto Rico and American Samoa not independently covered"
+        },
+        "revised": [
+          "US-CAND-20261123-ALLSTATE",
+          "US-CAND-20261118-VI-STT-STJ",
+          "US-CAND-20261214-BW-DAYTON-328",
+          "US-CAND-20261215-BW-PROVIDENCE-130",
+          "US-CAND-20261215-MI-ELECTRIC-TRACKER"
+        ],
+        "added": [
+          "US-CAND-20261215-BW-ROCHESTER-974",
+          "US-CAND-20261215-BW-FREDERICK-240"
+        ],
+        "qualified_new": [],
+        "historical_discoveries": "Allstate material historical correction (Dec15 primary disclosure); two resolved nonadditive telecom notices first dated Dec15; no new qualifying additive incident certified.",
+        "release": "withheld; public Dec14, Dec15/16 not published; map page5 visible real basemap but late US26-0181 omitted as labeled, full certification open; no release action",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+          "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+          "https://www.allstate.com/serviceupdate",
+          "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
+          "https://bandwidth.statuspage.io/",
+          "https://redskytechnologies.statuspage.io/",
+          "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+          "https://www.phmsa.dot.gov/newsroom",
+          "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+          "https://www.cisa.gov/news-events/cybersecurity-advisories",
+          "https://www.fema.gov/disaster/declarations",
+          "https://www.news.uscg.mil/Press-Releases/",
+          "https://www.brightline.com/service-alerts",
+          "https://www.fly.faa.gov/adv/adv_spt",
+          "https://status.stripe.com/",
+          "https://health.aws.amazon.com/health/status",
+          "https://status.donorperfect.com/",
+          "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+          "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+          "https://www.fsis.usda.gov/recalls",
+          "https://cucgov.org/news-and-events/",
+          "https://www.guampowerauthority.com/news-and-media"
+        ]
       },
-      "morning_cutoff": "2026-12-17T08:46:07-05:00",
-      "supplement_cutoff": "2026-12-17T09:12:36-05:00",
-      "prior_public": "Dec14 public homepage and manifest agree, 114-page full PDF retrieved; 147 provisional incidents",
-      "private_comparison": "Actual Dec17 R4 full PDF recovered, 121 pages per title/footer, 157 provisional incidents; targeted duplicate search, not full historical recertification",
-      "coverage": "NC",
-      "sector_coverage": {
-        "10": {
-          "status": "NC",
-          "detail": "HHS ASPR declarations and hospital category search; hospital direct histories not reviewed"
+      "afternoon_exception_20261217": {
+        "date": "2026-12-17",
+        "cutoff": "2026-12-17T18:06:00.991Z",
+        "scope": "Afternoon 72-hour operator notices and seven-day retrospective category and named-source review; bounded, incomplete",
+        "window_start": "2026-10-19",
+        "window_end": "2026-12-17",
+        "discovery_interval": {
+          "start": "2026-12-17T13:01:41-05:00",
+          "end": "2026-12-17T18:06:00.991Z",
+          "individual_retrieval_times": null
         },
-        "11": {
-          "status": "NC",
-          "detail": "Industrial category search and Channelview reporting; production losses unverified"
+        "morning_cutoff": "2026-12-17T08:46:07-05:00",
+        "supplement_cutoff": "2026-12-17T09:12:36-05:00",
+        "prior_public": "Dec14 public homepage and manifest agree, 114-page full PDF retrieved; 147 provisional incidents",
+        "private_comparison": "Actual Dec17 R4 full PDF recovered, 121 pages per title/footer, 157 provisional incidents; targeted duplicate search, not full historical recertification",
+        "coverage": "NC",
+        "sector_coverage": {
+          "10": {
+            "status": "NC",
+            "detail": "HHS ASPR declarations and hospital category search; hospital direct histories not reviewed"
+          },
+          "11": {
+            "status": "NC",
+            "detail": "Industrial category search and Channelview reporting; production losses unverified"
+          },
+          "12": {
+            "status": "NC",
+            "detail": "FSIS inaccessible, no independent agriculture collection"
+          },
+          "13": {
+            "status": "NC",
+            "detail": "PHMSA listing, Channelview company-quoted report; NRC spill feed not retrieved"
+          },
+          "14": {
+            "status": "NC",
+            "detail": "Not independently assessed beyond broad searches"
+          },
+          "15": {
+            "status": "NC",
+            "detail": "Emergency category searches and Maryland reporting, jurisdictional coverage incomplete"
+          },
+          "16": {
+            "status": "NC",
+            "detail": "FEMA inaccessible; Harris County restrictions via reports, incomplete declarations"
+          },
+          "17": {
+            "status": "NC",
+            "detail": "Not independently assessed"
+          },
+          "18": {
+            "status": "NC",
+            "detail": "Partial weather aggregate and shared-parent reconciliation"
+          },
+          "01": {
+            "status": "NC",
+            "detail": "SNG primary notices, NH/Maine local, Midwest tracker, PHMSA index; direct utility and case-level gap"
+          },
+          "02": {
+            "status": "NC",
+            "detail": "WAPA Tier1, CUC index, broad water searches and Puerto Rico aggregator; local utilities incomplete"
+          },
+          "03": {
+            "status": "NC",
+            "detail": "NRC nuclear event page inaccessible; National Response Center case feed not reviewed"
+          },
+          "04": {
+            "status": "NC",
+            "detail": "RedSky and Bandwidth histories, third party mirror; broader carriers incomplete"
+          },
+          "05": {
+            "status": "NC",
+            "detail": "DonorPerfect primary, AWS current status; CISA inaccessible, US cloud history incomplete"
+          },
+          "06": {
+            "status": "NC",
+            "detail": "Stripe loading shell; category search only, insufficient payment history"
+          },
+          "07": {
+            "status": "NC",
+            "detail": "FAA current plan, no full retrospective advisory or actual delay impact"
+          },
+          "08": {
+            "status": "NC",
+            "detail": "USCG inaccessible; port/operator coverage inadequate"
+          },
+          "09": {
+            "status": "NC",
+            "detail": "Pacific Surfliner current advisory; Brightline inaccessible; rail and road coverage incomplete"
+          }
         },
-        "12": {
-          "status": "NC",
-          "detail": "FSIS inaccessible, no independent agriculture collection"
+        "region_coverage": {
+          "Northeast": "NH/Maine source recovery, Maryland related readiness already in queue; partial",
+          "Southeast": "category search, FAA Florida notices, SNG MS; local emergency coverage incomplete",
+          "Midwest": "regional electricity trackers, category search; local primary coverage incomplete",
+          "South/Central": "Channelview and SNG, Bandwidth; incomplete",
+          "West": "Pacific Surfliner, regional category search; AK/HI inadequate",
+          "National/multiregion": "AWS, DonorPerfect, RedSky/Bandwidth, HHS/FAA, agency attempts; incomplete",
+          "Territories": "WAPA, CUC/GPA index, Puerto Rico aggregator; American Samoa not independently assessed"
         },
-        "13": {
-          "status": "NC",
-          "detail": "PHMSA listing, Channelview company-quoted report; NRC spill feed not retrieved"
-        },
-        "14": {
-          "status": "NC",
-          "detail": "Not independently assessed beyond broad searches"
-        },
-        "15": {
-          "status": "NC",
-          "detail": "Emergency category searches and Maryland reporting, jurisdictional coverage incomplete"
-        },
-        "16": {
-          "status": "NC",
-          "detail": "FEMA inaccessible; Harris County restrictions via reports, incomplete declarations"
-        },
-        "17": {
-          "status": "NC",
-          "detail": "Not independently assessed"
-        },
-        "18": {
-          "status": "NC",
-          "detail": "Partial weather aggregate and shared-parent reconciliation"
-        },
-        "01": {
-          "status": "NC",
-          "detail": "SNG primary notices, NH/Maine local, Midwest tracker, PHMSA index; direct utility and case-level gap"
-        },
-        "02": {
-          "status": "NC",
-          "detail": "WAPA Tier1, CUC index, broad water searches and Puerto Rico aggregator; local utilities incomplete"
-        },
-        "03": {
-          "status": "NC",
-          "detail": "NRC nuclear event page inaccessible; National Response Center case feed not reviewed"
-        },
-        "04": {
-          "status": "NC",
-          "detail": "RedSky and Bandwidth histories, third party mirror; broader carriers incomplete"
-        },
-        "05": {
-          "status": "NC",
-          "detail": "DonorPerfect primary, AWS current status; CISA inaccessible, US cloud history incomplete"
-        },
-        "06": {
-          "status": "NC",
-          "detail": "Stripe loading shell; category search only, insufficient payment history"
-        },
-        "07": {
-          "status": "NC",
-          "detail": "FAA current plan, no full retrospective advisory or actual delay impact"
-        },
-        "08": {
-          "status": "NC",
-          "detail": "USCG inaccessible; port/operator coverage inadequate"
-        },
-        "09": {
-          "status": "NC",
-          "detail": "Pacific Surfliner current advisory; Brightline inaccessible; rail and road coverage incomplete"
-        }
-      },
-      "region_coverage": {
-        "Northeast": "NH/Maine source recovery, Maryland related readiness already in queue; partial",
-        "Southeast": "category search, FAA Florida notices, SNG MS; local emergency coverage incomplete",
-        "Midwest": "regional electricity trackers, category search; local primary coverage incomplete",
-        "South/Central": "Channelview and SNG, Bandwidth; incomplete",
-        "West": "Pacific Surfliner, regional category search; AK/HI inadequate",
-        "National/multiregion": "AWS, DonorPerfect, RedSky/Bandwidth, HHS/FAA, agency attempts; incomplete",
-        "Territories": "WAPA, CUC/GPA index, Puerto Rico aggregator; American Samoa not independently assessed"
-      },
-      "added": [
-        "US-CAND-20261216-TX-LYB-CHANNELVIEW",
-        "US-CAND-20261103-VI-FREDERIKSTED-WATER",
-        "US-CAND-20261216-ME-STORM-POWER"
-      ],
-      "qualified_new": [
-        "US-CAND-20261216-TX-LYB-CHANNELVIEW",
-        "US-CAND-20261103-VI-FREDERIKSTED-WATER"
-      ],
-      "revised": [
-        "US-CAND-20261216-NH-POWER",
-        "US-CAND-20261110-DONORPERFECT-CYBER",
-        "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
-        "US-CAND-20261216-BW-WICHITA-FALLS"
-      ],
-      "historical_discoveries": "Channelview Dec16, Frederiksted Nov3 disclosed Dec16, Maine Dec16 held nonadditive pending storm parent reconciliation; NH and DonorPerfect post-cutoff updates",
-      "source_urls": [
-        "https://www.reuters.com/business/energy/fire-breaks-out-lyondellbasell-channelview-texas-facility-north-plant-2026-12-16/",
-        "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/",
-        "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern",
-        "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
-        "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
-        "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
-        "https://status.donorperfect.com/",
-        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746",
-        "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712758",
-        "https://bandwidth.statuspage.io/",
-        "https://pingoru.io/providers/bandwidth/outage-history",
-        "https://redskytechnologies.statuspage.io/history",
-        "https://www.phmsa.dot.gov/newsroom",
-        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
-        "https://www.cisa.gov/news-events/cybersecurity-advisories",
-        "https://www.fema.gov/disaster/declarations",
-        "https://www.news.uscg.mil/Press-Releases/",
-        "https://status.stripe.com/",
-        "https://www.gobrightline.com/train-status",
-        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
-        "https://health.aws.amazon.com/health/status",
-        "https://www.fly.faa.gov/adv/adv_spt",
-        "https://www.guampowerauthority.com/news-and-media",
-        "https://cucgov.org/advisories/",
-        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
-        "https://www.fsis.usda.gov/recalls",
-        "https://luz.pr/en/",
-        "https://outage-pro.com/outages/region/great-lakes",
-        "https://outage-pro.com/outages/region/midwest"
-      ],
-      "release": "withheld; Dec15–17 unpublished; map page5 of Dec14 visually inspected actual basemap with labels, boundaries, scale, legend, attribution and noted US26-0181 omission; private R4 map not independently rendered or certified; no release action"
+        "added": [
+          "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+          "US-CAND-20261103-VI-FREDERIKSTED-WATER",
+          "US-CAND-20261216-ME-STORM-POWER"
+        ],
+        "qualified_new": [
+          "US-CAND-20261216-TX-LYB-CHANNELVIEW",
+          "US-CAND-20261103-VI-FREDERIKSTED-WATER"
+        ],
+        "revised": [
+          "US-CAND-20261216-NH-POWER",
+          "US-CAND-20261110-DONORPERFECT-CYBER",
+          "US-CAND-20261214-MS-SNG-GWINVILLE-712746",
+          "US-CAND-20261216-BW-WICHITA-FALLS"
+        ],
+        "historical_discoveries": "Channelview Dec16, Frederiksted Nov3 disclosed Dec16, Maine Dec16 held nonadditive pending storm parent reconciliation; NH and DonorPerfect post-cutoff updates",
+        "source_urls": [
+          "https://www.reuters.com/business/energy/fire-breaks-out-lyondellbasell-channelview-texas-facility-north-plant-2026-12-16/",
+          "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/",
+          "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+          "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/16/wapa-confirms-resolution-of-frederiksted-drinking-water-quality-concern",
+          "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
+          "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
+          "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
+          "https://status.donorperfect.com/",
+          "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+          "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712746",
+          "https://pipeline2.kindermorgan.com/Notices/NoticeDetail.aspx?code=SNG&notc_nbr=712758",
+          "https://bandwidth.statuspage.io/",
+          "https://pingoru.io/providers/bandwidth/outage-history",
+          "https://redskytechnologies.statuspage.io/history",
+          "https://www.phmsa.dot.gov/newsroom",
+          "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+          "https://www.cisa.gov/news-events/cybersecurity-advisories",
+          "https://www.fema.gov/disaster/declarations",
+          "https://www.news.uscg.mil/Press-Releases/",
+          "https://status.stripe.com/",
+          "https://www.gobrightline.com/train-status",
+          "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+          "https://health.aws.amazon.com/health/status",
+          "https://www.fly.faa.gov/adv/adv_spt",
+          "https://www.guampowerauthority.com/news-and-media",
+          "https://cucgov.org/advisories/",
+          "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+          "https://www.fsis.usda.gov/recalls",
+          "https://luz.pr/en/",
+          "https://outage-pro.com/outages/region/great-lakes",
+          "https://outage-pro.com/outages/region/midwest"
+        ],
+        "release": "withheld; Dec15–17 unpublished; map page5 of Dec14 visually inspected actual basemap with labels, boundaries, scale, legend, attribution and noted US26-0181 omission; private R4 map not independently rendered or certified; no release action"
+      }
     }
   },
   "latest_release": {
-    "issue_date": "2026-12-14",
-    "verified_at": "2026-12-14",
-    "publication_commit": "b2aa0a01e9a8409f4839c2834e12a5df619fa162",
-    "public_verification_run": 49403180254,
-    "incident_count": 147,
+    "date": "2026-12-17",
+    "issue_date": "2026-12-17",
+    "verified_at": "2026-12-17T18:40:01Z",
+    "publication_commit": "a0f21187046ccaf20ff0b337aa64bbeaa7beb1fd",
+    "public_verification_run": 50128659400,
+    "incident_count": 159,
     "source_coverage": "NC",
-    "pdf_sha256": "17c78a24c686b80f73ab78ad6a690d8795d883fdcdfabded0036ffc0b2350dc7",
-    "note": "Dec 14 late source-bounded release verified by public verification job; prior date-specific verification metadata superseded. Format certification remains incomplete.",
-    "date": "2026-12-14",
-    "status": "published-review; not full V2 format certified",
-    "pages": 114
+    "pdf_sha256": "e1d417266eeee45916ca96522adbf5770ab15ff3a9333a59bc507c1f0f581cca",
+    "pages": 123,
+    "status": "published-review",
+    "note": "R4 with afternoon supplement. Public checksum verified. Historical source access incomplete."
   },
   "dec15_checkpoint": {
     "date": "2026-12-15",
@@ -13281,21 +13322,21 @@
   },
   "dec17_checkpoint": {
     "date": "2026-12-17",
-    "status": "QA_PENDING",
-    "prior": 156,
-    "current": 157,
-    "dated": 147,
+    "status": "published-review",
+    "prior": 157,
+    "current": 159,
+    "dated": 149,
     "overlap": 10,
     "classes": {
       "H1": 23,
       "H2": 33,
-      "D1": 57,
-      "D2": 44
+      "D1": 58,
+      "D2": 45
     },
     "severity": {
       "S5": 1,
       "S4": 33,
-      "S3": 100,
+      "S3": 102,
       "S2": 20,
       "S1": 1,
       "NR": 2
@@ -13304,6 +13345,6 @@
     "strategic": 5,
     "date_limited": 12,
     "coverage": "NC",
-    "note": "R4 late supplement included US26-0191 in same-day structured record and synchronized private Word/PDF/derivatives; final visual and source certification incomplete; not public."
+    "note": "US26-0192 and US26-0193 added. US26-0191 D1/11 includes Maine as a regional reference. 123 pages publicly verified."
   }
 }
