@@ -1,0 +1,14 @@
+{
+  "edition_date": "2026-12-17",
+  "revision": "R2B document recovery on frozen R2",
+  "recorded_at": "2026-12-17T18:47:41Z",
+  "snapshot_sha256": "2cce7b8ef44d119f02f80480aaf76920a0248c9a4ce4798b31e6850d6b785bfb",
+  "status": "blocked",
+  "publication_verified": false,
+  "public_release_attempted": false,
+  "private_artifacts_preserved": true,
+  "full_pdf_sha256": "7529725755835b1c286ba58e0cfd5d2fcc781a78c133937d89759472aad26b3b",
+  "changes": "Removed production notes and clarified historical accounts. Redrew the map with separate Black Sea label and Crimea hatch. Checked six land points by containment, one sea point offshore, and inspected rendered full page 5.",
+  "screen": "All 518 prior identities retained. All 538 IDs in full PDF. 201 incident, 36 readiness, 132 strategic, 169 nonadditive. Normalized paragraph checks, pagination, internal bounds, empty body and edge screening across 231+11+11 pages. Three external URL escaping differences to review. Automated checks do not constitute visual approval.",
+  "remaining": "Complete readable review and remaining editorial, mandatory, source, map, navigation and derivative checks. Run hash-bound gate before delayed release. No change to ready pointer or public manifest."
+}
