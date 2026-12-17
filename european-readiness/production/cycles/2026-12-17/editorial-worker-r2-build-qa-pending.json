@@ -1,0 +1,72 @@
+{
+  "edition_date": "2026-12-17",
+  "revision": "r2",
+  "recorded_at": "2026-12-17T09:45:13+00:00",
+  "status": "blocked",
+  "stage": "artifact_quality_gate",
+  "snapshot_path": "european-readiness/production/research/2026-12-17/r2/snapshot.json",
+  "snapshot_sha256": "2cce7b8ef44d119f02f80480aaf76920a0248c9a4ce4798b31e6850d6b785bfb",
+  "dataset_sha256": "3813c0cbe2f191b3b272496db833d3ebe8cfd9065d33a2cf488a818a93f8cf24",
+  "research_cutoff": "2026-12-17T04:13:16.606570-05:00",
+  "candidate_pointer": "european-readiness/production/candidates/2026-12-17.json",
+  "candidate_pointer_preserved": true,
+  "scheduled_freeze_status": "not yet due at time of gate",
+  "snapshot_integrity_passed": true,
+  "collection_mode": "limited-collection",
+  "research_exception_disposition": "Recovered R2 resolved R1 material exception dispositions and deferred nonmaterial leads; no change to accepted cutoff or snapshot in this run.",
+  "native_register": {
+    "previous_identities": 518,
+    "preserved_previous_identities": 518,
+    "total_identities": 538,
+    "incident": 201,
+    "readiness": 36,
+    "strategic": 132,
+    "additive": 369,
+    "nonadditive": 169
+  },
+  "build": {
+    "status": "working artifacts generated; not final",
+    "renderer": "LibreOffice 25.2.3.2",
+    "full_pdf_pages": 231,
+    "abbreviated_pdf_pages": 11,
+    "linkedin_pdf_pages": 11,
+    "all_pages_rendered": 253,
+    "eligible_headings_match_register": 369,
+    "all_ids_in_pdf": 538,
+    "independent_matrix_cells_match": 168,
+    "original_cover_and_styles_match_prior_validated_master": true,
+    "continuous_pagination": true,
+    "pdf_internal_destination_check": "no out-of-range internal destinations",
+    "artifact_sha256": {
+      "master_docx": "9a000a561b1f15f81178a59b63e3b4caf94593bd6318c5b7825774d40ff1dff8",
+      "pdf": "206f573e01cc2317786122593886b84ea338e68853cfeb61cd658468bd873541",
+      "abbreviated_docx": "2403145675ea6c1b89b126e34275a281b5dcc30fc7ab3be39e6316fc194f5833",
+      "abbreviated_pdf": "ccc71d6b09cc20a0f468eb1c9964bf8c3ffb6590cf42983f7b7e32ecf3e274ae",
+      "linkedin_docx": "fe3897262707a97bc59f2db3ba0ddc23e128583a4bba4bef6ed8640af1e3f331",
+      "linkedin_pdf": "57af57721fd0c2a43a751d658d1a9291e3244136bcc591a9b9736d7a0b1965e2"
+    }
+  },
+  "gate": {
+    "executed": true,
+    "repository_script_git_blob_sha": "d79aa3ff1bd8ec4c184302a5a6bc451d49a13f92",
+    "release_approved": false,
+    "qa_sha256": "313aa9097c2894f6f43ba66da247012fca79a862bc160b52d1b7031f00830e72",
+    "errors": [
+      "Mandatory QA check not passed: editorial_evidence",
+      "Mandatory QA check not passed: mandatory_content",
+      "Mandatory QA check not passed: word_pdf_parity",
+      "Mandatory QA check not passed: full_page_visual",
+      "Mandatory QA check not passed: map_certification",
+      "Mandatory QA check not passed: links_navigation",
+      "Mandatory QA check not passed: derivative_parity",
+      "Readable-size visual inspection is incomplete: pdf",
+      "Readable-size visual inspection is incomplete: abbreviated"
+    ]
+  },
+  "recovery": "All pages rendered at 144 dpi. Readable-size review of selected full pages, not all pages. Geographic map corrected with actual Crimea polygon, source and geographic certification still pending. Private working Word and derivatives and hash-bound gate/evidence persisted; private locations omitted. Resume the failed QA stage on exact R2 artifacts, not a new research cycle. No approved package, ready-pointer update, publication or email.",
+  "public_verification": "not_performed",
+  "previous_verified_edition": "2026-12-14",
+  "prior_canonical_preserved": true,
+  "private_working_docx_storage_verified": true,
+  "private_pdf_not_uploaded_to_drive": true
+}
