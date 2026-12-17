@@ -78,6 +78,14 @@
       "primary_blocker": "unresolved material editorial exceptions; Word/PDF generation and QA incomplete; no approved package",
       "secondary_blocker": "candidate not submitted; stale December 14 ready pointer; checkpoint execution timing discrepancy",
       "last_verified_public_edition": "2026-12-14"
+    },
+    "2026-12-17": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-17/monitor-deadline-observation.json",
+      "primary_blocker": "R2 working documents generated; mandatory final artifact QA and approved release package missing",
+      "secondary_blocker": "accepted candidate exists but frozen pointer absent; no same-date checkpoint or automatic release runs visible; stale December 14 ready pointer",
+      "last_verified_public_edition": "2026-12-14"
     }
   }
 }
