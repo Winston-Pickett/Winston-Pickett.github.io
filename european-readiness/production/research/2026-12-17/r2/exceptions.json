@@ -1,0 +1,58 @@
+[
+  {
+    "evidence": [
+      "https://www.munichre.com/en/company/media-relations/statements.munichreamerica.munichreamerica.html",
+      "https://therecord.media/munich-re-cyber-insurance-offline",
+      "https://www.fitchratings.com/research/insurance/munich-re-cyber-attack-impact-still-unclear-unlikely-to-affect-rating-15-12-2026",
+      "https://d17mj6xr9uykrr.cloudfront.net/news/munich-re-took-systems-offline-after-cyber-attacks/1460558.article",
+      "https://www.swissinfo.ch/eng/pharma-health/the-roche-group-hit-by-a-cyberattack/92486092",
+      "https://www.inside-it.ch/roche-untersucht-moeglichen-datenabfluss-20261204",
+      "https://www.lkz.de/%C3%BCberregionales/stuttgart-s%C3%BCdwest_artikel%2C-ermittler-bewahren-schwarzwaelder-firma-vor-cyber-erpressung-_arid%2C894035.html",
+      "https://www.it-daily.net/shortnews/cyber-erpressung-abgewendet"
+    ],
+    "id": "DEC17-CYBER-REMAINING",
+    "kind": "unsupported_material_claim",
+    "materiality": "material",
+    "resolution": "Munich Re material operational effect promoted with recovery counterevidence; Roche investigation disclosed nonadditively with supply-continuity counterevidence; St. Georgen historical event excluded. Remaining unknown individual impacts not asserted as verified; limited scope enumerated.",
+    "reviewer": "Editorial worker",
+    "status": "resolved"
+  },
+  {
+    "evidence": [
+      "https://m.aa.com.tr/en/turkiye/cargo-ship-reportedly-hit-by-drone-in-black-sea-drifts-off-turkiye-s-coast/4158376",
+      "https://news.maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+      "https://vtweb.vtprod.vesseltracker.com/en/news/vessels.html"
+    ],
+    "id": "DEC17-MARITIME-REMAINING",
+    "kind": "unsupported_material_claim",
+    "materiality": "material",
+    "resolution": "Separate named operating-effect records retained with explicit common-source and attribution limitations. Lider Ilyas authority-attributed crew evacuation and towing arrangements verified as reported, no complete restoration or broader shutdown inferred.",
+    "reviewer": "Editorial worker",
+    "status": "resolved"
+  },
+  {
+    "evidence": [
+      "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/",
+      "https://www.investing.com/news/world-news/more-than-20-injured-as-russian-strikes-batter-southeastern-ukraine-5091487",
+      "https://www.slovoidilo.ua/2026/12/17/novyna/bezpeka/zaporizhzhi-vnaslidok-vechirnix-atak-postrazhdaly-17-lyudej-sered-nyx-dytyna",
+      "https://grids.dtek.com/en/media-center/press/na-dnipropetrovschini-vorog-atakuvav-pyat-energoobektiv-ta-remontniy-avtomobil-dtek-dniprovski-elektrom/",
+      "https://www.ukrinform.ua/rubric-economy/4196061-grafiki-vidklucen-u-cetver-diatimut-u-bilsosti-oblastej.html"
+    ],
+    "id": "DEC17-UKR-NEW-EPISODES",
+    "kind": "unsupported_material_claim",
+    "materiality": "material",
+    "resolution": "Distinct December 16 Zaporizhzhia civilian safety incident added. DTEK regional damage corroborated within existing episode; planned restrictions and aggregate outage status kept as updates rather than unverified distinct attacks. Local coverage remains limited.",
+    "reviewer": "Editorial worker",
+    "status": "resolved"
+  },
+  {
+    "assessment": "Remaining Ryazan preliminary report and other unverified local leads have no established commercial impairment that changes the executive judgment. No verified impact, cause, or additive count asserted. Reassess if operator/authority confirms material disruption. Coverage remains incomplete.",
+    "disclosure": "Explicitly excluded from current additive population; no claim of no real-world events.",
+    "id": "DEC17-OPTIONAL-LEADS",
+    "kind": "supplementary_research",
+    "materiality": "not_material",
+    "next_action": "Review in next collection cycle or upon verified material change.",
+    "reviewer": "Editorial worker",
+    "status": "deferred"
+  }
+]

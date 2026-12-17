@@ -1,0 +1,24 @@
+{
+  "edition_date": "2026-12-17",
+  "revision": "r2",
+  "research_cutoff": "2026-12-17T09:13:16.606570+00:00",
+  "snapshot_path": "european-readiness/production/research/2026-12-17/r2/snapshot.json",
+  "snapshot_sha256": "2cce7b8ef44d119f02f80480aaf76920a0248c9a4ce4798b31e6850d6b785bfb",
+  "collection_mode": "limited-collection",
+  "integrity_passed": true,
+  "editorial_exceptions_resolved": true,
+  "candidate_submitted": true,
+  "release_status": "not_evaluated",
+  "word_pdf_generated": false,
+  "mandatory_release_gate": "not evaluated",
+  "public_verified": false,
+  "counts": {
+    "incident": 201,
+    "readiness": 36,
+    "strategic": 132,
+    "nonadditive": 169,
+    "identities": 538
+  },
+  "prior_revision_preserved": true,
+  "note": "Supplemental source review adjudicated known material leads; explicit limited coverage remains. Candidate only; no final publication approval."
+}

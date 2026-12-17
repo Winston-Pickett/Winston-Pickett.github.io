@@ -1,0 +1,30 @@
+{
+  "disclosures": [
+    {
+      "reason": "Bounded current review; direct retrieval repeatedly returned errors or stale snapshots; retained indexed original and corroborating reporting with qualifications.",
+      "scope": "European cyber incidents and third-party exposure",
+      "what_was_not_assessed": "Universal European cyber collection; exact initiating dates, final data/loss scope and complete recovery of named companies. Munich Re, Roche and St. Georgen leads dispositioned in R2. Other undiscovered cases are not counted."
+    },
+    {
+      "reason": "Trade and union-derived evidence supports provisional individually named operating effects; independent confirmation incomplete.",
+      "scope": "Black Sea maritime",
+      "what_was_not_assessed": "Independent precise onset, attribution and complete return-to-service certification for named vessels; authority-attributed Lider Ilyas recovery remains incomplete."
+    },
+    {
+      "reason": "Bounded current sweep; aggregate restriction notices are not incident counts.",
+      "scope": "Ukraine energy, rail and Europe-wide incident coverage",
+      "what_was_not_assessed": "Full local outage/event separation and restoration across Europe; other unconfirmed local strike or transport leads not counted. DTEK and Zaporizhzhia reviewed, aggregate restrictions not counted as distinct incidents."
+    },
+    {
+      "reason": "Danish official strategic statement indexed; comprehensive independent corroboration and full report retrieval incomplete.",
+      "scope": "Russia/NATO strategic and readiness posture",
+      "what_was_not_assessed": "Full country/capability collection across Finland, Norway, Baltics, Poland/Kaliningrad, Belarus and Black Sea; verified armor, staffed formations, logistics, aviation, naval and mobilization changes."
+    },
+    {
+      "reason": "Continuity and exact arithmetic audit completed; not universal factual certification.",
+      "scope": "Historical register",
+      "what_was_not_assessed": "Universal re-verification of historical external sources, legacy ancillary claims and NR severity."
+    }
+  ],
+  "status": "limited"
+}
