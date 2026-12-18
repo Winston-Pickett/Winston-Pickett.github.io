@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "status": "generated_qa_pending",
+  "snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "dataset_sha256": "5d233e898b9fc6914380b7176e1a35571e579adb40fcb4810fece770d6d12018",
+  "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "collection_mode": "limited-collection",
+  "public_scope": "dated_with_continuing_impacts",
+  "input_validation": {
+    "integrity_passed": true,
+    "release_status": "not_evaluated"
+  },
+  "counts": {
+    "incident": 191,
+    "readiness": 32,
+    "strategic": 128,
+    "dated_total": 351,
+    "historical_identities": 545,
+    "nonadditive": 194,
+    "continuing_impacts_outside_counts": 2
+  },
+  "reconciliation": {
+    "previous_identities_preserved": 538,
+    "matrix_body_cells_checked": 168,
+    "card_codes_and_source_sets": "matched",
+    "finding_text_comparisons_pending": 5
+  },
+  "artifact_sha256": {
+    "master_docx": "65aaf5f2086a130050a0184c87322b61b9d0e24de547af2acfdc66a36431a874",
+    "pdf": "3ef5904f88cee2cad6e465a225f7747298cc8561d8e464936ffbe93aaf0dd07d",
+    "abbreviated_docx": "5e3cb473acfe0b768a98507ebd14c3c662aa502a7314f5ba1222601e9fcd2e61",
+    "abbreviated_pdf": "edd3e60e3e892b030d34c41e8d3e0eb4b7eeb332ba953ee8d982270b691004fa",
+    "linkedin_docx": "7ca00caedeeac9f1f4b480143b1554c95b0f34e571002a5091ebe661d1e8cc8a",
+    "linkedin_pdf": "72039cba993789df2b4812f06befc8523b23efc2ddb2385b5bb0d843fd4dbb95"
+  },
+  "visual_progress": {
+    "full": {
+      "pages": 71,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "abbreviated": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        3
+      ]
+    },
+    "linkedin": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        3
+      ]
+    },
+    "range_semantics": "inclusive consecutive start/end; exact artifact hashes above; all other pages pending"
+  },
+  "qa_sha256": "e04b1a0b9a45a2738dc630e1733db8f3d39da5e6545380dd9c792d816ed722f0",
+  "gate_checked_at": "2026-12-18T09:41:34+00:00",
+  "release_approved": false,
+  "blockers": [
+    "editorial_evidence",
+    "mandatory_content",
+    "word_pdf_parity",
+    "full_page_visual",
+    "map_certification",
+    "links_navigation",
+    "derivative_parity"
+  ],
+  "private_checkpoint": {
+    "docx_artifacts": "verified owner-only storage, exact hashes",
+    "qa_evidence": "verified owner-only storage; no PDF uploaded",
+    "exact_pdf_archive": "separate private library upload returned AccessDeny; local export remains pending persistent archive"
+  },
+  "next_stage": "Resume outstanding reviews on exact hash-bound artifacts; if bytes change, recheck affected evidence. Preserve accepted cutoff; never replace prior published edition or freeze pointer.",
+  "public_verification": "not_performed_for_2026-12-18"
+}
