@@ -3,6 +3,7 @@ from copy import deepcopy
 from datetime import date, timedelta
 import io
 import json
+import re
 from pathlib import Path
 import sys
 import tempfile
@@ -22,6 +23,20 @@ HOME = (SOURCE_ROOT / 'european-readiness/index.html').read_text()
 PAGE = (SOURCE_ROOT / 'european-readiness/2026-12-04/index.html').read_text()
 OLD_ENTRY = next(entry for entry in json.loads((SOURCE_ROOT / 'european-readiness/editions.json').read_text())['editions']
                  if entry['date'] == '2026-12-04')
+
+
+# The synthetic manifest starts with December 4 alone. Keep the matching
+# archive row only, so newer live editions cannot outrank synthetic releases.
+def fixture_archive(match):
+    rows = re.findall(r'<tr.*?</tr>', match[2], re.S)
+    prior = [row for row in rows if 'datetime="2026-12-04"' in row]
+    if len(prior) != 1:
+        raise ValueError("Expected one December 4 seed row")
+    return match[1] + prior[0] + match[3]
+
+
+HOME = re.sub(r'(<table class="er-archive"[^>]*>.*?<tbody>)(.*?)(</tbody>)',
+              fixture_archive, HOME, count=1, flags=re.S)
 
 
 def write_json(path, data):
