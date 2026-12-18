@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "recorded_at": "2026-12-18T11:11:20.643329+00:00",
+  "status": "corrected_word_export_layout_review_complete_final_QA_pending",
+  "snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "dataset_sha256": "5d233e898b9fc6914380b7176e1a35571e579adb40fcb4810fece770d6d12018",
+  "public_scope": "dated_with_continuing_impacts",
+  "artifact_sha256": {
+    "master_docx": "0e3ac85dcad040a01e235045b5db80a599449a3a6c1677748c01c4f5a8b34d3c",
+    "pdf": "e47697bae4fe712c25d695008057019d990a14a506ea112a7aca1bcb170d815f",
+    "abbreviated_docx": "5e3cb473acfe0b768a98507ebd14c3c662aa502a7314f5ba1222601e9fcd2e61",
+    "abbreviated_pdf": "edd3e60e3e892b030d34c41e8d3e0eb4b7eeb332ba953ee8d982270b691004fa",
+    "linkedin_docx": "7ca00caedeeac9f1f4b480143b1554c95b0f34e571002a5091ebe661d1e8cc8a",
+    "linkedin_pdf": "72039cba993789df2b4812f06befc8523b23efc2ddb2385b5bb0d843fd4dbb95"
+  },
+  "qa_sha256": "0444b67860f3bef3177fc496d2abafe9bab48f74fe4b212c8be0dd35305c2b1e",
+  "visual_evidence_sha256": "a9a28752be3828edd25d1ecc4c5e0b6f9a0658a04aab23a1236f9c561ef3200b",
+  "private_checkpoint_sha256": "2be965a5f561d83bc09b7699057307fc0127ccbb82906257ec109c5127affa49",
+  "corrections": "Corrected internal editor language on incident card 152, temporal qualifier on strategic card 283 and internal revision label on card 286. No stable ID, coded field, classification, source link, count or accepted cutoff changed. Word-first reexport retained 71 pages. Only pages 40 and 61 differ; all 69 other full pages pixel/text-identical, link destination sets and bookmarks equal; both changed pages individually reinspected.",
+  "visual_progress": {
+    "full": {
+      "pages": 71,
+      "reviewed": [
+        1,
+        71
+      ]
+    },
+    "abbreviated": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "linkedin": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "scope": "Layout observations, not final independent Word/PDF inspection or substantive approval."
+  },
+  "private_storage": "Revised master and no-PDF evidence archive transfers explicitly rejected with BLOCKED_FILE_REFERENCE. Exact local checkpoint preserved; earlier private R1A versions intact.",
+  "release_approved": false,
+  "gate_status": "No fresh executable gate approval; direct repository retrieval from renderer runtime failed DNS and substantive checks remain unresolved.",
+  "blockers": [
+    "Adjudicate five finding-text differences, potentially inconsistent sector classifications, readiness dates/stages and stale operational status against native register and accepted evidence. Version any material data correction.",
+    "Complete mandatory content, source-link navigation, map certification, Word/PDF and derivative parity, independent final visual checks.",
+    "Transfer corrected private Word/evidence via supported reference; execute hash-bound gate; stage only when approved."
+  ],
+  "publication": "Not released. Previous December 17 R2C retained. No email or public artifact transfer."
+}
