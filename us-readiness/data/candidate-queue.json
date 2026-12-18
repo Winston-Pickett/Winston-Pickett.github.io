@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T19:28:27Z",
+  "updated_at": "2026-12-18",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1504,7 +1504,7 @@
       "decision": "Retain existing US26-0078, no additional count; update travel contingencies.",
       "review_status": "Operator current travel advisory opened; extension previously reported Dec 12 but not persisted.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-17T08:46:07-05:00",
+      "last_review": "2026-12-18 early morning Eastern",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1595,6 +1595,13 @@
           "review_time": "2026-12-05T08:34:25-05:00",
           "prior_status": "published",
           "review": "Operator advisory retains Dec 11 substitute-bus horizon, not verified recovery."
+        },
+        {
+          "review_date": "2026-12-18",
+          "note": "Dec 18 operator advisory checked: substitute buses continue Oct 17-Dec 21 north of Santa Barbara for track-circuit/signal issues. Current published service change supports continuing-impact retention; verify actual service before stand-down.",
+          "source_urls": [
+            "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+          ]
         }
       ],
       "source_urls": [
@@ -3350,7 +3357,7 @@
       "root_cause": "Officials quoted confirming malicious cyberattack; exact intrusion date and actor unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
+      "last_review": "2026-12-18 early morning Eastern",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "December 17 Revised 1. Earlier incident with continuing service impact. Recheck before carrying forward.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
@@ -3366,11 +3373,21 @@
           "review_time": "2026-12-04T15:17:07-05:00",
           "prior_status": "qualified_unpublished",
           "review": "GitHub Pages deployment ce2ab8f79ead7358b7e94c1ca4c3287a338db076 succeeded; independent HTTPS verification job 47416997638 retrieved and matched public homepage, dated edition, archive, manifest and PDF SHA-256. Source-bounded R4 publication; no broader claim certification."
+        },
+        {
+          "review_date": "2026-12-18",
+          "note": "Dec 15 local reporting quotes town notice requiring current estimated utility bills and in-person/mail/drop-box payments; electronic payments remain unavailable in latest evidence. No newer restoration confirmation retrieved. Current billing cycle supports provisional continuing-impact retention; recheck.",
+          "source_urls": [
+            "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
+          ]
         }
       ],
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "source_urls": [
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
+      ]
     },
     {
       "candidate_id": "US26-0098",
@@ -8824,12 +8841,14 @@
       "occurrence": "Partial restoration; customer transaction restrictions independently reported. No confirmed actor or exfiltration; issuer does not expect material corporate impact.",
       "source_urls": [
         "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
-        "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185"
+        "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185",
+        "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000163/endbonotice.htm",
+        "https://www.sec.gov/Archives/edgar/data/101199/000010119926000076/ufcs-20261211.htm"
       ],
       "first_public_source": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-16T08:52:42-05:00",
+      "last_review": "2026-12-18 early morning Eastern",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
@@ -8845,6 +8864,16 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/tm2631884d1_8k.htm",
           "date": "2026-12-15",
           "status": "opened"
+        }
+      ],
+      "review_history": [
+        {
+          "review_date": "2026-12-18",
+          "note": "Dec 17 SEC exhibits from Fidelity National Financial and United Fire confirm their retirement plan blackouts ended Dec 15. Update existing record recovery only; no new incident and no universal restoration assumed.",
+          "source_urls": [
+            "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000163/endbonotice.htm",
+            "https://www.sec.gov/Archives/edgar/data/101199/000010119926000076/ufcs-20261211.htm"
+          ]
         }
       ]
     },
@@ -9908,12 +9937,24 @@
       "first_public_source": "https://www.trustage.com/outage",
       "source_date": "2026-07-11",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-15T13:42:07Z",
+      "last_review": "2026-12-18 early morning Eastern",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
       "decision": "December 17 Revised 1. Earlier incident with continuing service impact. Recheck before carrying forward.",
       "pre_release_decision_20261217": "H1/S4; preserve stable ID, no foreign attribution established.",
-      "publication_ref": "/us-readiness/2026-12-17/"
+      "publication_ref": "/us-readiness/2026-12-17/",
+      "review_history": [
+        {
+          "review_date": "2026-12-18",
+          "note": "Dec 18 operator page displays Dec 15 update confirming delayed decisions, servicing and substantial claims backlog; payments and same-day eligible life claim processing partially restored. Retain as older current effect; quantify actual outstanding transactions.",
+          "source_urls": [
+            "https://www.trustage.com/outage"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.trustage.com/outage"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261214-DOE-TVA-CUMBERLAND",
@@ -10686,12 +10727,14 @@
       "status": "published",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
-      "last_review": "2026-12-17T18:06:00.991Z",
+      "last_review": "2026-12-18 early morning Eastern",
       "source_urls": [
         "https://theoutagedesk.com/storms/new-hampshire-2026-12-16/",
         "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
         "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
-        "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather"
+        "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
+        "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
       ],
       "first_public_source": "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
       "decision": "Published as US26-0191 on December 17, 2026. Regional weather evidence supports D1/S4. Maine included in same parent, counts not summed.",
@@ -10725,7 +10768,17 @@
       "review_status": "Post-cutoff restoration evidence; no new onset. Direct primary confirmation still outstanding.",
       "pre_release_decision_20261217": "Retain US26-0191; recommend provisional D1/mechanism 11 subject to production evidence adjudication; S4 unchanged. Keep source-specific counts and reconcile adjacent Maine storm footprint before counting separately.",
       "proposed_incident_id": "US26-0191",
-      "publication_ref": "/us-readiness/2026-12-17/"
+      "publication_ref": "/us-readiness/2026-12-17/",
+      "review_history": [
+        {
+          "review_date": "2026-12-18",
+          "note": "Dec 17 primary CMP statement confirms wet snow and winds, >32,000 restorations overnight; local WMTW at 4:45 p.m. reported ~22,000 CMP accounts still out, not combined with NH or Versant. Existing D1/S4 parent; final restoration unverified.",
+          "source_urls": [
+            "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+            "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
+          ]
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261216-TX-LYB-CHANNELVIEW",
@@ -10746,7 +10799,8 @@
       "source_urls": [
         "https://www.reuters.com/business/energy/fire-breaks-out-lyondellbasell-channelview-texas-facility-north-plant-2026-12-16/",
         "https://abc13.com/post/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-pasadena-officials-say-theres-no-immediate-threat/20169014/",
-        "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/"
+        "https://abc7.com/story/lyondellbasell-fire-heavy-smoke-seen-coming-channelview-facility-hcso-says-schools-closing-shelter-place/20169147/",
+        "https://www.readyharris.org/Newsroom/News-Releases/Ready-Harris-All-News-Releases/lyondellbasell-updated-media-statement-and-caer-message"
       ],
       "occurrence": "Company quoted by Reuters confirms fire extinguished Dec 16, no reported injuries or offsite air-quality impact; local reports confirm temporary school shelter restrictions lifted.",
       "root_cause": "Operational mishap reported by authorities; precise initiating cause unverified.",
@@ -10763,12 +10817,21 @@
         "end": "2026-12-17T18:06:00.991Z",
         "qualifier": "actual scan interval; individual first-retrieval instant not instrumented"
       },
-      "last_review": "2026-12-17T18:06:00.991Z",
+      "last_review": "2026-12-18 early morning Eastern",
       "malicious_evidence": "No malicious evidence established in reviewed sources.",
       "foreign_warfare_attribution": "not established",
       "pre_release_decision_20261217": "Include once in next reconciled master; verify production status and root cause.",
       "proposed_incident_id": "US26-0192",
-      "publication_ref": "/us-readiness/2026-12-17/"
+      "publication_ref": "/us-readiness/2026-12-17/",
+      "review_history": [
+        {
+          "review_date": "2026-12-18",
+          "note": "Dec 17 Harris County posted operator statement: affected unit must cool before safe inspection, ignition cause unresolved; no offsite impact in monitoring. D2 unchanged; production restart not confirmed.",
+          "source_urls": [
+            "https://www.readyharris.org/Newsroom/News-Releases/Ready-Harris-All-News-Releases/lyondellbasell-updated-media-statement-and-caer-message"
+          ]
+        }
+      ]
     },
     {
       "candidate_id": "US-CAND-20261103-VI-FREDERIKSTED-WATER",
@@ -10851,6 +10914,130 @@
       "malicious_evidence": "No malicious evidence established in reviewed sources.",
       "foreign_warfare_attribution": "not established",
       "publication_ref": "/us-readiness/2026-12-17/"
+    },
+    {
+      "first_discovery_date": "2026-12-18",
+      "first_discovery_time": null,
+      "last_review": "2026-12-18 early morning Eastern; exact individual retrieval time not instrumented",
+      "foreign_warfare_attribution": "not established",
+      "publication_ref": null,
+      "candidate_id": "US-CAND-20261216-KY-PAINTSVILLE-PAYMENTS",
+      "proposed_incident_id": "US26-0194",
+      "event_name": "Paintsville Utilities Commission cyber-related payment disruption",
+      "event_date_local": "December 16, 2026 documented service interruption; exact initiating date unknown",
+      "location": "Paintsville, Kentucky",
+      "region": "Southeast",
+      "primary_sector": "02",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S2",
+      "occurrence_evidence": "E3",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://wmdjfm.com/local-news/971401",
+        "https://dysruptionhub.com/incidents/?endDate=2026-12-18&operationalImpacts=11"
+      ],
+      "first_public_source": "https://wmdjfm.com/local-news/971401",
+      "first_public_report_timestamp": "December 17 local report; attributed commission statement December 16",
+      "occurrence": "Credit-card payments disrupted; essential water, wastewater and gas service reported continuing. Affected accounts and duration unverified.",
+      "root_cause": "Cybersecurity incident reported, exact mechanism/actor unresolved; no direct commission statement retrieved.",
+      "operational_status": "degraded as reported December 17; current recovery unverified",
+      "continuity_impact": "Finance verify alternative payment routes, reconcile receipts and avoid claiming utility supply interruption.",
+      "decision": "Provisional candidate for incident register; no duplicate title in prior queue or recovered Word register. Verify primary statement and materiality before release; no new December 18 onset claimed."
+    },
+    {
+      "first_discovery_date": "2026-12-18",
+      "first_discovery_time": null,
+      "last_review": "2026-12-18 early morning Eastern; exact individual retrieval time not instrumented",
+      "foreign_warfare_attribution": "not established",
+      "publication_ref": null,
+      "candidate_id": "US-CAND-20261118-METLIFE-GROUPBENEFITS",
+      "proposed_incident_id": "US26-0195",
+      "event_name": "MetLife U.S. Group Benefits portal security event and temporary outage",
+      "event_date_local": "2026-11-18",
+      "location": "National U.S. Group Benefits portals",
+      "region": "National",
+      "primary_sector": "06",
+      "primary_mechanism": "04",
+      "register_class": "incident",
+      "proposed_class": "H2",
+      "severity": "S2",
+      "occurrence_evidence": "E2",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm"
+      ],
+      "first_public_source": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm",
+      "first_public_report_timestamp": "December 15 SEC filing",
+      "occurrence": "Issuer identified November 18 security event, isolated systems for less than one day, confirms certain U.S. Group Benefits portal data exposed. No reported customer obligation failure or known misuse.",
+      "root_cause": "Security event; specific initiating mechanism or actor not established in filing.",
+      "operational_status": "portals operational and stable per December 15 filing; investigation open",
+      "continuity_impact": "Benefits administration, privacy and notification compliance; no material financial impact expected per issuer. No assumption of ongoing service outage.",
+      "decision": "Historical qualifying provisional candidate; no duplicate title in prior queue or recovered Word register. H2/S2 pending final classification; not new December 18 onset."
+    },
+    {
+      "first_discovery_date": "2026-12-18",
+      "first_discovery_time": null,
+      "last_review": "2026-12-18 early morning Eastern; exact individual retrieval time not instrumented",
+      "foreign_warfare_attribution": "not established",
+      "publication_ref": null,
+      "candidate_id": "US-CAND-20261216-OH-MORAINE-CYBER",
+      "event_name": "Moraine municipal cybersecurity investigation",
+      "event_date_local": "2026-12-16 reported",
+      "location": "Moraine, Ohio",
+      "region": "Midwest",
+      "primary_sector": "15",
+      "register_class": "context",
+      "status": "watch_only",
+      "source_urls": [
+        "https://www.whio.com/news/local/cybersecurity-incident-hits-city-moraine/LXFOSEEL5JF45DU7ITAIODLNN4/?outputType=amp",
+        "https://www.aol.com/articles/moraine-officials-investigate-cybersecurity-incident-230329000.html"
+      ],
+      "occurrence": "Municipality isolated affected systems; spokesperson reports core services continued. Sensitive-data impact under investigation.",
+      "decision": "Nonadditive pending actual material service or data impact."
+    },
+    {
+      "first_discovery_date": "2026-12-18",
+      "first_discovery_time": null,
+      "last_review": "2026-12-18 early morning Eastern; exact individual retrieval time not instrumented",
+      "foreign_warfare_attribution": "not established",
+      "publication_ref": null,
+      "candidate_id": "US-CAND-20261217-STATE-DEPT-SYSTEMS",
+      "event_name": "State Department potential security incident and systems offline",
+      "event_date_local": "2026-12-17 reported",
+      "location": "United States Department of State; specific locations unspecified",
+      "region": "National",
+      "primary_sector": "15",
+      "register_class": "context",
+      "status": "watch_only",
+      "source_urls": [
+        "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/"
+      ],
+      "occurrence": "Reuters reviewed internal memo reporting certain systems deactivated during investigation; actual affected business functions and domestic impact not established.",
+      "decision": "Nonadditive watch; distinguish earlier overseas payment-system incident and avoid asserting confirmed compromise or shared actor."
+    },
+    {
+      "first_discovery_date": "2026-12-18",
+      "first_discovery_time": null,
+      "last_review": "2026-12-18 early morning Eastern; exact individual retrieval time not instrumented",
+      "foreign_warfare_attribution": "not established",
+      "publication_ref": null,
+      "candidate_id": "US-CAND-20261209-ATHENE-IT",
+      "event_name": "Athene unauthorized IT activity and protective system isolation",
+      "event_date_local": "2026-12-09 detection",
+      "location": "Corporate systems; domestic operational footprint not specified",
+      "region": "National",
+      "primary_sector": "06",
+      "register_class": "context",
+      "status": "needs_recheck",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm"
+      ],
+      "occurrence": "December 14 issuer filing confirms unauthorized activity, precautionary isolation, possible substantial personal data exposure; ordinary payments, applications and commissions substantially maintained; no evidence funds lost.",
+      "decision": "Hold nonadditive until U.S. impact and materiality confirmed; avoid equating expected data access with confirmed exfiltration."
     }
   ],
   "scan_log": [
@@ -12810,6 +12997,61 @@
         "https://outage-pro.com/outages/region/midwest"
       ],
       "release": "withheld; Dec15–17 unpublished; map page5 of Dec14 visually inspected actual basemap with labels, boundaries, scale, legend, attribution and noted US26-0181 omission; private R4 map not independently rendered or certified; no release action"
+    },
+    {
+      "date": "2026-12-18",
+      "cutoff": "open morning collection; not frozen",
+      "window_start": "2026-10-20",
+      "window_end": "2026-12-18",
+      "prior_public": "2026-12-17 Revised 1, 153 total = 150 in-window + 3 continuing",
+      "coverage": "NC",
+      "added": [
+        "US-CAND-20261216-KY-PAINTSVILLE-PAYMENTS",
+        "US-CAND-20261118-METLIFE-GROUPBENEFITS",
+        "US-CAND-20261216-OH-MORAINE-CYBER",
+        "US-CAND-20261217-STATE-DEPT-SYSTEMS",
+        "US-CAND-20261209-ATHENE-IT"
+      ],
+      "qualified_new": [
+        "US-CAND-20261216-KY-PAINTSVILLE-PAYMENTS",
+        "US-CAND-20261118-METLIFE-GROUPBENEFITS"
+      ],
+      "revised": [
+        "US26-0078",
+        "US26-0097",
+        "US26-0186",
+        "US26-0166",
+        "US26-0191",
+        "US26-0192"
+      ],
+      "source_urls": [
+        "https://wmdjfm.com/local-news/971401",
+        "https://dysruptionhub.com/incidents/?endDate=2026-12-18&operationalImpacts=11",
+        "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm",
+        "https://www.whio.com/news/local/cybersecurity-incident-hits-city-moraine/LXFOSEEL5JF45DU7ITAIODLNN4/?outputType=amp",
+        "https://www.aol.com/articles/moraine-officials-investigate-cybersecurity-incident-230329000.html",
+        "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/",
+        "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://www.trustage.com/outage",
+        "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000163/endbonotice.htm",
+        "https://www.sec.gov/Archives/edgar/data/101199/000010119926000076/ufcs-20261211.htm",
+        "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522",
+        "https://www.readyharris.org/Newsroom/News-Releases/Ready-Harris-All-News-Releases/lyondellbasell-updated-media-statement-and-caer-message",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://bandwidth.statuspage.io/history",
+        "https://redskytechnologies.statuspage.io/history",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://www.viwapa.vi/news-information/press-releases",
+        "https://azure.status.microsoft/status/history/",
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://cucgov.org/advisories/",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations"
+      ],
+      "collection_limitations": "Partial regional searches and operator histories. SNG 712758 completion and 712753 separate outage titles visible; detail unavailable, no material delivery effect verified. Bandwidth/RedSky history shell, AWS and Stripe no readable data; CISA, NRC, USCG, USDA FSIS, Brightline inaccessible; Guam/CUC indexes incomplete. All six regions and territories not exhaustively assessed; no national incident rate or posture change asserted.",
+      "release": "not released; morning collection/reconciliation ongoing"
     }
   ],
   "latest_review": {
