@@ -11259,6 +11259,32 @@
       "register_class": "readiness",
       "proposed_stable_id": "US26-RDY-MO-EO26-23-2026-12-15",
       "decision": "Official order protective action; state claims coordinated nationwide attacks but reports its own state systems protected. No new realized service disruption established; no independent common actor attribution. Integrated separately in R2 readiness appendix. First discovery time not separately recorded."
+    },
+    {
+      "candidate_id": "US-CAND-20261216-SCHWAB-TOS",
+      "event_name": "Charles Schwab thinkorswim Desktop precautionary shutdown and trading workflow disruption",
+      "event_date_local": "2026-12-16",
+      "first_public_source": "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
+      "source_urls": [
+        "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
+        "https://www.publicnow.com/view/A7588BEA81DBE3C445F95AD88577BA374A9C1D60",
+        "https://www.advisorhub.com/schwab-expects-to-restore-desktop-platform-as-early-as-thursday/"
+      ],
+      "status": "qualified_unpublished",
+      "proposed_stable_id": "US26-0201",
+      "register_class": "incident",
+      "decision": "Material omission discovered during December 18 08:55 recovery pass, after 06:06:24 bounded collection cutoff. Operator December 17 direct notice opened and verified: December 16 desktop shutdown after activity requiring security assessment; phased restoration underway Dec17; web/mobile platforms reportedly available, accounts unaffected per operator. No confirmed cyberattack, theft, loss or foreign attribution. Provisional H2/S3/E2, sector 06, mechanism 15; underlying cause unresolved. Verify final restoration and integrate before publication (not a Dec18 onset). Treasury/trading operations use alternate verified channels, reconcile orders and document any actual losses; stand down on confirmed access and order reconciliation. This is a material repair exception, not a discretionary cutoff expansion. Exact first public report time unknown; source dates December 16-17."
+    },
+    {
+      "candidate_id": "US-CAND-20261208-OCFA-WEB",
+      "event_name": "Orange County Fire Authority website incident",
+      "event_date_local": "2026-12-08",
+      "first_public_source": "https://dysruptionhub.com/incidents/?endDate=2026-12-18&operationalImpacts=39",
+      "source_urls": [
+        "https://dysruptionhub.com/incidents/?endDate=2026-12-18&operationalImpacts=39"
+      ],
+      "status": "needs_recheck",
+      "decision": "December 18 08:55 recovery pass. Secondary registry reports Dec8 unauthorized activity and temporary public website; Dec17 brief access issue resolved, emergency response and dispatch unaffected. Primary authority notice not recovered, material operational impact not established; keep nonadditive in post-cutoff exception queue pending direct evidence."
     }
   ],
   "scan_log": [
@@ -13966,6 +13992,11 @@
       "abbreviated_pages": 55,
       "linkedin_pages": 26,
       "note": "Targeted evidence correction; Word/PDF and LinkedIn JPEG cause matrices regenerated. Complete historical eligibility, visual, navigation, link, map and derivative certification remain outstanding."
+    },
+    "r3_followup": {
+      "status": "QA_PENDING_NOT_RELEASED",
+      "decision": "R3 160 records recovered by exact SHA; late qualifying Schwab candidate proposed 0201 requires integration before release. OCFA website candidate remains nonadditive pending primary/impact evidence. No changes to accepted 06:06:24 cutoff; dated exception documented.",
+      "proposed_total_after_integration": 161
     }
   }
 }
