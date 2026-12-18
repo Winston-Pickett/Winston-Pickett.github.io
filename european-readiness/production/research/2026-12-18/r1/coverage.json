@@ -1,0 +1,30 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "European critical infrastructure and cyber, all 18 sectors",
+      "what_was_not_assessed": "Comprehensive country-by-sector coverage, complete rail/operator and local incident searches; all historical links and impacts not independently reopened. Tauron intrusion date/actual compromise unknown.",
+      "reason": "Bounded search; selected Reuters, Polish Radio/PAP, operator and government sources reviewed; rail search returned no adequate current results."
+    },
+    {
+      "scope": "Ukraine electricity and civilian safety",
+      "what_was_not_assessed": "All distinct local outages, realized December 18 scheduled cuts, event-level boundaries, final recovery; direct Ukrinform article retrieval failed.",
+      "reason": "Operator notices and indexed original governor-attributed reports; aggregate continuity not counted as new incidents."
+    },
+    {
+      "scope": "Black Sea shipping and Crimea",
+      "what_was_not_assessed": "Independent attack attribution and damage, complete current shipping and restoration, actual ceasefire implementation.",
+      "reason": "Authority-attributed Reuters/Interfax coverage; no independent forensic confirmation."
+    },
+    {
+      "scope": "Russia and NATO military posture",
+      "what_was_not_assessed": "Complete independent verification of armor, formations, personnel, garrison construction, sustainment, naval/air/missile and Belarusian readiness across all approaches.",
+      "reason": "Swedish official decision, Finnish and Danish official assessments as reported; no independently verified newly assigned formation."
+    },
+    {
+      "scope": "Continuing impacts",
+      "what_was_not_assessed": "Fenaco after December 15; current digital restoration not independently reconfirmed. Other historical or unknown-onset disclosures lack sufficient current-effect evidence for inclusion.",
+      "reason": "Reopened Schweizer Bauer and EBRD; explicit as-of dates; no extrapolation to a verified current outage."
+    }
+  ]
+}
