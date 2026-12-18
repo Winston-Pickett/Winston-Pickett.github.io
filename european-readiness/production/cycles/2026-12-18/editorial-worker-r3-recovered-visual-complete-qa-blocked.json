@@ -1,0 +1,67 @@
+{
+  "edition_date": "2026-12-18",
+  "status": "blocked_material_editorial_and_remaining_qa",
+  "checked_at": "2026-12-18T14:42:34Z",
+  "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "frozen_snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "snapshot_sha256": "377c27489e4e30eede5d7af0996beaa19733e5495c842aef23cd32377d1fbd32",
+  "dataset_sha256": "1cc904d8443c014b79ca2c0ccfb61fbfc627e15796f076299f9142364cf6a72e",
+  "qa_sha256": "7e5d758089b08f9526771efe120e40942efffdccc4a11e65aa1a9164ea9e45bb",
+  "pdf_sha256": "dbb645d464861c1498dd5a447ee6689bdf1b4da026d63bf7d53171b9781605a2",
+  "prior_receipt": "editorial-worker-r3-recovered-0930-qa-blocked.json",
+  "snapshot_integrity_passed": true,
+  "release_approved": false,
+  "public_scope": "dated_with_continuing_impacts",
+  "counts": {
+    "incident": 191,
+    "readiness": 31,
+    "strategic": 128,
+    "dated_total": 350,
+    "continuing_impacts": 2,
+    "historical_identities": 545
+  },
+  "qa": {
+    "visual_observations": {
+      "master": 71,
+      "abbreviated": 15,
+      "linkedin": 15,
+      "total": 101,
+      "fresh": 68,
+      "prior_pixel_text_identical": 33
+    },
+    "independent_export_parity": 101,
+    "matrix_cells": 168,
+    "linkedin_table_image_parity": 6,
+    "release_blockers": [
+      "unresolved critical/material editorial exception",
+      "editorial_evidence",
+      "mandatory_content",
+      "map_certification",
+      "links_navigation",
+      "derivative_parity"
+    ],
+    "specific_editorial_flags": [
+      "Card 270 USA-UKR-F16-SUSTAIN-20261125 aircraft support assigned maritime sector; correct with original source",
+      "Cards 198 and 201 readiness dates require evidence of the dated action; disclosure date alone is insufficient",
+      "Cards 304, 305, 308 operational disruption reports in strategic register need parent/duplicate and class disposition",
+      "Card 344 nuclear planning consultation sector requires review"
+    ]
+  },
+  "private_storage": {
+    "three_working_docx_verified": true,
+    "visual_complete_evidence_archive_sha256": "438a2a08512a1086783792c3696dae1f852e24ea40e9ba5a949d0f53ca4b29b5",
+    "owner_only_verified": true,
+    "pdf_uploaded_to_drive": false,
+    "full_archive_library_upload": "access_denied",
+    "local_full_archive_sha256": "f486663f71abfb57817da654ca51ff257692f7b36644c4916e8a9cdd2d69cd1b"
+  },
+  "release": {
+    "latest_date": "2026-12-17",
+    "latest_pdf_sha256": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+    "ready_staged": false,
+    "today_publication_verified": false,
+    "email_sent": false
+  },
+  "research_inputs_committed": false,
+  "frozen_pointer_changed": false
+}
