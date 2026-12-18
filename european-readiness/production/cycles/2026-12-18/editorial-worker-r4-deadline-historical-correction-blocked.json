@@ -1,0 +1,112 @@
+{
+  "edition_date": "2026-12-18",
+  "status": "deadline_missed; historical_correction_inputs_validated; not_release_approved",
+  "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "reviewed_at": "2026-12-18T15:06:51.992805+00:00",
+  "frozen_snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "r3_snapshot_sha256": "377c27489e4e30eede5d7af0996beaa19733e5495c842aef23cd32377d1fbd32",
+  "r3_dataset_sha256": "1cc904d8443c014b79ca2c0ccfb61fbfc627e15796f076299f9142364cf6a72e",
+  "r3_gate_recheck": "2026-12-18T15:03:59+00:00",
+  "r3_gate_release_approved": false,
+  "correction_working_snapshot_sha256": "7f9ee28dfa744728cbd3401026b353ff83758b072e7faa2eee1c0bc4542d1041",
+  "correction_working_dataset_sha256": "8eb0ed8ccb7309eb43fed79360aed087e75ccfd2ab8b0dd89f5d69cd387d84c9",
+  "correction_validation": {
+    "integrity_passed": true,
+    "collection_mode": "blocked",
+    "release_status": "not_evaluated",
+    "errors": []
+  },
+  "public_scope": "dated_with_continuing_impacts",
+  "r3_counts": {
+    "incident": 191,
+    "readiness": 31,
+    "strategic": 128,
+    "dated_total": 350
+  },
+  "working_r4_counts": {
+    "incident": 194,
+    "readiness": 30,
+    "strategic": 125,
+    "dated_total": 349,
+    "continuing_impacts": 2,
+    "historical_identities": 545
+  },
+  "historical_decisions": [
+    {
+      "id": "NATO-LTU-AWACS-20261130",
+      "decision": "Retain identity as nonadditive unknown-onset disclosure, not continuing impact. Ministry confirms temporary mission by November 30 but arrival date and current effects unestablished.",
+      "sources": [
+        "https://kam.lt/en/nato-strengthens-airspace-surveillance-capabilities-in-lithuania/",
+        "https://theaviationist.com/2026/11/30/nato-e-3a-awacs-to-lithuania/"
+      ]
+    },
+    {
+      "id": "NATO-ACT-RESILIENCE-20261127",
+      "decision": "Use November 24 documented symposium action and issuance of guidance, not November 27 report date; count one readiness action.",
+      "sources": [
+        "https://www.act.nato.int/article/resilience-symposium-2026/",
+        "https://www.nato.int/en/news-and-events/articles/news/2026/11/24/deputy-secretary-general-addresses-the-2026-nato-resilience-symposium",
+        "https://www.act.nato.int/opportunities/nato-committee-reserves/"
+      ]
+    },
+    {
+      "id": "USA-UKR-F16-SUSTAIN-20261125",
+      "decision": "Correct sector to Defence & military, retain Strategic approval not delivery.",
+      "sources": [
+        "https://armyinform.com.ua/en/2026/11/26/us-approves-621-9-million-package-for-ukrainian-f-16s-who-will-pay-for-fighter-jet-maintenance/"
+      ]
+    },
+    {
+      "id": "NATO-HLG-HEL-20261021",
+      "decision": "Correct sector to Defence & military, retain October 21 Strategic consultation, not facility safety.",
+      "sources": [
+        "https://www.nato.int/en/news-and-events/articles/news/2026/10/22/nato-high-level-group-meets-in-helsinki"
+      ]
+    },
+    {
+      "id": "UKR-ODESA-FOOD-20261109",
+      "decision": "Reclassify as Incident, Food & agriculture, H2, S3. Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident.",
+      "sources": [
+        "https://en.lb.ua/news/2026/11/09/48700_three_killed_odesa_russian.html"
+      ]
+    },
+    {
+      "id": "RUS-KIRISHI-STRIKE-20261109",
+      "decision": "Reclassify as Incident, Energy, electricity & fuel, H2, NR. Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm.",
+      "sources": [
+        "https://www.devdiscourse.com/article/international/4003814-ukrainian-drone-attack-sets-russias-majorkirishi-oil-refinery-on-fire-governor-says"
+      ]
+    },
+    {
+      "id": "UKR-DNIPRO-POWER-20261108",
+      "decision": "Reclassify as Incident, Energy, electricity & fuel, H2, S4. Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive.",
+      "sources": [
+        "https://www.straitstimes.com/world/europe/russia-says-hit-power-substations-in-ukraine-and-three-ships-in-black-sea"
+      ]
+    }
+  ],
+  "r3_private_storage_metadata_reverified": true,
+  "private_r4_archive_sha256": "105048f4a826b1efe1c28ccc33d279c588bc7cefb775085500d9fb644cd10569",
+  "r4_archive_private_persistence": "local archive created; Library access denied, direct Drive file reference rejected; no PDF uploaded",
+  "r4_document_integration": "not performed; R3 visual and parity evidence does not certify corrected R4 inputs",
+  "remaining_gates": [
+    "integrate corrected register and all derived counts; regenerate Word/PDF and derivatives",
+    "inspect changed pages",
+    "editorial evidence",
+    "mandatory content",
+    "map certification",
+    "links/navigation",
+    "derivative parity",
+    "actual executable release approval"
+  ],
+  "latest_date": "2026-12-17",
+  "latest_pdf_sha256": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+  "ready_date": "2026-12-17",
+  "today_publication_verified": false,
+  "verified_by_deadline": false,
+  "email_sent": false,
+  "sent_search_matches": 0,
+  "frozen_pointer_changed": false,
+  "approved_package_staged": false,
+  "us_modified": false
+}
