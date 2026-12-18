@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "status": "generated_qa_pending",
+  "recorded_at": "2026-12-18T10:15:05.592518+00:00",
+  "snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "dataset_sha256": "5d233e898b9fc6914380b7176e1a35571e579adb40fcb4810fece770d6d12018",
+  "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "collection_mode": "limited-collection",
+  "public_scope": "dated_with_continuing_impacts",
+  "counts": {
+    "incident": 191,
+    "readiness": 32,
+    "strategic": 128,
+    "dated_total": 351,
+    "historical_identities": 545,
+    "nonadditive": 194,
+    "continuing_impacts_outside_counts": 2
+  },
+  "artifact_sha256": {
+    "master_docx": "59bd3249a101c942a459411acfdbc62af9987a1713d53933ebfe7c1aa570a1ee",
+    "pdf": "cf4b26aa14529c2ee218553839925313a08f8f2847236e0a46f36d272832201c",
+    "abbreviated_docx": "5e3cb473acfe0b768a98507ebd14c3c662aa502a7314f5ba1222601e9fcd2e61",
+    "abbreviated_pdf": "edd3e60e3e892b030d34c41e8d3e0eb4b7eeb332ba953ee8d982270b691004fa",
+    "linkedin_docx": "7ca00caedeeac9f1f4b480143b1554c95b0f34e571002a5091ebe661d1e8cc8a",
+    "linkedin_pdf": "72039cba993789df2b4812f06befc8523b23efc2ddb2385b5bb0d843fd4dbb95"
+  },
+  "correction": "Three inherited Kerch Strait bridge geographic heading descriptions corrected to distinguish Russia from occupied Crimea, Ukraine. Stable IDs and accepted research unchanged. Word-first PDF reexport: only pages 30–31 differ; other 69 pages pixel- and text-identical.",
+  "visual_progress": {
+    "full": {
+      "pages": 71,
+      "reviewed": [
+        1,
+        31
+      ]
+    },
+    "abbreviated": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "linkedin": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "range_semantics": "inclusive ranges, prior evidence carried forward only on identical outputs; layout review, not complete certification"
+  },
+  "qa_sha256": "446a77dc416b787767271f6b0afa785a109babc5dc4997a653c08c1978c63b1d",
+  "visual_evidence_sha256": "40a346147f3f0f79bf38b469524ce2f9b418ea08eee2dc0b4e38f35fcc888ef0",
+  "private_checkpoint": {
+    "archive_sha256": "d37453442dab40bcb3a8e764fb2dcee4035dd889849fcf2668ebedf57a964228",
+    "status": "Local private recovery checkpoint preserved. Revised master Drive upload blocked by connector file-reference restriction; prior R1A private artifacts remain intact. No PDF uploaded to Drive."
+  },
+  "release_approved": false,
+  "gate_status": "Previous R1A gate blocked; fresh R1B certification not performed",
+  "blockers": [
+    "full pages 32–71 not visually reviewed",
+    "remaining editorial evidence, mandatory content, map and navigation checks",
+    "Word/PDF and derivative parity certification",
+    "revised private master transfer",
+    "fresh executable release gate"
+  ],
+  "public_verification": "December 17 R2C remains latest; December 18 not published",
+  "next_stage": "Resume hash-bound R1B review from full page 32; do not reopen accepted snapshot."
+}
