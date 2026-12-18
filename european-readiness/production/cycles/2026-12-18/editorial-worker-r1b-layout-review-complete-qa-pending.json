@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "recorded_at": "2026-12-18T11:08:44.845554+00:00",
+  "status": "all_rendition_layout_reviews_recorded_final_qa_blocked",
+  "snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "dataset_sha256": "5d233e898b9fc6914380b7176e1a35571e579adb40fcb4810fece770d6d12018",
+  "public_scope": "dated_with_continuing_impacts",
+  "pdf_sha256": "cf4b26aa14529c2ee218553839925313a08f8f2847236e0a46f36d272832201c",
+  "qa_sha256": "b03ac7bb3d7bbf5c9315665fbba7cce093fa4993e4ffa6fcb39ec2c052293754",
+  "visual_evidence_sha256": "37a1655a1d3d59c55b8cf81e0d8ffdada4bdcf26fbbd27dc33d51162b9b64db1",
+  "private_recovery_archive_sha256": "edb6f7914d696cebdec07215d31daf9250d508d1ab448586d238cf55ebead7f6",
+  "visual_progress": {
+    "full": {
+      "pages": 71,
+      "reviewed": [
+        1,
+        71
+      ]
+    },
+    "abbreviated": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "linkedin": {
+      "pages": 15,
+      "reviewed": [
+        1,
+        15
+      ]
+    },
+    "scope": "Layout review only; exact prior hashes verified, pages 32–71 newly rendered and viewed in adjacent-page pairs. Individual findings retained privately. Not independent Word inspection or final visual approval."
+  },
+  "blockers": [
+    "Editorial adjudication of inherited finding text, unresolved readiness date/classification and sector mappings, historical status qualifiers and internal production wording",
+    "Independent Word and PDF parity, map and source-navigation certification, derivative parity",
+    "Corrected master private upload and final executable release gate"
+  ],
+  "release_approved": false,
+  "gate_status": "not rerun: current review documents unresolved substantive issues; container direct repository retrieval failed DNS",
+  "public_verification": "Public home and repository manifest still show December 17; December 18 not published",
+  "next_stage": "Preserve accepted cutoff and exact artifacts; resolve noted editorial defects and inspect affected output before final gate."
+}
