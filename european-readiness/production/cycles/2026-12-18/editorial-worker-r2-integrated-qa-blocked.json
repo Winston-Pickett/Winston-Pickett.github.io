@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "status": "blocked_material_correction_and_final_qa",
+  "original_research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "gate_checked_at": "2026-12-18T13:10:01+00:00",
+  "scheduled_frozen_snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "working_correction": {
+    "snapshot_sha256": "b23d3db18dfc84f0b0e8db85f0ff1ac08126f75a308225eb70ce8866e75b0749",
+    "dataset_sha256": "be40a28f55ab4959cbd2936f4d8fb57a0e3674f24f5b1b6f19d3d3874161b77c",
+    "snapshot_integrity_passed": true,
+    "collection_mode": "blocked",
+    "public_scope": "dated_with_continuing_impacts",
+    "dated_incidents": 191,
+    "readiness": 31,
+    "strategic": 128,
+    "dated_total": 350,
+    "continuing_impacts": 2,
+    "historical_identities": 545,
+    "integrated_into_word_and_derivatives": true
+  },
+  "qa": {
+    "qa_sha256": "3c1f3d5c61616850c6942b62d190321d17a41dff4b13a983370ad0ced98cadca",
+    "pdf_sha256": "df3702054d07a6c2980f58573c7e899cf93ba7d2dc69961ffd7f53556bb7da57",
+    "full_pages": 71,
+    "abbreviated_pages": 15,
+    "linkedin_pages": 15,
+    "prior_pixel_text_identical_pages": 32,
+    "newly_reviewed_pages": 3,
+    "changed_pages_remaining": 66,
+    "matrix_cells_reconciled": 168,
+    "eligible_record_headings": 350,
+    "field_and_source_set_errors": 0,
+    "table_image_text_comparisons_passed": 6,
+    "release_approved": false,
+    "remaining": [
+      "editorial evidence and mandatory content",
+      "independent Word/PDF parity",
+      "readable visual inspection of changed pages",
+      "map/source and navigation certification",
+      "derivative parity"
+    ],
+    "specific_editorial_findings": [
+      {
+        "id": "EST-AIR-ALERT-20261127",
+        "source": "https://news.err.ee/1610208679/potential-air-threat-alert-warning-issued-across-south-estonia",
+        "disposition": "Historical source re-opened: defensive air warning and readiness response, not maritime. Requires separately versioned correction before release."
+      },
+      {
+        "id": "UKR-KHARKIV-20261126",
+        "disposition": "Original source retrieval failed; targeted recovery/disposition pending."
+      }
+    ],
+    "finding_text_comparisons_requiring_disposition": 7
+  },
+  "private_storage": {
+    "three_working_docx_and_evidence_archive_verified": true,
+    "complete_local_checkpoint_sha256": "7dbd20391357ba8d0b4f03648c4cf312f79318326e09bed682377f828245f8fe",
+    "evidence_archive_sha256": "7c12c25d93777295432f85b615e1b409269ed213cef2eeadac432019fb009c80",
+    "private_library_full_archive_upload": "access_denied",
+    "pdf_uploaded_to_drive": false
+  },
+  "release": {
+    "latest_public_date": "2026-12-17",
+    "ready_staged": false,
+    "today_publication_verified": false,
+    "email_sent": false
+  }
+}
