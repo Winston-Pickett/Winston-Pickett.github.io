@@ -46,7 +46,7 @@
     "static_content_inspection": "no_targeted_active_content_found; not_an_antivirus_clearance",
     "email": "not_sent; provider_PDF_classification_unresolved"
   },
-  "last_verified_public_edition": "2026-12-14",
+  "last_verified_public_edition": "2026-12-17",
   "release_evidence": {
     "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/49409949404",
     "publication_commit": "400c7b0d5ba9564995c895a145acde3c931c86db",
@@ -86,6 +86,32 @@
       "primary_blocker": "R2 working documents generated; mandatory final artifact QA and approved release package missing",
       "secondary_blocker": "accepted candidate exists but frozen pointer absent; no same-date checkpoint or automatic release runs visible; stale December 14 ready pointer",
       "last_verified_public_edition": "2026-12-14"
+    },
+    "2026-12-18": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-18/monitor-deadline-observation.json",
+      "primary_blocker": "R3 recovered visual review complete but material editorial classification/date/duplicate dispositions, editorial evidence, mandatory content, map, links/navigation and derivative parity remain unapproved; no December 18 ready package.",
+      "secondary_blocker": "Ready pointer remains December 17 R2C. No December 18 automatic release receipt or automatic release run visible in returned repository runs; workflow-specific run query rejected. Freeze passed at 07:21:23 Eastern.",
+      "last_verified_public_edition": "2026-12-17"
+    }
+  },
+  "latest_public_release_evidence": {
+    "edition_date": "2026-12-17",
+    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/50138970414",
+    "receipt": "european-readiness/production/cycles/2026-12-17/50138970414-1-release.json",
+    "verified_at_eastern": "2026-12-17T14:32:47.487833-05:00",
+    "pdf_sha256": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+    "pages": 69,
+    "status": "limited-collection",
+    "verified_by_deadline": false
+  },
+  "monitoring_late_releases": {
+    "2026-12-17": {
+      "status": "public_verified_late_recovery",
+      "verified_at_eastern": "2026-12-17T14:32:47.487833-05:00",
+      "receipt": "european-readiness/production/cycles/2026-12-17/50138970414-1-release.json",
+      "original_deadline_exception_preserved": true
     }
   }
 }
