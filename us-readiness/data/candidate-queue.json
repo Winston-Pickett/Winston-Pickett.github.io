@@ -11240,9 +11240,25 @@
       "source_urls": [
         "https://governor.nc.gov/executive-order-no-44-declaration-state-emergency"
       ],
-      "status": "watch_only",
-      "decision": "Official emergency declaration, separate readiness; link US26-0200 for actual realized road/ferry disruption.",
-      "last_review": "2026-12-18T06:06:24-05:00"
+      "status": "qualified_unpublished",
+      "decision": "Integrated separately in Dec18 R2 readiness appendix; linked actual road/ferry interruption US26-0200; not additive incident.",
+      "last_review": "2026-12-18T06:06:24-05:00",
+      "register_class": "readiness",
+      "proposed_stable_id": "US26-RDY-NC-EO44-2026-12-14"
+    },
+    {
+      "candidate_id": "US-CAND-20261215-MO-EO26-23",
+      "event_name": "Missouri Executive Order 26-23 cybersecurity emergency",
+      "event_date_local": "2026-12-15",
+      "first_public_source": "https://www.sos.mo.gov/library/reference/orders/2026/eo23",
+      "source_urls": [
+        "https://www.sos.mo.gov/library/reference/orders/2026/eo23",
+        "https://governor.mo.gov/actions/executive-orders"
+      ],
+      "status": "qualified_unpublished",
+      "register_class": "readiness",
+      "proposed_stable_id": "US26-RDY-MO-EO26-23-2026-12-15",
+      "decision": "Official order protective action; state claims coordinated nationwide attacks but reports its own state systems protected. No new realized service disruption established; no independent common actor attribution. Integrated separately in R2 readiness appendix. First discovery time not separately recorded."
     }
   ],
   "scan_log": [
@@ -13299,6 +13315,19 @@
       ],
       "reconciliation": "153 + 7 = 160 unique provisional records (157 in window, 3 continuing); no October 19 reference in actual prior register. H1/H2/D1/D2 20/37/59/44; S5/S4/S3/S2/S1/NR 1/33/101/22/1/2. Full historic eligibility and evidence certification not complete. Collection bounded and incomplete. Private register and working DOCX preserved. No publication.",
       "collection_limitations": "CISA, FEMA, NRC, USCG inaccessible; carrier histories shell, pipeline notices incomplete; FAA plan not realized disruption. No exhaustive sector/state/territory sweep. North Carolina readiness and other exception dispositions pending."
+    },
+    {
+      "date": "2026-12-18",
+      "scope": "Targeted post-cutoff production recovery",
+      "coverage": "NC",
+      "source_urls": [
+        "https://www.trustage.com/outage",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://www.sos.mo.gov/library/reference/orders/2026/eo23",
+        "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds"
+      ],
+      "decision": "Three older impacts rechecked; readiness additions do not enter denominator. No new incident assigned. R2 working artifacts, not release-certified."
     }
   ],
   "latest_review": {
@@ -13902,6 +13931,23 @@
     "coverage": "NC",
     "register_sha256": "3689b32c087e940488e177de32adaf548a9a0271b198fd0ed0f221652a765366",
     "word_sha256": "69ee8b42c28481b24882c85c92778fd55f8ee11e46d110eebcd3ee15bebc9fb6",
-    "note": "Working Word contains all 160 appendix identities; not final. Current prose, prior card revisions, readiness, map and derivative parity/certification pending."
+    "note": "Working Word contains all 160 appendix identities; not final. Current prose, prior card revisions, readiness, map and derivative parity/certification pending.",
+    "r2": {
+      "status": "QA_PENDING_NOT_RELEASED",
+      "incident_count": 160,
+      "in_window": 157,
+      "continuing_impacts": 3,
+      "readiness": 25,
+      "strategic": 5,
+      "full_pages": 109,
+      "abbreviated_pages": 55,
+      "linkedin_pages": 26,
+      "linkedin_text_and_url_chars": 97091,
+      "visual_checked_full": "1–5",
+      "word_sha256": "e66de75b461349a1bd29585082a1180678bc4d8d73cb7b5fddab9c411bdec7e3",
+      "register_sha256": "224da13dac7c340289c982b7c7b60d3879ea173122dde24ec9a102a1194b05a8",
+      "pdf_sha256": "95420f4462fb9d8a37ddd81cbf26ce000957a0c3f47c99b990d0b4ab4b47ecf0",
+      "note": "Reused R1, synchronized older continuing impact prose, added separately qualifying Missouri and NC readiness, regenerated map/heatmap, generated all documents. All three pagination sequences passed; comprehensive visual, eligibility, navigation, historical source and editorial/derivative certification remain. Current public unchanged."
+    }
   }
 }
