@@ -7802,7 +7802,12 @@
         "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
         "https://governor.maryland.gov/media/1165",
         "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
-        "https://www.mdes.ms.gov/information-center/important-mdes-system-update/"
+        "https://www.mdes.ms.gov/information-center/important-mdes-system-update/",
+        "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update",
+        "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+        "https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0",
+        "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+        "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/"
       ],
       "occurrence": "AP and Reuters report protective portal shutdowns; AP attributes 17 targeted and seven taken offline to unnamed official; AP observed nine unavailable and Reuters observed eight, at different times. Maryland indexed official notice describes suspension of new claims and employer account access; directly opened version does not reproduce banner. Wisconsin spokesperson reports ongoing claims processing. Do not infer statewide or national payment stoppage.",
       "root_cause": "Suspected cyber activity; common mechanism, use of AI, initiating date and perpetrator not independently established.",
@@ -7875,7 +7880,21 @@
           "date": "2026-12-14"
         }
       ],
-      "dec17_review": "MDES primary agency confirmation of cybersecurity-related service shutdown; retain one grouped H1/S4 record pending individual deduplication, no common actor inferred."
+      "dec17_review": "MDES primary agency confirmation of cybersecurity-related service shutdown; retain one grouped H1/S4 record pending individual deduplication, no common actor inferred.",
+      "dec18_user_referral": {
+        "review_date": "2026-12-18",
+        "priority": "material correction for current pending edition; reconcile against R4 and validation findings before release",
+        "user_source": "https://www.newsbreak.com/daily-mail-560402/5075989790998-state-of-emergency-declared-as-national-guard-mobilizes-in-response-to-anticipated-attacks-on-us",
+        "findings": "CTDOL Dec16 directly confirms personal and banking data exposure for 66,399 past/present filers, about 3% of 2.2 million; Connecticut shut ReEmployCT Dec13 and estimated Dec22 relaunch, not actual restoration. DOL Dec11 confirms OIG criminal investigation and reports no federal cyber infrastructure compromised or made vulnerable. Dec18 WSJ reports close to 40 state UI systems affected, citing a federal official; attempted incursions were not all successful. Do not treat that estimate as confirmed breaches, realized interruptions, or an incident count. SSA previously suspended selected data connections as a precaution; check restoration. No established common actor, uniform AI use, foreign attribution or nationwide emergency.",
+        "decision": "Preserve US26-0156 H1/S4 pending V2 evidence review. Retain one grouped incident until distinct state cases can be deduplicated. Update executive outlook, operational impacts, source references and linked derivatives; HR/payroll verify alternative filing, deadlines, payment status and fraudulent account changes; CFO monitor actual exposure, remediation and backlog, not assumed losses.",
+        "sources": [
+          "https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-reemployct-cyberattack-update",
+          "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+          "https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0",
+          "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+          "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/"
+        ]
+      }
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -9071,7 +9090,12 @@
       "foreign_warfare_attribution": "Not established",
       "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete.",
+      "dec18_user_referral": {
+        "review_date": "2026-12-18",
+        "source": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+        "decision": "Confirmed Dec11 emergency declaration. Keep existing readiness ID separate from US26-0156; no added incident count."
+      }
     },
     {
       "candidate_id": "US-CAND-20261211-DOE-54",
@@ -11253,12 +11277,17 @@
       "first_public_source": "https://www.sos.mo.gov/library/reference/orders/2026/eo23",
       "source_urls": [
         "https://www.sos.mo.gov/library/reference/orders/2026/eo23",
-        "https://governor.mo.gov/actions/executive-orders"
+        "https://governor.mo.gov/actions/executive-orders",
+        "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
       ],
       "status": "qualified_unpublished",
       "register_class": "readiness",
       "proposed_stable_id": "US26-RDY-MO-EO26-23-2026-12-15",
-      "decision": "Official order protective action; state claims coordinated nationwide attacks but reports its own state systems protected. No new realized service disruption established; no independent common actor attribution. Integrated separately in R2 readiness appendix. First discovery time not separately recorded."
+      "decision": "Official order protective action; state claims coordinated nationwide attacks but reports its own state systems protected. No new realized service disruption established; no independent common actor attribution. Integrated separately in R2 readiness appendix. First discovery time not separately recorded.",
+      "dec18_user_referral": {
+        "review_date": "2026-12-18",
+        "decision": "Confirmed Dec15 order effective through Mar31 2027; Missouri reports attempted unauthorized access and disabled functions, not recent state data breaches. Preserve separate readiness entry; reconcile any operational disruption with grouped US26-0156."
+      }
     },
     {
       "candidate_id": "US-CAND-20261216-SCHWAB-TOS",
@@ -11285,6 +11314,34 @@
       ],
       "status": "needs_recheck",
       "decision": "December 18 08:55 recovery pass. Secondary registry reports Dec8 unauthorized activity and temporary public website; Dec17 brief access issue resolved, emergency response and dispatch unaffected. Primary authority notice not recovered, material operational impact not established; keep nonadditive in post-cutoff exception queue pending direct evidence."
+    },
+    {
+      "candidate_id": "US-CAND-20261215-VA-CYBER-GUARD",
+      "event_name": "Virginia National Guard Cyber Team mobilization and Commonwealth Readiness Complex",
+      "event_date_local": "2026-12-15",
+      "location": "Virginia",
+      "region": "Southeast/Mid-Atlantic per frozen taxonomy",
+      "register_class": "readiness",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html",
+      "source_date": "2026-12-15",
+      "source_urls": [
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
+      ],
+      "last_review": "2026-12-18",
+      "occurrence": "Governor's announcement confirms mobilization of cyber specialists and establishment of cyber/watch centers, not combat deployment.",
+      "decision": "Reconcile existing readiness appendix first, reuse any existing ID. Include separate government protective posture record, not a new counted incident. Secondary report of eight systems across four agencies needs primary corroboration before assertion. No evidence of specific imminent nationwide attack."
+    },
+    {
+      "candidate_id": "US-CAND-20261210-MSFT-INFRASTRUCTURE-WATCH",
+      "event_name": "Microsoft president's near-term AI infrastructure disruption risk assessment",
+      "event_date_local": "2026-12-10",
+      "register_class": "strategic",
+      "status": "watch_only",
+      "source_date": "2026-12-10",
+      "first_public_source": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
+      "last_review": "2026-12-18",
+      "decision": "If not already tracked, include as attributed forward watchpoint about possible infrastructure disruption; not an incident, official intelligence warning, countdown or confirmation of planned attack. No added matrix or map incident count."
     }
   ],
   "scan_log": [
@@ -13998,5 +14055,17 @@
       "decision": "R3 160 records recovered by exact SHA; late qualifying Schwab candidate proposed 0201 requires integration before release. OCFA website candidate remains nonadditive pending primary/impact evidence. No changes to accepted 06:06:24 cutoff; dated exception documented.",
       "proposed_total_after_integration": 161
     }
+  },
+  "dec18_user_referral": {
+    "date": "2026-12-18",
+    "priority": "material correction to pending US edition, reconcile before release",
+    "candidate_ids": [
+      "US-CAND-20261209-MULTISTATE-UI",
+      "US-CAND-20261211-MD-EO",
+      "US-CAND-20261215-MO-EO26-23",
+      "US-CAND-20261215-VA-CYBER-GUARD",
+      "US-CAND-20261210-MSFT-INFRASTRUCTURE-WATCH"
+    ],
+    "instruction": "Apply to full Word/PDF, abbreviated LinkedIn document and blurb; keep frozen V2 gates and same stable incident counts unless independently qualifying distinct incidents are confirmed. Preserve Europe."
   }
 }
