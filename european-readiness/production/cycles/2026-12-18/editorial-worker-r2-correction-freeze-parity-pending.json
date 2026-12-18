@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "status": "blocked_material_correction_and_final_qa",
+  "original_research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "frozen": {
+    "snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+    "actual_frozen_at": "2026-12-18T12:21:23+00:00",
+    "receipt": "european-readiness/production/cycles/2026-12-18/20261218T122123829521-1-freeze.json",
+    "pointer_commit": "11c98ff722014bd3c805079c8da08806563072ae",
+    "integrity_passed": true
+  },
+  "r1c_qa": {
+    "master_docx_sha256": "0e3ac85dcad040a01e235045b5db80a599449a3a6c1677748c01c4f5a8b34d3c",
+    "pdf_sha256": "e47697bae4fe712c25d695008057019d990a14a506ea112a7aca1bcb170d815f",
+    "independent_export_pages": 101,
+    "pixel_text_link_differences": 0,
+    "bookmark_trees_equal": true,
+    "word_pdf_parity": "passed for R1C only",
+    "file_integrity": "passed for R1C only",
+    "release_approved": false,
+    "remaining_checks": [
+      "editorial_evidence",
+      "record_reconciliation",
+      "mandatory_content",
+      "full_page_visual",
+      "map_certification",
+      "links_navigation",
+      "derivative_parity"
+    ]
+  },
+  "working_correction": {
+    "snapshot_sha256": "b23d3db18dfc84f0b0e8db85f0ff1ac08126f75a308225eb70ce8866e75b0749",
+    "register_sha256": "be40a28f55ab4959cbd2936f4d8fb57a0e3674f24f5b1b6f19d3d3874161b77c",
+    "correction_evidence_sha256": "b5ce39428c37dc0b40d8029215be4f4f0694dcc5ce54fa58888e2511cc7e4359",
+    "integrity_passed": true,
+    "collection_mode": "blocked",
+    "public_scope": "dated_with_continuing_impacts",
+    "window_start": "2026-10-20",
+    "window_end": "2026-12-18",
+    "dated_incidents": 191,
+    "readiness": 31,
+    "strategic": 128,
+    "dated_total": 350,
+    "historical_identities": 545,
+    "continuing_impacts": 2,
+    "changes": [
+      {
+        "id": "EUR-KOALICJA-ANN-20261103",
+        "disposition": "linked nonadditive announcement; no duplicate count",
+        "source": "https://www.gov.pl/web/national-defence/The-first-exercise-of-the-coalition-of-the-willing-forces"
+      },
+      {
+        "id": "POL-MNFU-EX-20261109",
+        "disposition": "observed readiness action November 20; preserve scheduled window separately",
+        "source": "https://www.gov.pl/web/national-defence/The-first-exercise-of-the-coalition-of-the-willing-forces"
+      },
+      {
+        "id": "LTU-CORE26-ANN-20261106",
+        "disposition": "held November 9–13; announcement November 6 distinct",
+        "source": "https://www.enseccoe.org/2026/11/13/core-26-ne-advancing-energy-resilience-on-natos-north-eastern-flank/"
+      },
+      {
+        "id": "GBR-LEEDS-RAIL-20261210",
+        "disposition": "remove contradictory restoration limitation",
+        "source": "https://www.nationalrail.co.uk/disruptions/leeds-20261210/"
+      },
+      {
+        "id": "GBR-MOORGATE-POWER-20261210",
+        "disposition": "remove contradictory restoration limitation",
+        "source": "https://www.nationalrail.co.uk/disruptions/moorgate-20261210/"
+      },
+      {
+        "id": "UKR-CHORNOMORSK-GRID-20261115",
+        "disposition": "current operational status unknown/stale, not established resolved",
+        "source": "https://newsukraine.rbc.ua/news/russia-strikes-energy-in-ukraine-s-odesa-1794738271.html"
+      },
+      {
+        "id": "UKR-DNP-SYNELNYKOVE-20261024",
+        "disposition": "multi-sector/undetermined rather than unsupported commercial/retail classification",
+        "source": "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+      }
+    ],
+    "next_action": "Resolve remaining material historical field adjudications, rebuild Word and derivatives against corrected dataset, update matrix/bridge, recheck changed pages and execute gates. Do not stage R1C; do not overwrite scheduled R1 pointer. Working correction inputs privately preserved; not committed to public research path yet."
+  },
+  "private_storage": {
+    "revised_r1c_master_verified": true,
+    "qa_evidence_archive_verified": true,
+    "archive_sha256": "47d4b26a791130610a85b947f0eded11e35c55e81976a2404d89aa77efd2c852",
+    "pdf_uploaded_to_drive": false
+  },
+  "public_release": {
+    "latest_verified_prior_edition": "2026-12-17",
+    "today_publication_verified": false,
+    "ready_staged": false,
+    "email_sent": false
+  }
+}
