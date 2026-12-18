@@ -11141,9 +11141,9 @@
       "status": "qualified_unpublished",
       "proposed_incident_id": "US26-0198",
       "primary_sector": 15,
-      "primary_mechanism": 15,
+      "primary_mechanism": 4,
       "register_class": "incident",
-      "proposed_class": "H2",
+      "proposed_class": "H1",
       "severity": "S3",
       "evidence": "E2",
       "first_public_source": "https://www.goldenrams.com/information/cybersecurity-incident-info",
@@ -11154,9 +11154,9 @@
         "https://www.goldenrams.com/information/cybersecurity-incident-info",
         "https://hes.goldenrams.com/"
       ],
-      "continuity_impact": "Dec16 FAQ documents remote instruction Dec14–15; planned Dec16 on-site return not verified. Cause unknown.",
-      "last_review": "2026-12-18T06:06:24-05:00",
-      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending."
+      "continuity_impact": "District December 16 FAQ confirms malicious software encrypted some computers; remote instruction December 14–15. Actual return and full technology restoration not verified. Actor, data theft and foreign direction unestablished.",
+      "last_review": "2026-12-18T08:08:00-05:00",
+      "decision": "R3 targeted evidence correction: H2/mechanism 15 to H1/mechanism 04, S3/E2 unchanged. Preserve existing in-window ID and sources. Not an additive incident; publication QA pending."
     },
     {
       "candidate_id": "US-CAND-20261216-UNIUNI-PICKUPS",
@@ -13948,6 +13948,24 @@
       "register_sha256": "224da13dac7c340289c982b7c7b60d3879ea173122dde24ec9a102a1194b05a8",
       "pdf_sha256": "95420f4462fb9d8a37ddd81cbf26ce000957a0c3f47c99b990d0b4ab4b47ecf0",
       "note": "Reused R1, synchronized older continuing impact prose, added separately qualifying Missouri and NC readiness, regenerated map/heatmap, generated all documents. All three pagination sequences passed; comprehensive visual, eligibility, navigation, historical source and editorial/derivative certification remain. Current public unchanged."
+    },
+    "r3": {
+      "status": "QA_PENDING_NOT_RELEASED",
+      "incident_count": 160,
+      "in_window": 157,
+      "continuing_impacts": 3,
+      "classes": {
+        "H1": 21,
+        "H2": 36,
+        "D1": 59,
+        "D2": 44
+      },
+      "correction": "US26-0198 district FAQ confirms malicious encryption; H2/15 to H1/04; no count change",
+      "source": "https://www.goldenrams.com/information/cybersecurity-incident-info",
+      "full_pages": 109,
+      "abbreviated_pages": 55,
+      "linkedin_pages": 26,
+      "note": "Targeted evidence correction; Word/PDF and LinkedIn JPEG cause matrices regenerated. Complete historical eligibility, visual, navigation, link, map and derivative certification remain outstanding."
     }
   }
 }
