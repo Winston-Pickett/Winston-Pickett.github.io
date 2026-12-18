@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T06:06:24-05:00",
+  "updated_at": "2026-12-18T17:59:25Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1501,10 +1501,10 @@
       "root_cause": "Technical track-circuit issue; exact initiating mechanism unresolved.",
       "continuity_impact": "Extended regional passenger-service substitution; no quantified passenger losses; projected service resumption not verified.",
       "duplicate_check": "Actual Nov26 master checked; distinct segment, date and mechanism from 0077.",
-      "decision": "Retain existing US26-0078, no additional count; update travel contingencies.",
+      "decision": "US26-0078; stand down alternate travel after verified rail resumption.",
       "review_status": "Operator current travel advisory opened; extension previously reported Dec 12 but not persisted.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-18T06:06:24-05:00",
+      "last_review": "2026-12-18T17:59:25Z",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1584,9 +1584,35 @@
             "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
           ],
           "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        },
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "operational_status": "Degraded; operator lists bus substitution through Dec 21; actual rail restoration unverified.",
+            "eligibility_review_20261218": null,
+            "decision": "Retain existing US26-0078, no additional count; update travel contingencies.",
+            "last_review": "2026-12-18T06:06:24-05:00",
+            "latest_review_sources": [
+              "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+            ]
+          },
+          "changes": {
+            "operational_status": "Degraded; operator lists bus substitution through Dec21.",
+            "eligibility_review_20261218": "Older Oct17 reference; current effect supported by operator advisory reopened Dec18. Retain as separately labeled continuing impact.",
+            "decision": "US26-0078; stand down alternate travel after verified rail resumption.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+            ]
+          },
+          "source_urls": [
+            "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+          ]
         }
       ],
-      "operational_status": "Degraded; operator lists bus substitution through Dec 21; actual rail restoration unverified.",
+      "operational_status": "Degraded; operator lists bus substitution through Dec21.",
       "additional_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
       ],
@@ -1615,7 +1641,8 @@
       "latest_review_sources": [
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
       ],
-      "dec17_review": "Current operator advisory extends bus substitution through Dec 21; no confirmed restoration."
+      "dec17_review": "Current operator advisory extends bus substitution through Dec 21; no confirmed restoration.",
+      "eligibility_review_20261218": "Older Oct17 reference; current effect supported by operator advisory reopened Dec18. Retain as separately labeled continuing impact."
     },
     {
       "candidate_id": "US-CAND-20261126-MD-WSSC-CONSERVATION",
@@ -1913,8 +1940,8 @@
         "https://viconsortium.com/vi-wapa/virgin-islands-wapa-expects-to-scale-back-monday-s-outages-on-st--thomas-and-st--john-as-two-generators-come-online"
       ],
       "first_discovery_time": "2026-11-28 morning review; sources reviewed before 08:43 EST; exact individual discovery times not instrumented",
-      "last_review": "2026-12-17T08:46:07-05:00",
-      "decision": "Retain US26-0082 historical classification; verify actual site service and inspection outcome before stand-down.",
+      "last_review": "2026-12-18T17:59:25Z",
+      "decision": "Retain US26-0082 D1/S4 historical in-window event; no new count. Facilities confirm sustained site service before standing down temporary generation; finance reconcile backup fuel and interruption costs.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
@@ -1964,11 +1991,11 @@
           "review": "WAPA Nov 19 districtwide event supports S4 rather than NR; December 3 temporary-generation tests/repairs not commissioned capacity."
         }
       ],
-      "review_status": "Dec15 original operator statement opened; two secondary Dec16 monitors disagree on active versus stale records; no verified customer outage total.",
+      "review_status": "E2 operator confirms current district demand met and suspension of rotations. Dec17 public and Dec18 R4 still describe prior recovery. Release hour not stated; relation to morning cutoff unknown.",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "private_master_incident_id": "US26-0082",
       "latest_review_sources": [
-        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/07/wapa-shares-updated-status-of-generation-restoration-efforts"
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/18/wapa-reports-significant-generation-progress-as-all-four-cummins-units-and-w%C3%A4rtsil%C3%A4-unit-4-return-to-service"
       ],
       "incident_id": "US26-0082",
       "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
@@ -2086,12 +2113,38 @@
           "source_urls": [
             "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/10/more-power-is-on-the-way-wapa-pushes-forward-on-three-generation-initiatives"
           ]
+        },
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "operational_status": "recovering per Dec15 operator update; two of four temporary generators operational, additional generation and daytime solar contributing; temporary rotations may increase during Dec16 planned inspection; actual inspection completion and full recovery unverified",
+            "review_status": "Dec15 original operator statement opened; two secondary Dec16 monitors disagree on active versus stale records; no verified customer outage total.",
+            "decision": "Retain US26-0082 historical classification; verify actual site service and inspection outcome before stand-down.",
+            "last_review": "2026-12-17T08:46:07-05:00",
+            "latest_review_sources": [
+              "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/07/wapa-shares-updated-status-of-generation-restoration-efforts"
+            ]
+          },
+          "changes": {
+            "operational_status": "Recovering; rotations suspended per Dec18 official WAPA statement; all four temporary Cummins units online (10 MW combined), Wärtsilä Unit 4 returned to service. Local residual outages and permanent fleet recovery not certified.",
+            "review_status": "E2 operator confirms current district demand met and suspension of rotations. Dec17 public and Dec18 R4 still describe prior recovery. Release hour not stated; relation to morning cutoff unknown.",
+            "decision": "Retain US26-0082 D1/S4 historical in-window event; no new count. Facilities confirm sustained site service before standing down temporary generation; finance reconcile backup fuel and interruption costs.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/18/wapa-reports-significant-generation-progress-as-all-four-cummins-units-and-w%C3%A4rtsil%C3%A4-unit-4-return-to-service"
+            ]
+          },
+          "source_urls": [
+            "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/18/wapa-reports-significant-generation-progress-as-all-four-cummins-units-and-w%C3%A4rtsil%C3%A4-unit-4-return-to-service"
+          ]
         }
       ],
       "primary_sector": "01",
       "primary_mechanism": "08",
       "register_class": "incident",
-      "operational_status": "recovering per Dec15 operator update; two of four temporary generators operational, additional generation and daytime solar contributing; temporary rotations may increase during Dec16 planned inspection; actual inspection completion and full recovery unverified",
+      "operational_status": "Recovering; rotations suspended per Dec18 official WAPA statement; all four temporary Cummins units online (10 MW combined), Wärtsilä Unit 4 returned to service. Local residual outages and permanent fleet recovery not certified.",
       "severity": "S4",
       "source_urls": [
         "https://usvinetwork.com/power",
@@ -2106,7 +2159,8 @@
         "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/14/wapa-reports-increased-generation-reduced-outages-in-the-st.-thomas-st.-john-district",
         "https://viconsortium.com/mobile/vi-wapa/virgin-islands-wapa-ceo-says-end-to-rotating-outages-on-st--thomas-and-st--john-is-days-away",
         "https://lightspeed.viwapa.vi/news-information/press-releases/press-release-details/2026/12/15/wapa-adds-more-generation-to-st.-thomas-st.-john-two-cummins-units-now-online",
-        "https://wapavi.org/outages/"
+        "https://wapavi.org/outages/",
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/18/wapa-reports-significant-generation-progress-as-all-four-cummins-units-and-w%C3%A4rtsil%C3%A4-unit-4-return-to-service"
       ],
       "dec8_review": {
         "checkpoint": "2026-12-08T08:27:41-05:00",
@@ -3362,9 +3416,9 @@
       "root_cause": "Officials quoted confirming malicious cyberattack; exact intrusion date and actor unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-18T06:06:24-05:00",
+      "last_review": "2026-12-18T17:59:25Z",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
-      "decision": "December 17 Revised 1. Earlier incident with continuing service impact. Recheck before carrying forward.",
+      "decision": "Retain continuing impact US26-0097; reconcile receipts and estimated bills; recheck at publication.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
@@ -3396,6 +3450,37 @@
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
       "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
       "source_urls": [
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
+      ],
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "eligibility_review_20261218": null,
+            "operational_status": null,
+            "decision": "December 17 Revised 1. Earlier incident with continuing service impact. Recheck before carrying forward.",
+            "last_review": "2026-12-18T06:06:24-05:00",
+            "latest_review_sources": null
+          },
+          "changes": {
+            "eligibility_review_20261218": "Older Oct10 reference; Dec15 municipal-notice reporting documents current-cycle estimated water bills and electronic payment restrictions; reopened Dec18, no later contrary evidence recovered.",
+            "operational_status": "Billing/payment degraded as documented Dec15; no later clearance established.",
+            "decision": "Retain continuing impact US26-0097; reconcile receipts and estimated bills; recheck at publication.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
+            ]
+          },
+          "source_urls": [
+            "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
+          ]
+        }
+      ],
+      "eligibility_review_20261218": "Older Oct10 reference; Dec15 municipal-notice reporting documents current-cycle estimated water bills and electronic payment restrictions; reopened Dec18, no later contrary evidence recovered.",
+      "operational_status": "Billing/payment degraded as documented Dec15; no later clearance established.",
+      "latest_review_sources": [
         "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
       ]
     },
@@ -3619,7 +3704,7 @@
       "provisional_severity": "S3 provisional; reconcile existing rating",
       "business_relevance": "R3",
       "evidence_grade": "E3 current follow-up quoting hospital",
-      "operational_status": "Degraded at Dec 11 hospital update; ambulance diversion continues; ED and listed minor procedures, rehabilitation appointments and administrative services available.",
+      "operational_status": "Degraded as of Dec16 18:22 local hospital update: ambulance diversion and outpatient radiology/lab/scheduling unavailable; some elective surgery and billing limited, ED open.",
       "investigation_status": "open",
       "status": "published",
       "first_public_source": "https://www.wmur.com/article/monadnock-community-hospital-server-outage-update/74445210",
@@ -3634,12 +3719,12 @@
       "occurrence": "Nov30 regional reporting says outpatient lab, radiology and major elective surgery postponements continued; phone and online billing restored; Nov29 secondary summary reports fax restored and ambulance diversion continued. No Dec1 restoration notice retrieved.",
       "continuity_impact": "Care referral capacity, postponed procedures, cash collection timing and rescheduling costs; actual loss unknown.",
       "root_cause": "Hospital-confirmed cyber incident; hostile mechanism not independently proven; retain H2 pending evidence.",
-      "review_status": "Direct Dec 11 hospital statement reviewed; full recovery not verified.",
-      "decision": "Retain existing H2/S4 historical classification; confirm referral and clinical capacity.",
+      "review_status": "Hospital direct Dec16 update reopened; no later clearance established.",
+      "decision": "Retain existing H2/S4 in-window event; confirm referrals and track deferred care/collections.",
       "duplicate_check": "Nov30 PDF p25 existing US26-0034, scheduled cancellations through Nov30 were not a restoration promise.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-11-30_FULL.pdf",
       "first_discovery_time": "2026-12-01 afternoon exception scan: source observed between 12:56:33 and 12:57:57 EST (17:56:33–17:57:57 UTC); precise per-source retrieval time not captured",
-      "last_review": "2026-12-13T18:02:16.981Z",
+      "last_review": "2026-12-18T17:59:25Z",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "exception_revision_history": [
@@ -3754,6 +3839,32 @@
             "https://monadnockcommunityhospital.com/"
           ],
           "discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)"
+        },
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "operational_status": "Degraded at Dec 11 hospital update; ambulance diversion continues; ED and listed minor procedures, rehabilitation appointments and administrative services available.",
+            "review_status": "Direct Dec 11 hospital statement reviewed; full recovery not verified.",
+            "decision": "Retain existing H2/S4 historical classification; confirm referral and clinical capacity.",
+            "last_review": "2026-12-13T18:02:16.981Z",
+            "latest_review_sources": [
+              "https://monadnockcommunityhospital.com/"
+            ]
+          },
+          "changes": {
+            "operational_status": "Degraded as of Dec16 18:22 local hospital update: ambulance diversion and outpatient radiology/lab/scheduling unavailable; some elective surgery and billing limited, ED open.",
+            "review_status": "Hospital direct Dec16 update reopened; no later clearance established.",
+            "decision": "Retain existing H2/S4 in-window event; confirm referrals and track deferred care/collections.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://monadnockcommunityhospital.com/"
+            ]
+          },
+          "source_urls": [
+            "https://monadnockcommunityhospital.com/"
+          ]
         }
       ],
       "latest_review_sources": [
@@ -9497,32 +9608,66 @@
       "business_relevance": "R4",
       "occurrence_evidence": "E3; source-bounded",
       "status": "published",
-      "operational_status": "degraded as of Dec 13 local report; full restoration not verified",
+      "operational_status": "Degraded/recovering as of Dec17 ChST: backup well constraints and residual low pressure at approximately 12 higher-elevation households per order-based reporting; utility filling station relocated. Full recovery not confirmed.",
       "first_public_source": "https://cucgov.org/news-and-events/public-advisories/2026-12-08-public-advisory-re-update-on-island-wide-low-to-no-water-pressure-on-rota-on-december-8-2026/",
       "first_public_report_timestamp": "2026-12-08 19:36 displayed by CUC (site timezone assumed ChST, equivalent 04:36 EST if confirmed); earliest retrieved, not exhaustive",
       "source_urls": [
         "https://cucgov.org/news-and-events/public-advisories/2026-12-08-public-advisory-re-update-on-island-wide-low-to-no-water-pressure-on-rota-on-december-8-2026/",
         "https://cucgov.org/news-and-events/public-advisories/2026-12-11-public-advisory-re-water-conservation-for-rota/",
         "https://marianaspress.com/news/article/extensive-and-severe-engineers-detail-damage-to-rotas-main-water-line",
-        "https://www.islapublic.org/news/2026-12-13/emergency-aid-arrives-as-rota-faces-ongoing-water-shortages"
+        "https://www.islapublic.org/news/2026-12-13/emergency-aid-arrives-as-rota-faces-ongoing-water-shortages",
+        "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+        "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/"
       ],
       "occurrence": "CUC dated advisory identifies island-wide low/no pressure; local reports quote utility and mayor on erosion damage, emergency water supply, school early dismissals and administrative leave. December 13 report confirms continuing limited access.",
       "root_cause": "Erosion damage attributed by utility personnel and mayor; exact initiating conditions unverified.",
       "malicious_evidence": "No hostile evidence in reviewed sources.",
       "continuity_impact": "Sanitation, school/municipal operations, hospitality, emergency supply and business operating continuity; site operators verify safe water and service before resuming full operations; finance track actual emergency supply and interruption costs.",
       "duplicate_check": "No Rota candidate in 209-row queue; Dec 10 full PDF no 'Rota water' match; Dec 13 private full R2 text no 'Rota ' match. Distinct territory from Guam water cases; reconcile before assigning permanent incident ID.",
-      "review_status": "Material pre-cutoff historical discovery; official dated notices and regional reports reviewed; no current all-clear.",
-      "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+      "review_status": "CUC advisory dated Dec17 10:04 local plus Dec17 12:10 ChST public radio quoting Dec16 order; before morning cutoff. Signed order not recovered.",
+      "decision": "Retain US26-0177 D1/S4 historic Dec8 event; link separate readiness declaration. Maintain alternate safe water and sanitation until confirmed recovery.",
       "first_discovery_date": "2026-12-13",
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-13 12:59:38 EST through 2026-12-13T18:02:16.981Z (actual run interval; individual first retrieval instants not recorded)",
-      "last_review": "2026-12-15T13:55:20Z",
+      "last_review": "2026-12-18T17:59:25Z",
       "review_checkpoint": "2026-12-14T08:11:29-05:00",
       "foreign_warfare_attribution": "None established",
       "window_status": "In-window dated operational reference, October 15–December 13 inclusive",
       "proposed_incident_id": "US26-0177",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted."
+      "prior_decision": "Integrated into December 14 private structured register; public release withheld pending QA; no new initiating onset asserted.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "operational_status": "degraded as of Dec 13 local report; full restoration not verified",
+            "review_status": "Material pre-cutoff historical discovery; official dated notices and regional reports reviewed; no current all-clear.",
+            "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
+            "last_review": "2026-12-15T13:55:20Z",
+            "latest_review_sources": null
+          },
+          "changes": {
+            "operational_status": "Degraded/recovering as of Dec17 ChST: backup well constraints and residual low pressure at approximately 12 higher-elevation households per order-based reporting; utility filling station relocated. Full recovery not confirmed.",
+            "review_status": "CUC advisory dated Dec17 10:04 local plus Dec17 12:10 ChST public radio quoting Dec16 order; before morning cutoff. Signed order not recovered.",
+            "decision": "Retain US26-0177 D1/S4 historic Dec8 event; link separate readiness declaration. Maintain alternate safe water and sanitation until confirmed recovery.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+              "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/"
+            ]
+          },
+          "source_urls": [
+            "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+            "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/"
+          ]
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+        "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261211-GU-GPA-THEFT-DISCLOSURE",
@@ -9971,10 +10116,10 @@
       "first_public_source": "https://www.trustage.com/outage",
       "source_date": "2026-07-11",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-18T06:06:24-05:00",
+      "last_review": "2026-12-18T17:59:25Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
-      "decision": "December 17 Revised 1. Earlier incident with continuing service impact. Recheck before carrying forward.",
+      "decision": "Retain continuing impact US26-0186; verify claims and cash timing; recheck daily.",
       "pre_release_decision_20261217": "H1/S4; preserve stable ID, no foreign attribution established.",
       "publication_ref": "/us-readiness/2026-12-17/",
       "review_history": [
@@ -9992,6 +10137,37 @@
         }
       ],
       "source_urls": [
+        "https://www.trustage.com/outage"
+      ],
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "eligibility_review_20261218": null,
+            "operational_status": null,
+            "decision": "December 17 Revised 1. Earlier incident with continuing service impact. Recheck before carrying forward.",
+            "last_review": "2026-12-18T06:06:24-05:00",
+            "latest_review_sources": null
+          },
+          "changes": {
+            "eligibility_review_20261218": "Older July11 occurrence; operator Dec15 claims update and Dec18 retrieval confirm partial claims processing and residual backlogs.",
+            "operational_status": "Recovering; claims processing partial, payment backlogs continue.",
+            "decision": "Retain continuing impact US26-0186; verify claims and cash timing; recheck daily.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.trustage.com/outage"
+            ]
+          },
+          "source_urls": [
+            "https://www.trustage.com/outage"
+          ]
+        }
+      ],
+      "eligibility_review_20261218": "Older July11 occurrence; operator Dec15 claims update and Dec18 retrieval confirm partial claims processing and residual backlogs.",
+      "operational_status": "Recovering; claims processing partial, payment backlogs continue.",
+      "latest_review_sources": [
         "https://www.trustage.com/outage"
       ]
     },
@@ -10676,13 +10852,13 @@
       "status": "watch_only",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
-      "last_review": "2026-12-17T18:06:00.991Z",
+      "last_review": "2026-12-18T17:59:25Z",
       "source_urls": [
         "https://bandwidth.statuspage.io/",
         "https://pingoru.io/providers/bandwidth/outage-history"
       ],
       "first_public_source": "https://bandwidth.statuspage.io/",
-      "decision": "Retain nonadditive watch, no actual material downstream impact or failed 911 calls established; reconcile source freshness.",
+      "decision": "Nonadditive historical watch; material downstream impact and failed emergency calls unestablished.",
       "foreign_warfare_attribution": "not established",
       "window_status": "nonadditive; material realized effect not established",
       "exception_revision_history": [
@@ -10701,9 +10877,37 @@
             "https://bandwidth.statuspage.io/",
             "https://pingoru.io/providers/bandwidth/outage-history"
           ]
+        },
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "operational_status": "primary indexed history shows monitoring 04:34 EST; secondary status-history reproduction shows resolved 07:19 EST Dec17; morning record already reflects latter; direct latest resolution retrieval not independently confirmed",
+            "review_status": null,
+            "decision": "Retain nonadditive watch, no actual material downstream impact or failed 911 calls established; reconcile source freshness.",
+            "last_review": "2026-12-17T18:06:00.991Z",
+            "latest_review_sources": null
+          },
+          "changes": {
+            "operational_status": "Resolved Dec17 07:19 EST per indexed operator history; direct history endpoint shell.",
+            "review_status": "Operator-indexed history now confirms earlier secondary restoration report.",
+            "decision": "Nonadditive historical watch; material downstream impact and failed emergency calls unestablished.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://bandwidth.statuspage.io/"
+            ]
+          },
+          "source_urls": [
+            "https://bandwidth.statuspage.io/"
+          ]
         }
       ],
-      "operational_status": "primary indexed history shows monitoring 04:34 EST; secondary status-history reproduction shows resolved 07:19 EST Dec17; morning record already reflects latter; direct latest resolution retrieval not independently confirmed"
+      "operational_status": "Resolved Dec17 07:19 EST per indexed operator history; direct history endpoint shell.",
+      "review_status": "Operator-indexed history now confirms earlier secondary restoration report.",
+      "latest_review_sources": [
+        "https://bandwidth.statuspage.io/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261216-BW-MANCHESTER-NH",
@@ -10936,15 +11140,17 @@
       "first_public_report_timestamp": "2026-12-16 22:10 EST WABI initial publication; CMP statement 21:00 quoted",
       "source_urls": [
         "https://www.wabi.tv/2026/12/17/power-outage-reported-around-state/",
-        "https://wgme.com/news/local/rain-snow-powerful-winds-knock-out-power-to-thousands-of-mainers"
+        "https://wgme.com/news/local/rain-snow-powerful-winds-knock-out-power-to-thousands-of-mainers",
+        "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
       ],
       "occurrence": "CMP reported 40,551 accounts without electricity at 21:57 Dec16; operator attributed outages to wet snow and wind; Versant 376 at 22:05. Not summed.",
       "root_cause": "Wet snow/wind according to CMP statement quoted by WABI.",
-      "operational_status": "unknown/stale; no complete direct restoration snapshot",
+      "operational_status": "Recovering as of Dec17 16:45 EST local reporting: about 22,000 CMP accounts without power; more than 64,000 restored by 16:00. Dec17 direct CMP confirms more than 32,000 restored overnight. Dec18 full restoration not established.",
       "continuity_impact": "Site power/heating and staffing; validate restoration and backup power needs.",
       "duplicate_check": "Maine distinct utility footprint but storm potentially same parent as US26-0191 New Hampshire; no matching candidate name; private PDF had no identified Maine storm match in bounded search. Hold nonadditive until parent-event and incident-count reconciliation.",
-      "review_status": "Verified material occurrence via operator-quoted local report; independent direct operator retrieval not obtained.",
-      "decision": "Included as nonadditive regional evidence for US26-0191. No independent increment.",
+      "review_status": "Official CMP and local operator-sourced reports reopened; figures historical Dec17 snapshots.",
+      "decision": "Keep nonadditive regional evidence linked US26-0191; no separate increment.",
       "window_status": "dated, pending nonadditive duplicate review",
       "related_incident_id": "US26-0191",
       "first_discovery_date": "2026-12-17",
@@ -10954,10 +11160,42 @@
         "end": "2026-12-17T18:06:00.991Z",
         "qualifier": "actual scan interval; individual first-retrieval instant not instrumented"
       },
-      "last_review": "2026-12-17T18:06:00.991Z",
+      "last_review": "2026-12-18T17:59:25Z",
       "malicious_evidence": "No malicious evidence established in reviewed sources.",
       "foreign_warfare_attribution": "not established",
-      "publication_ref": "/us-readiness/2026-12-17/"
+      "publication_ref": "/us-readiness/2026-12-17/",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "operational_status": "unknown/stale; no complete direct restoration snapshot",
+            "decision": "Included as nonadditive regional evidence for US26-0191. No independent increment.",
+            "review_status": "Verified material occurrence via operator-quoted local report; independent direct operator retrieval not obtained.",
+            "last_review": "2026-12-17T18:06:00.991Z",
+            "latest_review_sources": null
+          },
+          "changes": {
+            "operational_status": "Recovering as of Dec17 16:45 EST local reporting: about 22,000 CMP accounts without power; more than 64,000 restored by 16:00. Dec17 direct CMP confirms more than 32,000 restored overnight. Dec18 full restoration not established.",
+            "decision": "Keep nonadditive regional evidence linked US26-0191; no separate increment.",
+            "review_status": "Official CMP and local operator-sourced reports reopened; figures historical Dec17 snapshots.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+              "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
+            ]
+          },
+          "source_urls": [
+            "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+            "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
+          ]
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
+      ]
     },
     {
       "first_discovery_date": "2026-12-18",
@@ -11297,12 +11535,79 @@
       "source_urls": [
         "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
         "https://www.publicnow.com/view/A7588BEA81DBE3C445F95AD88577BA374A9C1D60",
-        "https://www.advisorhub.com/schwab-expects-to-restore-desktop-platform-as-early-as-thursday/"
+        "https://www.advisorhub.com/schwab-expects-to-restore-desktop-platform-as-early-as-thursday/",
+        "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
+        "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826"
       ],
       "status": "qualified_unpublished",
       "proposed_stable_id": "US26-0201",
       "register_class": "incident",
-      "decision": "Material omission discovered during December 18 08:55 recovery pass, after 06:06:24 bounded collection cutoff. Operator December 17 direct notice opened and verified: December 16 desktop shutdown after activity requiring security assessment; phased restoration underway Dec17; web/mobile platforms reportedly available, accounts unaffected per operator. No confirmed cyberattack, theft, loss or foreign attribution. Provisional H2/S3/E2, sector 06, mechanism 15; underlying cause unresolved. Verify final restoration and integrate before publication (not a Dec18 onset). Treasury/trading operations use alternate verified channels, reconcile orders and document any actual losses; stand down on confirmed access and order reconciliation. This is a material repair exception, not a discretionary cutoff expansion. Exact first public report time unknown; source dates December 16-17."
+      "decision": "Retain US26-0201 H2/S3 provisional; reconcile orders and test access; no confirmed breach or full recovery.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "primary_sector": null,
+            "primary_mechanism": null,
+            "proposed_class": null,
+            "severity": null,
+            "region": null,
+            "root_cause": null,
+            "malicious_evidence": null,
+            "foreign_warfare_attribution": null,
+            "operational_status": null,
+            "review_status": null,
+            "duplicate_check": null,
+            "decision": "Material omission discovered during December 18 08:55 recovery pass, after 06:06:24 bounded collection cutoff. Operator December 17 direct notice opened and verified: December 16 desktop shutdown after activity requiring security assessment; phased restoration underway Dec17; web/mobile platforms reportedly available, accounts unaffected per operator. No confirmed cyberattack, theft, loss or foreign attribution. Provisional H2/S3/E2, sector 06, mechanism 15; underlying cause unresolved. Verify final restoration and integrate before publication (not a Dec18 onset). Treasury/trading operations use alternate verified channels, reconcile orders and document any actual losses; stand down on confirmed access and order reconciliation. This is a material repair exception, not a discretionary cutoff expansion. Exact first public report time unknown; source dates December 16-17.",
+            "last_review": null,
+            "latest_review_sources": null
+          },
+          "changes": {
+            "primary_sector": "06",
+            "primary_mechanism": "15",
+            "proposed_class": "H2",
+            "severity": "S3",
+            "region": "National/multiregion",
+            "root_cause": "Security assessment prompted shutdown; initiating cause unconfirmed.",
+            "malicious_evidence": "Suspicious activity requiring review; no confirmed attack.",
+            "foreign_warfare_attribution": "None established",
+            "operational_status": "Recovering; some customers still offline per Dec18 11:24 AM report; alternate platforms available per issuer, full recovery unverified.",
+            "review_status": "R4 actual native register recovered; US26-0201 already included in 161 total.",
+            "duplicate_check": "Same candidate and US26-0201 in R4; absent Dec17 public PDF text search; no new ID.",
+            "decision": "Retain US26-0201 H2/S3 provisional; reconcile orders and test access; no confirmed breach or full recovery.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
+              "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
+              "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826"
+            ]
+          },
+          "source_urls": [
+            "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
+            "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
+            "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826"
+          ]
+        }
+      ],
+      "primary_sector": "06",
+      "primary_mechanism": "15",
+      "proposed_class": "H2",
+      "severity": "S3",
+      "region": "National/multiregion",
+      "root_cause": "Security assessment prompted shutdown; initiating cause unconfirmed.",
+      "malicious_evidence": "Suspicious activity requiring review; no confirmed attack.",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "Recovering; some customers still offline per Dec18 11:24 AM report; alternate platforms available per issuer, full recovery unverified.",
+      "review_status": "R4 actual native register recovered; US26-0201 already included in 161 total.",
+      "duplicate_check": "Same candidate and US26-0201 in R4; absent Dec17 public PDF text search; no new ID.",
+      "last_review": "2026-12-18T17:59:25Z",
+      "latest_review_sources": [
+        "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
+        "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
+        "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261208-OCFA-WEB",
@@ -11320,7 +11625,7 @@
       "event_name": "Virginia National Guard Cyber Team mobilization and Commonwealth Readiness Complex",
       "event_date_local": "2026-12-15",
       "location": "Virginia",
-      "region": "Southeast/Mid-Atlantic per frozen taxonomy",
+      "region": "Southeast",
       "register_class": "readiness",
       "status": "qualified_unpublished",
       "first_public_source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html",
@@ -11328,9 +11633,47 @@
       "source_urls": [
         "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
       ],
-      "last_review": "2026-12-18",
+      "last_review": "2026-12-18T17:59:25Z",
       "occurrence": "Governor's announcement confirms mobilization of cyber specialists and establishment of cyber/watch centers, not combat deployment.",
-      "decision": "Reconcile existing readiness appendix first, reuse any existing ID. Include separate government protective posture record, not a new counted incident. Secondary report of eight systems across four agencies needs primary corroboration before assertion. No evidence of specific imminent nationwide attack."
+      "decision": "Reconcile readiness appendix, preserve separate readiness only; no additional incident.",
+      "exception_revision_history": [
+        {
+          "review_date": "2026-12-18",
+          "review_checkpoint": "2026-12-18T17:59:25Z",
+          "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+          "previous_fields": {
+            "primary_sector": null,
+            "register_class": "readiness",
+            "proposed_class": null,
+            "region": "Southeast/Mid-Atlantic per frozen taxonomy",
+            "review_status": null,
+            "decision": "Reconcile existing readiness appendix first, reuse any existing ID. Include separate government protective posture record, not a new counted incident. Secondary report of eight systems across four agencies needs primary corroboration before assertion. No evidence of specific imminent nationwide attack.",
+            "last_review": "2026-12-18",
+            "latest_review_sources": null
+          },
+          "changes": {
+            "primary_sector": "16",
+            "register_class": "readiness",
+            "proposed_class": "NA",
+            "region": "Southeast",
+            "review_status": "Official governor Dec15 announcement confirms readiness complex and cyber team mobilization; not evidence of dates/impact of separate alleged attacks.",
+            "decision": "Reconcile readiness appendix, preserve separate readiness only; no additional incident.",
+            "last_review": "2026-12-18T17:59:25Z",
+            "latest_review_sources": [
+              "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
+            ]
+          },
+          "source_urls": [
+            "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
+          ]
+        }
+      ],
+      "primary_sector": "16",
+      "proposed_class": "NA",
+      "review_status": "Official governor Dec15 announcement confirms readiness complex and cyber team mobilization; not evidence of dates/impact of separate alleged attacks.",
+      "latest_review_sources": [
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261210-MSFT-INFRASTRUCTURE-WATCH",
@@ -11342,6 +11685,97 @@
       "first_public_source": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
       "last_review": "2026-12-18",
       "decision": "If not already tracked, include as attributed forward watchpoint about possible infrastructure disruption; not an incident, official intelligence warning, countdown or confirmation of planned attack. No added matrix or map incident count."
+    },
+    {
+      "candidate_id": "US-CAND-20261216-CNMI-ROTA-EMERGENCY",
+      "event_name": "Rota emergency declaration and resource mobilization",
+      "event_date_local": "2026-12-16 ChST (reported signature)",
+      "region": "Territories",
+      "location": "Rota, Northern Mariana Islands",
+      "primary_sector": "16",
+      "primary_mechanism": "11",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "evidence": "E3 declaration; E2 utility advisory",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+      "source_date": "2026-12-17",
+      "first_public_report_timestamp": "2026-12-17T12:10:00+10:00 identified reporting (Dec16 21:10 EST); original publication unknown",
+      "source_urls": [
+        "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+        "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/"
+      ],
+      "occurrence": "Governor signed order Dec16 per Dec17 public radio; primary order not recovered.",
+      "root_cause": "Landslide-related water disruption; linked US26-0177",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Emergency mobilization to restore water; alternate safe supply and sanitation.",
+      "review_status": "Historical readiness discovery; before cutoff; signed order pending.",
+      "duplicate_check": "No matching declaration candidate in queue; linked incident present in Dec17 public and R4; morning readiness appendix check pending.",
+      "decision": "Provisional separate readiness, confirm order and duplicate check; no incident increment.",
+      "first_discovery_time": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+      "last_review": "2026-12-18T17:59:25Z"
+    },
+    {
+      "candidate_id": "US-CAND-20261217-BW-APP-API",
+      "event_name": "Bandwidth App API request impairment",
+      "event_date_local": "2026-12-17",
+      "region": "National/multiregion (provider; geographic footprint unverified)",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "evidence": "E2 indexed operator status",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "source_date": "2026-12-17",
+      "first_public_report_timestamp": "2026-12-17T19:48:00-05:00",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Operator notice, resolved Dec17 21:47 EST; postmortem listed Dec18 04:53 EST.",
+      "root_cause": "Not established; postmortem detail not recovered",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "API requests may fail; actual failed calls and materiality unverified",
+      "operational_status": "resolved",
+      "review_status": "Indexed primary operator history; direct history shell.",
+      "duplicate_check": "No same candidate in queue; R4 heading scan only Chicago/Dallas Bandwidth records; verify upstream linkage before counting.",
+      "decision": "Nonadditive watch; verify downstream materiality before qualification.",
+      "first_discovery_time": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+      "last_review": "2026-12-18T17:59:25Z"
+    },
+    {
+      "candidate_id": "US-CAND-20261217-BW-TOLLFREE-ACTIVATION",
+      "event_name": "Bandwidth toll-free order activation delays",
+      "event_date_local": "2026-12-17",
+      "region": "National/multiregion (provider; geographic footprint unverified)",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "evidence": "E2 indexed operator status",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "source_date": "2026-12-17",
+      "first_public_report_timestamp": "2026-12-17T12:34:00-05:00",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Operator notice, resolved Dec17 13:34 EST; postmortem listed Dec18 04:07 EST.",
+      "root_cause": "Not established; postmortem detail not recovered",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Port order activation delayed; material downstream impact unverified",
+      "operational_status": "resolved",
+      "review_status": "Indexed primary operator history; direct history shell.",
+      "duplicate_check": "No same candidate in queue; R4 heading scan only Chicago/Dallas Bandwidth records; verify upstream linkage before counting.",
+      "decision": "Nonadditive watch; verify downstream materiality before qualification.",
+      "first_discovery_time": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+      "last_review": "2026-12-18T17:59:25Z"
     }
   ],
   "scan_log": [
@@ -13411,6 +13845,161 @@
         "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds"
       ],
       "decision": "Three older impacts rechecked; readiness additions do not enter denominator. No new incident assigned. R2 working artifacts, not release-certified."
+    },
+    {
+      "date": "2026-12-18",
+      "cutoff": "2026-12-18T17:59:25Z",
+      "scope": "Bounded afternoon 72-hour notices and 7-day retrospective; collection NC",
+      "window_start": "2026-10-20",
+      "window_end": "2026-12-18",
+      "morning_cutoff": "2026-12-18T06:06:24-05:00",
+      "discovery_interval": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
+      "prior_public": "Dec17 Revised 1: 153 (150 in window + 3 continuing), live homepage, dated page and full 105-page PDF reopened; targeted comparison only; format_certified=false.",
+      "private_comparison": "Actual Dec18 R4 JSON recovered: 161 unique IDs, 158 in-window + 3 continuing, no Oct19 reference; Schwab integrated; R4 not release certified.",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": {
+          "status": "NC",
+          "detail": "MCH direct status, HHS declarations; incomplete hospitals"
+        },
+        "11": {
+          "status": "NC",
+          "detail": "Broad industrial searches; limited facility evidence"
+        },
+        "12": {
+          "status": "NC",
+          "detail": "FSIS inaccessible; no independent full food/agriculture review"
+        },
+        "13": {
+          "status": "NC",
+          "detail": "PHMSA newsroom and USCG NRC home only; case feed not recovered"
+        },
+        "14": {
+          "status": "NC",
+          "detail": "Broad searches; insufficient facility coverage"
+        },
+        "15": {
+          "status": "NC",
+          "detail": "Virginia and Bernalillo; jurisdictional searches incomplete"
+        },
+        "16": {
+          "status": "NC",
+          "detail": "FEMA inaccessible; Rota order reporting, Virginia primary; local coverage incomplete"
+        },
+        "17": {
+          "status": "NC",
+          "detail": "Guard civil protection reviewed; no independent defense sweep"
+        },
+        "18": {
+          "status": "NC",
+          "detail": "Partial storm aggregate and duplicate screening"
+        },
+        "01": {
+          "status": "NC",
+          "detail": "Partial SNG, PHMSA, CMP, WAPA, GPA; case-level gaps"
+        },
+        "02": {
+          "status": "NC",
+          "detail": "Partial CUC, Rota, Bernalillo; broader utilities incomplete"
+        },
+        "03": {
+          "status": "NC",
+          "detail": "Nuclear NRC index inaccessible"
+        },
+        "04": {
+          "status": "NC",
+          "detail": "Bandwidth indexed history; RedSky/Bandwidth direct history shells; PSAP coverage incomplete"
+        },
+        "05": {
+          "status": "NC",
+          "detail": "DonorPerfect checked; AWS unreadable, CISA inaccessible"
+        },
+        "06": {
+          "status": "NC",
+          "detail": "Schwab and TruStage; Stripe loading only"
+        },
+        "07": {
+          "status": "NC",
+          "detail": "FAA active delay plan; realized material impact not established"
+        },
+        "08": {
+          "status": "NC",
+          "detail": "USCG releases inaccessible; incomplete port review"
+        },
+        "09": {
+          "status": "NC",
+          "detail": "Pacific Surfliner; Brightline inaccessible; rail/road incomplete"
+        }
+      },
+      "region_coverage": {
+        "Northeast": "Partial CMP and NH hospital",
+        "Southeast": "Partial Virginia, SNG, category searches",
+        "Midwest": "Partial broad searches; no comprehensive local sweep",
+        "South/Central": "Partial SNG, Wichita, Bernalillo, Texas aggregate",
+        "West": "Partial rail and California aggregate; AK/HI inadequate",
+        "National/multiregion": "Partial carriers, cloud, finance, HHS, FAA and agency attempts",
+        "Territories": "Partial WAPA, CUC, Rota, Guam; Puerto Rico and American Samoa not independently assessed"
+      },
+      "added": [
+        "US-CAND-20261216-CNMI-ROTA-EMERGENCY",
+        "US-CAND-20261217-BW-APP-API",
+        "US-CAND-20261217-BW-TOLLFREE-ACTIVATION"
+      ],
+      "revised": [
+        "US-CAND-20261118-VI-STT-STJ",
+        "US-CAND-20261208-CNMI-ROTA-WATER",
+        "US-CAND-20261216-SCHWAB-TOS",
+        "US-CAND-20261216-BW-WICHITA-FALLS",
+        "US-CAND-20261216-ME-STORM-POWER",
+        "US-CAND-20261201-NH-MONADNOCK-0034-UPDATE",
+        "US-CAND-20261215-VA-CYBER-GUARD",
+        "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
+        "US26-0097",
+        "US-CAND-20261215-TRUSTAGE-OVERLAP"
+      ],
+      "qualified_new": [],
+      "qualified_readiness": [
+        "US-CAND-20261216-CNMI-ROTA-EMERGENCY"
+      ],
+      "historical_discoveries": "Rota Dec16 readiness; two resolved Dec17 telecom watches; no additive incident certified. WAPA recovery material; Schwab already in R4. Three older effects rechecked; no comprehensive historical certification.",
+      "source_urls": [
+        "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/18/wapa-reports-significant-generation-progress-as-all-four-cummins-units-and-w%C3%A4rtsil%C3%A4-unit-4-return-to-service",
+        "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
+        "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/",
+        "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
+        "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
+        "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826",
+        "https://bandwidth.statuspage.io/",
+        "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
+        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522",
+        "https://monadnockcommunityhospital.com/",
+        "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://www.trustage.com/outage",
+        "https://bandwidth.statuspage.io/history",
+        "https://redskytechnologies.statuspage.io/history",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+        "https://nrc.uscg.mil/",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.news.uscg.mil/Press-Releases/",
+        "https://www.fema.gov/disaster/declarations",
+        "https://status.stripe.com/",
+        "https://health.aws.amazon.com/health/status",
+        "https://status.donorperfect.com/",
+        "https://www.gobrightline.com/train-status",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.fsis.usda.gov/recalls",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://cucgov.org/advisories/",
+        "https://www.electricchoice.com/outages/",
+        "https://winston-pickett.github.io/us-readiness/2026-12-17/",
+        "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-17_FULL.pdf"
+      ],
+      "release": "Dec18 unpublished at check. Dec17 PDF page5 visual: actual borders, scale, legend, labels, attribution; selected approximate markers, full source-to-marker certification and R4 render not completed. No release action."
     }
   ],
   "latest_review": {
