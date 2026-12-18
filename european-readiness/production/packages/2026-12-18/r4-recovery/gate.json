@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "checked_at": "2026-12-18T21:05:05+00:00",
+  "snapshot_sha256": "accd0f78c2c2767816b8d19ff84096b42f03fd4345f96d096b547afb0696db12",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+  "qa_sha256": "6660aae62661888676194b97250a78d4bf9ac2f2b6fe70bc7031e43a847df3c0",
+  "artifact_sha256": {
+    "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+    "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+    "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+    "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+    "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+    "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+  },
+  "artifact_observations": {
+    "master_docx": {
+      "zip_integrity": "passed",
+      "document_xml": "parsed"
+    },
+    "abbreviated_docx": {
+      "zip_integrity": "passed",
+      "document_xml": "parsed"
+    },
+    "pdf": {
+      "page_count": 71,
+      "parse": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 15,
+      "parse": "passed"
+    }
+  },
+  "release_mode": "limited-collection",
+  "release_approved": true,
+  "errors": [],
+  "collection_disclosures": [
+    {
+      "scope": "European critical infrastructure and cyber, all 18 sectors",
+      "what_was_not_assessed": "Comprehensive country-by-sector coverage, complete rail/operator and local incident searches; all historical links and impacts not independently reopened. Tauron intrusion date/actual compromise unknown.",
+      "reason": "Bounded search; selected Reuters, Polish Radio/PAP, operator and government sources reviewed; rail search returned no adequate current results."
+    },
+    {
+      "scope": "Ukraine electricity and civilian safety",
+      "what_was_not_assessed": "All distinct local outages, realized December 18 scheduled cuts, event-level boundaries, final recovery; direct Ukrinform article retrieval failed.",
+      "reason": "Operator notices and indexed original governor-attributed reports; aggregate continuity not counted as new incidents."
+    },
+    {
+      "scope": "Black Sea shipping and Crimea",
+      "what_was_not_assessed": "Independent attack attribution and damage, complete current shipping and restoration, actual ceasefire implementation.",
+      "reason": "Authority-attributed Reuters/Interfax coverage; no independent forensic confirmation."
+    },
+    {
+      "scope": "Russia and NATO military posture",
+      "what_was_not_assessed": "Complete independent verification of armor, formations, personnel, garrison construction, sustainment, naval/air/missile and Belarusian readiness across all approaches.",
+      "reason": "Swedish official decision, Finnish and Danish official assessments as reported; no independently verified newly assigned formation."
+    },
+    {
+      "scope": "Continuing impacts",
+      "what_was_not_assessed": "Fenaco after December 15; current digital restoration not independently reconfirmed. Other historical or unknown-onset disclosures lack sufficient current-effect evidence for inclusion.",
+      "reason": "Reopened Schweizer Bauer and EBRD; explicit as-of dates; no extrapolation to a verified current outage."
+    }
+  ],
+  "public_verification": "not_performed"
+}

@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "publication": "Europe Readiness Daily",
+  "region": "Europe",
+  "edition_date": "2026-12-18",
+  "kind": "recovery",
+  "created_at": "2026-12-18T20:59:10+00:00",
+  "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "scheduled_cutoff": "2026-12-18T07:15:00-05:00",
+  "recovery_disclosure": "December 18 afternoon recovery after the missed 10 a.m. Eastern deadline. Limited-collection review edition. Research closed at 04:04:35 EST. Historical corrections and a subsequent rail service update are identified separately.",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+  "files": {
+    "coverage": {
+      "path": "european-readiness/production/research/2026-12-18/r1/coverage.json",
+      "sha256": "f98e5055a4c5559e0696ee92093d2b567b1b2a0cc0ca2ecb0a8110908b4cb39a",
+      "bytes": 2055
+    },
+    "editorial": {
+      "path": "european-readiness/production/research/2026-12-18/r4-recovery/editorial.json",
+      "sha256": "dcbb5d1cc406ccf11a3a371063e7b7c31b4e9599130e19b7c3d5c1a8afa235ae",
+      "bytes": 10356
+    },
+    "exceptions": {
+      "path": "european-readiness/production/research/2026-12-18/r1/exceptions.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "register": {
+      "path": "european-readiness/production/research/2026-12-18/r4-recovery/register.json.gz",
+      "sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "bytes": 590630
+    },
+    "previous_register": {
+      "path": "european-readiness/production/research/2026-12-17/r2c-current/register.json.gz",
+      "sha256": "b26c903df5ca6b28697a6eb2f93ebba1cf2c23c849fdc898774dae4f2af210f1",
+      "bytes": 589237
+    }
+  },
+  "analysis": {
+    "edition": "2026-12-18",
+    "window_start": "2026-10-20",
+    "window_end": "2026-12-18",
+    "identity_count": 545,
+    "counts": {
+      "Incident": 194,
+      "Readiness": 30,
+      "Strategic": 125
+    },
+    "nonadditive": 196,
+    "eligibility_counts": {
+      "dated": 349,
+      "excluded historical": 123,
+      "linked follow-up (nonadditive)": 3,
+      "nonadditive_pending": 16,
+      "outside_public_scope": 22,
+      "status observation": 7,
+      "unknown onset disclosure": 12,
+      "unverified disclosure": 13
+    },
+    "mechanism_matrix": {
+      "Military or kinetic action": {
+        "H1": 23,
+        "H2": 50,
+        "D1": 0,
+        "D2": 0
+      },
+      "Physical sabotage": {
+        "H1": 0,
+        "H2": 2,
+        "D1": 0,
+        "D2": 0
+      },
+      "Terrorism and deliberate violence": {
+        "H1": 1,
+        "H2": 3,
+        "D1": 0,
+        "D2": 0
+      },
+      "Cyberattack": {
+        "H1": 12,
+        "H2": 5,
+        "D1": 0,
+        "D2": 0
+      },
+      "Malicious operational technology interference": {
+        "H1": 0,
+        "H2": 1,
+        "D1": 0,
+        "D2": 0
+      },
+      "Espionage and hybrid activity": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 0
+      },
+      "Electronic interference": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 0
+      },
+      "Equipment or mechanical failure": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 11,
+        "D2": 1
+      },
+      "Software or technical failure": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 4,
+        "D2": 1
+      },
+      "Human or contractor error": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 0
+      },
+      "Severe weather and natural hazards": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 0
+      },
+      "Financial distress": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 0
+      },
+      "Workforce or capacity constraints": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 3,
+        "D2": 0
+      },
+      "Supply-chain interruption": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 0
+      },
+      "Unresolved cause": {
+        "H1": 0,
+        "H2": 0,
+        "D1": 0,
+        "D2": 77
+      }
+    },
+    "severity_matrix": {
+      "Energy, electricity & fuel": {
+        "S5": 1,
+        "S4": 13,
+        "S3": 10,
+        "S2": 4,
+        "S1": 0,
+        "NR": 12
+      },
+      "Water & wastewater": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 0,
+        "S2": 0,
+        "S1": 0,
+        "NR": 0
+      },
+      "Nuclear facilities & safety": {
+        "S5": 0,
+        "S4": 1,
+        "S3": 0,
+        "S2": 0,
+        "S1": 0,
+        "NR": 0
+      },
+      "Telecommunications": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 0,
+        "S2": 0,
+        "S1": 0,
+        "NR": 0
+      },
+      "Information technology & data": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 3,
+        "S2": 0,
+        "S1": 0,
+        "NR": 0
+      },
+      "Banking & financial services": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 3,
+        "S2": 0,
+        "S1": 0,
+        "NR": 0
+      },
+      "Aviation & airspace": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 2,
+        "S2": 2,
+        "S1": 1,
+        "NR": 8
+      },
+      "Maritime, shipping & ports": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 6,
+        "S2": 4,
+        "S1": 0,
+        "NR": 4
+      },
+      "Rail, road & logistics": {
+        "S5": 2,
+        "S4": 0,
+        "S3": 22,
+        "S2": 13,
+        "S1": 0,
+        "NR": 10
+      },
+      "Healthcare & public health": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 1,
+        "S2": 1,
+        "S1": 1,
+        "NR": 0
+      },
+      "Manufacturing & industrial": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 4,
+        "S2": 1,
+        "S1": 0,
+        "NR": 0
+      },
+      "Food & agriculture": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 2,
+        "S2": 4,
+        "S1": 0,
+        "NR": 5
+      },
+      "Chemical & hazardous materials": {
+        "S5": 1,
+        "S4": 0,
+        "S3": 0,
+        "S2": 0,
+        "S1": 0,
+        "NR": 0
+      },
+      "Commercial facilities & retail": {
+        "S5": 2,
+        "S4": 0,
+        "S3": 3,
+        "S2": 0,
+        "S1": 0,
+        "NR": 10
+      },
+      "Government & public services": {
+        "S5": 0,
+        "S4": 1,
+        "S3": 3,
+        "S2": 1,
+        "S1": 0,
+        "NR": 2
+      },
+      "Emergency services & civil protection": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 1,
+        "S2": 0,
+        "S1": 0,
+        "NR": 2
+      },
+      "Defence & military": {
+        "S5": 0,
+        "S4": 0,
+        "S3": 1,
+        "S2": 0,
+        "S1": 1,
+        "NR": 1
+      },
+      "Multi-sector / undetermined": {
+        "S5": 0,
+        "S4": 2,
+        "S3": 9,
+        "S2": 7,
+        "S1": 0,
+        "NR": 7
+      }
+    },
+    "dated_incident_ids": [
+      "BEL-EC-INTERNAL-IT-20261203",
+      "BEL-REFRIG-CYBER-20261102",
+      "BGR-BETUL8-SINK-20261116",
+      "BGR-CONTSHIP-JET-20261028",
+      "BGR-GASHUSKY-SINK-20261117",
+      "CZE-INTERIOR-CYBER-20261210",
+      "DEU-HOCHFRANKEN-112-20261202",
+      "DEU-JENA-POWER-20261204",
+      "DEU-SULZBACH-POWER-20261205",
+      "ESP-ONT-CYBER-20261211",
+      "ESP-REDSYS-CYBER-20261130",
+      "EST-REFRIG-CYBER-20261102",
+      "EST-THREOD-ARSON-20261114",
+      "EUR-AVIATION-HOAX-20261103",
+      "EUR-AVIATION-HOAX-20261105",
+      "EUR-AVIATION-HOAX-20261106",
+      "EUR-PORT-LABOR-20261030",
+      "FIN-HELI-AIRSPACE-20261121",
+      "FIN-REFRIG-CYBER-20261102",
+      "FIN-RUS-WARSHIP-20261111",
+      "FIN-SPARTAII-GULF-20261121",
+      "FRA-ARLES-RAIL-VANDALISM-20261206",
+      "FRA-BORDEAUX-RAIL-POWER-20261208",
+      "FRA-EFS-PLASMA-20261102",
+      "FRA-LYON-METRO-IT-20261207",
+      "FRA-TRESOR-CYBER-20261210",
+      "GBR-APEXX-AIRLINE-CYBER-20261203",
+      "GBR-BEDFORD-LUTON-RAIL-20261204",
+      "GBR-BEVERLEY-RAIL-20261214",
+      "GBR-BIGGLESWADE-RAIL-20261216",
+      "GBR-BIRMINGHAMINT-RAIL-20261215",
+      "GBR-CHARINGCROSS-SIGNAL-20261208",
+      "GBR-CHINLEY-RAIL-20261214",
+      "GBR-DULLINGHAM-RAIL-20261213",
+      "GBR-EDINBURGH-RAIL-20261213",
+      "GBR-ELEPHANTCASTLE-RAIL-20261216",
+      "GBR-HARGREAVES-CYBER-20261209",
+      "GBR-HIGH-WYCOMBE-RAIL-20261213",
+      "GBR-LEEDS-RAIL-20261210",
+      "GBR-MOORGATE-POWER-20261210",
+      "GBR-NATIONALRAIL-DIGITAL-20261213",
+      "GBR-NORWOOD-RAIL-20261214",
+      "GBR-NORWOOD-RAIL-20261215",
+      "GBR-PENMAENMAWR-RAIL-20261216",
+      "GBR-RAIL-CROSSCOUNTRY-20261212",
+      "GBR-REDHILL-RAIL-20261214",
+      "GBR-SMETHWICK-RAIL-20261214",
+      "GBR-STRATFORD-RAIL-20261215",
+      "GBR-UKAEA-IT-20261210",
+      "GBR-WARRINGTON-RAIL-20261214",
+      "GBR-WINDSOR-RAIL-20261214",
+      "GRC-CROWNIRIS-HOAX-20261103",
+      "GRC-REFRIG-CYBER-20261103",
+      "HUN-UKR-RAIL-SUSP-20261117",
+      "IRL-REFRIG-CYBER-20261102",
+      "IRL-RTE-THREAT-20261106",
+      "ITA-TRANSIT-STRIKE-20261204",
+      "LUX-IGSS-CYBER-20261209",
+      "LUX-REFRIG-CYBER-20261102",
+      "LUX-THIONVILLE-BETTEMBOURG-RAIL-20261206",
+      "LVA-AIR-20261127",
+      "LVA-UAS-20261101",
+      "LVA-UAS-20261103",
+      "LVA-UAS-INC-20261111",
+      "NLD-HSL-STRANDED-20261209",
+      "NLD-REFRIG-CYBER-20261102",
+      "POL-AIRSPACE-20261120",
+      "POL-BIZNES-PORTAL-CYBER-20261211",
+      "POL-DRONE-20261123",
+      "POL-KRAKOW-SHOOTING-20261107",
+      "POL-ORLEN-CYBER-20261217",
+      "ROU-ALI-NAJAFOV-20261114",
+      "ROU-EVIA-PETROL-V-20261114",
+      "ROU-KHORYV-SINKING-20261023",
+      "ROU-LARISSA1-20261113",
+      "ROU-MARSOL-20261114",
+      "RUS-BASHKORTOSTAN-IND-20261117",
+      "RUS-BELGOROD-20261025",
+      "RUS-BELGOROD-20261107",
+      "RUS-BRYANSK-DRONE-20261024",
+      "RUS-EMERG-APP-CYBER-20261102",
+      "RUS-KARELIA-FUEL-20261108",
+      "RUS-KERCH-BRIDGE-20261116",
+      "RUS-KERCH-BRIDGE-20261117",
+      "RUS-KERCH-RAIL-20261119",
+      "RUS-KIRISHI-STRIKE-20261109",
+      "RUS-LENINGRAD-AVIATION-20261127",
+      "RUS-MERKURY-BENGHAZI-20261122",
+      "RUS-MOSCOW-BOMB-20261113",
+      "RUS-MOSCOW-FLIGHTS-20261124",
+      "RUS-MOSCOW-UAS-20261021",
+      "RUS-MOSCOW-UAS-20261029",
+      "RUS-NIZHNEKAMSK-INDUSTRIAL-20261115",
+      "RUS-NNOV-INDUSTRY-20261101",
+      "RUS-NOVOROSSIYSK-20261127",
+      "RUS-ORYOL-20261107",
+      "RUS-ORYOL-STRIKE-20261023",
+      "RUS-OZON-LOGISTICS-20261104",
+      "RUS-ROSTOV-SUBSTATIONS-20261115",
+      "RUS-RYAZAN-OIL-20261105",
+      "RUS-SARATOV-20261107",
+      "RUS-STPETERSBURG-BOMB-20261112",
+      "RUS-TATARSTAN-OIL-20261119",
+      "RUS-USTLUGA-FIRE-20261111",
+      "RUS-VOLGOGRAD-20261113",
+      "RUS-VORONEZH-DRONE-20261026",
+      "RUS-YAROSLAVL-REFINERY-20261103",
+      "SRB-BARIC-INDUSTRIAL-20261212",
+      "SWE-REFRIG-CYBER-20261102",
+      "TUR-LIDER-ILYAS-MARITIME-20261206",
+      "UKR-ALERT-APP-CYBER-20261101",
+      "UKR-BILATSERKVA-20261125",
+      "UKR-CHERNIHIV-20261029",
+      "UKR-CHERNIHIV-COMMERCIAL-20261202",
+      "UKR-CHERNIHIV-LOGISTICS-20261205",
+      "UKR-CHERNIHIV-POWER-20261202",
+      "UKR-CHERNIHIV-POWER-20261208",
+      "UKR-CHERNIHIV-POWER-20261212-13",
+      "UKR-CHERNIHIV-STRIKE-20261026",
+      "UKR-CHORNOMORSK-GRID-20261115",
+      "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218",
+      "UKR-CRIMEA-POWER-20261024",
+      "UKR-DNIPRO-BUSINESS-20261214",
+      "UKR-DNIPRO-COMMUTER-RAIL-20261214",
+      "UKR-DNIPRO-LOGISTICS-20261213",
+      "UKR-DNIPRO-POWER-20261108",
+      "UKR-DNIPRO-POWER-20261208",
+      "UKR-DNIPRO-POWER-20261214",
+      "UKR-DNIPRO-RAIL-20261029",
+      "UKR-DNP-SYNELNYKOVE-20261024",
+      "UKR-DRONE-STRIKES-20261105",
+      "UKR-DRONE-WAVE-20261101",
+      "UKR-DTEK-THERMAL-20261125",
+      "UKR-DYMER-STRIKE-20261122",
+      "UKR-ENERGY-20261021",
+      "UKR-ENERGY-20261103",
+      "UKR-ENERGY-20261204",
+      "UKR-ENERGY-20261205",
+      "UKR-ENERGY-20261211",
+      "UKR-ENERGY-ATTACK-20261130",
+      "UKR-ENERGY-OUTAGES-20261031",
+      "UKR-ENERGY-PORTS-20261214-15",
+      "UKR-ENERHODAR-WORKER-20261111",
+      "UKR-GRID-OUTAGES-20261106",
+      "UKR-KHARKIV-20261126",
+      "UKR-KHARKIV-ATTACKS-20261102",
+      "UKR-KHARKIV-DRONE-20261028",
+      "UKR-KHARKIV-EDU-20261029",
+      "UKR-KHARKIV-STRIKES-20261026",
+      "UKR-KHARKIV-TRANSIT-20261202",
+      "UKR-KHERSON-ATTACKS-20261102",
+      "UKR-KHMELNYTSKYI-POWER-20261216",
+      "UKR-KOMYSHUVAKHA-20261102",
+      "UKR-KREMENCHUK-20261029",
+      "UKR-KRYVYI-POWER-20261110",
+      "UKR-KYIV-20261021-22",
+      "UKR-KYIV-ATTACK-20261026-27",
+      "UKR-KYIV-BARRAGE-20261107",
+      "UKR-KYIV-BRIDGES-20261117",
+      "UKR-KYIV-COMMERCIAL-20261125-26",
+      "UKR-KYIV-COMMERCIAL-20261203",
+      "UKR-KYIV-ENERGY-20261112",
+      "UKR-KYIV-EXPLOSION-20261211",
+      "UKR-KYIV-HEATING-20261215",
+      "UKR-KYIV-HOSPITAL-20261113",
+      "UKR-KYIV-KINETIC-20261201",
+      "UKR-KYIV-STRIKE-20261029",
+      "UKR-MASS-STRIKES-20261120",
+      "UKR-NAFTOGAZ-POLTAVA-20261125",
+      "UKR-NIZHYN-ENTERPRISE-20261127",
+      "UKR-ODESA-ASSETS-20261125",
+      "UKR-ODESA-ATTACKS-20261102",
+      "UKR-ODESA-COMMERCIAL-20261204",
+      "UKR-ODESA-FOOD-20261109",
+      "UKR-ODESA-GRAIN-20261126",
+      "UKR-ODESA-HOUSING-20261113",
+      "UKR-ODESA-MARKET-20261111",
+      "UKR-POLTAVA-FUEL-20261202",
+      "UKR-POWER-NOV10-20261110",
+      "UKR-SUMY-20261023",
+      "UKR-SUMY-FARM-20261024",
+      "UKR-TERNOPIL-POWER-20261210",
+      "UKR-ZAP-GLIDEBOMB-20261124",
+      "UKR-ZAP-HOUSING-20261125",
+      "UKR-ZAP-RESIDENTIAL-20261201",
+      "UKR-ZAP-RESIDENTIAL-20261202",
+      "UKR-ZAPORIZHZHIA-20261113",
+      "UKR-ZAPORIZHZHIA-20261115",
+      "UKR-ZAPORIZHZHIA-ATTACK-20261130",
+      "UKR-ZAPORIZHZHIA-BUSES-20261029",
+      "UKR-ZAPORIZHZHIA-CIVILIAN-20261216",
+      "UKR-ZAPORIZHZHIA-PUBLIC-TRANSIT-20261211",
+      "UKR-ZAPORIZHZHIA-STRIKE-20261026",
+      "UKR-ZNPP-EXTERNAL-20261125"
+    ],
+    "overlap_ids": [],
+    "bridge": {
+      "previous_edition": "2026-12-17",
+      "previous_identities": 538,
+      "new_ids": [
+        "EU-RUS-22SANCTIONS-ADOPTED-20261217",
+        "FIN-SUPO-MESSAGING-ASSESSMENT-20261217",
+        "POL-ORLEN-CYBER-20261217",
+        "POL-TAURON-CYBER-DISCLOSURE-20261217",
+        "SWE-FIN-SURVEILLANCE-MANDATE-20261217",
+        "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218",
+        "UKR-KHMELNYTSKYI-POWER-20261216"
+      ],
+      "missing_ids": [],
+      "retained_previous_ids": 538,
+      "current_identities": 545,
+      "populations": {
+        "Incident": {
+          "previous": 188,
+          "additions": [
+            "POL-ORLEN-CYBER-20261217",
+            "RUS-KIRISHI-STRIKE-20261109",
+            "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218",
+            "UKR-DNIPRO-POWER-20261108",
+            "UKR-KHMELNYTSKYI-POWER-20261216",
+            "UKR-ODESA-FOOD-20261109"
+          ],
+          "exclusions": [],
+          "current": 194
+        },
+        "Readiness": {
+          "previous": 33,
+          "additions": [],
+          "exclusions": [
+            "EU-IR26-20261019",
+            "EUR-KOALICJA-ANN-20261103",
+            "NATO-LTU-AWACS-20261130"
+          ],
+          "current": 30
+        },
+        "Strategic": {
+          "previous": 126,
+          "additions": [
+            "EU-RUS-22SANCTIONS-ADOPTED-20261217",
+            "FIN-SUPO-MESSAGING-ASSESSMENT-20261217",
+            "SWE-FIN-SURVEILLANCE-MANDATE-20261217"
+          ],
+          "exclusions": [
+            "LTU-CRITINFRA-20261019",
+            "RUS-KIRISHI-STRIKE-20261109",
+            "UKR-DNIPRO-POWER-20261108",
+            "UKR-ODESA-FOOD-20261109"
+          ],
+          "current": 125
+        }
+      },
+      "transitions": [
+        {
+          "id": "EU-IR26-20261019",
+          "from": "Readiness",
+          "to": "Nonadditive",
+          "reason": "Occurrence predates October 20, 2026. Full record retained."
+        },
+        {
+          "id": "EU-RUS-22SANCTIONS-ADOPTED-20261217",
+          "from": "New identity",
+          "to": "Strategic",
+          "reason": "Dated formal adoption is distinct from November proposal and December 9 preparatory discussion."
+        },
+        {
+          "id": "EUR-KOALICJA-ANN-20261103",
+          "from": "Readiness",
+          "to": "Nonadditive",
+          "reason": "Announcement for the same November 20 exercise observed in POL-MNFU-EX-20261109."
+        },
+        {
+          "id": "FIN-SUPO-MESSAGING-ASSESSMENT-20261217",
+          "from": "New identity",
+          "to": "Strategic",
+          "reason": "Dated official assessment reported December 17, not dates of underlying attempts."
+        },
+        {
+          "id": "LTU-CRITINFRA-20261019",
+          "from": "Strategic",
+          "to": "Nonadditive",
+          "reason": "Occurrence predates October 20, 2026. Full record retained."
+        },
+        {
+          "id": "NATO-LTU-AWACS-20261130",
+          "from": "Readiness",
+          "to": "Nonadditive",
+          "reason": "Retain identity as nonadditive unknown-onset disclosure, not continuing impact. Ministry confirms temporary mission by November 30 but arrival date and current effects unestablished."
+        },
+        {
+          "id": "POL-ORLEN-CYBER-20261217",
+          "from": "New identity",
+          "to": "Incident",
+          "reason": "Reuters and PAP reporting expressly date the attack and realized disruption to December 17."
+        },
+        {
+          "id": "POL-TAURON-CYBER-DISCLOSURE-20261217",
+          "from": "New identity",
+          "to": "Nonadditive",
+          "reason": "Unknown onset; retain outside dated and continuing-impacts counts; disclosure is not occurrence."
+        },
+        {
+          "id": "RUS-KIRISHI-STRIKE-20261109",
+          "from": "Strategic",
+          "to": "Incident",
+          "reason": "Reclassify as Incident, Energy, electricity & fuel, H2, NR. Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm."
+        },
+        {
+          "id": "SWE-FIN-SURVEILLANCE-MANDATE-20261217",
+          "from": "New identity",
+          "to": "Strategic",
+          "reason": "Official decision and government bill dated December 17."
+        },
+        {
+          "id": "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218",
+          "from": "New identity",
+          "to": "Incident",
+          "reason": "Dated December 18 reports including Reuters at 02:10 EST and Interfax transport reporting; separate from November occurrences."
+        },
+        {
+          "id": "UKR-DNIPRO-POWER-20261108",
+          "from": "Strategic",
+          "to": "Incident",
+          "reason": "Reclassify as Incident, Energy, electricity & fuel, H2, S4. Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+        },
+        {
+          "id": "UKR-KHMELNYTSKYI-POWER-20261216",
+          "from": "New identity",
+          "to": "Incident",
+          "reason": "Dated December 16 regional authority-attributed report; historical discovery on December 18."
+        },
+        {
+          "id": "UKR-ODESA-FOOD-20261109",
+          "from": "Strategic",
+          "to": "Incident",
+          "reason": "Reclassify as Incident, Food & agriculture, H2, S3. Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident."
+        }
+      ]
+    },
+    "errors": [],
+    "integrity_passed": true,
+    "notice": "Arithmetic and structure only; editorial evidence and document certification remain separate."
+  },
+  "collection_mode": "limited-collection",
+  "editorial_exceptions": [],
+  "release_status": "not_evaluated",
+  "snapshot_content_sha256": "aab81d4934bbaccd964838985ea8546698d0207b734b3f4ac3d390d8d7cfbcc1"
+}

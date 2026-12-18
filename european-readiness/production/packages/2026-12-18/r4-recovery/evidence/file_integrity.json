@@ -1,0 +1,6 @@
+{
+  "check": "file_integrity",
+  "finding": "All six files reopened and hashed. PDF text bounds within pages, numbered footers continuous and register IDs present. DOCX packages parse successfully.",
+  "edition_date": "2026-12-18",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114"
+}

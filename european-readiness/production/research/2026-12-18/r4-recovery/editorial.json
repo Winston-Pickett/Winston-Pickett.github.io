@@ -1,0 +1,161 @@
+{
+  "edition": "2026-12-18",
+  "cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "window_start": "2026-10-20",
+  "public_scope": "dated_with_continuing_impacts",
+  "headline": "Polish energy cyber disruption, Ukrainian utility continuity and EU sanctions adoption",
+  "new_ids": [
+    "POL-ORLEN-CYBER-20261217",
+    "POL-TAURON-CYBER-DISCLOSURE-20261217",
+    "UKR-KHMELNYTSKYI-POWER-20261216",
+    "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218",
+    "EU-RUS-22SANCTIONS-ADOPTED-20261217",
+    "SWE-FIN-SURVEILLANCE-MANDATE-20261217",
+    "FIN-SUPO-MESSAGING-ASSESSMENT-20261217"
+  ],
+  "new_occurrences": [
+    "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218"
+  ],
+  "historical_discoveries": [
+    "POL-ORLEN-CYBER-20261217",
+    "UKR-KHMELNYTSKYI-POWER-20261216"
+  ],
+  "status_updates": [
+    "UKR-ENERGY-PORTS-20261214-15",
+    "UKR-RUS-HOLIDAY-TRUCE-20261211"
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-18T09:04:35.492260+00:00",
+      "finding": "EBRD reports ongoing engineering and repair program following February 2025 damage to protective enclosure; full functionality targeted by 2030. Verify contracted scope and engineering schedule, not a new nuclear incident.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    },
+    {
+      "id": "CHE-FENACO-CYBER-EFFECT-20261211",
+      "onset": null,
+      "evidence_date": "2026-12-15",
+      "reviewed_at": "2026-12-18T09:04:35.492260+00:00",
+      "finding": "Fenaco confirmed alternative ordering arrangements and ongoing restoration December 15. Deliveries continued. No newer restoration statement located in bounded sweep; confirm actual availability before reliance. Date of initiating intrusion not established.",
+      "url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco"
+    }
+  ],
+  "country_assessments": {
+    "Poland / Czechia / Lithuania": "Elevated for ORLEN-dependent businesses; partial recovery, no evidence of refining shutdown.",
+    "Ukraine": "Critical locally; verify power and safe access; no national uniformity.",
+    "Finland / Sweden": "Moderate strategic exposure; mandate and assessment, not new deployment.",
+    "EU": "Elevated regulatory exposure; legal implementation review.",
+    "Black Sea / Crimea": "Elevated local transport exposure; reported closure and conditional holiday statement."
+  },
+  "source_reviewed": [
+    "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations",
+    "https://www.pb.pl/cyberatak-na-infrastrukture-orlenu-rafineria-pracuje-bez-zaklocen-1272418",
+    "https://xyz.pl/dzieje-sie/orlen-wznowil-wydawanie-paliw-po-cyberataku-wciaz-trwa-przywracanie-systemu-1414",
+    "https://www.polskieradio.pl/395/7786/artykul/3764955%2Ccyberattack-on%C2%A0energy-giant-orlen-disrupts-fuel-payments-in-poland-shuts-stations-abroad",
+    "https://www.rp.pl/bezpieczenstwo/art45655741-sytuacja-jest-powazna-rzecznik-rzadu-o-cyberatakach-na-orlen-i-tauron",
+    "https://www.ukrinform.ua/rubric-economy/4196036-vorog-udariv-po-obektu-energetiki-na-hmelniccini-v-oblasti-avarijni-vidklucenna.html",
+    "https://www.ukrinform.net/rubric-economy/4196042-russian-drone-strikes-energy-facility-in-khmelnytskyi-region-emergency-power-cuts-introduced.html",
+    "https://new.streetinsider.com/Reuters/Ukraine%2Battacks%2BCrimean%2BBridge%2C%2BMoscow-installed%2Bofficial%2Bsays/27492819.html",
+    "https://www.interfax.ru/russia/1136425",
+    "https://www.consilium.europa.eu/mt/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+    "https://www.government.se/press-releases/2026/12/sweden-and-finland-strengthen-cooperation-on-territorial-surveillance-and-protection-of-territorial-integrity/",
+    "https://www.marketscreener.com/news/finnish-intelligence-service-says-russia-tried-to-hack-government-signal-users-ce7850dcd081fe2c",
+    "https://abcnews.com/International/wireStory/finland-russian-intelligence-targeted-government-workers-signal-accounts-139000921",
+    "https://opentg.ai/c/Ukrenergo/informatsiya-pro-obmezhennya-spozhivannya-zavtra-18-grudnya-u-b-5749",
+    "https://www.energy.mk.ua/basic_news/sytuatsiya-z-grafikamy-vidklyuchen-18-12-2026/",
+    "https://www.ukrinform.net/rubric-economy/4196208-russian-attacks-cause-new-power-outages-in-seven-regions.html",
+    "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/",
+    "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+    "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco"
+  ],
+  "map_instruction": "Selected in-window event references only; no current tactical positions. Reconcile markers to dated incident or strategic IDs; no continuing impacts in dated map.",
+  "limitations": [
+    {
+      "scope": "European critical infrastructure and cyber, all 18 sectors",
+      "what_was_not_assessed": "Comprehensive country-by-sector coverage, complete rail/operator and local incident searches; all historical links and impacts not independently reopened. Tauron intrusion date/actual compromise unknown.",
+      "reason": "Bounded search; selected Reuters, Polish Radio/PAP, operator and government sources reviewed; rail search returned no adequate current results."
+    },
+    {
+      "scope": "Ukraine electricity and civilian safety",
+      "what_was_not_assessed": "All distinct local outages, realized December 18 scheduled cuts, event-level boundaries, final recovery; direct Ukrinform article retrieval failed.",
+      "reason": "Operator notices and indexed original governor-attributed reports; aggregate continuity not counted as new incidents."
+    },
+    {
+      "scope": "Black Sea shipping and Crimea",
+      "what_was_not_assessed": "Independent attack attribution and damage, complete current shipping and restoration, actual ceasefire implementation.",
+      "reason": "Authority-attributed Reuters/Interfax coverage; no independent forensic confirmation."
+    },
+    {
+      "scope": "Russia and NATO military posture",
+      "what_was_not_assessed": "Complete independent verification of armor, formations, personnel, garrison construction, sustainment, naval/air/missile and Belarusian readiness across all approaches.",
+      "reason": "Swedish official decision, Finnish and Danish official assessments as reported; no independently verified newly assigned formation."
+    },
+    {
+      "scope": "Continuing impacts",
+      "what_was_not_assessed": "Fenaco after December 15; current digital restoration not independently reconfirmed. Other historical or unknown-onset disclosures lack sufficient current-effect evidence for inclusion.",
+      "reason": "Reopened Schweizer Bauer and EBRD; explicit as-of dates; no extrapolation to a verified current outage."
+    }
+  ],
+  "corrections": [
+    {
+      "id": "NATO-LTU-AWACS-20261130",
+      "decision": "Retain identity as nonadditive unknown-onset disclosure, not continuing impact. Ministry confirms temporary mission by November 30 but arrival date and current effects unestablished.",
+      "sources": [
+        "https://kam.lt/en/nato-strengthens-airspace-surveillance-capabilities-in-lithuania/",
+        "https://theaviationist.com/2026/11/30/nato-e-3a-awacs-to-lithuania/"
+      ]
+    },
+    {
+      "id": "NATO-ACT-RESILIENCE-20261127",
+      "decision": "Use November 24 documented symposium action and issuance of guidance, not November 27 report date; count one readiness action.",
+      "sources": [
+        "https://www.act.nato.int/article/resilience-symposium-2026/",
+        "https://www.nato.int/en/news-and-events/articles/news/2026/11/24/deputy-secretary-general-addresses-the-2026-nato-resilience-symposium",
+        "https://www.act.nato.int/opportunities/nato-committee-reserves/"
+      ]
+    },
+    {
+      "id": "USA-UKR-F16-SUSTAIN-20261125",
+      "decision": "Correct sector to Defence & military, retain Strategic approval not delivery.",
+      "sources": [
+        "https://armyinform.com.ua/en/2026/11/26/us-approves-621-9-million-package-for-ukrainian-f-16s-who-will-pay-for-fighter-jet-maintenance/"
+      ]
+    },
+    {
+      "id": "NATO-HLG-HEL-20261021",
+      "decision": "Correct sector to Defence & military, retain October 21 Strategic consultation, not facility safety.",
+      "sources": [
+        "https://www.nato.int/en/news-and-events/articles/news/2026/10/22/nato-high-level-group-meets-in-helsinki"
+      ]
+    },
+    {
+      "id": "UKR-ODESA-FOOD-20261109",
+      "decision": "Reclassify as Incident, Food & agriculture, H2, S3. Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident.",
+      "sources": [
+        "https://en.lb.ua/news/2026/11/09/48700_three_killed_odesa_russian.html"
+      ]
+    },
+    {
+      "id": "RUS-KIRISHI-STRIKE-20261109",
+      "decision": "Reclassify as Incident, Energy, electricity & fuel, H2, NR. Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm.",
+      "sources": [
+        "https://www.devdiscourse.com/article/international/4003814-ukrainian-drone-attack-sets-russias-majorkirishi-oil-refinery-on-fire-governor-says"
+      ]
+    },
+    {
+      "id": "UKR-DNIPRO-POWER-20261108",
+      "decision": "Reclassify as Incident, Energy, electricity & fuel, H2, S4. Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive.",
+      "sources": [
+        "https://www.straitstimes.com/world/europe/russia-says-hit-power-substations-in-ukraine-and-three-ships-in-black-sea"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "Strategic": 125,
+    "Incident": 194,
+    "Readiness": 30
+  },
+  "post_cutoff_update": "December 18 post-cutoff status update. Reuters reported rail traffic resumed. Check individual journeys."
+}

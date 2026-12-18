@@ -1,0 +1,6 @@
+{
+  "check": "links_navigation",
+  "finding": "Seven full navigation targets on pages 5, 7, 8, 12, 49, 54 and 71. No dangling anchors. 692 distinct active external addresses in full PDF and 36 per derivative match Word after URL decoding. Structural test, not a claim of universal origin availability.",
+  "edition_date": "2026-12-18",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114"
+}

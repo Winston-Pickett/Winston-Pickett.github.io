@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-18",
+  "snapshot_sha256": "accd0f78c2c2767816b8d19ff84096b42f03fd4345f96d096b547afb0696db12",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+  "artifacts": {
+    "master_docx": {
+      "path": "full.docx",
+      "sha256": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+      "bytes": 3804118
+    },
+    "pdf": {
+      "path": "full.pdf",
+      "sha256": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+      "bytes": 2179936
+    },
+    "abbreviated_docx": {
+      "path": "ab.docx",
+      "sha256": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+      "bytes": 3738383
+    },
+    "abbreviated_pdf": {
+      "path": "ab.pdf",
+      "sha256": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+      "bytes": 1001516
+    },
+    "linkedin_docx": {
+      "path": "li.docx",
+      "sha256": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+      "bytes": 4902537
+    },
+    "linkedin_pdf": {
+      "path": "li.pdf",
+      "sha256": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc",
+      "bytes": 1653601
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Limited collection. Checked selected operator, official and press evidence, including ORLEN dispatch, NATO dates, the duplicate exercise, continuing impacts and the post-cutoff rail update. Access gaps and unresolved attribution remain explicit. Historical URLs were not all reopened.",
+      "completed_at": "2026-12-18T21:05:04+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "79f18e66a99f1f1e26f8f6a7f1ffdc735fb3344126e350cfae3b21dde968991a",
+        "bytes": 457
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "545 identities including all 538 prior identities. 349 dated rows matched IDs, dates, sectors, relevance and evidence codes. Incident mechanisms, cause and severity codes matched. 196 excluded from arithmetic. Three reclassifications, not three new events.",
+      "completed_at": "2026-12-18T21:05:04+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "63d07a0296a11ae049526bd990d5fa3f20dd927f73c15a626e2209c032e2f770",
+        "bytes": 432
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Executive outlook, two matrices, frequency limitations, geographic evidence, operating and financial triggers, current intelligence, military posture, dashboard, recovery horizons, limitations, separate continuing impacts, three registers and methodology present.",
+      "completed_at": "2026-12-18T21:05:04+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "9912510c61016f4798d465c64a11fc9884711139cb9d93fe789d5a5ce9bd88da",
+        "bytes": 435
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "LibreOffice exports checked against source text, active hyperlinks, totals, headings and appendix IDs. 194 incidents, 30 readiness actions and 125 strategic records. H1/H2/D1/D2 36/61/18/79. S5 through S1 and NR 6/17/70/37/3/61.",
+      "completed_at": "2026-12-18T21:05:04+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "8e92b0e013220e18113d757a4ba8500d64168835de40cb76f29f20aa4a8251e3",
+        "bytes": 398
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Reviewed rendered pages for legibility, overlap, overflow and correct section transitions. Register headings and sources kept together. Short editions use separate register pointers on pages 12 to 14. Identical abbreviated bodies on pages 2 to 9 and 11 and LinkedIn bodies on pages 12 to 15 checked by pixel comparison to reviewed pages. Footer sequence checked separately.",
+      "completed_at": "2026-12-18T21:05:05+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "81f53959e59a49ec7c0b53f10c5e030855e87ad1cba561d3def8afc9cf3e22c4",
+        "bytes": 22393
+      },
+      "pdf_page_count": 71,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "abbreviated_page_count": 15,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "linkedin_page_count": 15,
+      "linkedin_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Eight broad references matched to cited dated records on page 6. UK, France, Germany, Ukraine, Black Sea and Poland incident references distinguished from Swiss and Danish assessments. NATO boundary, Crimea hatching, scale and legend visible. No continuing exposure counted as a map incident.",
+      "completed_at": "2026-12-18T21:05:05+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "1595ecdd48d9c849d6f158d10cd5f80fbdabe07803b32b5294bff563a461838a",
+        "bytes": 464
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Seven full navigation targets on pages 5, 7, 8, 12, 49, 54 and 71. No dangling anchors. 692 distinct active external addresses in full PDF and 36 per derivative match Word after URL decoding. Structural test, not a claim of universal origin availability.",
+      "completed_at": "2026-12-18T21:05:05+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "fb213e9dde342c16972e2d2d5b44194519579b24149b8a8d7179fc55f1fc8b93",
+        "bytes": 425
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "All six files reopened and hashed. PDF text bounds within pages, numbered footers continuous and register IDs present. DOCX packages parse successfully.",
+      "completed_at": "2026-12-18T21:05:05+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "8461a71c867ab2010db3ff8b97a4d29d40cedc6577e02b071638cc3aa4df28d1",
+        "bytes": 321
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex",
+      "finding": "Cover totals, October 20 to December 18 window, early cutoff, limited scope, separate Chornobyl and Fenaco references and methods aligned. Six JPEG tables, map and no editable tables in LinkedIn. Three dated links to the complete registers.",
+      "completed_at": "2026-12-18T21:05:05+00:00",
+      "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+      "artifact_sha256": {
+        "master_docx": "c8bd472ff5a4eefdf25e15aee329f8fb64227108b7516281a8e6a966a5de2089",
+        "pdf": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
+        "abbreviated_docx": "e5b69075fbad89e9a5dc4e75c94049e0574119e1992921bba0d95a9ca19e0673",
+        "abbreviated_pdf": "f4bd3f2fe46e3593a206e0a3599879e1b15fcdb4d5f906cf421beffd44b4ca96",
+        "linkedin_docx": "cc5d3d60daa9ecf16c562a14f8f5f0c5d05edc4ba2fcc097205ca0e1d5b2f774",
+        "linkedin_pdf": "5edf8997fa252fbdff7fdd251042acb65c7035dbf75616efbb5d71c9e2e5abdc"
+      },
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "7e07ff8ad2376c750b9d9a100e308751b3cdcecd46defe87ac395ace3fcc44a4",
+        "bytes": 412
+      }
+    }
+  }
+}

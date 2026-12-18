@@ -1,6 +1,6 @@
 {
-  "kind": "correction",
-  "edition_date": "2026-12-17",
-  "ready_sha256": "6d4a33e53d1aedadf2057618a46e62a8c40fff556665805ef81305ebfac22c79",
-  "reason": "Reverify public bytes after overlapping site deployments and duplicate Pages artifacts on rerun. Approved content unchanged."
+  "kind": "recovery",
+  "edition_date": "2026-12-18",
+  "ready_sha256": "8fe3bca7a8899bfa6a5ff8f5628a48c5ee12a6d35bc799e88d5e6c09d6830f1e",
+  "reason": "Authorized afternoon recovery of the December 18 limited-collection review edition."
 }

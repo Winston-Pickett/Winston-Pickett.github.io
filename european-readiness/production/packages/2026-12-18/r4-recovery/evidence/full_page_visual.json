@@ -1,0 +1,1026 @@
+{
+  "check": "full_page_visual",
+  "finding": "Reviewed rendered pages for legibility, overlap, overflow and correct section transitions. Register headings and sources kept together. Short editions use separate register pointers on pages 12 to 14. Identical abbreviated bodies on pages 2 to 9 and 11 and LinkedIn bodies on pages 12 to 15 checked by pixel comparison to reviewed pages. Footer sequence checked separately.",
+  "edition_date": "2026-12-18",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+  "pdf": [
+    {
+      "page": 1,
+      "first_line": "FRIDAY, DECEMBER 18, 2026  |  04:04:35 AM EST  |  60-DAY EDITION",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 2,
+      "first_line": "Common rolling 60-day threat-mechanism matrix",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 3,
+      "first_line": "Common rolling 60-day sector severity heatmap",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 4,
+      "first_line": "Incident frequency and trend analysis",
+      "register_numbers": [],
+      "links": 11
+    },
+    {
+      "page": 5,
+      "first_line": "Geographic exposure assessment and location evidence",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 6,
+      "first_line": "Area",
+      "register_numbers": [],
+      "links": 19
+    },
+    {
+      "page": 7,
+      "first_line": "CEO / Board | decision rights and monitoring",
+      "register_numbers": [],
+      "links": 23
+    },
+    {
+      "page": 8,
+      "first_line": "Sources | EU-RUS-22SANCTIONS-ADOPTED-20261217",
+      "register_numbers": [],
+      "links": 8
+    },
+    {
+      "page": 9,
+      "first_line": "Russian military force posture near NATO",
+      "register_numbers": [],
+      "links": 20
+    },
+    {
+      "page": 10,
+      "first_line": "Sabotage and hybrid incidents",
+      "register_numbers": [],
+      "links": 18
+    },
+    {
+      "page": 11,
+      "first_line": "European critical infrastructure and cyber, all 18 sectors | Comprehensive ",
+      "register_numbers": [],
+      "links": 2
+    },
+    {
+      "page": 12,
+      "first_line": "Appendix A | Incident register",
+      "register_numbers": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005"
+      ],
+      "links": 12
+    },
+    {
+      "page": 13,
+      "first_line": "006. GBR-ELEPHANTCASTLE-RAIL-20261216 | United Kingdom - London rail servic",
+      "register_numbers": [
+        "006",
+        "007",
+        "008",
+        "009",
+        "010"
+      ],
+      "links": 12
+    },
+    {
+      "page": 14,
+      "first_line": "011. GBR-NORWOOD-RAIL-20261215 | United Kingdom - London Bridge / Norwood J",
+      "register_numbers": [
+        "011",
+        "012",
+        "013",
+        "014",
+        "015"
+      ],
+      "links": 13
+    },
+    {
+      "page": 15,
+      "first_line": "016. GBR-WINDSOR-RAIL-20261214 | United Kingdom - Slough/Windsor",
+      "register_numbers": [
+        "016",
+        "017",
+        "018",
+        "019",
+        "020",
+        "021"
+      ],
+      "links": 6
+    },
+    {
+      "page": 16,
+      "first_line": "022. GBR-BEVERLEY-RAIL-20261214 | United Kingdom - Hull/Beverley",
+      "register_numbers": [
+        "022",
+        "023",
+        "024",
+        "025",
+        "026"
+      ],
+      "links": 7
+    },
+    {
+      "page": 17,
+      "first_line": "027. GBR-EDINBURGH-RAIL-20261213 | United Kingdom - Edinburgh\u2013North Berwick",
+      "register_numbers": [
+        "027",
+        "028",
+        "029",
+        "030",
+        "031",
+        "032"
+      ],
+      "links": 9
+    },
+    {
+      "page": 18,
+      "first_line": "033. UKR-ENERGY-20261211 | Ukraine - Kyiv and multiple regions",
+      "register_numbers": [
+        "033",
+        "034",
+        "035",
+        "036",
+        "037"
+      ],
+      "links": 17
+    },
+    {
+      "page": 19,
+      "first_line": "038. GBR-MOORGATE-POWER-20261210 | United Kingdom - London",
+      "register_numbers": [
+        "038",
+        "039",
+        "040",
+        "041",
+        "042"
+      ],
+      "links": 6
+    },
+    {
+      "page": 20,
+      "first_line": "043. LUX-IGSS-CYBER-20261209 | Luxembourg - government social security admi",
+      "register_numbers": [
+        "043",
+        "044",
+        "045",
+        "046",
+        "047"
+      ],
+      "links": 12
+    },
+    {
+      "page": 21,
+      "first_line": "048. FRA-BORDEAUX-RAIL-POWER-20261208 | France - Bordeaux area rail network",
+      "register_numbers": [
+        "048",
+        "049",
+        "050",
+        "051",
+        "052"
+      ],
+      "links": 8
+    },
+    {
+      "page": 22,
+      "first_line": "053. UKR-ENERGY-20261205 | Ukraine - multi-region energy and transportation",
+      "register_numbers": [
+        "053",
+        "054",
+        "055",
+        "056",
+        "057"
+      ],
+      "links": 16
+    },
+    {
+      "page": 23,
+      "first_line": "058. ITA-TRANSIT-STRIKE-20261204 | Italy - Rome and national transport",
+      "register_numbers": [
+        "058",
+        "059",
+        "060",
+        "061",
+        "062"
+      ],
+      "links": 12
+    },
+    {
+      "page": 24,
+      "first_line": "063. BEL-EC-INTERNAL-IT-20261203 | Belgium - Brussels, European Commission ",
+      "register_numbers": [
+        "063",
+        "064",
+        "065",
+        "066",
+        "067",
+        "068"
+      ],
+      "links": 15
+    },
+    {
+      "page": 25,
+      "first_line": "069. DEU-HOCHFRANKEN-112-20261202 | Germany - Hof / Wunsiedel region",
+      "register_numbers": [
+        "069",
+        "070",
+        "071",
+        "072",
+        "073",
+        "074"
+      ],
+      "links": 19
+    },
+    {
+      "page": 26,
+      "first_line": "075. UKR-NIZHYN-ENTERPRISE-20261127 | Ukraine - Nizhyn",
+      "register_numbers": [
+        "075",
+        "076",
+        "077",
+        "078",
+        "079"
+      ],
+      "links": 12
+    },
+    {
+      "page": 27,
+      "first_line": "080. UKR-KHARKIV-20261126 | Ukraine - Kharkiv, civilian property",
+      "register_numbers": [
+        "080",
+        "081",
+        "082",
+        "083",
+        "084",
+        "085"
+      ],
+      "links": 18
+    },
+    {
+      "page": 28,
+      "first_line": "086. UKR-DTEK-THERMAL-20261125 | Ukraine - national thermal generating asse",
+      "register_numbers": [
+        "086",
+        "087",
+        "088",
+        "089",
+        "090"
+      ],
+      "links": 14
+    },
+    {
+      "page": 29,
+      "first_line": "091. UKR-DYMER-STRIKE-20261122 | Ukraine - Dymer, Kyiv Oblast",
+      "register_numbers": [
+        "091",
+        "092",
+        "093",
+        "094",
+        "095"
+      ],
+      "links": 18
+    },
+    {
+      "page": 30,
+      "first_line": "096. POL-AIRSPACE-20261120 | Poland - southeastern airspace / Mo\u0142odycz and ",
+      "register_numbers": [
+        "096",
+        "097",
+        "098",
+        "099",
+        "100"
+      ],
+      "links": 16
+    },
+    {
+      "page": 31,
+      "first_line": "101. HUN-UKR-RAIL-SUSP-20261117 | Hungary - Ukraine cross-border rail servi",
+      "register_numbers": [
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106"
+      ],
+      "links": 17
+    },
+    {
+      "page": 32,
+      "first_line": "107. RUS-ROSTOV-SUBSTATIONS-20261115 | Russia - Rostov region, substations",
+      "register_numbers": [
+        "107",
+        "108",
+        "109",
+        "110",
+        "111"
+      ],
+      "links": 16
+    },
+    {
+      "page": 33,
+      "first_line": "112. ROU-ALI-NAJAFOV-20261114 | Romania - Black Sea, Sulina approach / Ali ",
+      "register_numbers": [
+        "112",
+        "113",
+        "114",
+        "115",
+        "116"
+      ],
+      "links": 15
+    },
+    {
+      "page": 34,
+      "first_line": "117. RUS-VOLGOGRAD-20261113 | Russia - Volgograd industrial zone",
+      "register_numbers": [
+        "117",
+        "118",
+        "119",
+        "120",
+        "121"
+      ],
+      "links": 14
+    },
+    {
+      "page": 35,
+      "first_line": "122. UKR-ODESA-MARKET-20261111 | Ukraine - Odesa region / local market",
+      "register_numbers": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126"
+      ],
+      "links": 12
+    },
+    {
+      "page": 36,
+      "first_line": "127. UKR-KRYVYI-POWER-20261110 | Ukraine - Kryvyi Rih",
+      "register_numbers": [
+        "127",
+        "128",
+        "129",
+        "130",
+        "131",
+        "132"
+      ],
+      "links": 10
+    },
+    {
+      "page": 37,
+      "first_line": "133. UKR-KYIV-BARRAGE-20261107 | Ukraine - Kyiv / power and Northern Bridge",
+      "register_numbers": [
+        "133",
+        "134",
+        "135",
+        "136",
+        "137"
+      ],
+      "links": 14
+    },
+    {
+      "page": 38,
+      "first_line": "138. UKR-GRID-OUTAGES-20261106 | Ukraine - seven regions / electricity netw",
+      "register_numbers": [
+        "138",
+        "139",
+        "140",
+        "141",
+        "142"
+      ],
+      "links": 17
+    },
+    {
+      "page": 39,
+      "first_line": "143. EUR-AVIATION-HOAX-20261105 | Europe - November 5 aviation disruptions;",
+      "register_numbers": [
+        "143",
+        "144",
+        "145",
+        "146",
+        "147"
+      ],
+      "links": 16
+    },
+    {
+      "page": 40,
+      "first_line": "148. GRC-REFRIG-CYBER-20261103 | Greece - Athens / retail butcher cold stor",
+      "register_numbers": [
+        "148",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153"
+      ],
+      "links": 18
+    },
+    {
+      "page": 41,
+      "first_line": "154. UKR-KHARKIV-ATTACKS-20261102 | Ukraine - Kharkiv region",
+      "register_numbers": [
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159"
+      ],
+      "links": 17
+    },
+    {
+      "page": 42,
+      "first_line": "160. FRA-EFS-PLASMA-20261102 | France - blood establishment three contracto",
+      "register_numbers": [
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165"
+      ],
+      "links": 23
+    },
+    {
+      "page": 43,
+      "first_line": "166. RUS-NNOV-INDUSTRY-20261101 | Russia - Nizhny Novgorod region, Kstovo d",
+      "register_numbers": [
+        "166",
+        "167",
+        "168",
+        "169",
+        "170",
+        "171"
+      ],
+      "links": 14
+    },
+    {
+      "page": 44,
+      "first_line": "172. UKR-KREMENCHUK-20261029 | Ukraine - Kremenchuk / residential districts",
+      "register_numbers": [
+        "172",
+        "173",
+        "174",
+        "175",
+        "176"
+      ],
+      "links": 17
+    },
+    {
+      "page": 45,
+      "first_line": "177. UKR-KHARKIV-DRONE-20261028 | Ukraine - Kharkiv urban residential and i",
+      "register_numbers": [
+        "177",
+        "178",
+        "179",
+        "180",
+        "181"
+      ],
+      "links": 13
+    },
+    {
+      "page": 46,
+      "first_line": "182. UKR-CHERNIHIV-STRIKE-20261026 | Ukraine - Chernihiv region",
+      "register_numbers": [
+        "182",
+        "183",
+        "184",
+        "185",
+        "186"
+      ],
+      "links": 8
+    },
+    {
+      "page": 47,
+      "first_line": "187. UKR-CRIMEA-POWER-20261024 | Ukraine - Crimea (Russian-occupied), Sevas",
+      "register_numbers": [
+        "187",
+        "188",
+        "189",
+        "190",
+        "191"
+      ],
+      "links": 13
+    },
+    {
+      "page": 48,
+      "first_line": "192. UKR-KYIV-20261021-22 | Ukraine - Kyiv / overnight missile and drone at",
+      "register_numbers": [
+        "192",
+        "193",
+        "194"
+      ],
+      "links": 12
+    },
+    {
+      "page": 49,
+      "first_line": "Appendix B | Readiness register",
+      "register_numbers": [
+        "195",
+        "196",
+        "197",
+        "198",
+        "199",
+        "200"
+      ],
+      "links": 11
+    },
+    {
+      "page": 50,
+      "first_line": "201. POL-RCB-AIR-20261129 | Poland - eastern Lublin and Subcarpathia",
+      "register_numbers": [
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "208"
+      ],
+      "links": 13
+    },
+    {
+      "page": 51,
+      "first_line": "209. POL-MNFU-EX-20261109 | Poland - Nowa Deba / international military exe",
+      "register_numbers": [
+        "209",
+        "210",
+        "211",
+        "212",
+        "213",
+        "214",
+        "215"
+      ],
+      "links": 16
+    },
+    {
+      "page": 52,
+      "first_line": "216. EST-AIR-ALERT-20261111 | Estonia - national / Baltic airspace",
+      "register_numbers": [
+        "216",
+        "217",
+        "218",
+        "219",
+        "220",
+        "221",
+        "222"
+      ],
+      "links": 13
+    },
+    {
+      "page": 53,
+      "first_line": "223. NATO-BLACKSEA-REINFORCE-20261020 | NATO - Black Sea / collective marit",
+      "register_numbers": [
+        "223",
+        "224"
+      ],
+      "links": 3
+    },
+    {
+      "page": 54,
+      "first_line": "Appendix C | Strategic register",
+      "register_numbers": [
+        "225",
+        "226",
+        "227",
+        "228",
+        "229",
+        "230"
+      ],
+      "links": 10
+    },
+    {
+      "page": 55,
+      "first_line": "231. UKR-POW-EXCHANGE-20261215 | Ukraine / Russia",
+      "register_numbers": [
+        "231",
+        "232",
+        "233",
+        "234",
+        "235",
+        "236",
+        "237"
+      ],
+      "links": 13
+    },
+    {
+      "page": 56,
+      "first_line": "238. FIN-ARMY-ASSESSMENT-20261212 | Finland / northwestern Russia - regiona",
+      "register_numbers": [
+        "238",
+        "239",
+        "240",
+        "241",
+        "242",
+        "243"
+      ],
+      "links": 15
+    },
+    {
+      "page": 57,
+      "first_line": "244. EU-COREPER-SANCTIONS-20261209 | European Union - Brussels",
+      "register_numbers": [
+        "244",
+        "245",
+        "246",
+        "247",
+        "248",
+        "249",
+        "250"
+      ],
+      "links": 12
+    },
+    {
+      "page": 58,
+      "first_line": "251. EST-EDF-POSTURE-ASSESS-20261204 | Estonia - national military threat a",
+      "register_numbers": [
+        "251",
+        "252",
+        "253",
+        "254",
+        "255",
+        "256",
+        "257"
+      ],
+      "links": 12
+    },
+    {
+      "page": 59,
+      "first_line": "258. CHE-FINMA-RISK-20261202 | Switzerland - financial sector",
+      "register_numbers": [
+        "258",
+        "259",
+        "260",
+        "261",
+        "262",
+        "263",
+        "264",
+        "265"
+      ],
+      "links": 17
+    },
+    {
+      "page": 60,
+      "first_line": "266. RUS-KREMLIN-MARITIME-20261126 | Russia - Kremlin maritime statements",
+      "register_numbers": [
+        "266",
+        "267",
+        "268",
+        "269",
+        "270",
+        "271",
+        "272"
+      ],
+      "links": 15
+    },
+    {
+      "page": 61,
+      "first_line": "273. USA-LUKOIL-AGREEMENT-20261125 | United States / Europe - Lukoil intern",
+      "register_numbers": [
+        "273",
+        "274",
+        "275",
+        "276",
+        "277",
+        "278",
+        "279",
+        "280"
+      ],
+      "links": 13
+    },
+    {
+      "page": 62,
+      "first_line": "281. RUS-KGD-FERRIES-20261123 | Russia - Kaliningrad transport system",
+      "register_numbers": [
+        "281",
+        "282",
+        "283",
+        "284",
+        "285",
+        "286",
+        "287",
+        "288"
+      ],
+      "links": 19
+    },
+    {
+      "page": 63,
+      "first_line": "289. DNK-HYBRID-VISA-20261120 | Denmark - Copenhagen / EU diplomatic travel",
+      "register_numbers": [
+        "289",
+        "290",
+        "291",
+        "292",
+        "293",
+        "294",
+        "295",
+        "296"
+      ],
+      "links": 12
+    },
+    {
+      "page": 64,
+      "first_line": "297. USA-MOSCOW-ENVOYS-20261112 | Russia - Moscow / U.S. diplomatic visit",
+      "register_numbers": [
+        "297",
+        "298",
+        "299",
+        "300",
+        "301",
+        "302",
+        "303"
+      ],
+      "links": 14
+    },
+    {
+      "page": 65,
+      "first_line": "304. EU-ABUDHABI-COORD-20261110 | European Union / Ukraine / United States ",
+      "register_numbers": [
+        "304",
+        "305",
+        "306",
+        "307",
+        "308",
+        "309",
+        "310",
+        "311"
+      ],
+      "links": 17
+    },
+    {
+      "page": 66,
+      "first_line": "312. LTU-KGD-PROTECTION-STATEMENT-20261106 | Lithuania - Kaliningrad border",
+      "register_numbers": [
+        "312",
+        "313",
+        "314",
+        "315",
+        "316",
+        "317",
+        "318"
+      ],
+      "links": 12
+    },
+    {
+      "page": 67,
+      "first_line": "319. SVK-MIG29-PROBE-20261030 | Slovakia - Bratislava / Ukraine military-as",
+      "register_numbers": [
+        "319",
+        "320",
+        "321",
+        "322",
+        "323",
+        "324",
+        "325",
+        "326"
+      ],
+      "links": 15
+    },
+    {
+      "page": 68,
+      "first_line": "327. UKR-OLESHKY-TRUCE-20261027 | Ukraine - Oleshky / Kherson region",
+      "register_numbers": [
+        "327",
+        "328",
+        "329",
+        "330",
+        "331",
+        "332",
+        "333",
+        "334"
+      ],
+      "links": 22
+    },
+    {
+      "page": 69,
+      "first_line": "335. UKR-POW-EXCHANGE-20261023 | Ukraine - nationwide reception / Russia pr",
+      "register_numbers": [
+        "335",
+        "336",
+        "337",
+        "338",
+        "339",
+        "340",
+        "341"
+      ],
+      "links": 14
+    },
+    {
+      "page": 70,
+      "first_line": "342. RUS-USA-WITKOFF-20261021 | Russia - St. Petersburg / U.S. peace negoti",
+      "register_numbers": [
+        "342",
+        "343",
+        "344",
+        "345",
+        "346",
+        "347",
+        "348",
+        "349"
+      ],
+      "links": 17
+    },
+    {
+      "page": 71,
+      "first_line": "Appendix D | Sources and method",
+      "register_numbers": [],
+      "links": 5
+    }
+  ],
+  "abbreviated": [
+    {
+      "page": 1,
+      "first_line": "FRIDAY, DECEMBER 18, 2026  |  04:04:35 AM EST  |  60-DAY EDITION",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 2,
+      "first_line": "Common rolling 60-day threat-mechanism matrix",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 3,
+      "first_line": "Common rolling 60-day sector severity heatmap",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 4,
+      "first_line": "Incident frequency and trend analysis",
+      "register_numbers": [],
+      "links": 11
+    },
+    {
+      "page": 5,
+      "first_line": "Geographic exposure assessment and location evidence",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 6,
+      "first_line": "Area",
+      "register_numbers": [],
+      "links": 19
+    },
+    {
+      "page": 7,
+      "first_line": "CEO / Board | decision rights and monitoring",
+      "register_numbers": [],
+      "links": 23
+    },
+    {
+      "page": 8,
+      "first_line": "Sources | EU-RUS-22SANCTIONS-ADOPTED-20261217",
+      "register_numbers": [],
+      "links": 8
+    },
+    {
+      "page": 9,
+      "first_line": "Russian military force posture near NATO",
+      "register_numbers": [],
+      "links": 20
+    },
+    {
+      "page": 10,
+      "first_line": "Sabotage and hybrid incidents",
+      "register_numbers": [],
+      "links": 18
+    },
+    {
+      "page": 11,
+      "first_line": "European critical infrastructure and cyber, all 18 sectors | Comprehensive ",
+      "register_numbers": [],
+      "links": 2
+    },
+    {
+      "page": 12,
+      "first_line": "Appendix A | Incident register",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 13,
+      "first_line": "Appendix B | Readiness register",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 14,
+      "first_line": "Appendix C | Strategic register",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 15,
+      "first_line": "Appendix D | Sources and method",
+      "register_numbers": [],
+      "links": 5
+    }
+  ],
+  "linkedin": [
+    {
+      "page": 1,
+      "first_line": "FRIDAY, DECEMBER 18, 2026  |  04:04:35 AM EST  |  60-DAY EDITION",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 2,
+      "first_line": "Common rolling 60-day threat-mechanism matrix",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 3,
+      "first_line": "Common rolling 60-day sector severity heatmap",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 4,
+      "first_line": "Incident frequency and trend analysis",
+      "register_numbers": [],
+      "links": 11
+    },
+    {
+      "page": 5,
+      "first_line": "Geographic exposure assessment and location evidence",
+      "register_numbers": [],
+      "links": 0
+    },
+    {
+      "page": 6,
+      "first_line": "Sources | GBR-HARGREAVES-CYBER-20261209   \u2022   GBR-ELEPHANTCASTLE-RAIL-20261",
+      "register_numbers": [],
+      "links": 19
+    },
+    {
+      "page": 7,
+      "first_line": "Logistics / Legal | European cross-border exposure",
+      "register_numbers": [],
+      "links": 20
+    },
+    {
+      "page": 8,
+      "first_line": "France and the Black Sea | Prior exposures and conditional pause",
+      "register_numbers": [],
+      "links": 11
+    },
+    {
+      "page": 9,
+      "first_line": "Standing Indicator Dashboard",
+      "register_numbers": [],
+      "links": 19
+    },
+    {
+      "page": 10,
+      "first_line": "Sources | DEU-SULZBACH-POWER-20261205",
+      "register_numbers": [],
+      "links": 15
+    },
+    {
+      "page": 11,
+      "first_line": "Sources | SWE-FIN-SURVEILLANCE-MANDATE-20261217   \u2022   FIN-SUPO-MESSAGING-AS",
+      "register_numbers": [],
+      "links": 6
+    },
+    {
+      "page": 12,
+      "first_line": "Appendix A | Incident register",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 13,
+      "first_line": "Appendix B | Readiness register",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 14,
+      "first_line": "Appendix C | Strategic register",
+      "register_numbers": [],
+      "links": 1
+    },
+    {
+      "page": 15,
+      "first_line": "Appendix D | Sources and method",
+      "register_numbers": [],
+      "links": 5
+    }
+  ]
+}

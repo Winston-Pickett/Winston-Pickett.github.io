@@ -1,0 +1,41 @@
+{
+  "edition_date": "2026-12-18",
+  "evidence_root": "european-readiness/production/packages/2026-12-18/r4-recovery/evidence",
+  "gate_receipt": {
+    "bytes": 3452,
+    "path": "european-readiness/production/packages/2026-12-18/r4-recovery/gate.json",
+    "sha256": "16a5cd0236bf7f30ed9e62feb183cd98a544415592fa27155904dbc77b5dffc4"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "European critical infrastructure and cyber, all 18 sectors: Comprehensive country-by-sector coverage, complete rail/operator and local incident searches; all historical links and impacts not independently reopened. Tauron intrusion date/actual compromise unknown. Reason: Bounded search; selected Reuters, Polish Radio/PAP, operator and government sources reviewed; rail search returned no adequate current results.",
+      "Ukraine electricity and civilian safety: All distinct local outages, realized December 18 scheduled cuts, event-level boundaries, final recovery; direct Ukrinform article retrieval failed. Reason: Operator notices and indexed original governor-attributed reports; aggregate continuity not counted as new incidents.",
+      "Black Sea shipping and Crimea: Independent attack attribution and damage, complete current shipping and restoration, actual ceasefire implementation. Reason: Authority-attributed Reuters/Interfax coverage; no independent forensic confirmation.",
+      "Russia and NATO military posture: Complete independent verification of armor, formations, personnel, garrison construction, sustainment, naval/air/missile and Belarusian readiness across all approaches. Reason: Swedish official decision, Finnish and Danish official assessments as reported; no independently verified newly assigned formation.",
+      "Continuing impacts: Fenaco after December 15; current digital restoration not independently reconfirmed. Other historical or unknown-onset disclosures lack sufficient current-effect evidence for inclusion. Reason: Reopened Schweizer Bauer and EBRD; explicit as-of dates; no extrapolation to a verified current outage."
+    ],
+    "publication_type": "recovery",
+    "recovery_disclosure": "December 18 afternoon recovery after the missed 10 a.m. Eastern deadline. Limited-collection review edition. Research closed at 04:04:35 EST. Historical corrections and a subsequent rail service update are identified separately.",
+    "rendering_environment": "LibreOfficeDev 26.8.0.0.alpha0",
+    "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+    "summary": "Limited-collection review edition. ORLEN resumed fuel dispatch as electronic services recovered in stages. The brief examines payment and ordering risks, Ukrainian power interruptions and the EU’s latest sanctions package.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2179936,
+    "path": "european-readiness/production/packages/2026-12-18/r4-recovery/payload.pdf",
+    "sha256": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 14171,
+    "path": "european-readiness/production/packages/2026-12-18/r4-recovery/qa.json",
+    "sha256": "6660aae62661888676194b97250a78d4bf9ac2f2b6fe70bc7031e43a847df3c0"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 19804,
+    "path": "european-readiness/production/research/2026-12-18/r4-recovery/snapshot.json",
+    "sha256": "accd0f78c2c2767816b8d19ff84096b42f03fd4345f96d096b547afb0696db12"
+  }
+}

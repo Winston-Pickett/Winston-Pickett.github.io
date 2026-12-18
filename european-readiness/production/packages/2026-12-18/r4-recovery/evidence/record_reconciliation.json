@@ -1,0 +1,6 @@
+{
+  "check": "record_reconciliation",
+  "finding": "545 identities including all 538 prior identities. 349 dated rows matched IDs, dates, sectors, relevance and evidence codes. Incident mechanisms, cause and severity codes matched. 196 excluded from arithmetic. Three reclassifications, not three new events.",
+  "edition_date": "2026-12-18",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114"
+}

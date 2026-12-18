@@ -1,0 +1,6 @@
+{
+  "check": "word_pdf_parity",
+  "finding": "LibreOffice exports checked against source text, active hyperlinks, totals, headings and appendix IDs. 194 incidents, 30 readiness actions and 125 strategic records. H1/H2/D1/D2 36/61/18/79. S5 through S1 and NR 6/17/70/37/3/61.",
+  "edition_date": "2026-12-18",
+  "dataset_sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114"
+}
