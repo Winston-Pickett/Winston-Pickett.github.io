@@ -1,0 +1,55 @@
+{
+  "edition_date": "2026-12-18",
+  "status": "blocked_pending_final_qa",
+  "observed_at": "2026-12-18T14:39:04Z",
+  "research_cutoff": "2026-12-18T09:04:35.492260+00:00",
+  "frozen_snapshot_sha256": "097c917646a4cc324981f4ef3792d302c66ad46c8f8a14d5d278142fbd4d610c",
+  "frozen_pointer_unchanged": true,
+  "correction_revision": "r3-recovered",
+  "correction_snapshot_sha256": "377c27489e4e30eede5d7af0996beaa19733e5495c842aef23cd32377d1fbd32",
+  "dataset_sha256": "1cc904d8443c014b79ca2c0ccfb61fbfc627e15796f076299f9142364cf6a72e",
+  "public_scope": "dated_with_continuing_impacts",
+  "counts": {
+    "incident": 191,
+    "readiness": 31,
+    "strategic": 128,
+    "dated_total": 350,
+    "continuing_impacts": 2,
+    "all_preserved": 545
+  },
+  "qa_sha256": "4309d17d680d260513f02413cdb58588e4527ddb6cf686677f00ad792ef8b204",
+  "pdf_sha256": "dbb645d464861c1498dd5a447ee6689bdf1b4da026d63bf7d53171b9781605a2",
+  "snapshot_integrity_passed": true,
+  "release_approved": false,
+  "independent_export_parity_pages": 101,
+  "matrix_cells_reconciled": 168,
+  "linkedIn_table_image_parity": 6,
+  "remaining_master_pages": [
+    31,
+    71
+  ],
+  "page_review": {
+    "master": 30,
+    "abbreviated": 15,
+    "linkedin": 15,
+    "total": 60,
+    "total_required": 101,
+    "prior_exact_page_matches": 33,
+    "fresh_observations": 27
+  },
+  "exceptions": [
+    "Material historical correction revision reconstructed from R2 because prior R3 files were not durably retrievable; original morning research cutoff unchanged.",
+    "Mandatory editorial evidence, mandatory content, source/navigation, map and derivative parity certification outstanding.",
+    "41 master pages require readable-size visual review.",
+    "Private working DOCX artifacts and evidence-only archive uploaded and checksum/owner-only metadata verified. Complete local recovery archive Library upload denied; no PDF uploaded to Drive."
+  ],
+  "public_status": {
+    "latest": "2026-12-17",
+    "latest_sha256": "2b7577cad0a24b7685de51f0a49395641cd2665288e409b4308a4f4d1d6db02c",
+    "ready_pointer_date": "2026-12-17",
+    "new_release": false,
+    "new_email": false
+  },
+  "research_inputs_committed": false,
+  "design_changes": false
+}
