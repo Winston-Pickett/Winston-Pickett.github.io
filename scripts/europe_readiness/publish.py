@@ -98,6 +98,36 @@ def validate_freeze(root, snapshot_path, snapshot, *, preflight=False):
     return "confirmed"
 
 
+def validate_dated_register_scope(text, records, window_start, window_end):
+    """Validate dated appendices separately from legitimate contextual disclosures."""
+    headings = ("Appendix A | Incident register", "Appendix B | Readiness register",
+                "Appendix C | Strategic register", "Appendix D | Sources and method")
+    boundaries = []
+    for heading in headings:
+        hits = list(re.finditer(r"^[ \t]*" + re.escape(heading) + r"[ \t]*$", text, re.M))
+        require(len(hits) == 1, "Missing or ambiguous dated register boundary: " + heading)
+        boundaries.append(hits[0])
+    require(all(a.end() < b.start() for a, b in zip(boundaries, boundaries[1:])),
+            "Dated register boundaries are out of order")
+    sections = {kind: text[boundaries[i].end():boundaries[i + 1].start()]
+                for i, kind in enumerate(("Incident", "Readiness", "Strategic"))}
+    scope = text[boundaries[0].end():boundaries[-1].start()]
+    dated = [r for r in records if r["eligibility"] == "dated"]
+    require(all(bool(r["count_contribution"]) == (r["eligibility"] == "dated") for r in records),
+            "Only dated occurrences may contribute to totals")
+    require(all(window_start <= r["date"] <= window_end for r in dated),
+            "Occurrence outside reporting window")
+
+    def contains(identifier, body):
+        return bool(re.search(r"(?<![\w-])" + re.escape(identifier) + r"(?![\w-])", body))
+
+    require(not any(contains(r["id"], scope) for r in records if r["eligibility"] != "dated"),
+            "Non-counted identities must stay outside dated registers")
+    missing = [r["id"] for r in dated
+               if not contains(r["id"], sections.get(r["primary_register"], ""))]
+    require(not missing, "PDF omits dated identities from their assigned registers: " + ", ".join(missing[:12]))
+
+
 def validate_ready(root, ready_path, expected_date=None, *, preflight=False):
     root = root.resolve()
     ready = core.load_json(ready_path)
@@ -175,17 +205,11 @@ def validate_ready(root, ready_path, expected_date=None, *, preflight=False):
     register = core.load_json(core.within(root, snapshot["files"]["register"]["path"]))
     records = register["records"]
     if register.get("public_scope") == "dated_with_continuing_impacts":
-        dated = [r for r in records if r["eligibility"] == "dated"]
-        require(all(bool(r["count_contribution"]) == (r["eligibility"] == "dated") for r in records),
-                "Only dated occurrences may contribute to totals")
-        require(all(snapshot["analysis"]["window_start"] <= r["date"] <= snapshot["analysis"]["window_end"] for r in dated),
-                "Occurrence outside reporting window")
-        require(not any(re.search(r"(?<![\w-])" + re.escape(r["id"]) + r"(?![\w-])", text)
-                        for r in records if r["eligibility"] != "dated"),
-                "Non-counted identities must stay outside dated registers")
-        records = dated
-    missing = [r["id"] for r in records if not re.search(r"(?<![\w-])" + re.escape(r["id"]) + r"(?![\w-])", text)]
-    require(not missing, "PDF omits preserved register identities: " + ", ".join(missing[:12]))
+        validate_dated_register_scope(text, records, snapshot["analysis"]["window_start"],
+                                      snapshot["analysis"]["window_end"])
+    else:
+        missing = [r["id"] for r in records if not re.search(r"(?<![\w-])" + re.escape(r["id"]) + r"(?![\w-])", text)]
+        require(not missing, "PDF omits preserved register identities: " + ", ".join(missing[:12]))
     meta = package.get("metadata", {})
     require(meta.get("title", TITLE) == TITLE and isinstance(meta.get("summary"), str) and meta["summary"].strip(), "Missing or incorrect publication metadata")
     require(meta.get("publication_type") == snapshot["kind"] and meta.get("research_cutoff") == snapshot["research_cutoff"], "Metadata misstates actual cutoff or publication type")
