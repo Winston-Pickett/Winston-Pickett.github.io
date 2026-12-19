@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19T09:58:00Z",
+  "updated_at": "2026-12-19T18:01:21.028Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -1504,7 +1504,7 @@
       "decision": "US26-0078; stand down alternate travel after verified rail resumption.",
       "review_status": "Operator current travel advisory opened; extension previously reported Dec 12 but not persisted.",
       "first_discovery_time": "November 27 morning review, observed before 08:08:27 EST cutoff; precise individual retrieval time not instrumented.",
-      "last_review": "2026-12-18T17:59:25Z",
+      "last_review": "2026-12-19T18:01:21.028Z",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-11-27/",
       "foreign_warfare_attribution": "None established",
       "malicious_evidence": "None established",
@@ -1610,6 +1610,13 @@
           "source_urls": [
             "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
           ]
+        },
+        {
+          "date": "2026-12-19T18:01:21.028Z",
+          "prior": {
+            "eligibility_review_20261219": null
+          },
+          "note": "Substitute buses through Dec19; scheduled Dec20 return, already reflected in public master. Verify realized reopening before age-off."
         }
       ],
       "operational_status": "Degraded; operator lists bus substitution through Dec21.",
@@ -1642,7 +1649,14 @@
         "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
       ],
       "dec17_review": "Current operator advisory extends bus substitution through Dec 21; no confirmed restoration.",
-      "eligibility_review_20261218": "Older Oct17 reference; current effect supported by operator advisory reopened Dec18. Retain as separately labeled continuing impact."
+      "eligibility_review_20261218": "Older Oct17 reference; current effect supported by operator advisory reopened Dec18. Retain as separately labeled continuing impact.",
+      "eligibility_review_20261219": {
+        "date": "2026-12-19T18:01:21.028Z",
+        "window": "2026-10-21 to 2026-12-19",
+        "disposition": "continuing older impact, not new event",
+        "source": "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "remaining_effect": "Substitute buses through Dec19; scheduled Dec20 return, already reflected in public master. Verify realized reopening before age-off."
+      }
     },
     {
       "candidate_id": "US-CAND-20261126-MD-WSSC-CONSERVATION",
@@ -3416,7 +3430,7 @@
       "root_cause": "Officials quoted confirming malicious cyberattack; exact intrusion date and actor unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-18T17:59:25Z",
+      "last_review": "2026-12-19T18:01:21.028Z",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
       "decision": "Retain continuing impact US26-0097; reconcile receipts and estimated bills; recheck at publication.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
@@ -3476,13 +3490,27 @@
           "source_urls": [
             "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
           ]
+        },
+        {
+          "date": "2026-12-19T18:01:21.028Z",
+          "prior": {
+            "eligibility_review_20261219": null
+          },
+          "note": "Dec15 municipal notice reproduced: estimated billing and non-electronic payment; no newer direct recovery found; current dated evidence supports retention provisionally."
         }
       ],
       "eligibility_review_20261218": "Older Oct10 reference; Dec15 municipal-notice reporting documents current-cycle estimated water bills and electronic payment restrictions; reopened Dec18, no later contrary evidence recovered.",
       "operational_status": "Billing/payment degraded as documented Dec15; no later clearance established.",
       "latest_review_sources": [
         "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
-      ]
+      ],
+      "eligibility_review_20261219": {
+        "date": "2026-12-19T18:01:21.028Z",
+        "window": "2026-10-21 to 2026-12-19",
+        "disposition": "continuing older impact, not new event",
+        "source": "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "remaining_effect": "Dec15 municipal notice reproduced: estimated billing and non-electronic payment; no newer direct recovery found; current dated evidence supports retention provisionally."
+      }
     },
     {
       "candidate_id": "US26-0098",
@@ -10125,7 +10153,7 @@
       "first_public_source": "https://www.trustage.com/outage",
       "source_date": "2026-07-11",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-18T17:59:25Z",
+      "last_review": "2026-12-19T18:01:21.028Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
       "decision": "Retain continuing impact US26-0186; verify claims and cash timing; recheck daily.",
@@ -10172,13 +10200,27 @@
           "source_urls": [
             "https://www.trustage.com/outage"
           ]
+        },
+        {
+          "date": "2026-12-19T18:01:21.028Z",
+          "prior": {
+            "eligibility_review_20261219": null
+          },
+          "note": "Dec15 operator update and Dec19 page confirm claims backlog and delayed servicing. Retain separately."
         }
       ],
       "eligibility_review_20261218": "Older July11 occurrence; operator Dec15 claims update and Dec18 retrieval confirm partial claims processing and residual backlogs.",
       "operational_status": "Recovering; claims processing partial, payment backlogs continue.",
       "latest_review_sources": [
         "https://www.trustage.com/outage"
-      ]
+      ],
+      "eligibility_review_20261219": {
+        "date": "2026-12-19T18:01:21.028Z",
+        "window": "2026-10-21 to 2026-12-19",
+        "disposition": "continuing older impact, not new event",
+        "source": "https://www.trustage.com/outage",
+        "remaining_effect": "Dec15 operator update and Dec19 page confirm claims backlog and delayed servicing. Retain separately."
+      }
     },
     {
       "candidate_id": "US-CAND-20261214-DOE-TVA-CUMBERLAND",
@@ -11975,20 +12017,42 @@
       "register_class": "incident",
       "classification": "H2",
       "severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.csgi.com/csg-service-update",
       "source_urls": [
         "https://www.csgi.com/csg-service-update",
         "https://status.forte.net/",
         "https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption",
-        "https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html"
+        "https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html",
+        "https://www.campdoc.com/product-announcements/payment-delays/"
       ],
       "occurrence": "CSG confirmed service disruption and protective shutdown; DC Water independently confirms paper and online billing restrictions, temporarily waiving late fees and disconnections; water supply unaffected. CSG assesses possible AI-assisted cyberattack; actor, mechanism and data impact remain unestablished.",
       "decision": "One vendor dependency; no duplicate customer count. CFO reconcile payments and receivables, CIO verify end-to-end recovery. Distinct from DC Water localized pressure event US26-0202.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
-      "last_review": "2026-12-19",
-      "foreign_warfare_attribution": "Not established"
+      "last_review": "2026-12-19T18:01:21.028Z",
+      "foreign_warfare_attribution": "Not established",
+      "exception_revision_history": [
+        {
+          "date": "2026-12-19T18:01:21.028Z",
+          "prior": {
+            "status": "qualified_unpublished",
+            "publication_ref": null,
+            "operational_status": null,
+            "source_urls": [
+              "https://www.csgi.com/csg-service-update",
+              "https://status.forte.net/",
+              "https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption",
+              "https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html"
+            ],
+            "afternoon_update": null
+          },
+          "note": "Public PDF includes US26-0204. Separate downstream customer evidence corroborates realized payment impact."
+        }
+      ],
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-19_FULL.pdf",
+      "operational_status": "degraded; restoration unverified",
+      "afternoon_update": "CampDoc documents missed Dec17 payouts and ongoing payment restrictions; additional downstream consequence of existing incident, no duplicate. Forte status unresolved."
     },
     {
       "candidate_id": "US-CAND-20261210-PA-CAMBRIA-COUNTY-NETWORK",
@@ -12055,7 +12119,7 @@
       "register_class": "incident",
       "classification": "D2",
       "severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0207",
       "first_public_source": "https://status.advancedmd.com/incidents/nssrqblm2jqv",
       "source_urls": [
@@ -12067,7 +12131,171 @@
       "root_cause": "Unresolved security concern; malicious cause or data loss not established.",
       "foreign_warfare_attribution": "Not established",
       "decision": "Verify clinical downtime procedures, claims backlog and cash timing; stand down on tested restoration and reconciliation. Material late correction to December 19 review candidate, not a December 19 onset.",
-      "last_review": "2026-12-19"
+      "last_review": "2026-12-19T18:01:21.028Z",
+      "exception_revision_history": [
+        {
+          "date": "2026-12-19T18:01:21.028Z",
+          "prior": {
+            "status": "qualified_unpublished",
+            "publication_ref": null,
+            "operational_status": null,
+            "first_public_report_timestamp": null,
+            "malicious_evidence": null,
+            "afternoon_update": null
+          },
+          "note": "Verified US26-0207 in public full PDF; status reconciled, no new incident."
+        }
+      ],
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-19_FULL.pdf",
+      "operational_status": "active at last operator update; restoration unverified",
+      "first_public_report_timestamp": "2026-12-17T07:08:00-07:00",
+      "malicious_evidence": "Not established",
+      "afternoon_update": "Dec18 21:47 MST operator bulletin forecasts downtime through at least Dec19; already incorporated in public master."
+    },
+    {
+      "candidate_id": "US-CAND-20261209-MA-SOUTH-SHORE-HOSPITAL-IT",
+      "event_name": "South Shore Hospital IT interruption and ambulance diversion",
+      "event_date_local": "2026-12-09",
+      "location": "Weymouth, Massachusetts",
+      "region": "Northeast",
+      "primary_sector": "10",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "evidence": "E3 credible reporting quoting hospital; direct original social post not retrieved",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.boston25news.com/news/local/south-shore-hospital-goes-code-black-amid-it-issues-temporarily-rerouting-ems/2BQEYL6IMFCZ7DWUJGXFJ2EAZE/",
+      "first_public_report_timestamp": "2026-12-09T17:35:00-05:00",
+      "earliest_public_timestamp_qualifier": "Earliest exact timestamp recovered in this run, not definitive earliest report; hospital statement reported around 17:00",
+      "source_urls": [
+        "https://www.boston25news.com/news/local/south-shore-hospital-goes-code-black-amid-it-issues-temporarily-rerouting-ems/2BQEYL6IMFCZ7DWUJGXFJ2EAZE/",
+        "https://www.boston25news.com/news/local/south-shore-hospital-resumes-normal-operations-after-it-issues-prompt-code-black/YG434N6EXJA6ZF4P52KM5YCD5Q/",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/south-shore-hospital-lifts-ambulance-diversion-after-it-outage/"
+      ],
+      "occurrence": "Dec 9 ambulance diversion after IT failure; hospital remained open. Hospital reported end of diversion and IT recovery Dec 10 at 00:42 EST via quoted statement.",
+      "root_cause": "Unresolved",
+      "malicious_evidence": "No evidence established",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "resolved per hospital statement reproduced in reporting",
+      "continuity_impact": "Temporary EMS rerouting and manual clinical workflows; no quantified losses or patient data compromise established.",
+      "duplicate_check": "No South Shore/Weymouth match in 280-record queue or public Dec19 full PDF text; permanent ID pending reconciliation.",
+      "review_status": "Historical discovery beyond seven-day retrospective but within 60 dates; qualifying provisional, independent original statement not retrieved.",
+      "decision": "Integrate next validated master as historical resolved incident; verify clinical recovery and costs; no new Dec19 onset.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-19T12:58:04-05:00",
+        "end": "2026-12-19T18:01:21.028Z",
+        "qualification": "Exact per-source retrieval instant not instrumented; bounded actual run interval."
+      },
+      "last_review": "2026-12-19T18:01:21.028Z"
+    },
+    {
+      "candidate_id": "US-CAND-20261217-FL-REDSKY-TT1126535",
+      "event_name": "Leon County emergency call routing fallback",
+      "event_date_local": "2026-12-17",
+      "region": "Southeast",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "status": "watch_only",
+      "first_public_source": "https://redskytechnologies.statuspage.io/incidents/0ldj5zm19t4y",
+      "first_public_report_timestamp": "2026-12-17T16:01:00-06:00",
+      "source_urls": [
+        "https://redskytechnologies.statuspage.io/incidents/0ldj5zm19t4y"
+      ],
+      "occurrence": "Operator confirms emergency-call alternative routing Dec17; normal routing restored Dec18 01:48 CST; vendor network disruption.",
+      "root_cause": "Vendor network disruption; technical cause not established",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "resolved",
+      "continuity_impact": "Fallback routing; failed emergency calls or material downstream interruption not established.",
+      "duplicate_check": "No TT1126535 or Leon County match in queue or PDF",
+      "review_status": "E2 operator original; nonadditive readiness watch",
+      "decision": "Confirm PSAP consequences; do not count as incident without evidence.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-19T12:58:04-05:00",
+        "end": "2026-12-19T18:01:21.028Z",
+        "qualification": "Exact per-source retrieval instant not instrumented; bounded actual run interval."
+      },
+      "last_review": "2026-12-19T18:01:21.028Z"
+    },
+    {
+      "candidate_id": "US-CAND-20261218-GA-SNG-ELLERSLIE-712765",
+      "event_name": "Southern Natural Gas Ellerslie segment unscheduled capacity constraint",
+      "event_date_local": "2026-12-18",
+      "location": "Upson County, Georgia",
+      "region": "Southeast",
+      "primary_sector": "01",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "status": "needs_recheck",
+      "first_public_source": "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+      "first_public_report_timestamp": "2026-12-18 14:59:03 (operator bulletin clock; timezone unverified)",
+      "source_urls": [
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.piperiv.com/feed/notice/southern/712765/58084"
+      ],
+      "occurrence": "Official listing notice 712765, reproduced detail reports 44 Mdth/day capacity reduction to 1619 Mdth/day; possible interruptible nomination restrictions.",
+      "root_cause": "Unscheduled equipment outage; failure cause unknown",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "unknown/stale; notice expiry is not restoration",
+      "continuity_impact": "Potential nomination constraints; actual delivery impacts and materiality unverified.",
+      "duplicate_check": "No Ellerslie or 712765 queue/PDF match; verify linkage to other SNG restrictions.",
+      "review_status": "E2 listing, reproduced details not independently corroborated",
+      "decision": "Nonadditive until material realized delivery or transport impact verified.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-19T12:58:04-05:00",
+        "end": "2026-12-19T18:01:21.028Z",
+        "qualification": "Exact per-source retrieval instant not instrumented; bounded actual run interval."
+      },
+      "last_review": "2026-12-19T18:01:21.028Z"
+    },
+    {
+      "candidate_id": "US-CAND-20261217-CA-HUMBOLDT-KING-TIDE-READINESS",
+      "event_name": "Humboldt County King Salmon protective preparations",
+      "event_date_local": "2026-12-17",
+      "region": "West",
+      "primary_sector": "16",
+      "primary_mechanism": "11",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "status": "watch_only",
+      "first_public_source": "https://lostcoastoutpost.com/2026/dec/17/humboldt-emergency-officials-urge-king-salmon-resi/",
+      "first_public_report_timestamp": null,
+      "source_date": "2026-12-17",
+      "source_urls": [
+        "https://lostcoastoutpost.com/2026/dec/17/humboldt-emergency-officials-urge-king-salmon-resi/",
+        "https://kymkemp.com/2026/12/18/king-salmon-residents-urged-to-prepare-for-next-week/"
+      ],
+      "occurrence": "Sheriff statement reproduced Dec17 describes planned outreach Dec18 and warning Dec21; no evacuation order expected at statement time.",
+      "root_cause": "Forecast king tides",
+      "malicious_evidence": "None",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "planned/preventive",
+      "continuity_impact": "Potential access restrictions; no realized December impact demonstrated.",
+      "duplicate_check": "No King Salmon queue match; verify prior California readiness links before inclusion.",
+      "review_status": "Reproduced official statement, same evidence origin; actual implementation not confirmed",
+      "decision": "Readiness watch; do not add incident.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-19T12:58:04-05:00",
+        "end": "2026-12-19T18:01:21.028Z",
+        "qualification": "Exact per-source retrieval instant not instrumented; bounded actual run interval."
+      },
+      "last_review": "2026-12-19T18:01:21.028Z"
     }
   ],
   "scan_log": [
@@ -14323,6 +14551,155 @@
         "https://status.assorthealth.com/incidents/01MA2KZ8H8BSNWWA3VQAAYT606",
         "https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "cutoff": "2026-12-19T18:01:21.028Z",
+      "scope": "Bounded afternoon exception scan, 72h and seven-day targeted and category queries; incidental older discovery retained.",
+      "discovery_interval": {
+        "start": "2026-12-19T12:58:04-05:00",
+        "end": "2026-12-19T18:01:21.028Z",
+        "individual_retrieval_times": null
+      },
+      "window_start": "2026-10-21",
+      "window_end": "2026-12-19",
+      "morning_cutoff": "2026-12-19T04:54:00-05:00 (published minute precision)",
+      "prior_public": "Dec19 review edition; homepage, dated page, manifest and 115-page PDF reopened; 161 in-window plus 3 continuing = 164",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": {
+          "status": "NC",
+          "detail": "South Shore quoted hospital reports, HHS index and AdvancedMD; no comprehensive hospital survey"
+        },
+        "11": {
+          "status": "NC",
+          "detail": "Broad industrial searches, no adequate facility sweep"
+        },
+        "12": {
+          "status": "NC",
+          "detail": "FSIS inaccessible; agriculture not independently assessed"
+        },
+        "13": {
+          "status": "NC",
+          "detail": "PHMSA newsroom and broad industrial searches; National Response Center case data not retrieved"
+        },
+        "14": {
+          "status": "NC",
+          "detail": "Commercial exposure indirect via CSG; no independent facility sweep"
+        },
+        "15": {
+          "status": "NC",
+          "detail": "DC Water, municipal billing and broad emergency search; jurisdictions incomplete"
+        },
+        "16": {
+          "status": "NC",
+          "detail": "RedSky, Humboldt reproduced official statement; FEMA inaccessible"
+        },
+        "17": {
+          "status": "NC",
+          "detail": "Not independently assessed"
+        },
+        "18": {
+          "status": "NC",
+          "detail": "Aggregate electricity snapshot and targeted duplicate checks; incomplete"
+        },
+        "01": {
+          "status": "NC",
+          "detail": "Partial SNG primary listing, WAPA and GPA, secondary outage snapshot; PHMSA newsroom stale"
+        },
+        "02": {
+          "status": "NC",
+          "detail": "Partial DC Water and CUC; regional category search"
+        },
+        "03": {
+          "status": "NC",
+          "detail": "NRC retrieval failed"
+        },
+        "04": {
+          "status": "NC",
+          "detail": "RedSky incident and Bandwidth indexed history; other carriers incomplete"
+        },
+        "05": {
+          "status": "NC",
+          "detail": "AdvancedMD and DonorPerfect operator notices; AWS unreadable; CISA inaccessible"
+        },
+        "06": {
+          "status": "NC",
+          "detail": "Forte and CampDoc, TruStage; Stripe loading shell; CSG issuer page inaccessible"
+        },
+        "07": {
+          "status": "NC",
+          "detail": "FAA current plan only; no historical advisory review"
+        },
+        "08": {
+          "status": "NC",
+          "detail": "USCG inaccessible, broad transport query insufficient"
+        },
+        "09": {
+          "status": "NC",
+          "detail": "Pacific Surfliner direct; Brightline inaccessible; broad rail/road search"
+        }
+      },
+      "region_coverage": {
+        "Northeast": "partial South Shore hospital and Maine aggregate; other local sources incomplete",
+        "Southeast": "partial DC Water, Leon County, SNG Georgia, Tennessee aggregate",
+        "Midwest": "broad category query and Ohio aggregate only; insufficient",
+        "South/Central": "broad emergency and industrial queries; insufficient state/operator coverage",
+        "West": "Pacific Surfliner and Humboldt; AK/HI insufficient",
+        "National/multiregion": "AdvancedMD, CSG, Bandwidth, agencies attempted; partial",
+        "Territories": "WAPA primary, GPA and CUC indices; PR and American Samoa not independently assessed"
+      },
+      "added": [
+        "US-CAND-20261209-MA-SOUTH-SHORE-HOSPITAL-IT",
+        "US-CAND-20261217-FL-REDSKY-TT1126535",
+        "US-CAND-20261218-GA-SNG-ELLERSLIE-712765",
+        "US-CAND-20261217-CA-HUMBOLDT-KING-TIDE-READINESS"
+      ],
+      "revised": [
+        "US-CAND-20261017-CA-SURFLINER-TRACK-CIRCUIT",
+        "US26-0097",
+        "US-CAND-20261215-TRUSTAGE-OVERLAP",
+        "US-CAND-20261217-CSG-BILLING",
+        "US-CAND-20261217-ADVANCEDMD-PLATFORM"
+      ],
+      "qualified_new": [
+        "US-CAND-20261209-MA-SOUTH-SHORE-HOSPITAL-IT"
+      ],
+      "historical_discoveries": "South Shore Dec9 resolved ambulance diversion, outside seven-day search span but inside 60-date eligibility. Leon County and SNG watches and Humboldt readiness nonadditive.",
+      "source_urls": [
+        "https://winston-pickett.github.io/us-readiness/",
+        "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-19_FULL.pdf",
+        "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "https://status.forte.net/",
+        "https://www.campdoc.com/product-announcements/payment-delays/",
+        "https://redskytechnologies.statuspage.io/incidents/0ldj5zm19t4y",
+        "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
+        "https://www.piperiv.com/feed/notice/southern/712765/58084",
+        "https://www.boston25news.com/news/local/south-shore-hospital-goes-code-black-amid-it-issues-temporarily-rerouting-ems/2BQEYL6IMFCZ7DWUJGXFJ2EAZE/",
+        "https://www.boston25news.com/news/local/south-shore-hospital-resumes-normal-operations-after-it-issues-prompt-code-black/YG434N6EXJA6ZF4P52KM5YCD5Q/",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/south-shore-hospital-lifts-ambulance-diversion-after-it-outage/",
+        "https://lostcoastoutpost.com/2026/dec/17/humboldt-emergency-officials-urge-king-salmon-resi/",
+        "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+        "https://www.trustage.com/outage",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://www.phmsa.dot.gov/newsroom",
+        "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
+        "https://www.news.uscg.mil/Press-Releases/",
+        "https://www.cisa.gov/news-events/cybersecurity-advisories",
+        "https://www.fema.gov/disaster/declarations",
+        "https://www.fly.faa.gov/adv/adv_spt",
+        "https://www.gobrightline.com/train-status",
+        "https://status.stripe.com/",
+        "https://health.aws.amazon.com/health/status",
+        "https://status.bandwidth.com/",
+        "https://status.donorperfect.com/",
+        "https://www.guampowerauthority.com/news-and-media",
+        "https://cucgov.org/news-and-events/",
+        "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
+        "https://www.fsis.usda.gov/recalls"
+      ],
+      "map_review": "Page5 visually inspected actual borders, country labels, scale, legend, attribution and selected marker references. Relevant state labels not displayed; full source-marker and derivative certification not completed. No reissue.",
+      "release": "No new issue or manifest changes. Public review 164; potential one additional historical record pending production, no certified revised total."
     }
   ],
   "latest_review": {
