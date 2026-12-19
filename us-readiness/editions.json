@@ -6,6 +6,23 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-19",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-19/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-19_FULL.pdf",
+      "status": "published-review",
+      "revision": "Review edition",
+      "pages": 115,
+      "bytes": 2465163,
+      "sha256": "a442f38bd1cbda0c1258f8298cd318b2eb3cba5d875ec086eb76e09b14359722",
+      "format_certified": false,
+      "research_cutoff": "December 19, 2026, 4:54 a.m. EST",
+      "note": "The 60 days from October 21 through December 19 include 161 incidents. Three earlier disruptions still affect insurance claims, municipal billing or passenger travel. Both matrices cover the same 164 records. After the collection cutoff, the review added the December 17 AdvancedMD interruption and clarified the cause of the Azure outage. Coverage is incomplete. Historical evidence, external links and page layout remain under review.",
+      "incident_count": 164,
+      "in_window": 161,
+      "continuing_impacts": 3
+    },
+    {
       "date": "2026-12-18",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-18/",
