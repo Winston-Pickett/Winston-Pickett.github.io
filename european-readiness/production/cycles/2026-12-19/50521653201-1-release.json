@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-19",
+  "recorded_at": "2026-12-19T18:09:49+00:00",
+  "status": "critical_exception",
+  "execution_status": "failure",
+  "verified": false,
+  "failed_stage": "package_validation",
+  "details": "{\n  \"release_approved\": false,\n  \"publication_ready\": false,\n  \"status\": \"blocked\",\n  \"stage\": \"public_package_validation\",\n  \"errors\": [\n    \"Ready edition 2026-12-18 differs from expected 2026-12-19\"\n  ],\n  \"changed_files\": [],\n  \"public_verification\": \"not_performed\"\n}\n",
+  "publication_commit": null,
+  "workflow_run": "50521653201",
+  "verified_by_deadline": false,
+  "public_verification": null,
+  "recovery_instruction": "Preserve the last valid public edition. Retry the failed stage with the same approved package. Do not restart research or relabel an old edition."
+}
