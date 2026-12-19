@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19T07:13:50Z",
+  "updated_at": "2026-12-19T07:19:26Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -10697,9 +10697,14 @@
       "decision": "Published as US26-0190 on December 17, 2026.",
       "first_discovery_date": "2026-12-16",
       "first_discovery_time": null,
-      "last_review": "2026-12-16T09:03:21-05:00",
+      "last_review": "2026-12-19T02:19:26-05:00",
       "pre_release_decision_20261217": "H2/S2; included in private R2; no final release.",
-      "publication_ref": "/us-readiness/2026-12-17/"
+      "publication_ref": "/us-readiness/2026-12-17/",
+      "severity": "S3",
+      "source_urls": [
+        "https://www.dosher.org/getpage.php?name=A_message_from_Lynda_Stanley__President_and_CEO_of_Dosher_Memorial_Hospital"
+      ],
+      "latest_operational_review": "December 17 CEO update confirms actual patient-care disruption, potential appointment/procedure postponements, diagnostic limitations and medically indicated transfers; ED open. S2 to S3; same ID, H2 unresolved mechanism and data exposure."
     },
     {
       "candidate_id": "US-CAND-20261216-GU-YONA-WATER",
@@ -11487,11 +11492,12 @@
       "event_date_local": "2026-12-17",
       "first_public_source": "https://m.economictimes.com/world/us/is-t-mobile-down-users-report-wi-fi-and-cellular-outages-as-phones-go-into-sos-mode-around-washington-dc/articleshow/136815962.cms",
       "source_urls": [
-        "https://m.economictimes.com/world/us/is-t-mobile-down-users-report-wi-fi-and-cellular-outages-as-phones-go-into-sos-mode-around-washington-dc/articleshow/136815962.cms"
+        "https://m.economictimes.com/world/us/is-t-mobile-down-users-report-wi-fi-and-cellular-outages-as-phones-go-into-sos-mode-around-washington-dc/articleshow/136815962.cms",
+        "https://www.phonearena.com/news/t-mobile-is-down-for-many-users-around-washington-d.c._id185632"
       ],
       "status": "watch_only",
-      "decision": "User reports; operator confirmation and material footprint unestablished.",
-      "last_review": "2026-12-18T06:06:24-05:00"
+      "decision": "Carrier spokesperson confirms brief unexpected voice/data impact during scheduled overnight maintenance, resolved. Crowd reports not verified unique subscribers. No material enterprise or critical-service interruption established; watch only.",
+      "last_review": "2026-12-19T02:19:26-05:00"
     },
     {
       "candidate_id": "US-CAND-20261216-MS-TCHULA-CURFEW",
@@ -11922,6 +11928,40 @@
       "first_discovery_time": null,
       "last_review": "2026-12-19T02:13:50-05:00",
       "foreign_warfare_attribution": "Not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-NC-GRANVILLE-RAIL",
+      "event_name": "Granville County freight derailment and local road closure",
+      "event_date_local": "2026-12-16",
+      "status": "watch_only",
+      "register_class": "incident",
+      "region": "Southeast",
+      "primary_sector": "09",
+      "decision": "Indexed county alert confirms local road detour, no leakage or injury; original direct access failed. Broader material operational impact unestablished.",
+      "first_public_source": "https://www.granvillecounty.org/AlertCenter.aspx?AID=Train-Derailment-Closes-Old-NC-75-Near-S-67",
+      "last_review": "2026-12-19T02:19:26-05:00",
+      "source_urls": [
+        "https://www.granvillecounty.org/AlertCenter.aspx?AID=Train-Derailment-Closes-Old-NC-75-Near-S-67"
+      ],
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null
+    },
+    {
+      "candidate_id": "US-CAND-20261217-DOJ-ENERGY-CYBER-SENTENCING",
+      "event_name": "Federal sentencing for prior-year energy cyberattacks",
+      "event_date_local": "2026-12-17",
+      "status": "watch_only",
+      "register_class": "strategic",
+      "region": "National",
+      "primary_sector": "01",
+      "decision": "DOJ confirms sentence and prior-year Russian government-sponsored group involvement. Strategic enforcement context, not a current in-window incident or evidence of continuing disruption.",
+      "first_public_source": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
+      "last_review": "2026-12-19T02:19:26-05:00",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas"
+      ],
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null
     }
   ],
   "scan_log": [
@@ -14822,10 +14862,10 @@
     "instruction": "Apply to full Word/PDF, abbreviated LinkedIn document and blurb; keep frozen V2 gates and same stable incident counts unless independently qualifying distinct incidents are confirmed. Preserve Europe."
   },
   "dec19_checkpoint": {
-    "review": "2026-12-19T02:13:50-05:00",
+    "review": "2026-12-19T02:19:26-05:00",
     "window": "2026-10-21 to 2026-12-19",
     "coverage": "NC",
     "provisional": true,
-    "note": "Corrected candidate dispositions; no December 19 public release or certification established."
+    "note": "R2 Dosher severity revised; existing telecom watch corrected; two nonadditive watches. No December 19 release or certification."
   }
 }
