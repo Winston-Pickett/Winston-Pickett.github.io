@@ -1,0 +1,270 @@
+{
+  "edition": "2026-12-19",
+  "window_start": "2026-10-21",
+  "research_progress_at": "2026-12-19T05:30:38.819755+00:00",
+  "stage": "working inputs only; no candidate or frozen pointer; no release authorization",
+  "baseline": {
+    "edition": "2026-12-18",
+    "register": "european-readiness/production/research/2026-12-18/r4-recovery/register.json.gz",
+    "sha256": "dab994620967865720ec74d8c3981a2d67b94af55c7cd89205a254c84bf5b114",
+    "snapshot_sha256": "accd0f78c2c2767816b8d19ff84096b42f03fd4345f96d096b547afb0696db12"
+  },
+  "rollover": {
+    "aged_off_ids": [
+      "EU-ARCTIC-STRATEGY-20261020",
+      "FRA-GBR-RUMMY-20261020",
+      "NATO-BLACKSEA-REINFORCE-20261020",
+      "NATO-UKR-OFFICIALVISIT-20261020",
+      "NOR-OSLO-DIPLOMACY-20261020",
+      "SVK-RUS-CONSULT-20261020"
+    ],
+    "disposition": "outside_public_scope, count_contribution 0; preserve original fields, revision history and no newly qualifying ongoing incident effects established"
+  },
+  "new_records": [
+    {
+      "id": "ROU-ORIS-SOFI-20261218",
+      "loc": "Romania / western Black Sea - ORIS SOFI",
+      "date": "2026-12-18",
+      "primary_register": "Incident",
+      "sector": "Maritime, shipping & ports",
+      "mechanism": "Military or kinetic action",
+      "cause_class": "H2",
+      "severity": "S3",
+      "evidence": "E1 official rescue account corroborates occurrence; reported cause attributed",
+      "relevance": "R4 action consideration",
+      "operational_state": "degraded",
+      "release_finding": "Romanian rescue authorities confirmed a shipboard fire, evacuation and search operation involving ORIS SOFI on December 18; Reuters subsequently reported an official account attributing the incident to a drone strike.",
+      "release_limitations": "Responsibility, exact damage and return to service are unestablished; authorities gave inconsistent maritime-boundary descriptions. No corridor-wide shutdown inferred.",
+      "severity_rationale": "Vessel-specific interruption, rescue operation and serious safety exposure; no regional systemic closure established.",
+      "release_sources": [
+        "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---agentia-romana-de-salvare-a-vietii-omenesti-pe-mare-arsvom--1623972",
+        "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+        "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623868"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    },
+    {
+      "id": "ROU-GMA-SULTAN-20261218",
+      "loc": "Romania / western Black Sea - GMA Sultan",
+      "date": "2026-12-18",
+      "primary_register": "Incident",
+      "sector": "Maritime, shipping & ports",
+      "mechanism": "Military or kinetic action",
+      "cause_class": "H2",
+      "severity": "S3",
+      "evidence": "E1 official occurrence and corroborating reports; cause attributed",
+      "relevance": "R4 action consideration",
+      "operational_state": "recovering",
+      "release_finding": "The Romanian Naval Authority confirmed a fire and communication failure involving GMA Sultan; subsequent reporting citing ARSVOM reported that the fire had been extinguished. Reuters reported an official account of a strike.",
+      "release_limitations": "Fire containment does not prove vessel readiness or restored communications. Attribution and wider consequences remain unverified.",
+      "severity_rationale": "Documented emergency and service interruption on a named merchant vessel; full restoration unknown.",
+      "release_sources": [
+        "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623961",
+        "https://www.news.ro/social/update-misiune-arsvom-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-pericol-zona-barei-sulina-nava-transmis-apelul-mayday-incendiu-bord-incendiul-stins-video-1922400518002026121923067325",
+        "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    },
+    {
+      "id": "ROU-QUEEN-B-II-20261218",
+      "loc": "Romania / western Black Sea - Queen B II",
+      "date": "2026-12-18",
+      "primary_register": "Incident",
+      "sector": "Maritime, shipping & ports",
+      "mechanism": "Military or kinetic action",
+      "cause_class": "H2",
+      "severity": "NR",
+      "evidence": "E2 authority confirms alert; strike reported by Reuters from official account",
+      "relevance": "R3 management review",
+      "operational_state": "unknown/stale",
+      "release_finding": "The Romanian Naval Authority confirmed a maritime alert involving Queen B II, reporting the ship safe without requested assistance. Reuters subsequently reported an official account that the vessel was struck.",
+      "release_limitations": "Damage, operational interruption and responsible actor are not established; no closure inferred.",
+      "severity_rationale": "Available evidence does not establish operational impact or damage sufficient to rate severity.",
+      "release_sources": [
+        "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623961",
+        "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    },
+    {
+      "id": "ROU-MAPN-SABOTAGE-ASSESSMENT-20261217",
+      "loc": "Romania - national security assessment",
+      "date": "2026-12-17",
+      "primary_register": "Strategic",
+      "sector": "Defence & military",
+      "mechanism": "NA",
+      "cause_class": "NA",
+      "severity": "NA",
+      "evidence": "E2 official statement; underlying attribution remains attributed",
+      "relevance": "R3 management review",
+      "operational_state": "NA",
+      "release_finding": "Romanian defence authorities disclosed prevented sabotage activity involving military, energy and commercial sectors and attributed coordination to Russia.",
+      "release_limitations": "Specific occurrence dates and number of distinct attempts are not sufficiently established for additive incident counts. No verified realized disruption from these prevented attempts; independent attribution not established.",
+      "severity_rationale": "Not in the incident population.",
+      "release_sources": [
+        "https://www.mapn.ro/cpresa/19526_Tentative-de-sabotaj-coordonate-de-Federa%C8%9Bia-Rus%C4%83-pe-teritoriul-Rom%C3%A2niei"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    },
+    {
+      "id": "EU-UKR-ACCESSION-CLUSTERS-20261218",
+      "loc": "European Union / Ukraine - accession negotiations",
+      "date": "2026-12-18",
+      "primary_register": "Strategic",
+      "sector": "Government & public services",
+      "mechanism": "NA",
+      "cause_class": "NA",
+      "severity": "NA",
+      "evidence": "E2 Council official release",
+      "relevance": "R2 monitor",
+      "operational_state": "NA",
+      "release_finding": "The EU and Ukraine formally opened the two remaining accession negotiation clusters on December 18.",
+      "release_limitations": "This is a negotiation milestone, not accession or immediate regulatory change. Implementation and closure benchmarks remain.",
+      "severity_rationale": "Not in the incident population.",
+      "release_sources": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    },
+    {
+      "id": "EU-MDA-ACCESSION-CLUSTERS-20261218",
+      "loc": "European Union / Moldova - accession negotiations",
+      "date": "2026-12-18",
+      "primary_register": "Strategic",
+      "sector": "Government & public services",
+      "mechanism": "NA",
+      "cause_class": "NA",
+      "severity": "NA",
+      "evidence": "E2 Council official release",
+      "relevance": "R2 monitor",
+      "operational_state": "NA",
+      "release_finding": "The EU and Moldova formally opened the two remaining accession negotiation clusters on December 18.",
+      "release_limitations": "Distinct bilateral accession conference; neither accession nor immediate implementation of all rules.",
+      "severity_rationale": "Not in the incident population.",
+      "release_sources": [
+        "https://www.consilium.europa.eu/pl/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    },
+    {
+      "id": "EST-BALTIC-SECURITY-STATEMENT-20261218",
+      "loc": "Estonia - Tallinn, regional interior ministers",
+      "date": "2026-12-18",
+      "primary_register": "Strategic",
+      "sector": "Government & public services",
+      "mechanism": "NA",
+      "cause_class": "NA",
+      "severity": "NA",
+      "evidence": "E2 Estonia Interior Ministry official statement",
+      "relevance": "R2 monitor",
+      "operational_state": "NA",
+      "release_finding": "Regional interior ministers adopted a joint statement requesting documentation and consolidation of losses attributed to hostile actions by Russia.",
+      "release_limitations": "The statement is a policy coordination action, not an independently verified new attack or new military deployment.",
+      "severity_rationale": "Not in the incident population.",
+      "release_sources": [
+        "https://www.siseministeerium.ee/en/news/baltic-sea-security-ministers-tallinn-call-document-damage-caused-russias-hostile-actions"
+      ],
+      "accepted_at": "2026-12-19T05:30:38.819755+00:00",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19"
+    }
+  ],
+  "status_updates": [
+    {
+      "id": "POL-ORLEN-CYBER-20261217",
+      "occurrence_date_unchanged": true,
+      "state": "recovering",
+      "append_finding": "December 18 Lithuanian public broadcaster reporting quoted the local operator confirming 25 of 30 retail sites had reopened, following network-wide closure. Other affected services require separate confirmation.",
+      "url": "https://www.lrt.lt/naujienos/eismas/7/3148062/lietuvoje-jau-atkurta-25-iu-orlen-degaliniu-veikla"
+    }
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-19T05:30:38.819755+00:00",
+      "finding": "EBRD reports ongoing engineering and repair program following February 2025 damage to protective enclosure; full functionality targeted by 2030. Verify contracted scope and engineering schedule, not a new nuclear incident.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    }
+  ],
+  "continuing_impact_exclusions": [
+    {
+      "id": "CHE-FENACO-CYBER-EFFECT-20261211",
+      "reason": "December 15 last documented interruption and alternate ordering. Current effects beyond that date not established; removed from public continuing impacts, preserved in underlying history and queued for recheck, not declared resolved.",
+      "source": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco"
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "scope": "Ukraine December 19 power",
+      "source": "https://unn.ua/en/news/on-december-19-outage-schedules-will-be-in-effect-in-ukraine-how-long-ukrainians-will-have-to-sit-without-electricity",
+      "disposition": "Scheduled restrictions are not newly realized distinct events; check current operator status and duplicates."
+    },
+    {
+      "scope": "Kaliningrad posture",
+      "source": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+      "disposition": "Assess transport reports and official statements; do not infer cargo, combat readiness, or new formations."
+    },
+    {
+      "scope": "Crimea electricity",
+      "source": "https://dailybeirut.com/en/world/power-outages-crimea-kherson-zaporizhzhia/",
+      "disposition": "Seek stronger corroboration and deduplicate."
+    },
+    {
+      "scope": "Tauron",
+      "source": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "disposition": "No established distinct dated compromise or grid interruption; retain prior nonadditive identity."
+    }
+  ],
+  "provisional_counts": {
+    "Incident": 197,
+    "Readiness": 28,
+    "Strategic": 125,
+    "dated_total": 350,
+    "identities": 552,
+    "continuing_impacts": 1
+  },
+  "arithmetic_check": {
+    "passed": true,
+    "retained_previous_identities": 545,
+    "added_identities": 7,
+    "ageoffs": 6,
+    "check": "Actual repository checkpoint.analyse_register executed on local cumulative working inputs. Does not authorize release."
+  },
+  "public_scope": "dated_with_continuing_impacts",
+  "remaining": "Rehydrate full native register from exact baseline and this field-level delta; complete source review and editorial acceptance, regenerate record fields and matrices, run executable snapshot and handoff, produce and certify same-day documents. No final candidate exists."
+}
