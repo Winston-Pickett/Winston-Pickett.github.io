@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T17:59:25Z",
+  "updated_at": "2026-12-19T07:13:50Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -7661,7 +7661,7 @@
       "first_discovery_time": null,
       "first_discovery_interval": "2026-12-09 13:00:42–13:02:10 EST (18:00:42–18:02:10 UTC; actual scan interval, exact individual source retrieval instants not captured)",
       "review_checkpoint": "2026-12-09T13:02:10-05:00",
-      "last_review": "2026-12-10T08:08:40-05:00",
+      "last_review": "2026-12-19T02:13:50-05:00",
       "malicious_evidence": "none established in reviewed evidence",
       "foreign_warfare_attribution": "none established",
       "window_status": "dated operational reference within October 11–December 9",
@@ -7677,7 +7677,7 @@
       "severity": "S3 provisional",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "published",
+      "status": "needs_recheck",
       "operational_status": "unknown/stale; projected repair deadline is not confirmation of restoration",
       "first_public_report_timestamp": "2026-12-08T13:39:00+10:00 (2026-12-07T22:39:00-05:00; earliest located GWA notice)",
       "source_urls": [
@@ -7689,15 +7689,11 @@
       "root_cause": "Main water line under repair; initiating defect or external cause not stated. D2.",
       "continuity_impact": "Multi-area water availability and sanitation; facility/food-service leaders verify pressure and safe water before use; record actual alternate water and downtime costs.",
       "duplicate_check": "Full morning PDF and queue searched for Chalan Pago/Pago Bay/Yona; absent. Three updates treated as one linked episode provisionally; separate from Guam generation case US26-0104 and scheduled Piti/Yigo maintenance.",
-      "review_status": "December 10 reopened original GWA public information office December archive: three related immediate and extended emergency outage notices. No actual restoration or affected account count established.",
+      "review_status": "Exact original archive inaccessible on Dec19; historical occurrence not disproven. Hold out of next provisional public register until adequate dated evidence recovered; retain ID and prior publication reference.",
       "decision": "Provisionally qualify one incident subject to materiality and numeric ID reconciliation in next master; confirm actual reopening and affected business scope.",
       "first_public_source": "https://bloggwapio.blogspot.com/2026_12_01_archive.html",
       "proposed_incident_id": "US26-0155",
-      "previous_release_disposition": {
-        "status": "qualified_unpublished",
-        "decision": "Provisionally qualify one incident subject to materiality and numeric ID reconciliation in next master; confirm actual reopening and affected business scope.",
-        "last_review": "2026-12-10T08:08:40-05:00"
-      },
+      "previous_release_disposition": "published",
       "publication_ref": "/us-readiness/2026-12-10/",
       "release_verified_at": "2026-12-10T08:28:26-05:00",
       "release_verification_run": 48556538386,
@@ -7887,7 +7883,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-17T08:46:07-05:00",
+      "last_review": "2026-12-19T02:13:50-05:00",
       "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-MULTISTATE-UI",
@@ -7918,7 +7914,8 @@
         "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
         "https://www.dol.gov/index.php/newsroom/releases/osec/osec20261211-0",
         "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
-        "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/"
+        "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/",
+        "https://apnews.com/article/cybersecurity-insurance-exchange-states-nevada-illinois-f433c78b582c13abe3d9099df4444e68"
       ],
       "occurrence": "AP and Reuters report protective portal shutdowns; AP attributes 17 targeted and seven taken offline to unnamed official; AP observed nine unavailable and Reuters observed eight, at different times. Maryland indexed official notice describes suspension of new claims and employer account access; directly opened version does not reproduce banner. Wisconsin spokesperson reports ongoing claims processing. Do not infer statewide or national payment stoppage.",
       "root_cause": "Suspected cyber activity; common mechanism, use of AI, initiating date and perpetrator not independently established.",
@@ -7969,7 +7966,7 @@
           "decision": "AP Dec 13: SSA suspended selected state data connections; KS, MD, MO and TX offline as of Dec 12 afternoon; NJ and WI restored. No blanket payment stoppage established."
         }
       ],
-      "latest_operational_review": "Maryland Dec 11 emergency declaration confirms continuing UI interruption; official characterization not independent attribution.",
+      "latest_operational_review": "Dec 18 AP: at least seven state portals offline midday; CT Dec16 official release: 66,399 filers' personal and bank data exposed; tentative Dec22 restart; no unemployment funds stolen. No common actor or national payment loss established.",
       "dec13_review": "AP Dec 13: SSA suspended selected state data connections; KS, MD, MO and TX offline as of Dec 12 afternoon; NJ and WI restored. No blanket payment stoppage established.",
       "dec16_supplement_prior": {
         "decision": "Integrate in full next validated master; not marked published.",
@@ -8073,7 +8070,7 @@
       "first_discovery_date": "2026-12-10",
       "first_discovery_time": null,
       "first_discovery_interval": "December 10 morning differential research; exact item retrieval instant not captured",
-      "last_review": "2026-12-10T13:02:46-05:00",
+      "last_review": "2026-12-19T02:13:50-05:00",
       "review_checkpoint": "2026-12-10T13:02:46-05:00",
       "foreign_warfare_attribution": "not established",
       "candidate_id": "US-CAND-20261209-EPNG-PLAINS-CAPACITY",
@@ -8130,7 +8127,7 @@
       "business_relevance": "R3",
       "root_cause": "Reported equipment issues; direct operator original inaccessible; provisional mechanism 08.",
       "malicious_evidence": "none established",
-      "operational_status": "Partial restoration in reproduced December 9 update; current capacity and customer deliveries unverified.",
+      "operational_status": "Dec18 force majeure lifted per operator index notice 630596; actual material capacity reduction not quantified. Needs recheck, no additive record.",
       "continuity_impact": "Procurement verify firm gas nominations and actual deliveries; CFO model replacement fuel only if exposed.",
       "duplicate_check": "Same Plains station notices supersede one another; not separate from morning candidate; distinct from Alabama SNG.",
       "review_status": "Secondary mirror detailed update recovered; primary original failed. Keep status needs_recheck, not counted."
@@ -9066,21 +9063,23 @@
       "primary_sector": "05",
       "primary_mechanism": "4",
       "register_class": "incident",
-      "proposed_class": "H2",
+      "proposed_class": "H1",
       "severity": "S4",
       "occurrence_evidence": "E2",
       "status": "published",
-      "occurrence": "Common vendor service impairment; deadline extensions confirmed. Restoration and attribution unresolved.",
+      "occurrence": "December 16 Illinois official confirmation of unauthorized access December 10 (63,126 customers). December 18 AP reports Nevada exposure and Vimo restoration statement. Common vendor record retained; do not multiply state counts.",
       "source_urls": [
         "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
         "https://agency.pennie.com/pennies-open-enrollment-deadline-has-been-extended-for-2027-coverage-until-december-22/",
         "https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292",
-        "https://www.aol.com/articles/unusual-cyber-activity-disrupts-health-033312000.html"
+        "https://www.aol.com/articles/unusual-cyber-activity-disrupts-health-033312000.html",
+        "https://getcovered.illinois.gov/latest-news/release-1216202611",
+        "https://apnews.com/article/cybersecurity-insurance-exchange-states-nevada-illinois-f433c78b582c13abe3d9099df4444e68"
       ],
       "first_public_source": "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
       "first_discovery_date": "2026-12-12",
       "first_discovery_time": null,
-      "last_review": "2026-12-15T13:55:20Z",
+      "last_review": "2026-12-19T02:13:50-05:00",
       "review_checkpoint": "2026-12-12T08:17:52-05:00",
       "window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
       "foreign_warfare_attribution": "Not established",
@@ -9092,11 +9091,17 @@
           "prior_window_status": "2026-10-14 to 2026-12-12; documented operational reference, not necessarily onset",
           "source": "https://www.aol.com/articles/unusual-cyber-activity-disrupts-health-033312000.html",
           "decision": "Vimo Dec 12 reports six state exchange restorations, IL/NV/PA pending; federal exchange operational."
+        },
+        {
+          "review": "2026-12-19T02:13:50-05:00",
+          "prior_class": "H2",
+          "decision": "H1 based on Illinois primary statement; no new occurrence or common actor established."
         }
       ],
       "dec13_review": "Vimo Dec 12 reports six state exchange restorations, IL/NV/PA pending; federal exchange operational.",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete."
+      "prior_decision": "Integrated in private structured checkpoint; final release gates incomplete.",
+      "operational_status": "All nine exchange websites reportedly working; enrollment and privacy follow-up remain."
     },
     {
       "candidate_id": "US-CAND-20261206-NBP-GARVIN",
@@ -10057,7 +10062,7 @@
       "first_public_source": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
       "source_date": "2026-12-14",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-16T09:03:21-05:00",
+      "last_review": "2026-12-19T02:13:50-05:00",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Official-attributed local reporting: nonemergency services and vehicle registrations affected; 911 functional, cause unresolved, full restoration unverified.",
       "decision": "Published as US26-0184 on December 17, 2026.",
@@ -10085,7 +10090,11 @@
         }
       ],
       "pre_release_decision_20261217": "Existing US26-0184 revised D2 to H1/S3, no duplicate; 911 remains available, restoration uncertain; included in private R2.",
-      "publication_ref": "/us-readiness/2026-12-17/"
+      "publication_ref": "/us-readiness/2026-12-17/",
+      "latest_operational_review": "Dec18 WOWT confirms partial service recovery; vulnerability linkage attributed to DOTComm, not shared actor. No separate university incident.",
+      "source_urls": [
+        "https://www.wowt.com/2026/12/18/omaha-douglas-county-cyberattack-attempts-made-uno-systems/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261214-IN-SILVER-CREEK",
@@ -10970,14 +10979,15 @@
       "status": "published",
       "first_discovery_date": "2026-12-17",
       "first_discovery_time": null,
-      "last_review": "2026-12-18T06:06:24-05:00",
+      "last_review": "2026-12-19T02:13:50-05:00",
       "source_urls": [
         "https://theoutagedesk.com/storms/new-hampshire-2026-12-16/",
         "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
         "https://mykeenenow.com/news/219912-snowstorm-brings-hazardous-travel-power-outages-across-new-hampshire/",
         "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
         "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
-        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522"
+        "https://www.wmtw.com/article/cmp-days-restore-power-maine-winter-storm-snow/74736522",
+        "https://www.pressherald.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/"
       ],
       "first_public_source": "https://www.wmur.com/article/new-hampshire-power-outages-first-snow/74725987",
       "decision": "Published as US26-0191 on December 17, 2026. Regional weather evidence supports D1/S4. Maine included in same parent, counts not summed.",
@@ -11026,7 +11036,8 @@
           "note": "Same regional storm parent; CMP and WMTW Dec17; remaining 22,000 CMP accounts at 4:45 pm reported by WMTW; no sum with NH.",
           "source": "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds"
         }
-      ]
+      ],
+      "latest_operational_review": "Dec17 CMP confirms weather-related outage and more than 32,000 restorations overnight. Dec18 indexed local account still cites just under 11,598 CMP accounts out at 11am; original inaccessible; keep attributed. No full restoration assumed."
     },
     {
       "candidate_id": "US-CAND-20261216-TX-LYB-CHANNELVIEW",
@@ -11787,7 +11798,7 @@
       "register_class": "incident",
       "proposed_class": "D2",
       "severity": "S3",
-      "evidence": "E1",
+      "evidence": "E2",
       "status": "qualified_unpublished",
       "proposed_stable_id": "US26-0202",
       "first_public_source": "https://www.dcwater.com/about-dc-water/media/news/dc-water-issues-precautionary-boil-water-advisory-northeast-neighborhood",
@@ -11801,8 +11812,8 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "None established",
       "operational_status": "Advisory outstanding at last notice; verify repeal",
-      "decision": "Historical discovery; count once, confirm current site guidance and stand down on official repeal.",
-      "last_review": "2026-12-19"
+      "decision": "Dec19 reopened operator notice. E2 primary; emergency alert relay does not independently corroborate. 425 affected customers. Qualifying historical discovery, one record; no new Dec19 onset.",
+      "last_review": "2026-12-19T02:13:50-05:00"
     },
     {
       "candidate_id": "US-CAND-20261212-NY-NJ-RAIL-RECURRING-SIGNAL",
@@ -11829,8 +11840,88 @@
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "operational_status": "Service resumed after reported episodes; sustained reliability unverified",
-      "decision": "Historical discovery; group related episodes; do not conflate PATH disruption or distinct switch issue.",
-      "last_review": "2026-12-19"
+      "decision": "NJ Transit Dec17 primary and Dec18 independent reporting confirm recurring disruption. Preserve one record and competing explanations; do not count each operator separately.",
+      "last_review": "2026-12-19T02:13:50-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261218-DOE-202C-56",
+      "event_name": "DOE order 202-26-56 — R.M. Schahfer Units 17 and 18 availability",
+      "event_date_local": "2026-12-18",
+      "location": "Wheatfield, Indiana",
+      "region": "Midwest",
+      "primary_sector": "01",
+      "register_class": "readiness",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
+      "source_urls": [
+        "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "occurrence": "DOE issued generation availability order effective 2026-12-19; official index reopened December 19.",
+      "decision": "Separate protective/readiness action; not an incident or evidence of a realized outage. Verify readiness stable ID in prior register before integrating.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "last_review": "2026-12-19T02:13:50-05:00",
+      "foreign_warfare_attribution": "Not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261218-DOE-202C-57",
+      "event_name": "DOE order 202-26-57 — F.B. Culley Unit 2 availability",
+      "event_date_local": "2026-12-18",
+      "location": "Warrick County, Indiana",
+      "region": "Midwest",
+      "primary_sector": "01",
+      "register_class": "readiness",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
+      "source_urls": [
+        "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "occurrence": "DOE issued generation availability order effective 2026-12-19; official index reopened December 19.",
+      "decision": "Separate protective/readiness action; not an incident or evidence of a realized outage. Verify readiness stable ID in prior register before integrating.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "last_review": "2026-12-19T02:13:50-05:00",
+      "foreign_warfare_attribution": "Not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261218-DOE-202C-58",
+      "event_name": "DOE order 202-26-58 — Craig Station Unit 1 availability",
+      "event_date_local": "2026-12-18",
+      "location": "Craig, Colorado",
+      "region": "West",
+      "primary_sector": "01",
+      "register_class": "readiness",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
+      "source_urls": [
+        "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "occurrence": "DOE issued generation availability order effective 2026-12-26; official index reopened December 19.",
+      "decision": "Separate protective/readiness action; not an incident or evidence of a realized outage. Verify readiness stable ID in prior register before integrating.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "last_review": "2026-12-19T02:13:50-05:00",
+      "foreign_warfare_attribution": "Not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261218-DOE-202C-59",
+      "event_name": "DOE order 202-26-59 — Sherco Unit 1 availability",
+      "event_date_local": "2026-12-18",
+      "location": "Sherburne County, Minnesota",
+      "region": "Midwest",
+      "primary_sector": "01",
+      "register_class": "readiness",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
+      "source_urls": [
+        "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "occurrence": "DOE issued generation availability order effective 2026-12-31; official index reopened December 19.",
+      "decision": "Separate protective/readiness action; not an incident or evidence of a realized outage. Verify readiness stable ID in prior register before integrating.",
+      "first_discovery_date": "2026-12-19",
+      "first_discovery_time": null,
+      "last_review": "2026-12-19T02:13:50-05:00",
+      "foreign_warfare_attribution": "Not established"
     }
   ],
   "scan_log": [
@@ -14729,5 +14820,12 @@
       "US-CAND-20261210-MSFT-INFRASTRUCTURE-WATCH"
     ],
     "instruction": "Apply to full Word/PDF, abbreviated LinkedIn document and blurb; keep frozen V2 gates and same stable incident counts unless independently qualifying distinct incidents are confirmed. Preserve Europe."
+  },
+  "dec19_checkpoint": {
+    "review": "2026-12-19T02:13:50-05:00",
+    "window": "2026-10-21 to 2026-12-19",
+    "coverage": "NC",
+    "provisional": true,
+    "note": "Corrected candidate dispositions; no December 19 public release or certification established."
   }
 }
