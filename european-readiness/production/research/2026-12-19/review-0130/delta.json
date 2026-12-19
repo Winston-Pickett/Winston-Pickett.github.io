@@ -1,0 +1,259 @@
+{
+  "edition": "2026-12-19",
+  "reviewed_at": "2026-12-19T06:37:05.789820+00:00",
+  "stage": "working research, not accepted candidate",
+  "parent": "european-readiness/production/research/2026-12-19/initial-review-0030/delta.json",
+  "parent_working_register_sha256": "831f791c2a11c1854498e05e1a63716eb68f56b6d708877602ab1d11f535c781",
+  "working_register_sha256": "e78ebb75761a6b84cc559cbc40949dcb094b9ffe1db4a3d852729b0db8ead4fb",
+  "audit_sha256": "6e9f7c33f00e599ad41233b77ab1ea256feffd1288173d1b485b1949c78183de",
+  "public_scope": "dated_with_continuing_impacts",
+  "new_records": [
+    {
+      "id": "BGR-KAIROS-GROUNDING-20261128",
+      "loc": "Bulgaria - Sozopol, tanker Kairos",
+      "date": "2026-11-28",
+      "primary_register": "Incident",
+      "sector": "Maritime, shipping & ports",
+      "mechanism": "Severe weather and natural hazards",
+      "cause_class": "D1",
+      "severity": "S3",
+      "operational_state": "recovering",
+      "evidence": "E1 transport ministry occurrence and recovery statements",
+      "relevance": "R3 management review",
+      "release_finding": "Bulgaria’s transport ministry confirmed the tanker Kairos grounded on November 28 during adverse weather; on December 18 the ministry reported that the staged removal operation had begun.",
+      "release_limitations": "Refloating and return to service have not been verified. Earlier drone damage is a different, out-of-window occurrence; no new attack or environmental release inferred.",
+      "severity_rationale": "Prolonged vessel-specific disruption requiring state-supported salvage; no systemic port closure established.",
+      "release_sources": [
+        "https://www.mtc.government.bg/en/category/1/tanker-kairos-runs-aground-sozopol",
+        "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1270192-mts-prakticheskata-operatsiya-po-snemane-i-izvazhdane-na-tankera-kayros-e-zap",
+        "https://sofiaglobe.com/2026/12/18/bulgarias-transport-ministry-practical-operation-to-raise-and-tow-the-tanker-kairos-has-begun/"
+      ],
+      "event_date_basis": "Original transport ministry release dates grounding November 28; December 18 is recovery update, not onset. No named vessel or Sozopol grounding match in cumulative register.",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "accepted_at": "2026-12-19T06:37:05.789820+00:00",
+      "publication_date": "2026-12-18",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19",
+      "release_reason": "Original transport ministry release dates grounding November 28; December 18 is recovery update, not onset. No named vessel or Sozopol grounding match in cumulative register.",
+      "release_date_basis": "Original transport ministry release dates grounding November 28; December 18 is recovery update, not onset. No named vessel or Sozopol grounding match in cumulative register.",
+      "classification_basis": "Original transport ministry release dates grounding November 28; December 18 is recovery update, not onset. No named vessel or Sozopol grounding match in cumulative register.",
+      "classification_confidence": "E1 transport ministry occurrence and recovery statements",
+      "release_disposition": "included",
+      "narrative": "Bulgaria’s transport ministry confirmed the tanker Kairos grounded on November 28 during adverse weather; on December 18 the ministry reported that the staged removal operation had begun.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.mtc.government.bg/en/category/1/tanker-kairos-runs-aground-sozopol"
+        ],
+        [
+          "Source 2",
+          "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1270192-mts-prakticheskata-operatsiya-po-snemane-i-izvazhdane-na-tankera-kayros-e-zap"
+        ],
+        [
+          "Source 3",
+          "https://sofiaglobe.com/2026/12/18/bulgarias-transport-ministry-practical-operation-to-raise-and-tow-the-tanker-kairos-has-begun/"
+        ]
+      ],
+      "last_material_update": "2026-12-19",
+      "counting_review_date": "2026-12-19",
+      "severity_as_of": "2026-12-19",
+      "source_review_scope": "December 19 second bounded review; named sources and limitations preserved.",
+      "publication_note": "Working research input; final daily snapshot not yet accepted or frozen.",
+      "parent_event_id": null,
+      "overlap_basis": ""
+    },
+    {
+      "id": "RUS-AUTHORIZED-STRENGTH-DECREE-20261218",
+      "loc": "Russia - national authorized military staffing",
+      "date": "2026-12-18",
+      "primary_register": "Strategic",
+      "sector": "Defence & military",
+      "mechanism": "NA",
+      "cause_class": "NA",
+      "severity": "NA",
+      "operational_state": "NA",
+      "evidence": "E2 published decree text corroborated by independent reporting",
+      "relevance": "R3 management review",
+      "release_finding": "Decree No. 972 of December 18 raised authorized armed forces staffing by 2,200 from the September decree to 2,443,830 positions, including 1,552,700 military positions.",
+      "release_limitations": "Authorized positions do not demonstrate filled billets, deployment, mobilization, forward readiness or new formations. Direct Kremlin page unavailable; legal text mirrors and Interfax were reviewed.",
+      "severity_rationale": "Not an incident.",
+      "release_sources": [
+        "https://www.consultant.ru/document/cons_doc_LAW_551999/",
+        "https://www.garant.ru/products/ipo/prime/doc/415401139/",
+        "https://www.interfax.ru/russia/1137475",
+        "https://efe.com/english/latest-news/2026-12-18/putin-approves-5th-increase-in-russian-army-size-this-year/"
+      ],
+      "event_date_basis": "Dated presidential decree in force upon signature; not a troop movement.",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "accepted_at": "2026-12-19T06:37:05.789820+00:00",
+      "publication_date": "2026-12-18",
+      "first_discovered": "2026-12-19",
+      "first_included": "2026-12-19",
+      "release_reason": "Dated presidential decree in force upon signature; not a troop movement.",
+      "release_date_basis": "Dated presidential decree in force upon signature; not a troop movement.",
+      "classification_basis": "Dated presidential decree in force upon signature; not a troop movement.",
+      "classification_confidence": "E2 published decree text corroborated by independent reporting",
+      "release_disposition": "included",
+      "narrative": "Decree No. 972 of December 18 raised authorized armed forces staffing by 2,200 from the September decree to 2,443,830 positions, including 1,552,700 military positions.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.consultant.ru/document/cons_doc_LAW_551999/"
+        ],
+        [
+          "Source 2",
+          "https://www.garant.ru/products/ipo/prime/doc/415401139/"
+        ],
+        [
+          "Source 3",
+          "https://www.interfax.ru/russia/1137475"
+        ],
+        [
+          "Source 4",
+          "https://efe.com/english/latest-news/2026-12-18/putin-approves-5th-increase-in-russian-army-size-this-year/"
+        ]
+      ],
+      "last_material_update": "2026-12-19",
+      "counting_review_date": "2026-12-19",
+      "severity_as_of": "2026-12-19",
+      "source_review_scope": "December 19 second bounded review; named sources and limitations preserved.",
+      "publication_note": "Working research input; final daily snapshot not yet accepted or frozen.",
+      "parent_event_id": null,
+      "overlap_basis": ""
+    },
+    {
+      "id": "UKR-OCCUPIED-SOUTH-POWER-STATUS-20261218",
+      "loc": "Ukraine - occupied Crimea and parts of Kherson and Zaporizhzhia",
+      "date": null,
+      "primary_register": "Incident",
+      "sector": "Energy, electricity & fuel",
+      "mechanism": "Unresolved cause",
+      "cause_class": "D2",
+      "severity": "NR",
+      "operational_state": "unknown/stale",
+      "evidence": "E2 authority-attributed Reuters reporting",
+      "relevance": "R3 management review",
+      "release_finding": "On December 18 regional authorities reported power cuts and emergency repairs in occupied Crimea and Russian-controlled parts of Kherson and Zaporizhzhia; alternative supplies were reported for critical facilities in Zaporizhzhia.",
+      "release_limitations": "Initiating event date, common upstream cause, possible overlap and restoration after December 18 are not established. Do not split by region or count as new onset; current continuing effects need fresh operator confirmation.",
+      "severity_rationale": "Unknown initiating event and magnitude; excluded from dated counts.",
+      "release_sources": [
+        "https://www.reuters.com/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-2026-12-18/",
+        "https://theprint.in/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-officials-say/3130942/"
+      ],
+      "event_date_basis": "Latest observed operational status is December 18; no verified initiating occurrence date or independent distinct cause. Preserve as nonadditive pending ongoing effect verification.",
+      "eligibility": "unknown onset disclosure",
+      "count_contribution": 0,
+      "accepted_at": "2026-12-19T06:37:05.789820+00:00",
+      "publication_date": "2026-12-18",
+      "first_discovered": "2026-12-19",
+      "first_included": null,
+      "release_reason": "Latest observed operational status is December 18; no verified initiating occurrence date or independent distinct cause. Preserve as nonadditive pending ongoing effect verification.",
+      "release_date_basis": "Latest observed operational status is December 18; no verified initiating occurrence date or independent distinct cause. Preserve as nonadditive pending ongoing effect verification.",
+      "classification_basis": "Latest observed operational status is December 18; no verified initiating occurrence date or independent distinct cause. Preserve as nonadditive pending ongoing effect verification.",
+      "classification_confidence": "E2 authority-attributed Reuters reporting",
+      "release_disposition": "excluded from dated counts",
+      "narrative": "On December 18 regional authorities reported power cuts and emergency repairs in occupied Crimea and Russian-controlled parts of Kherson and Zaporizhzhia; alternative supplies were reported for critical facilities in Zaporizhzhia.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.reuters.com/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-2026-12-18/"
+        ],
+        [
+          "Source 2",
+          "https://theprint.in/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-officials-say/3130942/"
+        ]
+      ],
+      "last_material_update": "2026-12-19",
+      "counting_review_date": "2026-12-19",
+      "severity_as_of": "2026-12-19",
+      "source_review_scope": "December 19 second bounded review; named sources and limitations preserved.",
+      "publication_note": "Working research input; final daily snapshot not yet accepted or frozen.",
+      "parent_event_id": null,
+      "overlap_basis": ""
+    }
+  ],
+  "updates": [
+    {
+      "id": "ROU-ORIS-SOFI-20261218",
+      "append_finding": " A late December 18 ARSVOM clarification maintained that the captain was missing; December 19 secondary reporting said he was rescued, but this conflicts with the rescue authority statement.",
+      "replace_limitations": "Do not certify the captain’s rescue or death without a newer authoritative confirmation. Responsibility, damage and return to service remain unestablished. Vessel-specific incident, not a corridor-wide shutdown.",
+      "append_sources": [
+        "https://www.ziuaconstanta.ro/stiri/actualitate/arsvom-clarifica-oficial-interventia-la-petrolierul-oris-sofi-comandantul-este-in-continuare-dat-disparut-iar-pacientul-predat-la-sulina-este-un-membru-al-964669.html",
+        "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+      ]
+    },
+    {
+      "id": "POL-ORLEN-CYBER-20261217",
+      "append_finding": " On December 18 ORLEN reported that all affected fuel depots were back in operation and card payments had resumed; selected depot hours were extended.",
+      "replace_limitations": "Recovery of depots and card payments is confirmed by company-attributed reporting, not a verified complete restoration of every retail site, wholesale interface or cybersecurity function. No separate incident from restoration.",
+      "append_sources": [
+        "https://www.polskieradio.pl/395/7786/Artykul/3765310%2Cpolands-orlen-restores-operations-at-all-fuel-depots-after-cyberattack",
+        "https://www.pb.pl/orlen-po-cyberataku-przywrocono-prace-wszystkich-baz-paliwowych-1272493"
+      ]
+    }
+  ],
+  "evidence_dispositions": [
+    {
+      "scope": "Romanian maritime events",
+      "disposition": "Three vessel-specific records represent separate affected assets, not three attack episodes. Conflicting captain reports disclosed in ORIS SOFI record. No new occurrence for rescue update.",
+      "sources": [
+        "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+        "https://www.mediafax.ro/aparare/incidente-grave-in-marea-neagra-trei-nave-lovite-de-drone-si-incalcari-ale-spatiului-aerian-al-romaniei-precizarile-lui-raed-arafat-si-radu-oprea-23862652/amp"
+      ]
+    },
+    {
+      "scope": "Ukraine national power",
+      "disposition": "December 18 operator-attributed seven-region outage report supports material aggregate operating constraints and repairs. Distinct initiating event boundaries not established; avoid duplicating existing energy records. Use as dated status evidence, not new occurrence. December 20 Zhytomyr planned maintenance is upcoming only.",
+      "sources": [
+        "https://www.ukrinform.net/amp/rubric-economy/4196618-russian-attacks-leave-consumers-without-power-in-seven-regions-ukrenergo.html",
+        "https://unn.ua/en/news/planned-blackout-zhytomyr-region-to-be-completely-cut-off-from-electricity-on-december-20"
+      ]
+    },
+    {
+      "scope": "UK rail",
+      "disposition": "Operator announced significantly reduced TransPennine Express timetable on December 20, further strike dates 24, 27 and 31. Upcoming, no realized strike count or confirmed cancellations today.",
+      "sources": [
+        "https://retailhub.tpexpress.co.uk/travel-updates/strike-action"
+      ]
+    },
+    {
+      "scope": "Russian posture",
+      "disposition": "Decree recorded separately. Public reporting raises concerns about regional logistics, but cargo, personnel strength on the ground, actual new formations and combat readiness are not independently established. Russian allegations about NATO plans are attributed claims; no operational change inferred. No newly verified material deployment change in other approaches from this bounded review.",
+      "sources": [
+        "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+        "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+        "https://www.government.se/press-releases/2026/12/sweden-and-finland-strengthen-cooperation-on-territorial-surveillance-and-protection-of-territorial-integrity/"
+      ]
+    },
+    {
+      "scope": "Tauron",
+      "disposition": "Possible customer-data leak remains unknown onset; no new confirmed compromise or electricity outage. No additional dated incident.",
+      "sources": [
+        "https://www.polskieradio.pl/395/7786/Artykul/3765117%2Cpoland-working-on-new-cybersecurity-rules-after-attacks-on%C2%A0energy-firms-pm"
+      ]
+    }
+  ],
+  "working_counts": {
+    "Incident": 198,
+    "Readiness": 28,
+    "Strategic": 126
+  },
+  "dated_total": 352,
+  "historical_identities": 555,
+  "continuing_impacts": 1,
+  "audit": {
+    "integrity_passed": true,
+    "retained_previous_working_ids": 552,
+    "new_ids": [
+      "BGR-KAIROS-GROUNDING-20261128",
+      "RUS-AUTHORIZED-STRENGTH-DECREE-20261218",
+      "UKR-OCCUPIED-SOUTH-POWER-STATUS-20261218"
+    ],
+    "errors": [],
+    "notice": "Actual main-matching checkpoint.py executed against previous working register; exact December 18 baseline bridge still required. Arithmetic and structure only."
+  },
+  "reconstruction": "Apply new records, append findings and unique source links to named existing records, regenerate URLs/narrative/review date, recompute counts, identity count, eligibility and disposition summaries. Original prior working inputs and audit history preserved. Compact delta rather than exact local gzip bytes; direct private file transfer failed.",
+  "next_action": "Finish bounded source review and material dispositions, rehydrate exact approved Dec18 baseline and audit, select supported limited-collection candidate, run handoff and Word production."
+}
