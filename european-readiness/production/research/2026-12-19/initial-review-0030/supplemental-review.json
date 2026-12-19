@@ -1,0 +1,24 @@
+{
+  "edition": "2026-12-19",
+  "reviewed_at": "2026-12-19T05:35:31.212657+00:00",
+  "status": "supplemental research; no changed counts or frozen candidate",
+  "findings": [
+    {
+      "lead": "DEC19-CRIMEA-POWER",
+      "source": "https://www.reuters.com/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-2026-12-18/",
+      "evidence": "December 18 Reuters reporting cites operator and occupation-authority confirmation of power interruptions across occupied Crimea and parts of Kherson and Zaporizhzhia, repairs under way, and alternative power for critical facilities. Initiating incident and actual onset are not established.",
+      "disposition": "Do not count the three territorial reports separately. Existing October 24 Crimea case is distinct in date; no matching December 17–19 dated power event was found in reviewed register fields. Confirm onset and overlap before adding a dated record; otherwise reassess as continuing impact. No cause or attribution inferred."
+    },
+    {
+      "lead": "DEC19-KALININGRAD",
+      "existing_record": "RUS-KALININGRAD-ASSESSMENT-20261210",
+      "disposition": "Existing strategic assessment already retains December 13 reporting and December 14 Lithuanian minister counterassessment. Recent transport reporting does not establish another new combat-ready formation or readiness occurrence. No new count."
+    },
+    {
+      "lead": "ROU-QUEEN-B-II-20261218",
+      "source": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+      "counterevidence": "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623961",
+      "disposition": "Reopened deputy interior minister attributed strike report and earlier naval authority statement of ship safety and no request for assistance. Retain provisional record with attributed cause and NR; no independent damage or service-loss assertion."
+    }
+  ]
+}
