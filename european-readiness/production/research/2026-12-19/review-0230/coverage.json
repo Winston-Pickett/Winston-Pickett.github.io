@@ -1,0 +1,30 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "Europe, all 18 sectors",
+      "what_was_not_assessed": "Complete country-by-sector and historical-source review, including water, telecom, healthcare, chemical, financial, manufacturing and local public-service operators outside selected prior and current reports.",
+      "reason": "Bounded selected public-source collection; no inference of zero events."
+    },
+    {
+      "scope": "Ukraine energy and civilian operations",
+      "what_was_not_assessed": "All individual outage boundaries, realized December 19 scheduled restrictions, local restoration and occupied-territory initiation/overlap; direct Ukrinform open failed.",
+      "reason": "Operator-attributed schedules and authority reports; avoid duplicate counts."
+    },
+    {
+      "scope": "Black Sea commercial transport",
+      "what_was_not_assessed": "Independent strike attribution, precise damage, captain status and complete commercial transport restoration.",
+      "reason": "Original rescue statement and authority-attributed reporting; no final authoritative resolution of conflicting captain reporting."
+    },
+    {
+      "scope": "Russia/NATO strategic posture",
+      "what_was_not_assessed": "Complete independent checks of armor, formation assignment, personnel actually deployed, garrison and depot changes, all sustainment, naval/air/missile activity and Belarusian preparations across approaches.",
+      "reason": "Dated official/legal assessment and limited source sweep; no deployment inferred."
+    },
+    {
+      "scope": "Rail / fuel continuity",
+      "what_was_not_assessed": "All Europe rail notices, exact onset and restoration of German/Austrian freight disruption, final Berlin recovery, all ORLEN foreign sites and interfaces.",
+      "reason": "Named operator notices and media evidence; bounded collection."
+    }
+  ]
+}
