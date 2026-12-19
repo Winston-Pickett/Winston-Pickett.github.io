@@ -11776,6 +11776,61 @@
       "decision": "Nonadditive watch; verify downstream materiality before qualification.",
       "first_discovery_time": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
       "last_review": "2026-12-18T17:59:25Z"
+    },
+    {
+      "candidate_id": "US-CAND-20261218-DCWATER-WOODRIDGE-LANGDON",
+      "event_name": "DC Water pressure loss and precautionary boil-water advisory",
+      "event_date_local": "2026-12-18",
+      "region": "Southeast / District of Columbia",
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "evidence": "E1",
+      "status": "qualified_unpublished",
+      "proposed_stable_id": "US26-0202",
+      "first_public_source": "https://www.dcwater.com/about-dc-water/media/news/dc-water-issues-precautionary-boil-water-advisory-northeast-neighborhood",
+      "source_date": "2026-12-18",
+      "source_urls": [
+        "https://www.dcwater.com/about-dc-water/media/news/dc-water-issues-precautionary-boil-water-advisory-northeast-neighborhood",
+        "https://trainingtrack.hsema.dc.gov/NRssV2/RssFeed/AlertDetails/66067"
+      ],
+      "occurrence": "Unexpected pressure loss affected 425 accounts beyond planned work; advisory precautionary, contamination unverified.",
+      "root_cause": "Under investigation",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "Advisory outstanding at last notice; verify repeal",
+      "decision": "Historical discovery; count once, confirm current site guidance and stand down on official repeal.",
+      "last_review": "2026-12-19"
+    },
+    {
+      "candidate_id": "US-CAND-20261212-NY-NJ-RAIL-RECURRING-SIGNAL",
+      "event_name": "New York/New Jersey recurring rail signal disruption",
+      "event_date_local": "2026-12-12 to 2026-12-17",
+      "region": "Northeast",
+      "primary_sector": "09",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S4",
+      "evidence": "E1 occurrence; disputed initiating cause",
+      "status": "qualified_unpublished",
+      "proposed_stable_id": "US26-0203",
+      "first_public_source": "https://www.njtransit.com/press-releases/statement-nj-transit-president-and-ceo-kris-kolluri-recent-service-disruptions",
+      "source_date": "2026-12-17",
+      "source_urls": [
+        "https://www.njtransit.com/press-releases/statement-nj-transit-president-and-ceo-kris-kolluri-recent-service-disruptions",
+        "https://longisland.news12.com/2026/12/18/long-island-rail-road-amtrak-blame-con-edison-for-power-issues-that-triggered-3-system-shutdowns-this-week/2UwjBSPzc6C0BEwFP6YHbR",
+        "https://www.aol.com/articles/voltage-dips-disrupted-signals-caused-104919000.html"
+      ],
+      "occurrence": "Dec12/16/17 service disruptions, one recurring dependency record; Dec16 LIRR reported 44 delayed, 11 canceled trains.",
+      "root_cause": "Rail operators cite voltage dips; utility disputes Dec17 attribution; root cause for cluster unresolved",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "Service resumed after reported episodes; sustained reliability unverified",
+      "decision": "Historical discovery; group related episodes; do not conflate PATH disruption or distinct switch issue.",
+      "last_review": "2026-12-19"
     }
   ],
   "scan_log": [
@@ -14000,6 +14055,24 @@
         "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-17_FULL.pdf"
       ],
       "release": "Dec18 unpublished at check. Dec17 PDF page5 visual: actual borders, scale, legend, labels, attribution; selected approximate markers, full source-to-marker certification and R4 render not completed. No release action."
+    },
+    {
+      "date": "2026-12-19",
+      "scope": "Initial rollover and targeted public source check; NC",
+      "window_start": "2026-10-21",
+      "window_end": "2026-12-19",
+      "decision": "Two provisional historical discoveries, not December 19 onset. Two October 20 records aged off absent evidenced current material effect. Continuing cases rechecked; Surfliner advisory end revised to Dec19, planned train return Dec20; Bernalillo reclassified H1 on earlier town-attributed evidence. Preliminary collection continues.",
+      "source_urls": [
+        "https://www.dcwater.com/about-dc-water/media/news/dc-water-issues-precautionary-boil-water-advisory-northeast-neighborhood",
+        "https://trainingtrack.hsema.dc.gov/NRssV2/RssFeed/AlertDetails/66067",
+        "https://www.njtransit.com/press-releases/statement-nj-transit-president-and-ceo-kris-kolluri-recent-service-disruptions",
+        "https://longisland.news12.com/2026/12/18/long-island-rail-road-amtrak-blame-con-edison-for-power-issues-that-triggered-3-system-shutdowns-this-week/2UwjBSPzc6C0BEwFP6YHbR",
+        "https://www.aol.com/articles/voltage-dips-disrupted-signals-caused-104919000.html"
+      ],
+      "added": [
+        "US-CAND-20261218-DCWATER-WOODRIDGE-LANGDON",
+        "US-CAND-20261212-NY-NJ-RAIL-RECURRING-SIGNAL"
+      ]
     }
   ],
   "latest_review": {
