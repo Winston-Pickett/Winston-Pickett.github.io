@@ -12043,6 +12043,31 @@
           "url": "https://www.lgsry.com/"
         }
       ]
+    },
+    {
+      "candidate_id": "US-CAND-20261217-ADVANCEDMD-PLATFORM",
+      "event_name": "AdvancedMD national clinical and billing platform interruption",
+      "event_date_local": "2026-12-17",
+      "location": "National/multiregion",
+      "region": "National",
+      "primary_sector": "10",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "classification": "D2",
+      "severity": "S4",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0207",
+      "first_public_source": "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+      "source_urls": [
+        "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "https://status.assorthealth.com/incidents/01MA2KZ8H8BSNWWA3VQAAYT606",
+        "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+      ],
+      "occurrence": "December 17 precautionary clinical and billing platform shutdown confirmed by operator and downstream provider. December 18 operator update indicates continuing outage; restoration unverified.",
+      "root_cause": "Unresolved security concern; malicious cause or data loss not established.",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Verify clinical downtime procedures, claims backlog and cash timing; stand down on tested restoration and reconciliation. Material late correction to December 19 review candidate, not a December 19 onset.",
+      "last_review": "2026-12-19"
     }
   ],
   "scan_log": [
@@ -14285,6 +14310,19 @@
         "US-CAND-20261218-DCWATER-WOODRIDGE-LANGDON",
         "US-CAND-20261212-NY-NJ-RAIL-RECURRING-SIGNAL"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "scope": "Late material correction review",
+      "added": [
+        "US-CAND-20261217-ADVANCEDMD-PLATFORM"
+      ],
+      "decision": "Add December 17 realized interruption; clarify existing US26-0182 Azure preliminary root cause from primary operator report. Provisional total 164 = 161 in-window + 3 continuing. Not released.",
+      "source_urls": [
+        "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "https://status.assorthealth.com/incidents/01MA2KZ8H8BSNWWA3VQAAYT606",
+        "https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8"
+      ]
     }
   ],
   "latest_review": {
@@ -14947,6 +14985,6 @@
     "window": "2026-10-21 to 2026-12-19",
     "coverage": "NC",
     "provisional": true,
-    "note": "R5 historical evidence reconciliation adds two material Pennsylvania incidents; 163 provisional records (160 in-window and 3 continuing impacts). Both matrices structurally reconcile. No December 19 release yet."
+    "note": "Material late correction: US26-0207 AdvancedMD December 17 realized interruption added; existing Azure cause clarified. 164 provisional records (161 in-window, 3 continuing). December 19 review not yet released."
   }
 }
