@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19T07:19:26Z",
+  "updated_at": "2026-12-19T09:58:00Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -11989,6 +11989,60 @@
       "first_discovery_time": null,
       "last_review": "2026-12-19",
       "foreign_warfare_attribution": "Not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261210-PA-CAMBRIA-COUNTY-NETWORK",
+      "event_name": "Cambria County government network interruption",
+      "event_date_local": "2026-12-10",
+      "location": "Cambria County, Pennsylvania",
+      "sector": "Government and public services",
+      "primary_risk_type": "Cyber and Critical Infrastructure",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0205",
+      "first_public_source": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20121826.pdf",
+      "source_date": "2026-12-18",
+      "occurrence": "Confirmed service interruption; detection Dec 7, realized prison internet interruption Dec 10",
+      "root_cause": "Reported cyberattack; technical initiating mechanism not confirmed",
+      "malicious_evidence": "Suspected; government report describes cyberattack",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "County and clinical provider deny patient-care interruption; temporary connectivity restoration, no 911 outage; full county recovery unverified.",
+      "decision": "Retain H2/S3; verify county services and alternate workflows.",
+      "last_review": "2026-12-19T09:54:00Z",
+      "additional_sources": [
+        {
+          "url": "https://wjactv.com/news/local/emergency-management-truck-restores-internet-at-cambria-county-prison-after-cyber-issues"
+        },
+        {
+          "url": "https://wjactv.com/news/local/cambria-county-investigating-cybersecurity-incident-involving-county-computer-network"
+        }
+      ]
+    },
+    {
+      "candidate_id": "US-CAND-20261031-PA-CARBON-US209",
+      "event_name": "Carbon County US 209 and adjacent rail disruption",
+      "event_date_local": "2026-10-31",
+      "location": "Carbon County, Pennsylvania",
+      "sector": "Rail, road and logistics",
+      "primary_risk_type": "Essential Services",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0206",
+      "first_public_source": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-5/2026/update-on-emergency-work-to-repair--reopen-u-s--209-in-carbon-co0",
+      "source_date": "2026-11-24",
+      "occurrence": "Confirmed rockslide and supporting wall collapse; actual highway and rail closures",
+      "root_cause": "Documented physical collapse and rockslide; underlying wall failure trigger unresolved",
+      "malicious_evidence": "None reported",
+      "foreign_warfare_attribution": "None established",
+      "continuity_impact": "Rail restored in November; operator confirms current rail service and continuing road closure. End-of-December estimate not verified reopening.",
+      "decision": "Retain D1/S3; verify road access and detour costs.",
+      "last_review": "2026-12-19T09:54:00Z",
+      "additional_sources": [
+        {
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20121826.pdf"
+        },
+        {
+          "url": "https://www.lgsry.com/"
+        }
+      ]
     }
   ],
   "scan_log": [
@@ -14893,6 +14947,6 @@
     "window": "2026-10-21 to 2026-12-19",
     "coverage": "NC",
     "provisional": true,
-    "note": "R3 CSG common billing dependency added; 161 provisional records (158 in-window and 3 continuing impacts). December 19 release not certified or published. Both matrices structurally reconciled."
+    "note": "R5 historical evidence reconciliation adds two material Pennsylvania incidents; 163 provisional records (160 in-window and 3 continuing impacts). Both matrices structurally reconcile. No December 19 release yet."
   }
 }
