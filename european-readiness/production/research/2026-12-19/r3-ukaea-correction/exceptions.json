@@ -1,0 +1,20 @@
+[
+  {
+    "id": "NLD-RAIL-LEAD-20261218",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Secondary tracker reports 22-minute contained disruption, cleared; no consequential business or safety effect established.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Selected Dutch rail notices not comprehensive; no claim of zero incidents.",
+    "next_action": "Revisit only if operator evidence demonstrates material consequence."
+  },
+  {
+    "id": "UKAEA-DEC15-RECOVERY-CORRECTION",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Separate continuing-impact disclosure, dated count unchanged. Evidence as of Dec 15; no Dec 19 outage assertion.",
+    "reviewer": "Europe editorial review, 19 December 2026",
+    "evidence": "https://www.ukaea.org/news/incident-update-15/"
+  }
+]

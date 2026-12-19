@@ -1,0 +1,813 @@
+{
+  "edition": "2026-12-19",
+  "cutoff": "2026-12-19T07:36:26.509553+00:00",
+  "window_start": "2026-10-21",
+  "public_scope": "dated_with_continuing_impacts",
+  "headline": "Black Sea shipping exposure, German/Austrian freight delays and staged energy recovery",
+  "new_ids": [
+    "BGR-KAIROS-GROUNDING-20261128",
+    "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+    "DEU-BERLIN-SBAHN-FIRE-20261218",
+    "EST-BALTIC-SECURITY-STATEMENT-20261218",
+    "EU-GAS-WINTER-ASSESSMENT-20261215",
+    "EU-MDA-ACCESSION-CLUSTERS-20261218",
+    "EU-UKR-ACCESSION-CLUSTERS-20261218",
+    "GBR-BRISTOL-TEMPLE-MEADS-RAIL-20261218",
+    "GBR-LEWISHAM-RAIL-20261218",
+    "GBR-MANCHESTER-AIRPORT-RAIL-20261218",
+    "GBR-WOKING-RAIL-20261218",
+    "ROU-GMA-SULTAN-20261218",
+    "ROU-MAPN-SABOTAGE-ASSESSMENT-20261217",
+    "ROU-ORIS-SOFI-20261218",
+    "ROU-QUEEN-B-II-20261218",
+    "RUS-AUTHORIZED-STRENGTH-DECREE-20261218",
+    "UKR-OCCUPIED-SOUTH-POWER-STATUS-20261218"
+  ],
+  "new_occurrences": [],
+  "historical_discoveries": [
+    "BGR-KAIROS-GROUNDING-20261128",
+    "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+    "DEU-BERLIN-SBAHN-FIRE-20261218",
+    "EST-BALTIC-SECURITY-STATEMENT-20261218",
+    "EU-GAS-WINTER-ASSESSMENT-20261215",
+    "EU-MDA-ACCESSION-CLUSTERS-20261218",
+    "EU-UKR-ACCESSION-CLUSTERS-20261218",
+    "GBR-BRISTOL-TEMPLE-MEADS-RAIL-20261218",
+    "GBR-LEWISHAM-RAIL-20261218",
+    "GBR-MANCHESTER-AIRPORT-RAIL-20261218",
+    "GBR-WOKING-RAIL-20261218",
+    "ROU-GMA-SULTAN-20261218",
+    "ROU-MAPN-SABOTAGE-ASSESSMENT-20261217",
+    "ROU-ORIS-SOFI-20261218",
+    "ROU-QUEEN-B-II-20261218",
+    "RUS-AUTHORIZED-STRENGTH-DECREE-20261218",
+    "UKR-OCCUPIED-SOUTH-POWER-STATUS-20261218"
+  ],
+  "status_updates": [
+    "POL-ORLEN-CYBER-20261217",
+    "ROU-ORIS-SOFI-20261218"
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-19T07:36:26.509553+00:00",
+      "finding": "EBRD reports ongoing engineering and repair program following February 2025 damage to protective enclosure; full functionality targeted by 2030. Verify contracted scope and engineering schedule, not a new nuclear incident.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    },
+    {
+      "id": "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+      "onset": null,
+      "evidence_date": "2026-12-18",
+      "reviewed_at": "2026-12-19T07:36:26.509553+00:00",
+      "finding": "Maersk documents ongoing train scheduling constraints, terminal congestion and delays across affected German/Austrian rail freight connections; normal restoration date unknown. Validate ETAs and inventory coverage and assess alternative transport. Unknown onset; excluded from all dated counts and maps.",
+      "url": "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december"
+    },
+    {
+      "id": "GBR-UKAEA-IT-20261210",
+      "onset": null,
+      "evidence_date": "2026-12-15",
+      "reviewed_at": "2026-12-19T15:36:15.602944+00:00",
+      "finding": "UKAEA reported on December 15 that broad staff IT access was suspended during phased recovery, with limited protected access and non-IT working arrangements. Sites and activities were reported safe. The initiating date and subsequent restoration are unverified; this is the last documented operating constraint, not a confirmed December 19 outage. Confirm collaborator access and revised delivery milestones.",
+      "url": "https://www.ukaea.org/news/incident-update-15/"
+    }
+  ],
+  "country_assessments": {
+    "Romania / Black Sea": "Elevated for exposed shippers; vessel-specific incidents, not corridor closure.",
+    "Germany / Austria": "Elevated for freight-dependent businesses; verify delivery ETAs and contingency capacity. Berlin passenger disruption recovering at last update.",
+    "UK": "Moderate, local transport exposure; four cleared incidents, planned strikes need journey-level checks.",
+    "Poland / Czechia / Lithuania / Slovakia": "Elevated where ORLEN-dependent; recovery improving but incomplete abroad.",
+    "Ukraine": "Critical locally for power-dependent operations; December 19 restrictions scheduled, verify realization with local distributor.",
+    "EU": "Moderate energy supply exposure; official winter preparedness assessment provides counterevidence, not a guarantee.",
+    "Russia": "Strategic staffing authorization change, not deployment evidence."
+  },
+  "source_reviewed": [
+    "https://d17mj6xr9uykrr.cloudfront.net/news/munich-re-took-systems-offline-after-cyber-attacks/1460558.article",
+    "https://english.nv.ua/nation/drone-attack-on-ryazan-blast-near-rail-substation-flashes-at-oil-refinery-50668778.html",
+    "https://euneighbourseast.eu/news/latest-news/eu-leaders-affirm-support-to-kyiv-and-for-opening-remaining-negotiating-clusters-for-ukraine-and-moldova-by-the-end-of-the-year/",
+    "https://gpv-ua.com/novyny/ukrenergo/5747",
+    "https://grids.dtek.com/en/media-center/press/na-dnipropetrovschini-vorog-atakuvav-pyat-energoobektiv-ta-remontniy-avtomobil-dtek-dniprovski-elektrom/",
+    "https://lab.globaltradealert.org/cyber-incidents",
+    "https://live.euronext.com/en/financial-news/french-bank-credit-mutuel-arkea-says-eu100-million-missing-after-cyberattack",
+    "https://m.aa.com.tr/en/turkiye/cargo-ship-reportedly-hit-by-drone-in-black-sea-drifts-off-turkiye-s-coast/4158376",
+    "https://news.maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+    "https://therecord.media/munich-re-cyber-insurance-offline",
+    "https://turkishyards.com/news/mira-aurelia-drone-attacks-black-sea/",
+    "https://unn.ua/en/news/part-of-seven-regions-without-power-after-russian-attacks-where-outages-are-occurring-on-december-17",
+    "https://vtweb.vtprod.vesseltracker.com/en/Ships/Aurelia-9121895.html",
+    "https://vtweb.vtprod.vesseltracker.com/en/news/vessels.html",
+    "https://www.axpo.com/ch/en/newsroom/media-releases/2026/axpo-reagiert-auf-cyberangriff---infrastruktur-und-stromversorgung.html",
+    "https://www.bacs.admin.ch/en/newnsb/e49tO-t4z6Nk",
+    "https://www.bauernzeitung.ch/artikel/organisationen-firmen/hackerangriff-auf-melior-und-ufa",
+    "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/04112026_-_communique_-_le_credit_mutuel_arkea_annonce_avoir_ete_victime_dune_cyberattaque_.pdf",
+    "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2026-11/cm_arkea_-_investor_presentation_november_2026.pdf",
+    "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/",
+    "https://www.consilium.europa.eu/en/policies/sanctions-against-cyber-attacks/timeline-sanctions-cyber-attacks/",
+    "https://www.fe-ddis.dk/da/nyheder/2026/trusselsbillede2026/",
+    "https://www.fitchratings.com/research/insurance/munich-re-cyber-attack-impact-still-unclear-unlikely-to-affect-rating-15-12-2026",
+    "https://www.ft.com/content/36fb060d-0837-4387-87a8-8ddd108de413",
+    "https://www.hl.co.uk/privacy-policy",
+    "https://www.inside-it.ch/roche-untersucht-moeglichen-datenabfluss-20261204",
+    "https://www.investing.com/news/world-news/more-than-20-injured-as-russian-strikes-batter-southeastern-ukraine-5091487",
+    "https://www.it-daily.net/shortnews/cyber-erpressung-abgewendet",
+    "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+    "https://www.lkz.de/%C3%BCberregionales/stuttgart-s%C3%BCdwest_artikel%2C-ermittler-bewahren-schwarzwaelder-firma-vor-cyber-erpressung-_arid%2C894035.html",
+    "https://www.munichre.com/en/company/media-relations/statements.munichreamerica.munichreamerica.html",
+    "https://www.nationalrail.co.uk/disruptions/biggleswade-20261216/",
+    "https://www.nationalrail.co.uk/disruptions/elephant-castle-20261216/",
+    "https://www.nationalrail.co.uk/disruptions/penmaenmawr-20261216/",
+    "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
+    "https://www.reuters.com/business/finance/hargreaves-lansdown-delays-new-wealthy-client-service-plan-after-cyberattack-ft-2026-12-15/",
+    "https://www.reuters.com/business/retail-consumer/nestle-says-employee-consumer-data-accessed-cybersecurity-incident-2026-12-10/",
+    "https://www.reuters.com/legal/government/global-finance-industry-grapples-with-surge-cyberattacks-2026-12-14/",
+    "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/",
+    "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/",
+    "https://www.reuters.com/world/middle-east/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack-2026-12-14/",
+    "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco",
+    "https://www.slovoidilo.ua/2026/12/17/novyna/bezpeka/zaporizhzhi-vnaslidok-vechirnix-atak-postrazhdaly-17-lyudej-sered-nyx-dytyna",
+    "https://www.swissinfo.ch/eng/pharma-health/the-roche-group-hit-by-a-cyberattack/92486092",
+    "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
+    "https://www.ukrinform.net/amp/rubric-ato/4195441-russian-attacks-damage-five-energy-facilities-in-dnipropetrovsk-region.html",
+    "https://www.ukrinform.net/rubric-polytics/4196060-risk-of-russian-military-operation-against-nato-highest-in-baltic-sea-region-danish-intelligence.html",
+    "https://www.ukrinform.ua/rubric-economy/4196061-grafiki-vidklucen-u-cetver-diatimut-u-bilsosti-oblastej.html",
+    "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+    "https://www.mediafax.ro/aparare/incidente-grave-in-marea-neagra-trei-nave-lovite-de-drone-si-incalcari-ale-spatiului-aerian-al-romaniei-precizarile-lui-raed-arafat-si-radu-oprea-23862652/amp",
+    "https://www.ukrinform.net/amp/rubric-economy/4196618-russian-attacks-leave-consumers-without-power-in-seven-regions-ukrenergo.html",
+    "https://unn.ua/en/news/planned-blackout-zhytomyr-region-to-be-completely-cut-off-from-electricity-on-december-20",
+    "https://retailhub.tpexpress.co.uk/travel-updates/strike-action",
+    "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+    "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+    "https://www.government.se/press-releases/2026/12/sweden-and-finland-strengthen-cooperation-on-territorial-surveillance-and-protection-of-territorial-integrity/",
+    "https://www.polskieradio.pl/395/7786/Artykul/3765117%2Cpoland-working-on-new-cybersecurity-rules-after-attacks-on%C2%A0energy-firms-pm",
+    "https://www.mtc.government.bg/en/category/1/tanker-kairos-runs-aground-sozopol",
+    "https://www.bta.bg/bg/news/bulgaria/oficial-messages/1270192-mts-prakticheskata-operatsiya-po-snemane-i-izvazhdane-na-tankera-kayros-e-zap",
+    "https://sofiaglobe.com/2026/12/18/bulgarias-transport-ministry-practical-operation-to-raise-and-tow-the-tanker-kairos-has-begun/",
+    "https://www.consultant.ru/document/cons_doc_LAW_551999/",
+    "https://www.garant.ru/products/ipo/prime/doc/415401139/",
+    "https://www.interfax.ru/russia/1137475",
+    "https://efe.com/english/latest-news/2026-12-18/putin-approves-5th-increase-in-russian-army-size-this-year/",
+    "https://www.reuters.com/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-2026-12-18/",
+    "https://theprint.in/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-officials-say/3130942/",
+    "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---agentia-romana-de-salvare-a-vietii-omenesti-pe-mare-arsvom--1623972",
+    "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623868",
+    "https://www.ziuaconstanta.ro/stiri/actualitate/arsvom-clarifica-oficial-interventia-la-petrolierul-oris-sofi-comandantul-este-in-continuare-dat-disparut-iar-pacientul-predat-la-sulina-este-un-membru-al-964669.html",
+    "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+    "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations",
+    "https://www.pb.pl/cyberatak-na-infrastrukture-orlenu-rafineria-pracuje-bez-zaklocen-1272418",
+    "https://xyz.pl/dzieje-sie/orlen-wznowil-wydawanie-paliw-po-cyberataku-wciaz-trwa-przywracanie-systemu-1414",
+    "https://www.lrt.lt/naujienos/eismas/7/3148062/lietuvoje-jau-atkurta-25-iu-orlen-degaliniu-veikla",
+    "https://www.polskieradio.pl/395/7786/Artykul/3765310%2Cpolands-orlen-restores-operations-at-all-fuel-depots-after-cyberattack",
+    "https://www.pb.pl/orlen-po-cyberataku-przywrocono-prace-wszystkich-baz-paliwowych-1272493",
+    "https://www.rijdendetreinen.nl/en/disruptions/70481-december-18-2026-broken-down-train-amsterdam-schiphol",
+    "https://opentg.ai/c/Ukrenergo/informatsiya-pro-obmezhennya-spozhivannya-zavtra-19-grudnya-u-b-5751",
+    "https://www.ukrinform.net/rubric-economy/4196866-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html",
+    "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+    "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december",
+    "https://www.nationalrail.co.uk/disruptions/manchester-airport-20261218/",
+    "https://www.nationalrail.co.uk/disruptions/woking-20261218/",
+    "https://www.nationalrail.co.uk/disruptions/bristol-temple-meads-20261218/",
+    "https://www.nationalrail.co.uk/disruptions/lewisham-20261218/",
+    "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-stadtbahn-rauch-unterbrochen.html",
+    "https://www.tagesspiegel.de/berlin/brand-auf-der-strecke-am-hackeschen-markt-berliner-s-bahn-zwischen-ostbahnhof-und-friedrichstrasse-eingeschrankt-16427546.html",
+    "https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-kw50-haverien-stoerungen-versand-fahrplananordnung-14113486",
+    "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en?prefLang=ro",
+    "https://www.ukaea.org/news/incident-update-15/",
+    "https://www.ukaea.org/news/"
+  ],
+  "map_instruction": "Use dated IDs only; exclude all continuing impacts and unknown-onset cases. Show broad regional business exposure.",
+  "limitations": [
+    {
+      "scope": "Europe, all 18 sectors",
+      "what_was_not_assessed": "Complete country-by-sector and historical-source review, including water, telecom, healthcare, chemical, financial, manufacturing and local public-service operators outside selected prior and current reports.",
+      "reason": "Bounded selected public-source collection; no inference of zero events."
+    },
+    {
+      "scope": "Ukraine energy and civilian operations",
+      "what_was_not_assessed": "All individual outage boundaries, realized December 19 scheduled restrictions, local restoration and occupied-territory initiation/overlap; direct Ukrinform open failed.",
+      "reason": "Operator-attributed schedules and authority reports; avoid duplicate counts."
+    },
+    {
+      "scope": "Black Sea commercial transport",
+      "what_was_not_assessed": "Independent strike attribution, precise damage, captain status and complete commercial transport restoration.",
+      "reason": "Original rescue statement and authority-attributed reporting; no final authoritative resolution of conflicting captain reporting."
+    },
+    {
+      "scope": "Russia/NATO strategic posture",
+      "what_was_not_assessed": "Complete independent checks of armor, formation assignment, personnel actually deployed, garrison and depot changes, all sustainment, naval/air/missile activity and Belarusian preparations across approaches.",
+      "reason": "Dated official/legal assessment and limited source sweep; no deployment inferred."
+    },
+    {
+      "scope": "Rail / fuel continuity",
+      "what_was_not_assessed": "All Europe rail notices, exact onset and restoration of German/Austrian freight disruption, final Berlin recovery, all ORLEN foreign sites and interfaces.",
+      "reason": "Named operator notices and media evidence; bounded collection."
+    },
+    {
+      "scope": "UKAEA historical IT incident",
+      "what_was_not_assessed": "Exact initiating date and restoration after December 15.",
+      "reason": "December 15 operator statement documents recovery-related access restrictions; no subsequent restoration statement located. Latest documented effect disclosed separately, not a verified December 19 outage."
+    }
+  ],
+  "corrections": [
+    {
+      "id": "POL-ORLEN-CYBER-20261217",
+      "previous": {
+        "release_finding": "ORLEN confirmed a December 17 cyberattack that interrupted gas exchange trading, card payments at some service stations and wholesale fuel-order processing. Refineries and power plants continued operating. December 18 reporting quotes the group confirming resumption of fuel dispatch; electronic services are being restored gradually. December 18 Lithuanian public broadcaster reporting quoted the local operator confirming 25 of 30 retail sites had reopened, following network-wide closure. Other affected services require separate confirmation. On December 18 ORLEN reported that all affected fuel depots were back in operation and card payments had resumed; selected depot hours were extended.",
+        "narrative": "ORLEN confirmed a December 17 cyberattack that interrupted gas exchange trading, card payments at some service stations and wholesale fuel-order processing. Refineries and power plants continued operating. December 18 reporting quotes the group confirming resumption of fuel dispatch; electronic services are being restored gradually. December 18 Lithuanian public broadcaster reporting quoted the local operator confirming 25 of 30 retail sites had reopened, following network-wide closure. Other affected services require separate confirmation. On December 18 ORLEN reported that all affected fuel depots were back in operation and card payments had resumed; selected depot hours were extended.",
+        "release_limitations": "Recovery of depots and card payments is confirmed by company-attributed reporting, not a verified complete restoration of every retail site, wholesale interface or cybersecurity function. No separate incident from restoration.",
+        "operational_state": "recovering",
+        "last_material_update": "2026-12-19"
+      },
+      "changed_fields": {
+        "release_finding": "ORLEN confirmed a December 17 cyberattack that interrupted gas exchange trading, card payments at some service stations and wholesale fuel-order processing. Refineries and power plants continued operating. December 18 reporting quotes the group confirming resumption of fuel dispatch; electronic services are being restored gradually. December 18 Lithuanian public broadcaster reporting quoted the local operator confirming 25 of 30 retail sites had reopened, following network-wide closure. Other affected services require separate confirmation. On December 18 ORLEN reported that all affected fuel depots were back in operation and card payments had resumed; selected depot hours were extended. Polish Radio reports some Slovak stations remained closed and Lithuanian recovery was gradual on December 18; refineries and energy facilities continued operating.",
+        "narrative": "ORLEN confirmed a December 17 cyberattack that interrupted gas exchange trading, card payments at some service stations and wholesale fuel-order processing. Refineries and power plants continued operating. December 18 reporting quotes the group confirming resumption of fuel dispatch; electronic services are being restored gradually. December 18 Lithuanian public broadcaster reporting quoted the local operator confirming 25 of 30 retail sites had reopened, following network-wide closure. Other affected services require separate confirmation. On December 18 ORLEN reported that all affected fuel depots were back in operation and card payments had resumed; selected depot hours were extended. Polish Radio reports some Slovak stations remained closed and Lithuanian recovery was gradual on December 18; refineries and energy facilities continued operating.",
+        "release_limitations": "Fuel depot and payment recovery does not establish full restoration of foreign retail, Czech wholesale or gas-trading interfaces. No separate incident from restoration.",
+        "operational_state": "recovering",
+        "last_material_update": "2026-12-19"
+      }
+    },
+    {
+      "id": "BGR-KAIROS-GROUNDING-20261128",
+      "previous": {
+        "evidence": "E1 transport ministry occurrence and recovery statements",
+        "classification_confidence": "E1 transport ministry occurrence and recovery statements"
+      },
+      "changed_fields": {
+        "evidence": "E2 transport ministry confirmation of grounding and subsequent recovery",
+        "classification_confidence": "E2 official occurrence and recovery statements; independently sourced corroboration not established"
+      }
+    },
+    {
+      "id": "LTU-CORE26-ANN-20261106",
+      "previous": {
+        "release_date_basis": "2026-11-06",
+        "event_date_basis": "NATO ENSEC COE confirms CORE 26-NE took place November 9–13 in Vilnius, addressing cross-border energy resilience.",
+        "release_limitations": "Only announcement date verified, not exercise completion.",
+        "operational_state": "planned/preventive",
+        "last_material_update": null,
+        "release_sources": [
+          "https://www.enseccoe.org/2026/11/06/core-26-ne-strengthening-energy-resilience-on-natos-north-eastern-flank/",
+          "https://www.enseccoe.org/events/",
+          "https://www.lrt.lt/naujienos/lietuvoje/2/3109009/lietuvoje-prasideda-tarptautines-pratybos-regiono-energetiniam-atsparumui-stiprinti",
+          "https://www.enseccoe.org/2026/11/13/core-26-ne-advancing-energy-resilience-on-natos-north-eastern-flank/"
+        ],
+        "urls": [
+          [
+            "NATO ENSEC COE, Nov 6: CORE 26-NE",
+            "https://www.enseccoe.org/2026/11/06/core-26-ne-strengthening-energy-resilience-on-natos-north-eastern-flank/"
+          ],
+          [
+            "NATO ENSEC COE: official CORE 26-NE calendar",
+            "https://www.enseccoe.org/events/"
+          ],
+          [
+            "LRT/BNS, Nov 9: regional energy resilience exercise",
+            "https://www.lrt.lt/naujienos/lietuvoje/2/3109009/lietuvoje-prasideda-tarptautines-pratybos-regiono-energetiniam-atsparumui-stiprinti"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_date_basis": "Official exercise occurred November 9–13, 2026; announcement November 6 is not the occurrence date.",
+        "event_date_basis": "November 13 NATO ENSEC COE completion report confirms November 9–13 exercise.",
+        "release_limitations": "Exercise completion confirmed; no actual energy interruption or realized mitigation effectiveness inferred.",
+        "operational_state": "completed",
+        "last_material_update": "2026-11-13",
+        "release_sources": [
+          "https://www.enseccoe.org/2026/11/06/core-26-ne-strengthening-energy-resilience-on-natos-north-eastern-flank/",
+          "https://www.enseccoe.org/events/",
+          "https://www.lrt.lt/naujienos/lietuvoje/2/3109009/lietuvoje-prasideda-tarptautines-pratybos-regiono-energetiniam-atsparumui-stiprinti",
+          "https://www.enseccoe.org/2026/11/13/core-26-ne-advancing-energy-resilience-on-natos-north-eastern-flank/"
+        ],
+        "urls": [
+          [
+            "NATO ENSEC COE, Nov 6: CORE 26-NE",
+            "https://www.enseccoe.org/2026/11/06/core-26-ne-strengthening-energy-resilience-on-natos-north-eastern-flank/"
+          ],
+          [
+            "NATO ENSEC COE: official CORE 26-NE calendar",
+            "https://www.enseccoe.org/events/"
+          ],
+          [
+            "LRT/BNS, Nov 9: regional energy resilience exercise",
+            "https://www.lrt.lt/naujienos/lietuvoje/2/3109009/lietuvoje-prasideda-tarptautines-pratybos-regiono-energetiniam-atsparumui-stiprinti"
+          ],
+          [
+            "Editorial correction evidence",
+            "https://www.enseccoe.org/2026/11/13/core-26-ne-advancing-energy-resilience-on-natos-north-eastern-flank/"
+          ]
+        ]
+      },
+      "reason": "Completion and occurrence basis reconciled.",
+      "evidence_urls": [
+        "https://www.enseccoe.org/2026/11/13/core-26-ne-advancing-energy-resilience-on-natos-north-eastern-flank/"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "GBR-LEEDS-RAIL-20261210",
+      "previous": {
+        "release_finding": "National Rail reports damage to overhead electrical equipment, blocking an affected rail corridor. Cancellations, diversions and reduced services are reported; anticipated disruption extends through the day. National Rail now confirms the disruption ended on December 10 at 22:34 UK local time. No malicious cause established.",
+        "release_limitations": "Cause of damage, actual final recovery, realized financial loss and individual passenger impacts not established.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/leeds-20261210/"
+        ],
+        "urls": [
+          [
+            "leeds",
+            "https://www.nationalrail.co.uk/disruptions/leeds-20261210/"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_finding": "National Rail confirmed overhead wire damage disrupted services between Leeds and Wakefield Westgate; disruption cleared December 10 at 22:34 UK local time.",
+        "release_limitations": "Underlying cause, malicious intent, realized financial losses and individual passenger effects not established.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/leeds-20261210/"
+        ],
+        "urls": [
+          [
+            "leeds",
+            "https://www.nationalrail.co.uk/disruptions/leeds-20261210/"
+          ]
+        ]
+      },
+      "reason": "Remove stale restoration caveat.",
+      "evidence_urls": [
+        "https://www.nationalrail.co.uk/disruptions/leeds-20261210/"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "GBR-MOORGATE-POWER-20261210",
+      "previous": {
+        "release_finding": "National Rail reported a short electricity supply failure interrupting services. Supply was restored; service recovery was continuing at the reported update. National Rail confirms residual delays ended on December 10 at 10:38 UK local time.",
+        "release_limitations": "No independent cause of electrical fault, malicious intent or full service restoration established.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/moorgate-20261210/"
+        ],
+        "urls": [
+          [
+            "london",
+            "https://www.nationalrail.co.uk/disruptions/moorgate-20261210/"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_finding": "National Rail confirmed an electricity supply failure disrupted services between Finsbury Park and Moorgate; residual delays cleared December 10 at 10:38 UK local time.",
+        "release_limitations": "Underlying cause of electrical fault, malicious intent and realized financial losses not established.",
+        "release_sources": [
+          "https://www.nationalrail.co.uk/disruptions/moorgate-20261210/"
+        ],
+        "urls": [
+          [
+            "london",
+            "https://www.nationalrail.co.uk/disruptions/moorgate-20261210/"
+          ]
+        ]
+      },
+      "reason": "Remove contradictory recovery caveat.",
+      "evidence_urls": [
+        "https://www.nationalrail.co.uk/disruptions/moorgate-20261210/"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "GBR-UKAEA-IT-20261210",
+      "previous": {
+        "date": "2026-12-10",
+        "eligibility": "dated",
+        "count_contribution": 1,
+        "release_disposition": "included",
+        "release_reason": "Distinct documented occurrence or dated strategic action; bounded source review.",
+        "release_date_basis": "Date supported by the specified source; not inferred from publication header.",
+        "event_date_basis": "Source-specific date: 2026-12-10",
+        "operational_state": "recovering",
+        "release_limitations": "December 10 is confirmed operating-impact reference, not verified onset; December 9 onset reported by FT via Reuters, not independently confirmed. No confirmed malicious access, data theft, nuclear safety breach, or exact recovery time.",
+        "release_sources": [
+          "https://www.ukaea.org/news/incident/",
+          "https://www.ukaea.org/news/incident-update/",
+          "https://www.reuters.com/business/energy/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports-2026-12-12/"
+        ],
+        "urls": [
+          [
+            "UKAEA incident notice",
+            "https://www.ukaea.org/news/incident/"
+          ],
+          [
+            "UKAEA update",
+            "https://www.ukaea.org/news/incident-update/"
+          ],
+          [
+            "Reuters December 12 citing FT",
+            "https://www.reuters.com/business/energy/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports-2026-12-12/"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "date": null,
+        "eligibility": "unknown onset disclosure",
+        "count_contribution": 0,
+        "release_disposition": "nonadditive",
+        "release_reason": "Operator notices establish service impacts by December 10 and phased recovery on December 11, not initiating date. December 9 onset attributed via secondary reporting is not sufficiently corroborated. No sufficiently current ongoing impact established for separate continuing-impact treatment.",
+        "release_date_basis": "Initiating date unverified; December 10 operator disclosure, December 11 update.",
+        "event_date_basis": "Unknown onset; no count contribution.",
+        "operational_state": "unknown/stale",
+        "release_limitations": "No verified initiating date, complete recovery, malicious access, data theft or nuclear safety breach; not included in dated counts or continuing impacts.",
+        "release_sources": [
+          "https://www.ukaea.org/news/incident/",
+          "https://www.ukaea.org/news/incident-update/",
+          "https://www.reuters.com/business/energy/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports-2026-12-12/"
+        ],
+        "urls": [
+          [
+            "UKAEA incident notice",
+            "https://www.ukaea.org/news/incident/"
+          ],
+          [
+            "UKAEA update",
+            "https://www.ukaea.org/news/incident-update/"
+          ],
+          [
+            "Reuters December 12 citing FT",
+            "https://www.reuters.com/business/energy/uk-atomic-energy-authority-hit-by-cyber-incident-ft-reports-2026-12-12/"
+          ]
+        ]
+      },
+      "reason": "Conservative date adjudication per controlling December 17 rule.",
+      "evidence_urls": [
+        "https://www.ukaea.org/news/incident/",
+        "https://www.ukaea.org/news/incident-update/"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "UKR-CHORNOMORSK-GRID-20261115",
+      "previous": {
+        "operational_state": "resolved",
+        "release_limitations": "Restoration and port continuity unverified.",
+        "release_sources": [
+          "https://newsukraine.rbc.ua/news/russia-strikes-energy-in-ukraine-s-odesa-1794738271.html",
+          "https://www.ukrinform.net/rubric-ato/4184809-russian-attack-on-chornomorsk-leaves-six-injured-damages-energy-infrastructure.html"
+        ],
+        "urls": [
+          [
+            "AP, Nov 15: Chornomorsk electricity and gas",
+            "https://apnews.com/article/russia-ukraine-war-starshield-spacex-energy-winter-b139307f0d3ed0f7d0b222c08c30a4a1"
+          ],
+          [
+            "R3 source recovery evidence",
+            "https://newsukraine.rbc.ua/news/russia-strikes-energy-in-ukraine-s-odesa-1794738271.html"
+          ],
+          [
+            "R3 source recovery evidence",
+            "https://www.ukrinform.net/rubric-ato/4184809-russian-attack-on-chornomorsk-leaves-six-injured-damages-energy-infrastructure.html"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "operational_state": "unknown/stale",
+        "release_limitations": "Repairs reported underway November 15; full restoration and port continuity unverified. Current effects not established.",
+        "release_sources": [
+          "https://newsukraine.rbc.ua/news/russia-strikes-energy-in-ukraine-s-odesa-1794738271.html",
+          "https://www.ukrinform.net/rubric-ato/4184809-russian-attack-on-chornomorsk-leaves-six-injured-damages-energy-infrastructure.html"
+        ],
+        "urls": [
+          [
+            "AP, Nov 15: Chornomorsk electricity and gas",
+            "https://apnews.com/article/russia-ukraine-war-starshield-spacex-energy-winter-b139307f0d3ed0f7d0b222c08c30a4a1"
+          ],
+          [
+            "R3 source recovery evidence",
+            "https://newsukraine.rbc.ua/news/russia-strikes-energy-in-ukraine-s-odesa-1794738271.html"
+          ],
+          [
+            "R3 source recovery evidence",
+            "https://www.ukrinform.net/rubric-ato/4184809-russian-attack-on-chornomorsk-leaves-six-injured-damages-energy-infrastructure.html"
+          ]
+        ]
+      },
+      "reason": "Correction of unsupported resolved status.",
+      "evidence_urls": [
+        "https://newsukraine.rbc.ua/news/russia-strikes-energy-in-ukraine-s-odesa-1794738271.html"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "RUS-KALININGRAD-ASSESSMENT-20261210",
+      "previous": {
+        "release_finding": "December 13 ISW assessment reports increased recent military transport activity in Kaliningrad but notes manpower constraints. On December 14 Lithuanian Defence Minister Kaunas attributed increased recent activity to routine rotation and described comparable annual activity.",
+        "release_date_basis": "Date supported by the specified source; not inferred from publication header.",
+        "event_date_basis": "Source-specific date: 2026-12-10",
+        "release_sources": [
+          "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca",
+          "https://www.lrt.lt/naujienos/pasaulyje/6/3141420/kaunas-rizika-del-galimo-rusijos-kariu-skaiciaus-didinimo-kaliningrade-nera-padidejusi",
+          "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+          "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/14/news/r-kaunas-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-remtis-faktais-ir-zvalgybos-duomenimis-45345653",
+          "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/"
+        ],
+        "urls": [
+          [
+            "AP December 11",
+            "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca"
+          ],
+          [
+            "LRT indexed counterassessment December 11",
+            "https://www.lrt.lt/naujienos/pasaulyje/6/3141420/kaunas-rizika-del-galimo-rusijos-kariu-skaiciaus-didinimo-kaliningrade-nera-padidejusi"
+          ],
+          [
+            "Source reviewed 2026-12-14",
+            "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/"
+          ],
+          [
+            "Source reviewed 2026-12-14",
+            "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/14/news/r-kaunas-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-remtis-faktais-ir-zvalgybos-duomenimis-45345653"
+          ],
+          [
+            "December 16 review",
+            "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_finding": "On December 10, AP reported the Ukrainian president’s assessment of potential Russian military expansion; the claim was not independently verified. Subsequent assessments differ, including Lithuanian authorities describing routine rotation.",
+        "release_date_basis": "December 10 dated public assessment, not subsequent reporting or verified deployment.",
+        "event_date_basis": "December 10 AP report carried by ITV.",
+        "release_sources": [
+          "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca",
+          "https://www.lrt.lt/naujienos/pasaulyje/6/3141420/kaunas-rizika-del-galimo-rusijos-kariu-skaiciaus-didinimo-kaliningrade-nera-padidejusi",
+          "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+          "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/14/news/r-kaunas-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-remtis-faktais-ir-zvalgybos-duomenimis-45345653",
+          "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
+          "https://www.itv.com/news/2026-12-10/zelenskyy-warns-of-more-russian-disruption-in-europe"
+        ],
+        "urls": [
+          [
+            "AP December 11",
+            "https://apnews.com/article/russia-ukraine-war-zelenskyy-putin-7521281d02c9b62857019f89f89c70ca"
+          ],
+          [
+            "LRT indexed counterassessment December 11",
+            "https://www.lrt.lt/naujienos/pasaulyje/6/3141420/kaunas-rizika-del-galimo-rusijos-kariu-skaiciaus-didinimo-kaliningrade-nera-padidejusi"
+          ],
+          [
+            "Source reviewed 2026-12-14",
+            "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/"
+          ],
+          [
+            "Source reviewed 2026-12-14",
+            "https://www.lrytas.lt/lietuvosdiena/aktualijos/2026/12/14/news/r-kaunas-apie-galima-gresme-is-kaliningrado-puses-svarbiausia-remtis-faktais-ir-zvalgybos-duomenimis-45345653"
+          ],
+          [
+            "December 16 review",
+            "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/"
+          ],
+          [
+            "Editorial correction evidence",
+            "https://www.itv.com/news/2026-12-10/zelenskyy-warns-of-more-russian-disruption-in-europe"
+          ]
+        ]
+      },
+      "reason": "Restore original assessment and counterevidence; no tactical deployment inference.",
+      "evidence_urls": [
+        "https://www.itv.com/news/2026-12-10/zelenskyy-warns-of-more-russian-disruption-in-europe"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "EST-RUS-BORDER-DECISION-20261115",
+      "previous": {
+        "release_finding": "Estonian MFA confirms announced closure plan.",
+        "release_limitations": "Later decision and actual closure not rechecked here.",
+        "release_sources": [
+          "https://www.vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia"
+        ],
+        "urls": [
+          [
+            "Estonia MFA Nov 15",
+            "https://www.vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia"
+          ],
+          [
+            "Estonian Interior Ministry, Nov 20",
+            "https://siseministeerium.ee/uudised/valitsus-peatab-eesti-vene-maanteepiiri-uletamise"
+          ],
+          [
+            "ERR, Dec 1 PPA border closure",
+            "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia"
+          ],
+          [
+            "ERR, Nov 20",
+            "https://news.err.ee/1610201515/estonia-to-close-land-border-with-russia-from-december-1"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_finding": "Estonia announced a planned road-border closure on November 15. The government decision followed November 20; the November 30 customs notice specified a December 1 effective date. Prior retained reporting documents implementation.",
+        "release_limitations": "Road passenger and freight access affected; rail freight has separate rules. No new occurrence from implementation; underlying attribution remains contested.",
+        "release_sources": [
+          "https://www.vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia",
+          "https://www.emta.ee/en/news/estonian-russian-road-border-crossing-points-will-be-closed-1-december-2026"
+        ],
+        "urls": [
+          [
+            "Estonia MFA Nov 15",
+            "https://www.vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia"
+          ],
+          [
+            "Estonian Interior Ministry, Nov 20",
+            "https://siseministeerium.ee/uudised/valitsus-peatab-eesti-vene-maanteepiiri-uletamise"
+          ],
+          [
+            "ERR, Dec 1 PPA border closure",
+            "https://news.err.ee/1610211952/estonia-closes-land-border-crossing-points-with-russia"
+          ],
+          [
+            "ERR, Nov 20",
+            "https://news.err.ee/1610201515/estonia-to-close-land-border-with-russia-from-december-1"
+          ],
+          [
+            "Editorial correction evidence",
+            "https://www.emta.ee/en/news/estonian-russian-road-border-crossing-points-will-be-closed-1-december-2026"
+          ]
+        ]
+      },
+      "reason": "Preserve original announced action and distinguish later decision and implementation.",
+      "evidence_urls": [
+        "https://www.emta.ee/en/news/estonian-russian-road-border-crossing-points-will-be-closed-1-december-2026"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "RUS-BRYANSK-DRONE-20261024",
+      "previous": {
+        "release_finding": "Regional official account reported.",
+        "release_limitations": "Attribution not independently corroborated.",
+        "release_sources": [
+          "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+        ],
+        "urls": [
+          [
+            "The Guardian, Oct 25: Oct 24 regional incidents",
+            "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_finding": "Regional acting governor reported an October 24 incident with civilian harm; October 25 reporting carried the account.",
+        "release_limitations": "Independent attribution, affected commercial assets and restoration not established.",
+        "release_sources": [
+          "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+        ],
+        "urls": [
+          [
+            "The Guardian, Oct 25: Oct 24 regional incidents",
+            "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+          ]
+        ]
+      },
+      "reason": "Replace vague source description with attributed core occurrence.",
+      "evidence_urls": [
+        "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "UKR-SUMY-FARM-20261024",
+      "previous": {
+        "release_finding": "Regional official account reported.",
+        "release_limitations": "Attribution not independently corroborated.",
+        "release_sources": [
+          "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+        ],
+        "urls": [
+          [
+            "The Guardian, Oct 25: Oct 24 regional incidents",
+            "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "release_finding": "Local authorities reported an October 24 farm strike with civilian harm; October 25 reporting carried the account.",
+        "release_limitations": "Attribution and restoration not independently established; production losses unquantified.",
+        "release_sources": [
+          "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+        ],
+        "urls": [
+          [
+            "The Guardian, Oct 25: Oct 24 regional incidents",
+            "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+          ]
+        ]
+      },
+      "reason": "Replace vague finding with attributed core occurrence.",
+      "evidence_urls": [
+        "https://www.theguardian.com/world/2026/oct/25/ukraine-war-briefing-kyiv-targets-russian-occupied-crimea-as-uk-and-france-conduct-joint-military-exercise"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "GBR-UKR-SUPPORT-20261028",
+      "previous": {
+        "sector": "Maritime, shipping & ports",
+        "classification_basis": "Reviewed full retained record and legacy heading for occurrence versus implementation versus policy/claim. Underlying source not necessarily reopened.",
+        "release_finding": "UK government confirms announced support.",
+        "release_limitations": "Not disbursement.",
+        "release_sources": [
+          "https://www.gov.uk/government/news/further-support-for-ukraine"
+        ],
+        "urls": [
+          [
+            "UK HM Treasury, further support for Ukraine, Oct 28",
+            "https://www.gov.uk/government/news/further-support-for-ukraine"
+          ],
+          [
+            "UK Export Finance, capacity increase, Oct 28",
+            "https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine"
+          ]
+        ]
+      },
+      "changed_fields": {
+        "sector": "Banking & financial services",
+        "classification_basis": "Strategic financial support package: predominantly economic guarantees, export finance and mixed military aid. Primary sector assigned to financial services; no maritime dependency demonstrated.",
+        "release_finding": "HM Treasury announced an economic and military support package on October 28, including financial guarantees and export credit capacity.",
+        "release_limitations": "Announced commitments and capacity, not confirmed disbursements or operational impacts.",
+        "release_sources": [
+          "https://www.gov.uk/government/news/further-support-for-ukraine"
+        ],
+        "urls": [
+          [
+            "UK HM Treasury, further support for Ukraine, Oct 28",
+            "https://www.gov.uk/government/news/further-support-for-ukraine"
+          ],
+          [
+            "UK Export Finance, capacity increase, Oct 28",
+            "https://www.gov.uk/government/publications/increase-of-uk-export-finance-cover-limit-for-ukraine"
+          ]
+        ]
+      },
+      "reason": "Financial support is primary documented exposure; retain strategic population.",
+      "evidence_urls": [
+        "https://www.gov.uk/government/news/further-support-for-ukraine"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "RUS-KIRISHI-STRIKE-20261109",
+      "previous": {
+        "release_limitations": "Reclassify as Incident, Energy, electricity & fuel, H2, NR. Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm."
+      },
+      "changed_fields": {
+        "release_limitations": "Named authority reported refinery fire and containment; throughput and wider impact unestablished. No separate civilian harm attributed to the refinery."
+      },
+      "reason": "Remove internal working instruction while preserving substantive evidence limitations.",
+      "evidence_urls": [
+        "https://www.devdiscourse.com/article/international/4003814-ukrainian-drone-attack-sets-russias-majorkirishi-oil-refinery-on-fire-governor-says"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "UKR-DNIPRO-POWER-20261108",
+      "previous": {
+        "release_limitations": "Reclassify as Incident, Energy, electricity & fuel, H2, S4. Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+      },
+      "changed_fields": {
+        "release_limitations": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+      },
+      "reason": "Remove internal working instruction while preserving substantive evidence limitations.",
+      "evidence_urls": [
+        "https://www.straitstimes.com/world/europe/russia-says-hit-power-substations-in-ukraine-and-three-ships-in-black-sea"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "UKR-ODESA-FOOD-20261109",
+      "previous": {
+        "release_limitations": "Reclassify as Incident, Food & agriculture, H2, S3. Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident."
+      },
+      "changed_fields": {
+        "release_limitations": "Localized warehouse fire and reported civilian harm; attribution and broader loss unestablished. Distinct from November 11 market incident."
+      },
+      "reason": "Remove internal working instruction while preserving substantive evidence limitations.",
+      "evidence_urls": [
+        "https://en.lb.ua/news/2026/11/09/48700_three_killed_odesa_russian.html"
+      ],
+      "reviewed_at": "2026-12-19T11:30:17.399399+00:00"
+    },
+    {
+      "id": "GBR-UKAEA-IT-20261210",
+      "reviewed_at": "2026-12-19T15:36:15.602944+00:00",
+      "source": "https://www.ukaea.org/news/incident-update-15/",
+      "disposition": "Separate continuing-impact disclosure, dated count unchanged. Evidence as of Dec 15; no Dec 19 outage assertion."
+    }
+  ],
+  "reconciliation": {
+    "Incident": 202,
+    "Readiness": 28,
+    "Strategic": 127
+  },
+  "upcoming": [
+    "December 19 Ukraine scheduled power limits; verify realized local conditions.",
+    "December 20/24/27/31 TransPennine Express announced strike action; verify operator updates.",
+    "Mid-January Gas Coordination Group follow-up."
+  ],
+  "editorial_materiality": "Working supported set; unresolved captain outcome omitted as an affirmative claim and retained caveat; unknown onset impacts not counted; no comprehensive evidence certification claimed. Thirteen targeted historical corrections integrated; UKAEA unknown-onset record excluded from dated counts; final source, map and document certification pending. UKAEA December 15 post-cutoff correction restores separate continuing-impact disclosure without changing dated totals. No assertion of a verified December 19 outage."
+}
