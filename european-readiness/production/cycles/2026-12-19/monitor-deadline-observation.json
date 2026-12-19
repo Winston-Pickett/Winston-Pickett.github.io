@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-19",
+  "publication": "Europe Readiness Daily",
+  "observed_at_eastern": "2026-12-19T10:00:14-05:00",
+  "deadline_eastern": "2026-12-19T10:00:00-05:00",
+  "status": "critical_publication_exception",
+  "verified": false,
+  "verified_by_deadline": false,
+  "failed_stage": "editorial_evidence_and_mandatory_content_qa; approved_package_missing",
+  "primary_blocker": "R2 Build06 remains QA-pending: UKAEA December 15 operator evidence not reconciled to corrected register/coverage and all renditions; post-cutoff source corrections not bound to approved snapshot and mandatory gate.",
+  "secondary_blocker": "Candidate points to original 203-incident snapshot; frozen pointer absent; ready points to December 18; no December 19 automatic release run in retrieved repository run listing.",
+  "public_verification": {
+    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/50496350739",
+    "expected_date": "2026-12-19",
+    "checked_at_eastern": "2026-12-19T09:03:08.577062-05:00",
+    "failed_stage": "public_manifest",
+    "attempts": 4,
+    "details": "Expected date absent; listed latest December 18. Independent public homepage and latest reader corroborated; direct manifest and expected PDF unavailable, local DNS failed.",
+    "approved_current_sha256": null
+  },
+  "last_verified_public_edition": "2026-12-18",
+  "last_verified_public_receipt": "european-readiness/production/cycles/2026-12-18/50388321875-1-release.json",
+  "last_verified_at_eastern": "2026-12-18T16:07:15.344488-05:00",
+  "private_delivery": {
+    "linkedin_word_verified": false,
+    "linkedin_blurb_verified": false,
+    "final_required_names_absent": true,
+    "working_drafts_preserved": true
+  },
+  "verified_required_outcomes": 0,
+  "recovery_attempt": "No unchanged approved December 19 package to retry; preserved current drafts and new factual evidence privately. No certification of unreviewed material.",
+  "full_unattended_production_operational": false
+}
