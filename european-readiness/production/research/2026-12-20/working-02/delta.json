@@ -1,0 +1,42 @@
+{
+  "edition": "2026-12-20",
+  "revision": "working-02",
+  "reviewed_at": "2026-12-20T05:34:55.297285+00:00",
+  "status": "preliminary; no accepted or frozen snapshot",
+  "prior_working_sha256": "58565b1230c3c894299bec5d4c0828a3cbf94f11a541f76824941af9353bb434",
+  "new_record": {
+    "id": "UKR-ODESA-KYIVSKYI-POWER-20261218",
+    "date": "2026-12-18",
+    "finding": "DTEK reported an equipment emergency in Odesa on December 18 at 21:04 local time that interrupted power to nearly 75,000 customers. The December 19 operator update reported 38,400 restored overnight and 36,100 still without supply at 11:00 local time. Critical infrastructure had electricity. Repairs were ongoing.",
+    "limitations": "Root initiating cause and final restoration not established. No hostile attribution inferred. Primary operator source was indexed with full substantive excerpts; direct reopening of December 19 operator page failed. Suspilne independently reported the operator figures and onset; not independent field verification.",
+    "sources": [
+      "https://www.dtek-oem.com.ua/ua/news/u-kijivskomu-rayoni-odesi-vidsutnye-svitlo-cherez-avariyu-na-obladnanni",
+      "https://www.dtek-oem.com.ua/ua/news/energetiki-povernuli-svitlo-dlya-mayzhe-40-tis-kliyentiv-v-kijivskomu-rayoni-odesi-remontni-roboti-trivayut",
+      "https://suspilne.media/odesa/1467550-361-tisaci-rodin-dosi-bez-svitla-naslidki-avarii-v-odesi/"
+    ],
+    "classification": {
+      "primary_register": "Incident",
+      "sector": "Energy, electricity & fuel",
+      "mechanism": "Unresolved cause",
+      "cause_class": "D2",
+      "severity": "S4",
+      "operational_state": "recovering",
+      "evidence": "E2 dated operator confirmation via indexed original source, corroborating reporting"
+    }
+  },
+  "maritime_update": {
+    "id": "ROU-ORIS-SOFI-20261218",
+    "sources": [
+      "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623868",
+      "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---agentia-romana-de-salvare-a-vietii-omenesti-pe-mare-arsvom--1623972"
+    ],
+    "disposition": "Retain December 18 official status as dated; final status unresolved, no new event."
+  },
+  "counts": {
+    "Incident": 206,
+    "Readiness": 28,
+    "Strategic": 125
+  },
+  "historical_identities": 571,
+  "continuing_impacts": 3
+}
