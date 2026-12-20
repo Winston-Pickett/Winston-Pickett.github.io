@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-20",
+  "observed_at_eastern": "2026-12-20T10:00:09-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "public_verified": false,
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "primary_blocker": "No approved December 20 package; final editorial certification not evidenced",
+  "secondary_blocker": "Current accepted R1 candidate exists; frozen pointer not located; ready pointer remains December 18. Final private filenames not found; QA-pending derivatives preserved.",
+  "latest_verification_run": "50633370854",
+  "last_verified_public_edition": "2026-12-18",
+  "last_verified_public_at_eastern": "2026-12-18T16:07:15.344488-05:00",
+  "public_manifest_direct_read": "unavailable; repository manifest and public latest/archive corroborate historical edition",
+  "recovery_action": "Do not retry stale package. Finish mandatory QA and stage exact corrected December 20 package after confirming writer ownership; verify all three independently.",
+  "full_unattended_production_operational": false
+}
