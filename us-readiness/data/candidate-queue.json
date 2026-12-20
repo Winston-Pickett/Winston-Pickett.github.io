@@ -12465,13 +12465,22 @@
       "event_name": "Fort Lauderdale and Miami airport weather disruption",
       "event_date_local": "2026-12-17",
       "location": "South Florida",
-      "status": "needs_recheck",
+      "status": "qualified_unpublished",
       "source_urls": [
+        "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172026&advn=88&facId=FLL&title=ATCSCC+ADVZY+088+FLL%2FZMA+12%2F17%2F2026+CDM+GROUND+STOP&titleDate=12%2F17%2F2026",
+        "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172026&advn=105",
+        "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182026&advn=9",
         "https://www.nbcmiami.com/news/local/ground-stop-at-fll-inbound-flights-cant-take-off-due-to-storms-flooded-airport/3901890/",
         "https://www.local10.com/news/local/2026/12/17/flash-flood-warning-in-effect-for-parts-of-central-broward-county/"
       ],
-      "decision": "Check original FAA history and deduplicate; distinct from Dec18 MIA network issue. Not counted yet.",
-      "last_review": "2026-12-20"
+      "decision": "Include as one regional weather event, separate from Dec18 baggage network interruption.",
+      "last_review": "2026-12-20 early Eastern review",
+      "proposed_incident_id": "US26-0215",
+      "region": "Southeast",
+      "primary_sector": "07",
+      "register_class": "D1",
+      "occurrence": "FAA confirms Dec17 FLL flooding and weather-related flight restrictions. Separate Dec18 UTC advisory also falls on Dec17 Eastern. Assigned delays are not actual passenger delays; no malicious attribution.",
+      "foreign_warfare_attribution": "not established"
     }
   ],
   "scan_log": [
@@ -14880,7 +14889,20 @@
   ],
   "latest_review": {
     "date": "2026-12-20",
-    "status": "collection open; R2 provisional 170 records; five newly identified historical events; no claim of full coverage"
+    "scope": "Targeted FLL historical FAA notices, WellSky and AdvancedMD status, CSG statement, TruStage, Bernalillo and Surfliner",
+    "coverage": "NC",
+    "decision": "FLL 0215 qualified; both older impacts remain supported; Surfliner actual train operation not established. Prior dated public edition remains December 19.",
+    "source_urls": [
+      "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172026&advn=88&facId=FLL&title=ATCSCC+ADVZY+088+FLL%2FZMA+12%2F17%2F2026+CDM+GROUND+STOP&titleDate=12%2F17%2F2026",
+      "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12172026&advn=105",
+      "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12182026&advn=9",
+      "https://status.home.wellsky.com/incidents/6tk9ytvqbcts",
+      "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+      "https://www.csgi.com/csg-service-update",
+      "https://www.trustage.com/outage",
+      "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+      "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/"
+    ]
   },
   "latest_release": {
     "date": "2026-12-17",
