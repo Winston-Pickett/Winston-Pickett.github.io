@@ -1,0 +1,179 @@
+{
+  "edition": "2026-12-20",
+  "revision": "working-05",
+  "reviewed_at": "2026-12-20T08:34:59.948088+00:00",
+  "status": "working research only; not accepted or frozen",
+  "prior_working_sha256": "90026b05bb295a865466115215389b3c0d74e063bf4796df2e1e1d3a08686240",
+  "counts": {
+    "Strategic": 125,
+    "Incident": 213,
+    "Readiness": 28
+  },
+  "identity_count": 580,
+  "continuing_impacts": 5,
+  "changes": [
+    {
+      "id": "ESP-RENFE-CYBER-20261211",
+      "loc": "Spain - Renfe Viajeros corporate systems",
+      "date": "2026-12-11",
+      "publication_date": "2026-12-19",
+      "primary_register": "Incident",
+      "sector": "Rail, road & logistics",
+      "mechanism": "Cyberattack",
+      "cause_class": "H2 suspected hostile",
+      "severity": "NR",
+      "operational_state": "recovering",
+      "evidence": "E2 official operator notice",
+      "relevance": "R3 management review",
+      "release_finding": "Renfe reports that its investigation provisionally places unauthorized access on December 11; customer account data were confirmed extracted December 13 and access was detected December 14. The company reports containment and an ongoing investigation.",
+      "release_limitations": "Email addresses, telephone numbers, hashed passwords and loyalty identifiers were affected; payment-card or identity-document exposure and service disruption have not been established. The operator did not quantify the affected population. No attribution or confirmed fraud.",
+      "severity_rationale": "Numerical severity not supported by available quantified impact and duration evidence.",
+      "release_sources": [
+        "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas",
+        "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html"
+      ],
+      "urls": [
+        [
+          "Source 1",
+          "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas"
+        ],
+        [
+          "Source 2",
+          "https://www.europapress.es/economia/transportes-00343/noticia-renfe-sufre-nuevo-ciberataque-confirma-robo-datos-usuarios-20261219004925.html"
+        ]
+      ],
+      "event_date_basis": "Operator states probable December 11 onset and independently dates confirmed exfiltration December 13; count once, not on disclosure date.",
+      "release_date_basis": "Operator states probable December 11 onset and independently dates confirmed exfiltration December 13; count once, not on disclosure date.",
+      "release_reason": "Operator states probable December 11 onset and independently dates confirmed exfiltration December 13; count once, not on disclosure date.",
+      "classification_basis": "Rail, road & logistics; Cyberattack",
+      "classification_confidence": "bounded source review",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "accepted_at": "2026-12-20T08:34:59.948088+00:00",
+      "first_discovered": "2026-12-20",
+      "first_included": "2026-12-20",
+      "last_material_update": "2026-12-20",
+      "counting_review_date": "2026-12-20",
+      "severity_as_of": "2026-12-20",
+      "source_review_scope": "Direct source opened in bounded December 20 review; event timing and evidence limits recorded.",
+      "publication_note": "Working research only; limited-collection candidate not frozen or certified.",
+      "parent_event_id": null,
+      "overlap_basis": "",
+      "narrative": "Renfe reports that its investigation provisionally places unauthorized access on December 11; customer account data were confirmed extracted December 13 and access was detected December 14. The company reports containment and an ongoing investigation. Email addresses, telephone numbers, hashed passwords and loyalty identifiers were affected; payment-card or identity-document exposure and service disruption have not been established. The operator did not quantify the affected population. No attribution or confirmed fraud."
+    },
+    {
+      "id": "UKR-OCCUPIED-SOUTH-POWER-20261218",
+      "loc": "Ukraine - Russian-occupied Crimea and parts of Kherson and Zaporizhzhia",
+      "date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "primary_register": "Incident",
+      "sector": "Energy, electricity & fuel",
+      "mechanism": "Unresolved cause",
+      "cause_class": "D2 unresolved or ambiguous",
+      "severity": "NR",
+      "operational_state": "recovering",
+      "evidence": "E3 credible dated reporting",
+      "relevance": "R3 management review",
+      "release_finding": "Reuters reported simultaneous electricity interruptions on December 18, citing the Crimean distributor and Russian-installed regional officials. Repairs were reportedly underway and backup sources were reportedly serving critical sites in part of the affected area.",
+      "release_limitations": "No independently established initiating cause, precise onset time, affected customer count or final restoration. Treat the shared outage report as one operational event, not three; separate from the bridge transport and Odesa equipment records.",
+      "severity_rationale": "Numerical severity not supported by available quantified impact and duration evidence.",
+      "release_sources": [
+        "https://www.reuters.com/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-2026-12-18/"
+      ],
+      "urls": [
+        [
+          "Source 1",
+          "https://www.reuters.com/world/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-2026-12-18/"
+        ]
+      ],
+      "event_date_basis": "December 18 dated actual interruption according to operator/authority-attributed Reuters reporting; initiating cause unknown.",
+      "release_date_basis": "December 18 dated actual interruption according to operator/authority-attributed Reuters reporting; initiating cause unknown.",
+      "release_reason": "December 18 dated actual interruption according to operator/authority-attributed Reuters reporting; initiating cause unknown.",
+      "classification_basis": "Energy, electricity & fuel; Unresolved cause",
+      "classification_confidence": "bounded source review",
+      "eligibility": "dated",
+      "count_contribution": 1,
+      "release_disposition": "included",
+      "accepted_at": "2026-12-20T08:34:59.948088+00:00",
+      "first_discovered": "2026-12-20",
+      "first_included": "2026-12-20",
+      "last_material_update": "2026-12-20",
+      "counting_review_date": "2026-12-20",
+      "severity_as_of": "2026-12-20",
+      "source_review_scope": "Direct source opened in bounded December 20 review; event timing and evidence limits recorded.",
+      "publication_note": "Working research only; limited-collection candidate not frozen or certified.",
+      "parent_event_id": null,
+      "overlap_basis": "",
+      "narrative": "Reuters reported simultaneous electricity interruptions on December 18, citing the Crimean distributor and Russian-installed regional officials. Repairs were reportedly underway and backup sources were reportedly serving critical sites in part of the affected area. No independently established initiating cause, precise onset time, affected customer count or final restoration. Treat the shared outage report as one operational event, not three; separate from the bridge transport and Odesa equipment records."
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "loc": "Portugal - coastal harbor entrances",
+      "date": null,
+      "publication_date": "2026-12-19",
+      "primary_register": "Incident",
+      "sector": "Maritime, shipping & ports",
+      "mechanism": "Unresolved cause",
+      "cause_class": "D2 unresolved or ambiguous",
+      "severity": "NR",
+      "operational_state": "degraded",
+      "evidence": "E2 official operator notice",
+      "relevance": "R3 management review",
+      "release_finding": "Portuguese Navy status page last updated December 19 at 09:40 local time listed nine harbor entrances closed, one restricted and 37 open. Major entrances including Lisbon, Leixoes and Sines were listed open.",
+      "release_limitations": "Exact closure onset and subsequent reopening not established; the separate December 17 advisory forecasts severe sea conditions but does not establish individual closure times or causes. No evidence of national port shutdown or quantified freight loss.",
+      "severity_rationale": "Numerical severity not supported by available quantified impact and duration evidence.",
+      "release_sources": [
+        "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx",
+        "https://www.marinha.pt/pt/media-center/Noticias/Paginas/marinha-e-autoridade-maritima-nacional-alertam-para-agravamento-da-agitacao-maritima-em-portugal-continental-nos-proximos-d.aspx"
+      ],
+      "urls": [
+        [
+          "Source 1",
+          "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+        ],
+        [
+          "Source 2",
+          "https://www.marinha.pt/pt/media-center/Noticias/Paginas/marinha-e-autoridade-maritima-nacional-alertam-para-agravamento-da-agitacao-maritima-em-portugal-continental-nos-proximos-d.aspx"
+        ]
+      ],
+      "event_date_basis": "December 19 dated status observation, not an established onset date; excluded from dated counts and maps; retain separate documented continuing constraint.",
+      "release_date_basis": "December 19 dated status observation, not an established onset date; excluded from dated counts and maps; retain separate documented continuing constraint.",
+      "release_reason": "December 19 dated status observation, not an established onset date; excluded from dated counts and maps; retain separate documented continuing constraint.",
+      "classification_basis": "Maritime access restriction confirmed; weather context but direct initiating cause not established.",
+      "classification_confidence": "bounded source review",
+      "eligibility": "unknown onset disclosure",
+      "count_contribution": 0,
+      "release_disposition": "excluded from dated counts",
+      "accepted_at": "2026-12-20T08:34:59.948088+00:00",
+      "first_discovered": "2026-12-20",
+      "first_included": "2026-12-20",
+      "last_material_update": "2026-12-20",
+      "counting_review_date": "2026-12-20",
+      "severity_as_of": "2026-12-20",
+      "source_review_scope": "Direct source opened in bounded December 20 review; event timing and evidence limits recorded.",
+      "publication_note": "Working research only; limited-collection candidate not frozen or certified.",
+      "parent_event_id": null,
+      "overlap_basis": "",
+      "narrative": "Portuguese Navy status page last updated December 19 at 09:40 local time listed nine harbor entrances closed, one restricted and 37 open. Major entrances including Lisbon, Leixoes and Sines were listed open. Exact closure onset and subsequent reopening not established; the separate December 17 advisory forecasts severe sea conditions but does not establish individual closure times or causes. No evidence of national port shutdown or quantified freight loss."
+    }
+  ],
+  "materiality_dispositions": [
+    {
+      "scope": "Romanian maritime crew status",
+      "finding": "Official December 19 statement confirms ongoing rescue operation but does not settle final crew status; retained contradictory reporting with explicit limits.",
+      "source": "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/",
+      "id": "ROU-ORIS-SOFI-20261218"
+    },
+    {
+      "scope": "Portuguese closure lead",
+      "finding": "Official December 19 status substantiates nine closed entrances and one restricted. No onset date; separate continuing impact, not dated incident.",
+      "source": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+    }
+  ],
+  "limitations": [
+    "All inherited evidence not individually reopened; no comprehensive country-by-sector collection.",
+    "Current approved candidate absent; mandatory gates and Word production not executed.",
+    "Public homepage and manifest latest December 18."
+  ]
+}
