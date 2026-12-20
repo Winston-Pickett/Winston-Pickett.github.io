@@ -12180,9 +12180,9 @@
       "foreign_warfare_attribution": "None established",
       "operational_status": "resolved per hospital statement reproduced in reporting",
       "continuity_impact": "Temporary EMS rerouting and manual clinical workflows; no quantified losses or patient data compromise established.",
-      "duplicate_check": "No South Shore/Weymouth match in 280-record queue or public Dec19 full PDF text; permanent ID pending reconciliation.",
+      "duplicate_check": "Distinct from other registered hospital interruptions. Boston 25 recovery report and Becker’s reviewed December 20.",
       "review_status": "Historical discovery beyond seven-day retrospective but within 60 dates; qualifying provisional, independent original statement not retrieved.",
-      "decision": "Integrate next validated master as historical resolved incident; verify clinical recovery and costs; no new Dec19 onset.",
+      "decision": "Include as a resolved December 9–10 disruption in the Northeast. Cause unresolved.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
       "first_discovery_interval": {
@@ -12190,7 +12190,8 @@
         "end": "2026-12-19T18:01:21.028Z",
         "qualification": "Exact per-source retrieval instant not instrumented; bounded actual run interval."
       },
-      "last_review": "2026-12-19T18:01:21.028Z"
+      "last_review": "2026-12-20T04:07:00-05:00",
+      "proposed_incident_id": "US26-0217"
     },
     {
       "candidate_id": "US-CAND-20261217-FL-REDSKY-TT1126535",
@@ -12480,6 +12481,31 @@
       "primary_sector": "07",
       "register_class": "D1",
       "occurrence": "FAA confirms Dec17 FLL flooding and weather-related flight restrictions. Separate Dec18 UTC advisory also falls on Dec17 Eastern. Assigned delays are not actual passenger delays; no malicious attribution.",
+      "foreign_warfare_attribution": "not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261216-TW-ASHFORK-WEST",
+      "event_name": "Transwestern Ash Fork West compressor station mechanical failure",
+      "event_date_local": "2026-12-16",
+      "location": "Ash Fork West system",
+      "region": "West",
+      "primary_sector": "01",
+      "primary_mechanism": "08",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "evidence": "E2 operator notices",
+      "status": "qualified_unpublished",
+      "source_urls": [
+        "https://tppetconnect.energytransfer.com/ipost/notice/show/122481?asset=TW",
+        "https://tgcmessenger.energytransfer.com/ipost/notice/show/122506?asset=TW",
+        "https://rovermessenger.energytransfer.com/ipost/notice/show/122514?asset=TW",
+        "https://pipelines.energytransfer.com/ipost/notice/show/122523?asset=TW"
+      ],
+      "decision": "Include one historical capacity reduction. December 19 maintenance completion supersedes prior estimates. Customer losses unknown.",
+      "last_review": "2026-12-20T04:07:00-05:00",
+      "proposed_incident_id": "US26-0216",
+      "occurrence": "Transwestern reported a compressor station mechanical failure on December 16. Available Ash Fork West capacity fell from 1,240,000 to about 800,000 MMBtu per day, a reduction of roughly 35%. December 17 and 18 notices extended the restriction. On December 19 the operator reported maintenance complete and a return to normal capacity under way, superseding the December 20 estimate.",
       "foreign_warfare_attribution": "not established"
     }
   ],
