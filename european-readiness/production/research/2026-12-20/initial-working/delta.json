@@ -1,0 +1,323 @@
+{
+  "edition": "2026-12-20",
+  "window_start": "2026-10-22",
+  "window_end": "2026-12-20",
+  "reviewed_at": "2026-12-20T05:31:28.222094+00:00",
+  "status": "initial collection; not accepted or frozen",
+  "baseline_snapshot_sha256": "975cd236ef2a5febcae36eca2e2bf723fae8e3dfa1d21bee565c0d5e7e2404d6",
+  "baseline_register_sha256": "61c5256b1edff86f8dd1ca668b63e9bbe12134d5f2cc5221f75ba5fed93a8d82",
+  "baseline_edition": "2026-12-19",
+  "baseline_status": "R3 corrected working register, not release-certified; last published edition 2026-12-18",
+  "historical_ids": 570,
+  "counts": {
+    "Incident": 205,
+    "Readiness": 28,
+    "Strategic": 125
+  },
+  "continuing_impacts": 3,
+  "delta": {
+    "as_of": "2026-12-20T05:31:28.222094+00:00",
+    "status": "working, not certified",
+    "age_offs": [
+      {
+        "id": "DNK-FIREPOINT-20261021",
+        "date": "2026-10-21",
+        "register": "Strategic",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Retained on cumulative dated evidence in the appropriate register; prior incomplete reopening was not a substantive exclusion basis.",
+          "counting_review_date": "2026-12-03"
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established."
+      },
+      {
+        "id": "EIB-UKR-BORDER-20261021",
+        "date": "2026-10-21",
+        "register": "Strategic",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+          "counting_review_date": null
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established."
+      },
+      {
+        "id": "NATO-HLG-HEL-20261021",
+        "date": "2026-10-21",
+        "register": "Strategic",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Correct sector to Defence & military, retain October 21 Strategic consultation, not facility safety.",
+          "counting_review_date": null
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established."
+      },
+      {
+        "id": "RUS-MOSCOW-UAS-20261021",
+        "date": "2026-10-21",
+        "register": "Incident",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Retained on cumulative dated occurrence evidence with bounded E3 limitations; incomplete prior reopening was not an exclusion basis.",
+          "counting_review_date": "2026-12-03"
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established. Reuters October 22 account establishes overnight activity commencing October 21; do not reset onset to the reporting or later impact date."
+      },
+      {
+        "id": "RUS-USA-WITKOFF-20261021",
+        "date": "2026-10-21",
+        "register": "Strategic",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved.",
+          "counting_review_date": "2026-12-03"
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established."
+      },
+      {
+        "id": "UKR-KYIV-20261021-22",
+        "date": "2026-10-21",
+        "register": "Incident",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Retained on cumulative dated occurrence evidence with bounded E3 limitations; incomplete prior reopening was not an exclusion basis.",
+          "counting_review_date": "2026-12-03"
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established. Reuters October 22 account establishes overnight activity commencing October 21; do not reset onset to the reporting or later impact date."
+      },
+      {
+        "id": "UKR-ENERGY-20261021",
+        "date": "2026-10-21",
+        "register": "Incident",
+        "prior": {
+          "eligibility": "dated",
+          "count_contribution": 1,
+          "release_disposition": "included",
+          "release_reason": "Retained on cumulative dated occurrence evidence with bounded E3 limitations; incomplete prior reopening was not an exclusion basis.",
+          "counting_review_date": "2026-12-03"
+        },
+        "reason": "October 21 occurrence field outside December 20 inclusive 60-date window; no current observable continuing effect established."
+      }
+    ],
+    "new": [
+      {
+        "id": "GBR-SANDWELL-DUDLEY-RAIL-20261219",
+        "date": "2026-12-19",
+        "register": "Incident",
+        "finding": "National Rail records a major service interruption involving five operators on December 19; normal service was reported at 23:39 UK time after emergency services attended.",
+        "limitations": "Underlying incident and detailed passenger/financial consequences not established.",
+        "sources": [
+          "https://www.nationalrail.co.uk/disruptions/sandwell-dudley-20261219/"
+        ],
+        "severity": "S3",
+        "mechanism": "Unresolved cause",
+        "cause_class": "D2"
+      },
+      {
+        "id": "GBR-STANSTED-RAIL-20261219",
+        "date": "2026-12-19",
+        "register": "Incident",
+        "finding": "National Rail recorded interruptions to three operators due to level-crossing faults on December 19; service disruption cleared at 17:25 UK time.",
+        "limitations": "No quantified passenger or financial losses established.",
+        "sources": [
+          "https://www.nationalrail.co.uk/disruptions/stansted-airport-20261219/"
+        ],
+        "severity": "S3",
+        "mechanism": "Equipment or mechanical failure",
+        "cause_class": "D1"
+      },
+      {
+        "id": "GBR-BOTLEY-RAIL-20261219",
+        "date": "2026-12-19",
+        "register": "Incident",
+        "finding": "National Rail recorded a signalling fault affecting South Western Railway services on December 19; disruption cleared at 15:31 UK time.",
+        "limitations": "Detailed root cause and realized passenger delays not established.",
+        "sources": [
+          "https://www.nationalrail.co.uk/disruptions/botley-20261219/"
+        ],
+        "severity": "S2",
+        "mechanism": "Equipment or mechanical failure",
+        "cause_class": "D1"
+      },
+      {
+        "id": "GBR-CASTLETON-RAIL-20261219",
+        "date": "2026-12-19",
+        "register": "Incident",
+        "finding": "National Rail reported reduced-speed running during a track safety inspection starting December 19; cleared  at 01:23 UK time December 20.",
+        "limitations": "Reason for the safety inspection and realized delays are unconfirmed.",
+        "sources": [
+          "https://www.nationalrail.co.uk/disruptions/castleton-20261219/"
+        ],
+        "severity": "S2",
+        "mechanism": "Unresolved cause",
+        "cause_class": "D2"
+      },
+      {
+        "id": "GBR-LOOE-RAIL-20261219",
+        "date": "2026-12-19",
+        "register": "Incident",
+        "finding": "National Rail attributed the December 19 interruption to heavy-rain flooding of the railway and confirmed normal service at 18:46 UK time.",
+        "limitations": "No broader flood footprint or financial damage established.",
+        "sources": [
+          "https://www.nationalrail.co.uk/disruptions/looe-20261219/"
+        ],
+        "severity": "S2",
+        "mechanism": "Severe weather and natural hazards",
+        "cause_class": "D1"
+      },
+      {
+        "id": "GBR-BRISTOL-PARKWAY-RAIL-20261219",
+        "date": "2026-12-19",
+        "register": "Incident",
+        "finding": "National Rail confirmed a December 19 service interruption and track safety inspection; disruption affecting two operators cleared at 16:23 UK time.",
+        "limitations": "The reason for the inspection and quantified impact are not established.",
+        "sources": [
+          "https://www.nationalrail.co.uk/disruptions/bristol-parkway-20261219/"
+        ],
+        "severity": "S2",
+        "mechanism": "Unresolved cause",
+        "cause_class": "D2"
+      },
+      {
+        "id": "EU-EESC-RESILIENCE-OPINION-20261216",
+        "date": "2026-12-16",
+        "register": "Strategic",
+        "finding": "The EESC adopted an exploratory opinion TEN/894 on December 16 advocating proportionate resilience-by-design for new energy infrastructure, coordinated crisis response and repair reserves.",
+        "limitations": "Advisory opinion; no enacted mandate or implementation established.",
+        "sources": [
+          "https://www.eesc.europa.eu/en/our-work/opinions-information-reports/opinions/strengthening-resilience-critical-infrastructure-coordinated-eu-approach-economic-security",
+          "https://www.eesc.europa.eu/en/news-media/news/energy-new-infrastructure-should-stick-mandatory-risk-proportionate-resilience-design"
+        ],
+        "severity": "NA",
+        "mechanism": "NA",
+        "cause_class": "NA"
+      },
+      {
+        "id": "RUS-DEFENCE-BOARD-POSTURE-20261217",
+        "date": "2026-12-17",
+        "register": "Strategic",
+        "finding": "At the December 17 defence board meeting, Putin publicly framed force expansion as a response to NATO enlargement, called for continued modernization and denied an intention to attack NATO; Moscow Times also reported instructions to prepare military facilities.",
+        "limitations": "Publicly declared policy and reported plans only. No independently verified newly assigned combat-ready formations, T-90/T-90M deployments, or near-term attack decision established.",
+        "sources": [
+          "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558",
+          "https://www.reutersconnect.com/item/putin-says-increase-in-size-of-russias-military-a-response-to-nato-expansion/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XQU5BQ0FBVklERU8yMDI2MTIxNzQzMzkwNjYw",
+          "https://apnews.com/article/2c52f1d89756bfb9d8859519dd86d9f8"
+        ],
+        "severity": "NA",
+        "mechanism": "NA",
+        "cause_class": "NA"
+      }
+    ],
+    "updates": [
+      {
+        "id": "ROU-ORIS-SOFI-20261218",
+        "finding": "December 19 presidential attribution to Russia reported by Reuters and AP; Russia denies responsibility for attacks on NATO countries. New attribution claim does not establish independent forensic proof or an additional occurrence. Reports differ regarding crew and search status; no final status asserted pending official maritime confirmation.",
+        "urls": [
+          "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+          "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+        ]
+      },
+      {
+        "id": "ROU-GMA-SULTAN-20261218",
+        "finding": "December 19 presidential attribution to Russia reported by Reuters and AP; Russia denies responsibility for attacks on NATO countries. New attribution claim does not establish independent forensic proof or an additional occurrence. Reports differ regarding crew and search status; no final status asserted pending official maritime confirmation.",
+        "urls": [
+          "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+          "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+        ]
+      },
+      {
+        "id": "ROU-QUEEN-B-II-20261218",
+        "finding": "December 19 presidential attribution to Russia reported by Reuters and AP; Russia denies responsibility for attacks on NATO countries. New attribution claim does not establish independent forensic proof or an additional occurrence. Reports differ regarding crew and search status; no final status asserted pending official maritime confirmation.",
+        "urls": [
+          "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+          "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+        ]
+      }
+    ],
+    "continuing_impacts_reassessment": [
+      {
+        "id": "CHORNOBYL-NSC-20250214",
+        "evidence_date": "2026-11-09",
+        "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+        "disposition": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search."
+      },
+      {
+        "id": "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+        "evidence_date": "2026-12-18",
+        "url": "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december",
+        "disposition": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search."
+      },
+      {
+        "id": "GBR-UKAEA-IT-20261210",
+        "evidence_date": "2026-12-15",
+        "url": "https://www.ukaea.org/news/incident-update-15/",
+        "disposition": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search."
+      }
+    ],
+    "pending_leads": [
+      {
+        "id": "UKR-ODESA-POWER-DEC18-19-LEAD",
+        "status": "pending date and parent-event reconciliation",
+        "materiality": "requires materiality adjudication before freeze",
+        "summary": "UNN on December 19 quotes DTEK reporting an overnight energy-facility accident in Odesa and restoration to about 40,000 households; work continued. Exact onset date, cause and relation to already recorded regional disruption not established.",
+        "urls": [
+          "https://unn.ua/en/news/almost-40000-families-in-odesa-left-without-power-after-an-outage-what-we-know"
+        ]
+      },
+      {
+        "id": "UKR-POWER-SCHEDULE-20261219-LEAD",
+        "status": "nonadditive status observation pending realized outage evidence",
+        "summary": "Ukrenergo announced restrictions for December 19; a schedule does not establish a new attack or distinct realized outage.",
+        "urls": [
+          "https://www.ukrinform.net/rubric-economy/4196866-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-saturday.html"
+        ]
+      },
+      {
+        "id": "ROU-MARITIME-STATUS-DEC19-LEAD",
+        "status": "pending conflicting restoration/crew status review",
+        "materiality": "requires materiality adjudication before freeze",
+        "summary": "December 19 reports conflict on ORIS SOFI crew/search outcome; obtain current official maritime statement. Do not add new incident for updates.",
+        "urls": [
+          "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+          "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+          "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+        ]
+      },
+      {
+        "id": "ROU-AIRSPACE-DEC19-LEAD",
+        "status": "pending official event-level and duplicate confirmation",
+        "materiality": "requires materiality adjudication before freeze",
+        "summary": "AP reports a separate December 19 Romanian airspace response. Distinguish it from the December 18 vessel attacks and prior airspace alerts.",
+        "urls": [
+          "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+        ]
+      },
+      {
+        "id": "RUS-POSTURE-DEC20-COVERAGE",
+        "status": "incomplete collection",
+        "summary": "Targeted military posture search found December 17 official-policy reporting but not independent verification of new combat-ready T-90/T-90M deployments. Remaining geography and personnel/logistics coverage incomplete; no absence inference.",
+        "urls": [
+          "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558"
+        ]
+      }
+    ],
+    "counts": {
+      "Incident": 205,
+      "Readiness": 28,
+      "Strategic": 125
+    },
+    "identity_count": 570
+  }
+}
