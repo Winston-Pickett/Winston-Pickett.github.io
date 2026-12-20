@@ -1,0 +1,48 @@
+{
+  "edition_date": "2026-12-20",
+  "revision": "r1",
+  "window": {
+    "start": "2026-10-22",
+    "end": "2026-12-20",
+    "calendar_dates": 60
+  },
+  "actual_collection_closure": "2026-12-20T09:39:44.468401+00:00",
+  "collection_mode": "limited-collection",
+  "stage": "Locally validated candidate inputs; public candidate pointer, document QA and release not yet complete.",
+  "counts": {
+    "incidents": 213,
+    "readiness": 28,
+    "strategic": 125,
+    "dated_total": 366,
+    "continuing_impacts": 5,
+    "historical_identities": 580,
+    "nonadditive": 214
+  },
+  "register_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+  "snapshot_sha256": "9f88796a85bca8459fdaf69f66dc3f544d3657737c3cef21691d9da1dbb29024",
+  "corrections": [
+    {
+      "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+      "source": "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/12/restablecida-parcialmente-la-circulacion-ferroviaria-en-el-corredor-sur",
+      "disposition": "Direct operator confirms Dec 19 interruption and partial restoration on one track at 19:30 local; no new event counted."
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "sources": [
+        "https://www.rese.fr/actualites/cyberattaque",
+        "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+      ],
+      "disposition": "Retain separate continuing effect; initiating intrusion date unverified. Operator confirms customer data exposure including bank-account identifiers, IT interruption and maintained water/wastewater services."
+    },
+    {
+      "id": "register-summary",
+      "disposition": "Recomputed stale release-disposition summary against the reconciled register. No incident-count change."
+    }
+  ],
+  "limitations": [
+    "Full country-by-sector collection incomplete.",
+    "Historical source links not universally reopened; 41 counted records retain earlier source-review caveats.",
+    "Mandatory document, map, editorial evidence and release checks outstanding.",
+    "This record is not a ready or frozen pointer and does not authorize publication."
+  ]
+}
