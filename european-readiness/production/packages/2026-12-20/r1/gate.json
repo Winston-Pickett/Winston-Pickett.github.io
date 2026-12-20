@@ -1,0 +1,70 @@
+{
+  "artifact_observations": {
+    "abbreviated_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 16,
+      "parse": "passed"
+    },
+    "master_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "pdf": {
+      "page_count": 80,
+      "parse": "passed"
+    }
+  },
+  "artifact_sha256": {
+    "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+    "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+    "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c",
+    "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+    "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+    "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70"
+  },
+  "checked_at": "2026-12-20T17:15:02+00:00",
+  "collection_disclosures": [
+    {
+      "reason": "Bounded public-source collection and retained historical register; 41 counted records retain legacy source-review caveats.",
+      "scope": "Europe, all 18 sectors and countries",
+      "what_was_not_assessed": "Comprehensive country-by-sector coverage, including water, telecom, health, chemical, financial, manufacturing and local public-service operators outside the specifically documented records; no inference of zero incidents. Historical source links were not universally reopened."
+    },
+    {
+      "reason": "Operator/authority reports and attributed coverage; scheduled restrictions are not new realized outages.",
+      "scope": "Ukraine electricity and civilian continuity",
+      "what_was_not_assessed": "Realized local restrictions beyond documented Odesa and occupied south episodes; final restoration, local operating impacts and causal attribution."
+    },
+    {
+      "reason": "Contradictory reported crew outcomes; official response supports ongoing rescue but not final outcome; no additional duplicate counted.",
+      "scope": "Black Sea shipping and airspace",
+      "what_was_not_assessed": "Independent attribution, final crew status, final restoration and full shipping/aviation consequences."
+    },
+    {
+      "reason": "December 17 policy reporting is not evidence of a verified new combat-ready deployment; insufficient collection to conclude absence.",
+      "scope": "Russia and NATO posture",
+      "what_was_not_assessed": "Comprehensive independent armor (including T-90/T-90M), personnel, formation, infrastructure, sustainment and air/naval/missile/Belarusian evidence across northern, Baltic and Black Sea approaches."
+    },
+    {
+      "reason": "Last documented effects retained with dates, no new-onset inference; current RESE operator notice rechecked.",
+      "scope": "Continuing impacts",
+      "what_was_not_assessed": "Final restoration for UKAEA, Maersk rail freight, RESE and Portuguese harbor constraints; Chornobyl project completion."
+    },
+    {
+      "reason": "Retained existing evidence finding and original source references, including five incident records; no claim that their sources have been freshly reopened or that ancillary claims have been certified.",
+      "scope": "Historical source review",
+      "what_was_not_assessed": "BGR-GASHUSKY-SINK-20261117, BGR-CONTSHIP-JET-20261028, BGR-BETUL8-SINK-20261116, ROU-BGR-TUR-MIN-20261028, DNK-MISSILES-20261022, EST-AIR-ALERT-20261111, EST-AIR-ALERT-20261127, EUR-IISS-SABOTAGE-REPORT-20261126, EU-RUS-22SANCTIONS-PROPOSED-20261123, EU-PARLIAMENT-UKR-SPEECH-20261125, EU-UKR-TALKS-ANN-20261103, EU-NEGOTIATION-ASSESSMENT-20261109, EU-BLACKSEA-EP-20261022, EU-BLACKSEA-HUB-20261110, EU-CAN-SUMMIT-20261029-30, EUR-PORT-LABOR-20261030, DEU-BUDGET-VOTE-20261127, HUN-UKR-RAIL-SUSP-20261117, IRL-EUCO-20261113, IRL-EPC-20261112, LTU-KGD-PROTECTION-STATEMENT-20261106, LTU-UAS-ALERT-20261111, LTU-STARLINK-CASE-20261029, LTU-CORE26-ANN-20261106, NATO-BERLIN-NPA-20261123, NATO-ACT-RESILIENCE-20261127, POL-NOFLY-PROPOSAL-20261125, POL-AI-CONTRACT-20261127, NATO-POL-AWACS-20261123, POL-MNFU-EX-20261109, ROU-AIR-RADAR-20261027, SVK-MIG29-PROBE-20261030, SWE-DYNAMICMERLIN-20261109, CHE-NCSC-AI-ADVISORY-20261124, UKR-CRITICAL-INFRA-20261128, UKR-BUDGET-DRAFT-20261127, UKR-DIB-BOOKINGS-20261023, UKR-POW-EXCHANGE-20261023, UKR-OLESHKY-HUMANITARIAN-20261023, GBR-UFORCE-20261112, GBR-UKR-WIND-20261126"
+    }
+  ],
+  "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+  "edition_date": "2026-12-20",
+  "errors": [],
+  "public_verification": "not_performed",
+  "qa_sha256": "d4c22fcbd695574603e79512eba57d5644b849d321307d7e3e349bd6a4d3cc44",
+  "release_approved": true,
+  "release_mode": "limited-collection",
+  "schema_version": 1,
+  "snapshot_sha256": "9f88796a85bca8459fdaf69f66dc3f544d3657737c3cef21691d9da1dbb29024"
+}

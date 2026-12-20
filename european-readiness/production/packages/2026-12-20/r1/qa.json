@@ -1,0 +1,329 @@
+{
+  "snapshot_sha256": "9f88796a85bca8459fdaf69f66dc3f544d3657737c3cef21691d9da1dbb29024",
+  "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+  "artifacts": {
+    "master_docx": {
+      "path": "full.docx",
+      "sha256": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+      "bytes": 3684348
+    },
+    "pdf": {
+      "path": "full.pdf",
+      "sha256": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+      "bytes": 2048844
+    },
+    "abbreviated_docx": {
+      "path": "abbr.docx",
+      "sha256": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+      "bytes": 3592828
+    },
+    "abbreviated_pdf": {
+      "path": "abbr.pdf",
+      "sha256": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+      "bytes": 891693
+    },
+    "linkedin_docx": {
+      "path": "article.docx",
+      "sha256": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+      "bytes": 2040107
+    },
+    "blurb": {
+      "path": "blurb.txt",
+      "sha256": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c",
+      "bytes": 1057
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "0fb5e6fb3934b770d8871a7b18853acdf21ffa20ec638b61b68b8aa397ad37af",
+        "bytes": 1391
+      },
+      "check": "editorial_evidence",
+      "finding": "Limited review. Renfe confirms provisional Dec 11 access and Dec 13 extraction. Rail restoration is partial per retained operator evidence. RESE confirms 191,000 affected subscribers, but detection cannot establish onset. Odesa partial recovery follows the original outage. Crew outcome remains disputed. The 41 historical qualifications on pp. 11-12 concern inherited source scope. Five incident cores retain support for three maritime casualties, a labor stoppage and restricted rail services. No reliance on unconfirmed perpetrators, final losses or complete closures. Other qualified actions remain outside incident totals. No comparable trend asserted.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "8534eab0dba690b0beb7bb085778abbc5084d38b87d1f01a4bec8e8e434271f2",
+        "bytes": 1004
+      },
+      "check": "record_reconciliation",
+      "finding": "All 366 dated IDs and classifications checked by handoff against the cumulative 580 identities. October 22 through December 20 inclusive. 213 incidents in both matrices, 28 readiness and 125 strategic entries. Five separately documented continuing effects on page 12.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "6edf2dd5546283a1513c299cca1a9e9e9a008ae025b3575be07f70bfbf5e2d69",
+        "bytes": 1012
+      },
+      "check": "mandatory_content",
+      "finding": "Cover and matrices pp. 1-3, trend limitations p. 4, geography and financial priorities pp. 5-7, detailed reporting and NATO posture pp. 7-9, indicators and watch windows pp. 9-11, coverage and continuing effects pp. 11-12. Registers start on pages 13, 53 and 58. Method on p. 80.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "232514678a90869bee639ddde70f10505c749943ae007be14d174d64d7559cb2",
+        "bytes": 959
+      },
+      "check": "word_pdf_parity",
+      "finding": "Direct Word exports using LibreOfficeDev 26.8.0.0.alpha0. All 80 extracted full page text digests match the prior reviewed export. Master ID order, tables and headings preserved. Abbreviated edition points to the dated register.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "2f777974a785df94e4a2cf332ca22c70b747578dcb31f21c5a204e95645ca4e5",
+        "bytes": 24116
+      },
+      "check": "full_page_visual",
+      "finding": "Visually checked full pages 1-80, abbreviated 1-16 and article 1-16 at 612 by 792 per page. Tables, map, source labels, register boundaries and footers readable. Sparse register referral pages 13-15 in short versions are deliberate. No material clipping seen.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      },
+      "pdf_page_count": 80,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "abbreviated_page_count": 16,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "7b98171018f335d609898b1c7141ca14039cd802fa2d0b3fafa73574d5003949",
+        "bytes": 1201
+      },
+      "check": "map_certification",
+      "finding": "Page 5 country markers 1-9 correspond in order to GBR-SANDWELL-DUDLEY-RAIL-20261219, FRA-TRESOR-CYBER-20261210, IRL-ROSSLARE-PEMBROKE-WEATHER-20261219, DEU-BERLIN-SBAHN-FIRE-20261218, ESP-TOLEDO-RAIL-DIANE-20261219, UKR-ODESA-KYIVSKYI-POWER-20261218, ROU-GMA-SULTAN-20261218, POL-ORLEN-CYBER-20261217, BGR-SOFIA-AIRPORT-DEICING-20261219. Natural Earth 1:110m, Dec 17 NATO reference, Crimea hatching, country borders, scale and key visible. No continuing impact mapped.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "20a224637aa0989b85c4deba2244786b0c825527e13d4a63d43fe39682a5f707",
+        "bytes": 991
+      },
+      "check": "links_navigation",
+      "finding": "Full export has 415 bookmarks and 755 links. All 558 unique external targets retained after URL decoding. Both shorter exports have 49 bookmarks and the dated reader target. No out-of-range internal destinations. External server availability is not certified.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "49ebb7e4222f727036c44a10afbe253cce60d9ae555c5c8980547ede4637ee56",
+        "bytes": 849
+      },
+      "check": "file_integrity",
+      "finding": "Three Word archives passed CRC. Exports opened and rendered. SHA-256 references bind this export to the reviewed files.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "OpenAI Codex Europe publication review",
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "b1ae83908dd3e9eeef8ed5f0f64ec5c310a7339ad91c72bae33db287017258f2",
+        "bytes": 1013
+      },
+      "check": "derivative_parity",
+      "finding": "Abbreviated and LinkedIn versions preserve the cutoff, caveats, map and matrix populations. Handoff checked embedded JPEGs and dated reader references. Article has zero native tables and 49,067 characters including link targets. Public availability is a separate deployment check.",
+      "completed_at": "2026-12-20T17:15:01+00:00",
+      "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+      "artifact_sha256": {
+        "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+        "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+        "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+        "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+        "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+        "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+      }
+    }
+  }
+}

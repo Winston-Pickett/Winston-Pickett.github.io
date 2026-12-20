@@ -1,0 +1,42 @@
+{
+  "edition_date": "2026-12-20",
+  "evidence_root": "european-readiness/production/packages/2026-12-20/r1/evidence",
+  "gate_receipt": {
+    "bytes": 4886,
+    "path": "european-readiness/production/packages/2026-12-20/r1/gate.json",
+    "sha256": "edd7c545a56704002d82bf188cd1639884f6f4c50e747b4fb344dcd3b0fa5e2a"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "Europe, all 18 sectors and countries: Comprehensive country-by-sector coverage, including water, telecom, health, chemical, financial, manufacturing and local public-service operators outside the specifically documented records; no inference of zero incidents. Historical source links were not universally reopened. Reason: Bounded public-source collection and retained historical register; 41 counted records retain legacy source-review caveats.",
+      "Ukraine electricity and civilian continuity: Realized local restrictions beyond documented Odesa and occupied south episodes; final restoration, local operating impacts and causal attribution. Reason: Operator/authority reports and attributed coverage; scheduled restrictions are not new realized outages.",
+      "Black Sea shipping and airspace: Independent attribution, final crew status, final restoration and full shipping/aviation consequences. Reason: Contradictory reported crew outcomes; official response supports ongoing rescue but not final outcome; no additional duplicate counted.",
+      "Russia and NATO posture: Comprehensive independent armor (including T-90/T-90M), personnel, formation, infrastructure, sustainment and air/naval/missile/Belarusian evidence across northern, Baltic and Black Sea approaches. Reason: December 17 policy reporting is not evidence of a verified new combat-ready deployment; insufficient collection to conclude absence.",
+      "Continuing impacts: Final restoration for UKAEA, Maersk rail freight, RESE and Portuguese harbor constraints; Chornobyl project completion. Reason: Last documented effects retained with dates, no new-onset inference; current RESE operator notice rechecked.",
+      "Historical source review: BGR-GASHUSKY-SINK-20261117, BGR-CONTSHIP-JET-20261028, BGR-BETUL8-SINK-20261116, ROU-BGR-TUR-MIN-20261028, DNK-MISSILES-20261022, EST-AIR-ALERT-20261111, EST-AIR-ALERT-20261127, EUR-IISS-SABOTAGE-REPORT-20261126, EU-RUS-22SANCTIONS-PROPOSED-20261123, EU-PARLIAMENT-UKR-SPEECH-20261125, EU-UKR-TALKS-ANN-20261103, EU-NEGOTIATION-ASSESSMENT-20261109, EU-BLACKSEA-EP-20261022, EU-BLACKSEA-HUB-20261110, EU-CAN-SUMMIT-20261029-30, EUR-PORT-LABOR-20261030, DEU-BUDGET-VOTE-20261127, HUN-UKR-RAIL-SUSP-20261117, IRL-EUCO-20261113, IRL-EPC-20261112, LTU-KGD-PROTECTION-STATEMENT-20261106, LTU-UAS-ALERT-20261111, LTU-STARLINK-CASE-20261029, LTU-CORE26-ANN-20261106, NATO-BERLIN-NPA-20261123, NATO-ACT-RESILIENCE-20261127, POL-NOFLY-PROPOSAL-20261125, POL-AI-CONTRACT-20261127, NATO-POL-AWACS-20261123, POL-MNFU-EX-20261109, ROU-AIR-RADAR-20261027, SVK-MIG29-PROBE-20261030, SWE-DYNAMICMERLIN-20261109, CHE-NCSC-AI-ADVISORY-20261124, UKR-CRITICAL-INFRA-20261128, UKR-BUDGET-DRAFT-20261127, UKR-DIB-BOOKINGS-20261023, UKR-POW-EXCHANGE-20261023, UKR-OLESHKY-HUMANITARIAN-20261023, GBR-UFORCE-20261112, GBR-UKR-WIND-20261126 Reason: Retained existing evidence finding and original source references, including five incident records; no claim that their sources have been freshly reopened or that ancillary claims have been certified."
+    ],
+    "publication_type": "scheduled",
+    "recovery_disclosure": "",
+    "rendering_environment": "LibreOfficeDev 26.8.0.0.alpha0",
+    "research_cutoff": "2026-12-20T09:39:44.468401+00:00",
+    "summary": "Limited-collection review edition published after the morning deadline. Spain’s partial rail reopening and a separate customer data breach at Renfe raise different questions for finance teams. The report also covers electricity restoration in Odesa and customer service disruption at French water utility RESE.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2048844,
+    "path": "european-readiness/production/packages/2026-12-20/r1/payload.pdf",
+    "sha256": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 14961,
+    "path": "european-readiness/production/packages/2026-12-20/r1/qa.json",
+    "sha256": "d4c22fcbd695574603e79512eba57d5644b849d321307d7e3e349bd6a4d3cc44"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 24714,
+    "path": "european-readiness/production/research/2026-12-20/r1/snapshot.json",
+    "sha256": "9f88796a85bca8459fdaf69f66dc3f544d3657737c3cef21691d9da1dbb29024"
+  }
+}

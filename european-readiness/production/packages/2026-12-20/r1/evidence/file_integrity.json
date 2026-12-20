@@ -1,0 +1,14 @@
+{
+  "check": "file_integrity",
+  "finding": "Three Word archives passed CRC. Exports opened and rendered. SHA-256 references bind this export to the reviewed files.",
+  "completed_at": "2026-12-20T17:15:01+00:00",
+  "dataset_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+  "artifact_sha256": {
+    "master_docx": "4f04a2ecd8301ff98e5e19fe10f1825705edee75da312d270a1804a8b50db252",
+    "pdf": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+    "abbreviated_docx": "a00e4928cfef3f98237d3b4a7ddb6198e8f069678dd739000d51f9acbd5e2503",
+    "abbreviated_pdf": "a9459a98fb8de8d9da9c392ac18d09b5cd09c36faf2667a65f53694e4be6bae4",
+    "linkedin_docx": "2c4829cae7f9a76608ee587d3c2127b8e2b7c86a00a84e0dc45d6215fd2499fb",
+    "blurb": "4a229430718a43865a7a9976f464033df73a7ee73fc45da7e3d90da11d80106c"
+  }
+}
