@@ -1,0 +1,114 @@
+{
+  "edition": "2026-12-20",
+  "revision": "working-03",
+  "reviewed_at": "2026-12-20T06:34:03.162102+00:00",
+  "status": "working research only",
+  "prior_working_sha256": "155146b2c4c65323daf27fe57ce4ebef9d4b1900ce14c63aab9e810ef8df6010",
+  "counts": {
+    "Strategic": 125,
+    "Incident": 208,
+    "Readiness": 28
+  },
+  "identity_count": 574,
+  "continuing_impacts": 4,
+  "changes": [
+    {
+      "id": "ROU-ORIS-SOFI-20261218",
+      "type": "existing-record material update",
+      "finding": "Romanian authorities confirmed the December 18 vessel fire and rescue response. The December 19 Interior Ministry statement still described a rescue mission in the vessel area. AP subsequently reported all crew accounted for, but the official December 18 statement identified the captain as missing. Romania attributes the attacks to Russia; Moscow denies involvement.",
+      "limitations": "Latest opened official statement does not explicitly establish the captain’s fate; retain conflicting reports, not a verified rescue or death. No confirmed return to service or corridor-wide closure.",
+      "sources": [
+        "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/",
+        "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+        "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---agentia-romana-de-salvare-a-vietii-omenesti-pe-mare-arsvom--1623972"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    },
+    {
+      "id": "ROU-GMA-SULTAN-20261218",
+      "type": "existing-record material update",
+      "finding": "Romanian maritime authorities confirmed a December 18 shipboard fire; subsequent reporting indicated fire containment. Romania attributes the attacks to Russia; Moscow denies involvement.",
+      "limitations": "Crew status and return to service not confirmed by a later official statement. Fire containment is not full restoration. No corridor-wide closure inferred.",
+      "sources": [
+        "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/",
+        "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    },
+    {
+      "id": "ROU-QUEEN-B-II-20261218",
+      "type": "existing-record material update",
+      "finding": "Romanian maritime authorities confirmed the December 18 alert; AP reported crew safe. Romania attributes the reported attacks to Russia; Moscow denies involvement.",
+      "limitations": "No confirmed operational interruption, extent of damage or independent forensic attribution. Retain NR and no closure inference.",
+      "sources": [
+        "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/",
+        "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    },
+    {
+      "id": "SRB-BARIC-INDUSTRIAL-20261212",
+      "type": "existing-record material update",
+      "finding": "The December 12 industrial explosion caused severe local damage, evacuations and life-safety consequences. RFE/RL on December 20 CET reported that US intelligence officials described a preliminary assessment of Russian military-intelligence involvement, communicated December 19. Russia’s ambassador previously denied involvement.",
+      "limitations": "This is an attributed preliminary assessment, not a completed forensic finding. Keep initiating mechanism and cause unresolved; no new occurrence or change to severity, and no quantified corporate losses or production restoration established.",
+      "sources": [
+        "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    },
+    {
+      "id": "ROU-AIRSPACE-INCURSION-20261219",
+      "type": "new dated record",
+      "finding": "Romania’s defence ministry confirmed a separate December 19 unauthorized airspace incident and response. Public alerts were reported in the affected coastal area.",
+      "limitations": "Origin, intent and commercial airspace disruption not established. No inference of a wider airspace closure or confirmed hostile actor. Count one distinct occurrence, not each alert.",
+      "sources": [
+        "https://agerpres.ro/social/2026/12/19/mapn-drona-intrata-in-spatiul-romanesc-doborata-deasupra-marii-negre--1624100",
+        "https://tvrinfo.ro/drona-doborata-de-pilotii-romani-deasupra-marii-negre-doua-mesaje-ro-alert-au-fost-transmise-in-tulcea/"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    },
+    {
+      "id": "BGR-SOFIA-AIRPORT-DEICING-20261219",
+      "type": "new dated record",
+      "finding": "The transport ministry confirmed flight delays at Sofia Airport on December 19 and ordered a review of ground-handling readiness. BTA reported nine flights delayed following a de-icing equipment malfunction during freezing fog.",
+      "limitations": "Do not treat the announced inspection as completed. Total eventual delays and normal-service restoration not verified; no malicious cause indicated.",
+      "sources": [
+        "https://www.mtc.government.bg/bg/category/1/ministr-georgi-peev-naznachi-proverka-na-letishche-vasil-levski-zaradi-novite-zaksneniya-na-poleti",
+        "https://www.bta.bg/en/news/economy/1270901-transport-minister-orders-sofia-airport-inspection-after-further-flight-delays"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "type": "new nonadditive continuing impact",
+      "finding": "French water utility RESE reports detection of ransomware on December 3 and ongoing IT recovery, with customer-facing offices closed. The utility says drinking-water production and distribution and wastewater treatment remain operational. A separate operator notice reports exposure of personal data of 191,000 subscribers.",
+      "limitations": "Detection date is not established initiating date. Operator pages reviewed December 20 do not establish initial intrusion time or final restoration. No water quality or supply interruption reported. Excluded from dated counts and map; separate continuing impact.",
+      "sources": [
+        "https://www.rese.fr/actualites/cyberattaque",
+        "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+        "https://www.eau17.fr/actualites/cyberattaque"
+      ],
+      "reviewed_at": "2026-12-20T06:34:03.162102+00:00"
+    }
+  ],
+  "coverage": [
+    "Named current sources in Romania, Bulgaria, France, Serbia, Ukraine, Nordic and Baltic policy reporting reviewed; no comprehensive country/sector sweep.",
+    "RESE: date of initiating intrusion unknown; excluded from dated counts.",
+    "Black Sea: conflicting crew reports, no verified full restoration or independent forensic attribution. EU December 15 funding notice reflects earlier announcement, not a new commitment.",
+    "Serbia: intelligence assessment preliminary; do not change cause to confirmed sabotage.",
+    "Russian posture: current broad policy reporting reviewed; no independent comprehensive verification of formation, armor, sustainment or combat-ready changes.",
+    "Historical claims and severity review not complete."
+  ],
+  "other_materiality_dispositions": [
+    {
+      "item": "Romanian Interior Ministry response meeting",
+      "disposition": "context for existing incidents; no additional incident or newly implemented distinct measure established",
+      "source": "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/"
+    },
+    {
+      "item": "EU maritime funding",
+      "disposition": "December 15 Commission recap of November announcement; do not count as new December 19 funding",
+      "source": "https://ec.europa.eu/newsroom/mytent_t/items/971891/en"
+    }
+  ]
+}
