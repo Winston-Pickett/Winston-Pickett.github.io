@@ -1,0 +1,51 @@
+{
+  "edition": "2026-12-20",
+  "revision": "working-04",
+  "reviewed_at": "2026-12-20T07:33:55.831093+00:00",
+  "status": "working research, not accepted or certified",
+  "prior_working_sha256": "1e018f7ea355f42c78b6e4477ff7a4e18634d04b02acb6bb52b62edc5d219699",
+  "counts": {
+    "Incident": 211,
+    "Readiness": 28,
+    "Strategic": 125
+  },
+  "identity_count": 577,
+  "continuing_impacts": 4,
+  "changes": [
+    {
+      "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+      "occurrence": "2026-12-19",
+      "finding": "Madrid–Andalusia rail service interrupted due to a fallen tree and loss of overhead electrical supply during strong winds; partial reopening on one track, delays persisted. Distinct from earlier accident and reopening.",
+      "limitations": "Direct operator social post not independently retrieved; EFE and Europa Press quote operators. No full restoration time or loss established.",
+      "sources": [
+        "https://efe.com/economia/2026-12-19/interrumpida-alta-velocidad-madrid-andalucia/",
+        "https://www.europapress.es/sociedad/noticia-interrumpida-trenes-madrid-andalucia-falta-tension-catenaria-causa-viento-20261219171806.html"
+      ]
+    },
+    {
+      "id": "IRL-ROSSLARE-PEMBROKE-WEATHER-20261219",
+      "occurrence": "2026-12-19",
+      "finding": "Irish Ferries confirms two weather cancellations on one route, counted once; later Rosslare sailing arrived.",
+      "limitations": "No port-wide closure, cargo loss, or full schedule recovery established.",
+      "sources": [
+        "https://www.irishferries.com/ie-en/sailing-updates/rosslare-pembroke/"
+      ]
+    },
+    {
+      "id": "GBR-RAIL-CROSSCOUNTRY-20261218",
+      "occurrence": "2026-12-18",
+      "finding": "National Rail documented reduced services due to crew shortage from December 18, expected through December 20. Earlier Dec 12 episode ended Dec 15; separate occurrence.",
+      "limitations": "No quantified actual cancellation count or verified restoration.",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/reduced-xc-20261218/"
+      ]
+    }
+  ],
+  "watch": {
+    "finding": "Spanish Civil Protection and Météo-France December 18 warnings are forecasts, not realized incident counts. Portuguese port closure reports await authority confirmation.",
+    "sources": [
+      "https://www.proteccioncivil.es/sala-de-prensa/notas-prensa/detalle-nota-prensa/-/asset_publisher/SMDHHc3ndAQ8/?p_r_p_assetEntryId=723900",
+      "https://meteofrance.com/actualites/week-end-agite-pluie-vent-et-neige-en-montagne-avec-la-depression-diane"
+    ]
+  }
+}
