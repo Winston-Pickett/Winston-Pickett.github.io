@@ -12326,6 +12326,37 @@
         }
       ],
       "duplicate_check": "No WellSky incident identified in prior register or current queue; separate vendor from AdvancedMD."
+    },
+    {
+      "candidate_id": "US-CAND-20261218-CA-LAX-RADAR",
+      "event_name": "Los Angeles International Airport radar-related ground stop",
+      "event_date_local": "2026-12-18 PST / EST; FAA notice 2026-12-19 UTC",
+      "location": "Los Angeles, California",
+      "sector": "Aviation & airspace",
+      "primary_risk_type": "Transportation and Logistics",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0209",
+      "first_public_source": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12192026&advn=42",
+      "source_date": "2026-12-19 UTC",
+      "occurrence": "FAA advisory confirms partial radar outage and temporary ground stop; CBS reports lifting",
+      "root_cause": "unresolved initiating cause; equipment outage documented",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "continuity_impact": "Temporary flight interruption; actual passenger and financial impacts not verified",
+      "decision": "Include once in Dec20 register as historical discovery D2; verify flight status and costs",
+      "last_review": "2026-12-20",
+      "additional_sources": [
+        {
+          "url": "https://www.cbsnews.com/losangeles/news/lax-ground-stop-southern-california-tracon-equipment-outage/",
+          "date": "2026-12-19",
+          "status": "opened"
+        },
+        {
+          "url": "https://www.reuters.com/world/us/faa-imposes-ground-stop-los-angeles-airport-over-radar-outage-2026-12-19/",
+          "date": "2026-12-19",
+          "status": "opened"
+        }
+      ]
     }
   ],
   "scan_log": [
