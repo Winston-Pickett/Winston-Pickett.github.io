@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ROU-CREW-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Remove affirmative final crew outcome; retain dated rescue response with explicit contradictory evidence; no new count.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/"
+  },
+  {
+    "id": "RESE-ONSET",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Unknown intrusion onset; continuing impact only, current official notice confirms IT disruption and continuity of core water services.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://www.rese.fr/actualites/cyberattaque",
+      "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+    ]
+  },
+  {
+    "id": "ESP-RAIL-RESTORATION",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Direct operator source fixes one-track resumption to 19:30 local on Dec 19; no new occurrence.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/12/restablecida-parcialmente-la-circulacion-ferroviaria-en-el-corredor-sur"
+  },
+  {
+    "id": "UKR-SCHEDULES",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Schedule alone does not establish distinct realized disruption. Documented Odesa and occupied-south outages already retained; no additional unsupported event entered.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "Realized local restrictions not comprehensive.",
+    "next_action": "Check next collection for distinct realized occurrences."
+  }
+]

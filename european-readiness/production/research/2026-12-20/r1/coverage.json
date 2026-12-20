@@ -1,0 +1,35 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "Europe, all 18 sectors and countries",
+      "what_was_not_assessed": "Comprehensive country-by-sector coverage, including water, telecom, health, chemical, financial, manufacturing and local public-service operators outside the specifically documented records; no inference of zero incidents. Historical source links were not universally reopened.",
+      "reason": "Bounded public-source collection and retained historical register; 41 counted records retain legacy source-review caveats."
+    },
+    {
+      "scope": "Ukraine electricity and civilian continuity",
+      "what_was_not_assessed": "Realized local restrictions beyond documented Odesa and occupied south episodes; final restoration, local operating impacts and causal attribution.",
+      "reason": "Operator/authority reports and attributed coverage; scheduled restrictions are not new realized outages."
+    },
+    {
+      "scope": "Black Sea shipping and airspace",
+      "what_was_not_assessed": "Independent attribution, final crew status, final restoration and full shipping/aviation consequences.",
+      "reason": "Contradictory reported crew outcomes; official response supports ongoing rescue but not final outcome; no additional duplicate counted."
+    },
+    {
+      "scope": "Russia and NATO posture",
+      "what_was_not_assessed": "Comprehensive independent armor (including T-90/T-90M), personnel, formation, infrastructure, sustainment and air/naval/missile/Belarusian evidence across northern, Baltic and Black Sea approaches.",
+      "reason": "December 17 policy reporting is not evidence of a verified new combat-ready deployment; insufficient collection to conclude absence."
+    },
+    {
+      "scope": "Continuing impacts",
+      "what_was_not_assessed": "Final restoration for UKAEA, Maersk rail freight, RESE and Portuguese harbor constraints; Chornobyl project completion.",
+      "reason": "Last documented effects retained with dates, no new-onset inference; current RESE operator notice rechecked."
+    },
+    {
+      "scope": "Historical source review",
+      "what_was_not_assessed": "BGR-GASHUSKY-SINK-20261117, BGR-CONTSHIP-JET-20261028, BGR-BETUL8-SINK-20261116, ROU-BGR-TUR-MIN-20261028, DNK-MISSILES-20261022, EST-AIR-ALERT-20261111, EST-AIR-ALERT-20261127, EUR-IISS-SABOTAGE-REPORT-20261126, EU-RUS-22SANCTIONS-PROPOSED-20261123, EU-PARLIAMENT-UKR-SPEECH-20261125, EU-UKR-TALKS-ANN-20261103, EU-NEGOTIATION-ASSESSMENT-20261109, EU-BLACKSEA-EP-20261022, EU-BLACKSEA-HUB-20261110, EU-CAN-SUMMIT-20261029-30, EUR-PORT-LABOR-20261030, DEU-BUDGET-VOTE-20261127, HUN-UKR-RAIL-SUSP-20261117, IRL-EUCO-20261113, IRL-EPC-20261112, LTU-KGD-PROTECTION-STATEMENT-20261106, LTU-UAS-ALERT-20261111, LTU-STARLINK-CASE-20261029, LTU-CORE26-ANN-20261106, NATO-BERLIN-NPA-20261123, NATO-ACT-RESILIENCE-20261127, POL-NOFLY-PROPOSAL-20261125, POL-AI-CONTRACT-20261127, NATO-POL-AWACS-20261123, POL-MNFU-EX-20261109, ROU-AIR-RADAR-20261027, SVK-MIG29-PROBE-20261030, SWE-DYNAMICMERLIN-20261109, CHE-NCSC-AI-ADVISORY-20261124, UKR-CRITICAL-INFRA-20261128, UKR-BUDGET-DRAFT-20261127, UKR-DIB-BOOKINGS-20261023, UKR-POW-EXCHANGE-20261023, UKR-OLESHKY-HUMANITARIAN-20261023, GBR-UFORCE-20261112, GBR-UKR-WIND-20261126",
+      "reason": "Retained existing evidence finding and original source references, including five incident records; no claim that their sources have been freshly reopened or that ancillary claims have been certified."
+    }
+  ]
+}
