@@ -1,0 +1,351 @@
+{
+  "version": "2026-12-20",
+  "source": "User-supplied LinkedIn publication index",
+  "notes": "Article titles, dates, and LinkedIn URLs below are transcribed from the supplied index. Undated entries remain null. Existing website summaries and direct article links are preserved for previously indexed entries.",
+  "totalEntries": 56,
+  "seriesCounts": {
+    "High-Risk Business Decisions": 16,
+    "Finance Transformation Weekly": 12,
+    "Strategic Finance Executive Series": 22,
+    "Leadership Series": 5,
+    "Post": 1
+  },
+  "entries": [
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Building Inventory Ahead of Demand Strategic Readiness or Cash Trapped on the Balance Sheet",
+      "publishDate": "2026-09-18",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506453202268241921/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "What Does a Transformed Finance Function Actually Look Like? A practical picture of finance before, during, and after transformation",
+      "publishDate": "2026-09-16",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7506046458383704064/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Future of FP&A AI, Economic Trigger Forecasting, and Multi-Agent Finance Teams",
+      "publishDate": "2026-09-14",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7505368839631671296/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Delaying Capital Expenditures Preserving Cash or Borrowing From the Future",
+      "publishDate": "2026-09-11",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7504036012247998464/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Where Should Finance Transformation Begin?Why the most visible problem is not always the right starting point",
+      "publishDate": "2026-09-09",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503519904956968960/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Why Finance Should Own AI Governance: AI Governance Must Connect Risk, Controls, and Business Value",
+      "publishDate": "2026-09-08",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7503161277645520897/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "AGGRESSIVE COST CUTTING: WHEN EFFICIENCY MEASURES WEAKEN THE BUSINESS",
+      "publishDate": "2026-09-03",
+      "linkedinUrl": "https://www.linkedin.com/pulse/aggressive-cost-cutting-when-efficiency-measures-weaken-pickett-p1qce/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Real Cost of Bad Data",
+      "publishDate": "2026-08-31",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7500237712516526080/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Aggressive Growth: When Revenue Expansion Outruns the Business",
+      "publishDate": "2026-08-28",
+      "linkedinUrl": "https://www.linkedin.com/pulse/aggressive-growth-when-revenue-expansion-outruns-business-pickett-k43oe/"
+    },
+    {
+      "series": "Leadership Series",
+      "title": "Management Secret: Know When to Get Out of the Way",
+      "publishDate": "2026-07-30",
+      "linkedinUrl": "https://lnkd.in/p/eKmcD_Kn"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Beyond Variance Analysis: Turning Financial Results Into Better Decisions",
+      "publishDate": "2026-08-24",
+      "linkedinUrl": "https://www.linkedin.com/pulse/beyond-variance-analysis-turning-financial-results-better-pickett-pm2fe/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Driver-Based Planning Done Right - Build the forecast around the business, not the spreadsheet",
+      "publishDate": "2026-08-17",
+      "linkedinUrl": "https://www.linkedin.com/pulse/driver-based-planning-done-right-build-forecast-around-pickett-cbmae/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Customer Concentration: Strategic Partnership or Hidden Single Point of Failure?",
+      "publishDate": "2026-08-12",
+      "linkedinUrl": "https://www.linkedin.com/pulse/customer-concentration-strategic-partnership-hidden-single-pickett-orjje/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "THE FINANCE DECISION PYRAMID",
+      "publishDate": "2026-08-10",
+      "linkedinUrl": "https://www.linkedin.com/pulse/finance-decision-pyramid-winston-pickett-cpcze/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Economic Trigger Forecasting",
+      "publishDate": "2026-08-04",
+      "linkedinUrl": "https://www.linkedin.com/pulse/economic-trigger-forecasting-winston-pickett-ut5xe/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "When the Capital Structure No Longer Fits the Business: Restructuring debt and equity before they begin controlling strategy",
+      "publishDate": "2026-08-02",
+      "linkedinUrl": "https://www.linkedin.com/pulse/when-capital-structure-longer-fits-business-debt-equity-pickett-cnufe/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Stretching Payables: Smart Cash Management or Borrowing From Your Suppliers?",
+      "publishDate": "2026-07-30",
+      "linkedinUrl": "https://www.linkedin.com/pulse/stretching-payables-smart-cash-management-borrowing-from-pickett-4ijle/"
+    },
+    {
+      "series": "Leadership Series",
+      "title": "Active Shooter Post",
+      "publishDate": "2026-07-22",
+      "linkedinUrl": "https://lnkd.in/p/eAn5saZV"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Five Levels of FP&A Maturity",
+      "publishDate": "2026-07-27",
+      "linkedinUrl": "https://www.linkedin.com/pulse/five-levels-fpa-maturity-winston-pickett-hbmie/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Scenario Planning as a Leadership Tool: The Quiet Responsibility of Preparing Before the Crisis",
+      "publishDate": "2026-07-20",
+      "linkedinUrl": "https://www.linkedin.com/pulse/scenario-planning-leadership-tool-quiet-preparing-before-pickett-bdzdf/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Factoring Can Improve Cash Flow. It Can Also Hide a Business Problem.",
+      "publishDate": "2026-07-17",
+      "linkedinUrl": "https://www.linkedin.com/pulse/factoring-can-improve-cash-flow-also-hide-business-problem-pickett-udtke/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Death of the Annual Budget",
+      "publishDate": "2026-07-13",
+      "linkedinUrl": "https://www.linkedin.com/pulse/death-annual-budget-winston-pickett-yduee/"
+    },
+    {
+      "series": "Leadership Series",
+      "title": "Twinsburg Explosion",
+      "publishDate": "2026-07-29",
+      "linkedinUrl": "https://lnkd.in/p/enW8buJn"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Week 1 Topic: Why Most Forecasts Fail Before the First Number Is Entered",
+      "publishDate": "2026-07-07",
+      "linkedinUrl": "https://www.linkedin.com/pulse/week-1-topic-why-most-forecasts-fail-before-first-number-pickett-q5jke/"
+    },
+    {
+      "series": "Post",
+      "title": "Ukrainian Song",
+      "publishDate": null,
+      "linkedinUrl": "https://lnkd.in/p/eVrCRrRe"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Future of FP&A: AI, Economic Trigger Forecasting, and Multi-Agent Finance Teams",
+      "publishDate": "2026-07-23",
+      "linkedinUrl": "https://www.linkedin.com/pulse/ai-integration-corporate-finance-from-cost-center-why-winston-pickett-mk1xe/"
+    },
+    {
+      "series": "Leadership Series",
+      "title": "Mom",
+      "publishDate": null,
+      "linkedinUrl": "https://lnkd.in/p/eajJ7rFD"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "FP&A Best Practices: Transforming Finance from Reporting to Strategic Decision Support",
+      "publishDate": "2026-06-18",
+      "linkedinUrl": "https://www.linkedin.com/pulse/fpa-best-practices-transforming-finance-from-decision-winston-pickett-uykqe/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Extending Customer Payment Terms: Strategic Sales Tool or Financing Your Customers?",
+      "publishDate": "2026-10-15",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7516592352556318720/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Technology Doesn’t Create Value. People Do. Why Adoption, Ownership, and Operating Discipline Determine Whether Finance Technology Produces a Return",
+      "publishDate": "2026-10-13",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7515573679397859329/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The False Comfort of Financial Precision: Why Exact-Looking Numbers Can Conceal Uncertainty and Weaken Executive Decisions",
+      "publishDate": "2026-11-02",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523102692706099201/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Sale-Leasebacks: Unlocking Capital or Selling Future Flexibility?",
+      "publishDate": "2026-10-30",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7522015275328741378/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Standardize the Process, Not Every Exception",
+      "publishDate": "2026-10-28",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521281987597357056/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Every Forecast Contains a Negotiation: How Incentives and Organizational Pressure Influence the Assumptions Submitted to Finance",
+      "publishDate": "2026-10-26",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7520601241106714624/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Discounting to Protect Volume: Defending Market Share or Buying Revenue?",
+      "publishDate": "2026-10-23",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519552541819469824/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Before You Automate Finance, Decide What to Stop Doing",
+      "publishDate": "2026-10-21",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518753557756575744/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Forecast Is Not the Target: Why Expectation, Aspiration, Commitment, and Compensation Should Not Be Treated as the Same Number",
+      "publishDate": "2026-10-20",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7518384321175658496/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Who Owns the Number? Making finance data governance work",
+      "publishDate": "2026-11-04",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7523822907182092288/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "When a Good KPI Becomes a Bad Decision Rule",
+      "publishDate": "2026-11-09",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7525643168353009665/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "When Growth Outruns Working Capital",
+      "publishDate": "2026-11-06",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7524539058727895040/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Funding the capacity to change finance while keeping the business running",
+      "publishDate": "2026-11-11",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526391126191325185/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "How to Select Finance Technology Without Letting the Demo Decide",
+      "publishDate": "2026-11-18",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528930696501829633/"
+    },
+    {
+      "series": "Leadership Series",
+      "title": "She Is Still Making Plans",
+      "publishDate": "2026-11-17",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528559509045309441/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Revenue Changed. But What Actually Happened?",
+      "publishDate": "2026-11-17",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528235248598302720/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "Approved Headcount Does Not Equal Cost Timing",
+      "publishDate": "2026-11-19",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529384384425213952/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "The Cost of Waiting Is Still a Cost",
+      "publishDate": "2026-11-23",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530659636899770369/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "When a Finance Pilot Works but the Rollout Fails",
+      "publishDate": "2026-11-25",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531366886169616384/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "When the Deal Depends on Synergies",
+      "publishDate": "2026-11-27",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532126644560646144/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Opportunity Cost Belongs in Every Major Decision",
+      "publishDate": "2026-11-30",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533245971946782721/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "Go-Live Is a Business Decision",
+      "publishDate": "2026-12-02",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533991678500593664/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "The Price Is Fixed. The Cost Isn’t.",
+      "publishDate": "2026-12-04",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534702861608189963/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "Long-Range Planning Is Not a Five-Year Forecast",
+      "publishDate": "2026-12-14",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538371470993969152/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "The First 90 Days After Go-Live",
+      "publishDate": "2026-12-16",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539095024412737537/"
+    },
+    {
+      "series": "Finance Transformation Weekly",
+      "title": "When Can Finance Retire the Old System?",
+      "publishDate": "2026-12-16",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539096711043018753/"
+    },
+    {
+      "series": "High-Risk Business Decisions",
+      "title": "When One Supplier Can Stop the Business",
+      "publishDate": "2026-12-18",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539783949494116352/"
+    },
+    {
+      "series": "Strategic Finance Executive Series",
+      "title": "What Must Be True? Managing Strategy Through Its Assumptions",
+      "publishDate": "2026-12-08",
+      "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540512304736632832/"
+    }
+  ]
+}
