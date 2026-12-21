@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T01:49:13-05:00",
+  "updated_at": "2026-12-21T02:45:15-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -12514,7 +12514,7 @@
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Home health, point-of-care and hospice platforms unavailable; affected customer totals and loss unconfirmed",
       "decision": "Use approved clinical downtime procedures; reconcile encounters and claims after tested restoration",
-      "last_review": "2026-12-21T00:44:00-05:00",
+      "last_review": "2026-12-21T02:45:15-05:00",
       "additional_sources": [
         {
           "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
@@ -12557,7 +12557,7 @@
       "register_class": "incident",
       "proposed_class": "D2",
       "severity": "S4",
-      "operational_status": "degraded; recovery testing under way, restoration unverified",
+      "operational_status": "December 21 02:02 EST Personal Care final testing; Home Health/Hospice accessible with MFA but full restoration not verified.",
       "latest_review_sources": [
         "https://status.home.wellsky.com/incidents/6tk9ytvqbcts",
         "https://status.home.wellsky.com/"
@@ -13126,9 +13126,9 @@
     },
     {
       "candidate_id": "US-CAND-20261220-WA-STORM-ELECTRICITY",
-      "event_name": "Western Washington winter storm power disruption",
+      "event_name": "Pacific Northwest winter storm electricity disruption",
       "event_date_local": "2026-12-20",
-      "location": "Puget Sound region, Washington",
+      "location": "Western Washington and Oregon",
       "region": "West",
       "primary_sector": "01",
       "primary_mechanism": "11",
@@ -13144,9 +13144,11 @@
       "source_urls": [
         "https://www.pse.com/en/outage/alerts-and-advisories",
         "https://www.fox13seattle.com/news/nearly-140000-without-power-western-wa-snow-hits-region",
-        "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/"
+        "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
+        "https://madhyamamonline.com/world/us-winter-storm-cuts-power-to-more-than-230000-in-washington-and-oregon-1583961",
+        "https://www.kptv.com/2026/12/20/latest-updates-heavy-rain-causes-power-outages-oregon-coast/"
       ],
-      "occurrence": "PSE confirms over 100,000 customers affected due to storm; regional report near 400,000 statewide snapshot; map accuracy caveat. Full recovery unverified.",
+      "occurrence": "PSE confirms over 100,000 customers affected due to storm; regional report near 400,000 statewide snapshot; map accuracy caveat. Full recovery unverified. Oregon scope also substantiated by regional reporting: secondary tracker snapshot 60,849 Oregon and 171,208 Washington at 6 p.m. Pacific; KPTV cites PGE >10,000 customers at 9:30 and 10:30 p.m. Pacific. Nonadditive snapshots, same regional storm and primary dependency.",
       "root_cause": "Wind, snow and falling trees, operator confirmed weather mechanism.",
       "malicious_evidence": "none reported",
       "foreign_warfare_attribution": "none established",
@@ -13159,8 +13161,8 @@
         "start": "2026-12-21T01:45:43-05:00",
         "end": "2026-12-21T01:49:13-05:00"
       },
-      "last_review": "2026-12-21T01:49:13-05:00",
-      "decision": "Integrated once in Dec21 working register; publication pending."
+      "last_review": "2026-12-21T02:45:15-05:00",
+      "decision": "One existing incident ID retained; Oregon footprint expanded; December 21 review pending."
     }
   ],
   "scan_log": [
@@ -15761,6 +15763,24 @@
         "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
         "https://redskytechnologies.statuspage.io/",
         "https://status.bandwidth.com/"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "cutoff": "2026-12-21T02:45:15-05:00",
+      "scope": "Incremental overnight evidence, regional weather and recovery check; broader category queries not comprehensive",
+      "coverage": "NC",
+      "decision": "176 provisional, 174 in window plus two continuing. Oregon footprint added to existing US26-0220, no duplicate incident. Colorado planned shutoff remains nonadditive until realized; Puerto Rico scheduled maintenance not counted. WellSky Personal Care still testing at 02:02 EST. No new December 21 onset established.",
+      "source_urls": [
+        "https://madhyamamonline.com/world/us-winter-storm-cuts-power-to-more-than-230000-in-washington-and-oregon-1583961",
+        "https://www.kptv.com/2026/12/20/latest-updates-heavy-rain-causes-power-outages-oregon-coast/",
+        "https://status.home.wellsky.com/",
+        "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "https://www.csgi.com/csg-service-update",
+        "https://www.trustage.com/outage",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://boulderreportinglab.org/2026/12/20/xcel-confirms-power-shutoffs-in-boulder-county-monday-as-wildfire-danger-rises/",
+        "https://viconsortium.com/vi-wapa/virgin-islands-wapa-suspends-rotating-outages-on-st--thomas-and-st--john--but-bryan-warns--any-little-trip--could-bring-them-back"
       ]
     }
   ],
