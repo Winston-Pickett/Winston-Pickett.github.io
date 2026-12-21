@@ -1,0 +1,43 @@
+{
+  "edition_date": "2026-12-21",
+  "revision": "working-02",
+  "status": "Provisional research; not accepted, frozen, or approved for release",
+  "window_start": "2026-10-23",
+  "window_end": "2026-12-21",
+  "reviewed_at": "2026-12-21T05:38:09.276145+00:00",
+  "baseline_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+  "working_register_sha256": "8284ef940f47c63237d29cf3aec76a4a4112ad1002aa269dba7bc6ed8fa89890",
+  "register_audit_sha256": "697da775c1919e550020c64f867014c621a424f648ce795411f35a7fe8549aff",
+  "structural_integrity_passed": true,
+  "counts": {
+    "Incident": 213,
+    "Readiness": 28,
+    "Strategic": 121,
+    "dated_total": 362,
+    "nonadditive": 219,
+    "identities": 581
+  },
+  "age_offs": [
+    "DNK-MISSILES-20261022",
+    "EU-BLACKSEA-EP-20261022",
+    "DEU-ESPIONAGE-ARREST-20261022",
+    "RUS-PUTIN-TALKS-20261022"
+  ],
+  "boundary_review": {
+    "id": "UKR-SUMY-20261023",
+    "disposition": "nonadditive pending onset clarification",
+    "reason": "Overnight October 22–23 onset not uniquely established; no current continuing impact established.",
+    "source": "https://www.pravda.com.ua/eng/news/2026/10/23/8059322/"
+  },
+  "new_record": {
+    "id": "UKR-ZAPORIZHZHIA-POWER-20261220",
+    "date_basis": "Realized electricity disruption documented December 20; possible initiating dates December 19–20 both within window.",
+    "finding": "Authorities reported more than 40,000 consumers without power, with repair underway; final restoration and independent attribution not established.",
+    "sources": [
+      "https://www.pravda.com.ua/eng/news/2026/12/20/8068583/",
+      "https://english.nv.ua/nation/russian-attack-leaves-part-of-zaporizhzhia-without-power-50669626.html"
+    ]
+  },
+  "continuing_impacts": "Five prior records reviewed provisionally; final persistence reassessment remains outstanding.",
+  "next": "Bounded source review and material evidence adjudication before candidate acceptance. No final artifact or release certification."
+}
