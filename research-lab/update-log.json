@@ -986,6 +986,87 @@
       ],
       "resultingRecordCount": 210,
       "note": "Added exact findings published December 8-10, 2026. Records preserve field periods, respondent populations, mixed-role and geographic coverage, current-versus-forward-looking status, prior-year percentage-point comparisons, time horizons and response qualifiers; advice, secondary coverage, inaccessible original pages, undated research and forecasts without a disclosed evidence base were excluded."
+    },
+    {
+      "date": "2026-12-21",
+      "action": "weekly-research-update",
+      "recordsAdded": 14,
+      "recordsUpdated": 0,
+      "recordsArchived": 0,
+      "recordIdsAdded": [
+        "O-35",
+        "P-28",
+        "P-29",
+        "R-48",
+        "R-49",
+        "P-30",
+        "O-36",
+        "O-37",
+        "D-26",
+        "D-27",
+        "D-28",
+        "A-60",
+        "D-29",
+        "R-50"
+      ],
+      "categoriesAffected": [
+        "Planning & forecasting",
+        "Data & systems",
+        "AI in finance",
+        "Operating model",
+        "Risk & resilience"
+      ],
+      "sourcesUsed": [
+        "Association for Financial Professionals (AFP), Treasury and Finance Priorities for 2027: Cost Control, Growth and Technology",
+        "Federal Reserve Bank of Richmond, Federal Reserve Bank of Atlanta and Duke University's Fuqua School of Business, CFOs Plan to Raise Prices by 4 Percent in 2027",
+        "Grant Thornton US, Profit forecast soars as CFOs prepare for 2027",
+        "KPMG in Ireland, Technology: Closing the preparedness gap",
+        "KPMG in Ireland, Governance: From ambition to execution"
+      ],
+      "candidatesRejected": [
+        {
+          "source": "Deloitte European CFO Survey, Autumn 2026",
+          "reason": "The original Europe-wide overview does not display a verifiable publication date, while the separately dated Dutch findings were already published in the Research Lab."
+        },
+        {
+          "source": "The Economist Enterprise and Deutsche Bank, Treasury Trends 2027",
+          "reason": "The public report does not provide an exact publication date or survey field dates, so it could not be verified as newly published in the research window."
+        },
+        {
+          "source": "Embat, AI in Finance 2026",
+          "reason": "The original study was published in October or early November; the December 17 item was secondary coverage outside the current publication window."
+        },
+        {
+          "source": "Gartner finance-priority research",
+          "reason": "The original publication predates the research window; newer articles were secondary coverage."
+        },
+        {
+          "source": "Workiva, 2027 Finance Trends",
+          "reason": "The material is predictions and advice and does not disclose a complete independent benchmark methodology."
+        },
+        {
+          "source": "Nilus treasury survey",
+          "reason": "The vendor page does not publicly disclose respondent count, respondent criteria or survey method."
+        },
+        {
+          "source": "Additional Grant Thornton Q4 CFO Survey metrics reported by secondary outlets",
+          "reason": "Excluded because the accessible original publisher page publicly verifies only the 90% net-profit-growth finding and gates the underlying report."
+        },
+        {
+          "source": "KPMG supplementary qualitative findings",
+          "reason": "Excluded because the public pages distinguish supplementary qualitative research from the main survey; only exact main-survey metrics were retained."
+        },
+        {
+          "source": "AFP advisory-council treasury priorities article",
+          "reason": "The item is anecdotal and implementation-oriented and does not report a benchmark population."
+        },
+        {
+          "source": "Constancia finance-transformation assessment",
+          "reason": "The material is product marketing and cites older third-party research without a new independent study."
+        }
+      ],
+      "resultingRecordCount": 224,
+      "note": "Added exact findings published December 15-18, 2026. Records preserve respondent populations or explicitly state when public sources omit coverage, field periods, weighting, current-versus-forward-looking status, forecast horizons and reported qualifiers such as about and almost; secondary coverage, undated reports, advice, gated unsupported metrics and vendor marketing were excluded."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-21",
   "themes": [
     {
       "id": "planning",
@@ -4646,6 +4646,314 @@
       },
       "addedOn": "2026-12-14",
       "updatedOn": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "id": "O-35",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "37% / 32% / 26% / 18% / 16%",
+      "title": "Treasury and finance priorities for 2027",
+      "finding": "Respondents identified cost control and operational efficiency as a 2027 priority at 37%, growth and market expansion at 32%, technology, automation and AI at 26%, financial management and resilience at 18%, and innovation and product development at 16%.",
+      "coverage": "220 treasury and finance professionals representing organizations of varying sizes, industries and ownership structures; survey fielded October 16-November 13, 2026",
+      "period": "Survey fielded October 16-November 13, 2026; open-ended priorities for 2027",
+      "published": "December 15, 2026",
+      "type": "Forward-looking treasury and finance priority response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Association for Financial Professionals (AFP)",
+        "title": "Treasury and Finance Priorities for 2027: Cost Control, Growth and Technology",
+        "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/treasury-and-finance-priorities-for-2027-cost-control-growth-and-technology",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "P-28",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "7.7% / 4.4% / 4.4% / 2.3% / 4.2%",
+      "title": "Expected own-firm growth rates for 2027",
+      "finding": "The Q4 2026 survey's weighted mean expectations for 2027 were 7.7% revenue growth, 4.4% price growth, 4.4% unit-cost growth, 2.3% full-time employment growth and 4.2% average-wage growth; the corresponding medians were 5.0%, 4.0%, 4.0%, 1.3% and 4.0%.",
+      "coverage": "451-482 U.S. firms responding to the Q4 2026 survey; revenue, price and unit-cost responses were weighted by sales revenue, employment and wage responses were weighted by employment, and results were winsorized at 5%",
+      "period": "Survey fielded November 2-20, 2026; expectations for calendar year 2027",
+      "published": "December 16, 2026",
+      "type": "Weighted U.S. firm growth forecast",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Federal Reserve Bank of Richmond, Federal Reserve Bank of Atlanta and Duke University's Fuqua School of Business",
+        "title": "CFOs Plan to Raise Prices by 4 Percent in 2027",
+        "url": "https://www.richmondfed.org/research/national_economy/cfo_survey/data_and_results/2026/20261216_data_and_results",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "P-29",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "2.1% / 11.6%",
+      "title": "CFO expectations for real GDP growth",
+      "finding": "CFOs' weighted mean and weighted median expectations for real GDP growth over the following four quarters were both 2.1%; their reported probability of negative growth was 11.6%.",
+      "coverage": "451 U.S. firms responding to the Q4 2026 survey and indicating familiarity with GDP; responses were weighted by sales revenue",
+      "period": "Survey fielded November 2-20, 2026; expectations for the following four quarters",
+      "published": "December 16, 2026",
+      "type": "Weighted U.S. CFO macroeconomic forecast",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Federal Reserve Bank of Richmond, Federal Reserve Bank of Atlanta and Duke University's Fuqua School of Business",
+        "title": "CFOs Plan to Raise Prices by 4 Percent in 2027",
+        "url": "https://www.richmondfed.org/research/national_economy/cfo_survey/data_and_results/2026/20261216_data_and_results",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "R-48",
+      "theme": "risk",
+      "themeLabel": "Risk & resilience",
+      "metric": "46.1% / 21.5%; 43% / 35%",
+      "title": "Tariff exposure and use of tariff refunds",
+      "finding": "For U.S. imports between February 2025 and February 2026, 46.1% of firms said they paid tariffs indirectly through higher prices and 21.5% paid directly or both directly and indirectly. Firms that received or expected a refund held an average 43% of it as cash and used 35% to pay down existing debt.",
+      "coverage": "U.S. firms in the Q4 2026 CFO Survey, whose main survey tables report 451-482 respondents; the public source does not state the respondent count for the tariff special questions or the number receiving or expecting refunds",
+      "period": "Survey fielded November 2-20, 2026; tariff payments from February 2025 through February 2026 and current reported refund allocation",
+      "published": "December 16, 2026",
+      "type": "Historical tariff-exposure response and current refund allocation",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Federal Reserve Bank of Richmond, Federal Reserve Bank of Atlanta and Duke University's Fuqua School of Business",
+        "title": "CFOs Plan to Raise Prices by 4 Percent in 2027",
+        "url": "https://www.richmondfed.org/research/national_economy/cfo_survey/data_and_results/2026/20261216_data_and_results",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "R-49",
+      "theme": "risk",
+      "themeLabel": "Risk & resilience",
+      "metric": "About 85% / almost 60%",
+      "title": "Energy and fuel cost increases and margin absorption",
+      "finding": "About 85% of firms reported experiencing energy- and fuel-driven cost increases in 2026; almost 60% said they absorbed some or all of those increases in margins.",
+      "coverage": "U.S. firms in the Q4 2026 CFO Survey, whose main survey tables report 451-482 respondents; the public source does not state the respondent count for the energy and fuel special questions",
+      "period": "Survey fielded November 2-20, 2026; reported 2026 cost experience and response",
+      "published": "December 16, 2026",
+      "type": "Historical operating-cost and margin response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Federal Reserve Bank of Richmond, Federal Reserve Bank of Atlanta and Duke University's Fuqua School of Business",
+        "title": "CFOs Plan to Raise Prices by 4 Percent in 2027",
+        "url": "https://www.richmondfed.org/research/national_economy/cfo_survey/data_and_results/2026/20261216_data_and_results",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "P-30",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "90%",
+      "title": "Expected net-profit growth over the following year",
+      "finding": "Ninety percent of Grant Thornton Q4 2026 CFO Survey respondents predicted that their net profit would grow over the following 12 months.",
+      "coverage": "Grant Thornton Q4 2026 CFO Survey respondents; the accessible original page does not disclose respondent count, field dates, company-size distribution or industry mix",
+      "period": "Q4 2026 survey; expectations for the following 12 months; the accessible original page does not state field dates",
+      "published": "December 15, 2026",
+      "type": "Forward-looking CFO profit expectation",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "Grant Thornton US",
+        "title": "Profit forecast soars as CFOs prepare for 2027",
+        "url": "https://www.grantthornton.com/insights/survey-reports/cfo-survey/2026/profit-forecast-soars",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "O-36",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "26% / 37% / 24%; 47%",
+      "title": "Finance delivery model and centralization plans",
+      "finding": "In KPMG in Ireland's main survey, 26% of CFOs described their finance delivery model as fully centralized, 37% as mostly centralized and 24% as hybrid; 47% aimed to move to a fully centralized model over the following 12 months.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current delivery model and 12-month centralization plan; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current finance operating-model response and forward-looking centralization plan",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Technology: Closing the preparedness gap",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/technology.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "O-37",
+      "theme": "operating",
+      "themeLabel": "Operating model",
+      "metric": "39% / 32% / 16%",
+      "title": "CFO responsibility for digital, data and enterprise AI strategy",
+      "finding": "Thirty-nine percent of CFO respondents reported responsibility for IT or digital strategy, 32% for data strategy and 16% for enterprise AI.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current reported responsibility; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current CFO responsibility response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Technology: Closing the preparedness gap",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/technology.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "D-26",
+      "theme": "data",
+      "themeLabel": "Data & systems",
+      "metric": "17% / 43% / 32% / 8%",
+      "title": "Integration of the finance technology landscape",
+      "finding": "Seventeen percent described their financial technology landscape as fully integrated on a single ERP or platform, 43% as partially integrated, 32% as fragmented or using multiple systems and 8% as legacy-heavy.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current financial technology landscape; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current finance-technology landscape response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Technology: Closing the preparedness gap",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/technology.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "D-27",
+      "theme": "data",
+      "themeLabel": "Data & systems",
+      "metric": "42% / 40% / 31% / 31% / 24%",
+      "title": "Finance technology transformation priorities",
+      "finding": "CFO respondents cited technology transformation as a priority at 42%, process standardization and automation at 40%, investment in data and analytics at 31%, AI implementation at 31% and ERP modernization at 24%.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; reported transformation priorities; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current finance-transformation priority response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Technology: Closing the preparedness gap",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/technology.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "D-28",
+      "theme": "data",
+      "themeLabel": "Data & systems",
+      "metric": "46% / 42% / 33% / 33%",
+      "title": "Barriers to finance technology transformation",
+      "finding": "Respondents cited integration complexity as a barrier to technology transformation and implementation at 46%, change-management challenges at 42%, budget constraints at 33% and lack of internal capability at 33%.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current reported transformation barriers; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current finance-transformation barrier response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Technology: Closing the preparedness gap",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/technology.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "A-60",
+      "theme": "ai",
+      "themeLabel": "AI in finance",
+      "metric": "0% / 24% / 44% / 32%; 68%",
+      "title": "AI adoption and planned incorporation in finance",
+      "finding": "None of the main-survey CFO respondents reported fully scaled AI initiatives across their organizations; 24% were actively integrating AI within finance, 44% were identifying use cases but had not adopted it and 32% had no plans to use AI. Separately, 68% reported planning to incorporate AI into operations.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current adoption and forward-looking incorporation plan; the public source does not state field dates or the plan's time horizon",
+      "published": "December 18, 2026",
+      "type": "Current finance-AI adoption response and forward-looking plan",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Technology: Closing the preparedness gap",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/technology.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "D-29",
+      "theme": "data",
+      "themeLabel": "Data & systems",
+      "metric": "41% / 36% / 8%; 56% / 23%",
+      "title": "Data-governance maturity and reporting capabilities",
+      "finding": "Respondents described data-governance maturity as developing at 41%, established at 36% and advanced at 8%. Fifty-six percent said their organization operated standardized reporting processes and 23% reported using advanced analytics.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current data-governance maturity and reporting capabilities; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current data-governance and reporting-capability response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Governance: From ambition to execution",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/governance.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "id": "R-50",
+      "theme": "risk",
+      "themeLabel": "Risk & resilience",
+      "metric": "52% / 25% / 23%; 16% / 57% / 23%",
+      "title": "CFO responsibility and preparedness for ESG reporting",
+      "finding": "Fifty-two percent of CFO respondents held full or joint responsibility for ESG reporting, 25% participated as an input provider and 23% were not involved. Sixteen percent felt fully prepared for future mandatory ESG reporting, 57% partially prepared and 23% not very or not at all prepared.",
+      "coverage": "CFO respondents to KPMG in Ireland's main survey; the public source does not disclose the respondent count, field dates, company-size distribution, industry mix or main-survey methodology; separate supplementary qualitative research is referenced but is not used for these metrics",
+      "period": "2026 survey; current responsibility and preparedness for future mandatory requirements; the public source does not state field dates",
+      "published": "December 18, 2026",
+      "type": "Current finance-governance responsibility and preparedness response",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "KPMG in Ireland",
+        "title": "Governance: From ambition to execution",
+        "url": "https://kpmg.com/ie/en/insights/all/evolving-cfo-agenda/governance.html",
+        "accessedOn": "2026-12-21"
+      },
+      "addedOn": "2026-12-21",
+      "updatedOn": "2026-12-21",
       "status": "active"
     }
   ]
