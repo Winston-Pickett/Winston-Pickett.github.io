@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T00:44:00-05:00",
+  "updated_at": "2026-12-21T01:49:13-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -12895,8 +12895,8 @@
       "operational_status": "resolved for data flow; original circuit restoration unverified",
       "continuity_impact": "Realized interruption of safety-relevant aviation weather data; extent, affected airports, flight delays and actual losses not established. Flight dispatchers verify alternate official weather feeds and reconcile any actual delays.",
       "duplicate_check": "No matching METAR/Boulder event name or ID in queue or Dec20 PDF term searches; permanent ID pending cross-edition reconciliation.",
-      "review_status": "Primary NWS operational notices verified, historical discovery pre-morning cutoff; provisional S3 based on actual safety-critical feed disruption, not flight interruption.",
-      "decision": "Include one resolved historical data interruption subject to final production materiality/duplicate reconciliation; no new Dec20 onset.",
+      "review_status": "NWS report and restoration reverified, date in Eastern December 16; no separate onset on December 21.",
+      "decision": "Integrated once in Dec21 provisional R1 register; primary notices reopened; publication pending. No actual flight losses established.",
       "first_discovery_date": "2026-12-20",
       "first_discovery_time": null,
       "first_discovery_interval": {
@@ -12904,9 +12904,10 @@
         "end": "2026-12-20T12:59:52-05:00"
       },
       "discovery_logged_at": "2026-12-20T12:59:52-05:00",
-      "last_review": "2026-12-20T12:59:52-05:00",
+      "last_review": "2026-12-21T01:49:13-05:00",
       "foreign_warfare_attribution": "not established",
-      "malicious_evidence": "not established"
+      "malicious_evidence": "not established",
+      "proposed_incident_id": "US26-0219"
     },
     {
       "candidate_id": "US-CAND-20261219-IL-BOLINGBROOK-WATER",
@@ -13122,6 +13123,44 @@
         }
       ],
       "duplicate_check": "Distinct from US26-0151 December 8 Alaska flight return. Prior register and queue checked."
+    },
+    {
+      "candidate_id": "US-CAND-20261220-WA-STORM-ELECTRICITY",
+      "event_name": "Western Washington winter storm power disruption",
+      "event_date_local": "2026-12-20",
+      "location": "Puget Sound region, Washington",
+      "region": "West",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "evidence_grade": "E2",
+      "business_relevance": "R4",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0220",
+      "first_public_source": "https://www.pse.com/en/outage/alerts-and-advisories",
+      "first_public_report_timestamp": "2026-12-20 18:00 PST operator notice; earliest exact onset not established",
+      "source_urls": [
+        "https://www.pse.com/en/outage/alerts-and-advisories",
+        "https://www.fox13seattle.com/news/nearly-140000-without-power-western-wa-snow-hits-region",
+        "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/"
+      ],
+      "occurrence": "PSE confirms over 100,000 customers affected due to storm; regional report near 400,000 statewide snapshot; map accuracy caveat. Full recovery unverified.",
+      "root_cause": "Wind, snow and falling trees, operator confirmed weather mechanism.",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "operational_status": "restoration underway at last supported update",
+      "continuity_impact": "Verify site-level electricity and continuity measures; reconcile actual lost production.",
+      "duplicate_check": "Distinct Dec20 weather system from Dec10 US26-0163; separate primary dependency from Dec20 aviation US26-0218.",
+      "first_discovery_date": "2026-12-21",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-21T01:45:43-05:00",
+        "end": "2026-12-21T01:49:13-05:00"
+      },
+      "last_review": "2026-12-21T01:49:13-05:00",
+      "decision": "Integrated once in Dec21 working register; publication pending."
     }
   ],
   "scan_log": [
@@ -15699,6 +15738,30 @@
       ],
       "map_review": "Actual PDF page5 visually inspected: geographic basemap, international and state boundaries, country names, marker labels, legend, scale, source attribution present. Relevant state labels missing, selected approximate references only; no complete source-marker certification. No reissue.",
       "release": "No edition/manifest changes. Potential 174 only if NWS adjudication accepted and no other eligibility changes. Four DOE records readiness only. Two older impacts retained, rail excluded pending current evidence."
+    },
+    {
+      "date": "2026-12-21",
+      "cutoff": "2026-12-21T01:49:13-05:00",
+      "scope": "Incremental overnight review, incomplete",
+      "coverage": "NC",
+      "added": [
+        "US-CAND-20261220-WA-STORM-ELECTRICITY"
+      ],
+      "qualified_existing": [
+        "US-CAND-20261216-NWS-METAR-BOULDER"
+      ],
+      "decision": "176 provisional = 174 in-window and 2 earlier continuing. CSG staged restoration update retained under existing ID. WellSky and AdvancedMD current status rechecked. RedSky Leon County fallback not counted; Bandwidth Germany incident lacks documented domestic impact. No new Dec21 onset established in bounded scan.",
+      "source_urls": [
+        "https://www.pse.com/en/outage/alerts-and-advisories",
+        "https://www.nco.ncep.noaa.gov/status/messages/",
+        "https://www.csgi.com/csg-service-update",
+        "https://status.home.wellsky.com/",
+        "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "https://www.trustage.com/outage",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://redskytechnologies.statuspage.io/",
+        "https://status.bandwidth.com/"
+      ]
     }
   ],
   "latest_review": {
