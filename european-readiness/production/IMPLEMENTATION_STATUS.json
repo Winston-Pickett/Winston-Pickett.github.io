@@ -46,7 +46,7 @@
     "static_content_inspection": "no_targeted_active_content_found; not_an_antivirus_clearance",
     "email": "not_sent; provider_PDF_classification_unresolved"
   },
-  "last_verified_public_edition": "2026-12-18",
+  "last_verified_public_edition": "2026-12-20",
   "release_evidence": {
     "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/49409949404",
     "publication_commit": "400c7b0d5ba9564995c895a145acde3c931c86db",
@@ -121,12 +121,12 @@
     }
   },
   "latest_public_release_evidence": {
-    "edition_date": "2026-12-18",
-    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/50388321875",
-    "receipt": "european-readiness/production/cycles/2026-12-18/50388321875-1-release.json",
-    "verified_at_eastern": "2026-12-18T16:07:15.344488-05:00",
-    "pdf_sha256": "60e1c334e6984a52a207410cc646712073c74e3f86d487e77ec2e29e02e7de38",
-    "pages": 71,
+    "edition_date": "2026-12-20",
+    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/50655542360",
+    "receipt": "european-readiness/production/cycles/2026-12-20/50655542360-1-release.json",
+    "verified_at_eastern": "2026-12-20T12:18:04.590889-05:00",
+    "pdf_sha256": "862c6fce608c90c01b83db86b8bb0e287786ad11e186e67bddad9047084b7d70",
+    "pages": 80,
     "status": "limited-collection",
     "verified_by_deadline": false
   },
@@ -141,6 +141,12 @@
       "status": "public_verified_late_recovery",
       "verified_at_eastern": "2026-12-18T16:07:15.344488-05:00",
       "receipt": "european-readiness/production/cycles/2026-12-18/50388321875-1-release.json",
+      "original_deadline_exception_preserved": true
+    },
+    "2026-12-20": {
+      "status": "public_verified_late_recovery",
+      "verified_at_eastern": "2026-12-20T12:18:04.590889-05:00",
+      "receipt": "european-readiness/production/cycles/2026-12-20/50655542360-1-release.json",
       "original_deadline_exception_preserved": true
     }
   }
