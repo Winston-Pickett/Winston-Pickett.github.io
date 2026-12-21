@@ -28,7 +28,7 @@
   "private_word_generation_inside_github": "not_operational; authenticated_private_template_handoff_and_pinned_rendering_environment_not_verified",
   "current_supported_production_path": "authenticated_editorial_worker_supplies_validated_Word_derived_package; GitHub_performs_release_and_public_verification",
   "full_unattended_production_operational": false,
-  "seven_cycle_monitoring": "scheduled_December_15_through_21_at_10_00_America_New_York",
+  "seven_cycle_monitoring": "seven_deadline_observations_completed_December_15_through_21; monitoring_continues",
   "historical_backfill_status": "December_11_14_original_checkpoints_recovered; historical_publication_not_claimed",
   "us_publication_modified": false,
   "test_evidence": {
@@ -118,6 +118,18 @@
         "linkedin_word": false,
         "linkedin_blurb": false
       }
+    },
+    "2026-12-21": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-21/monitor-deadline-observation.json",
+      "primary_blocker": "Approved current release gate and package not located; mandatory final QA not evidenced.",
+      "secondary_blocker": "R2 candidate exists; frozen pointer not located; ready remains December 20; final private filenames absent.",
+      "last_verified_public_edition": "2026-12-20",
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      }
     }
   },
   "latest_public_release_evidence": {
@@ -149,5 +161,14 @@
       "receipt": "european-readiness/production/cycles/2026-12-20/50655542360-1-release.json",
       "original_deadline_exception_preserved": true
     }
+  },
+  "seven_cycle_summary": {
+    "as_of_eastern": "2026-12-21T10:00:25-05:00",
+    "observed": 7,
+    "on_time": 0,
+    "late_public_releases": 3,
+    "critical_deadline_exceptions": 7,
+    "not_yet_verified_public": 4,
+    "full_unattended_production_operational": false
   }
 }
