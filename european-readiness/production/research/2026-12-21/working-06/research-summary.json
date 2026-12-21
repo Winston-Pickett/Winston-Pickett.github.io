@@ -1,0 +1,94 @@
+{
+  "edition_date": "2026-12-21",
+  "revision": "working-06",
+  "reviewed_at": "2026-12-21T08:32:56Z",
+  "status": "Provisional; not accepted or frozen; bounded limited collection.",
+  "window_start": "2026-10-23",
+  "public_scope": "dated_with_continuing_impacts",
+  "counts": {
+    "incident": 219,
+    "readiness": 28,
+    "strategic": 122,
+    "dated_total": 369,
+    "continuing_impacts": 5,
+    "historical_identities": 595,
+    "nonadditive": 226
+  },
+  "changes": [
+    {
+      "id": "DEU-POTSDAM-GOLM-RAIL-20261219",
+      "date": "2026-12-19",
+      "finding": "Police confirm a crossing collision and train derailment; DB's December 20 repair assessment documents several days of expected diversion and local service continuity. Cause under investigation, no malicious attribution. S3 localized material disruption.",
+      "sources": [
+        "https://polizei.brandenburg.de/pressemeldung/verkehrsunfall-mit-zwei-getoeteten-perso/5717760",
+        "https://verkehrslage.db.info/de/detail/f6330a21-b903-407d-82ac-a9b254866494",
+        "https://www1.deutschebahn.com/de/presse/Newsblog-12829716"
+      ]
+    },
+    {
+      "id": "RUS-VOLGOGRAD-HOSPITAL-FIRE-20261219",
+      "date": "2026-12-19",
+      "finding": "Fatal localized hospital fire; preliminary electrical explanation and negligence inquiry, no established broader medical capacity disruption or hostile attribution. S3.",
+      "sources": [
+        "https://www.kommersant.ru/doc/9203858",
+        "https://www.dawn.com/news/2052481/7-russian-troops-die-in-fire-at-military-hospital"
+      ]
+    },
+    {
+      "id": "BEL-ARGENTA-WEBSITE-DISCLOSURE-20261220",
+      "date": null,
+      "finding": "Public site removed December 18; bank-attributed December 20 report indicates approximately 3,000 contact forms exposed, banking/app unaffected. Unknown intrusion onset; retain separate last documented continuing constraint, not a dated count or confirmed current-day outage.",
+      "sources": [
+        "https://www.rd.nl/artikel/website-belgische-bank-argenta-offline-na-cyberaanval",
+        "https://cybersixt.com/originals/argenta-cyberattack"
+      ]
+    },
+    {
+      "id": "BEL-CARREFOUR-BONUS-DISCLOSURE-20261220",
+      "date": null,
+      "finding": "Possible loyalty data copying, no reported payment data or passwords compromised; contemporary December 20 disclosure, unknown onset. FAQ displays inconsistent 2027 date; exclude it from onset evidence.",
+      "sources": [
+        "https://www.rd.nl/artikel/website-belgische-bank-argenta-offline-na-cyberaanval",
+        "https://www.headliner.nl/item/ook-cyberaanval-bij-carrefour-mogelijk-persoonsgegevens-van-klanten-gestolen-vrt-209084",
+        "https://support.carrefour.be/hc/nl/articles/54277313817233-IT-beveiligheidsincident"
+      ]
+    },
+    {
+      "id": "ESP-GLS-EXTRANET-DISCLOSURE-20261219",
+      "date": null,
+      "finding": "Company-attributed data extraction and containment; exact onset unknown, no verified parcel service interruption.",
+      "sources": [
+        "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+        "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html"
+      ]
+    },
+    {
+      "id": "ESP-REDES-CYBER-DISCLOSURE-20261219",
+      "date": null,
+      "finding": "Official December 19 notice confirms unauthorized access, containment and restoration work; no personal data exfiltration detected, exact onset and affected services unspecified.",
+      "sources": [
+        "https://www.red.es/es/actualidad/noticias/comunicado_institucional"
+      ]
+    },
+    {
+      "id": "NLD-ROTTERDAM-PORT-CYBER-DISCLOSURE-20261218",
+      "date": null,
+      "finding": "Port investigation completed December 18, underlying late-November incident lacks exact onset; no identified customer or supplier data exposure or port throughput disruption.",
+      "sources": [
+        "https://www.portofrotterdam.com/en/news-and-press-releases/investigation-cyber-incident-port-rotterdam-authority-completed"
+      ]
+    },
+    {
+      "id": "BEL-SPF-FINANCES-DATA-DISCLOSURE-20261218",
+      "date": null,
+      "finding": "Retain unknown onset. October 29 official attempted intrusion notice does not establish the onset of or relationship to December 18 disclosure.",
+      "sources": [
+        "https://news.belgium.be/fr/update-incident-de-cybersecurite-au-spf-finances",
+        "https://blog.oeccbb.be/fr/article/cyberattaque-spf-finances/33324"
+      ]
+    }
+  ],
+  "posture": "Attributed NATO assessment in AP December 19/20 reports no signs of imminent attack while hybrid pressure persists; independent new combat-ready deployment not verified; insufficient collection across all border approaches. No additional counted record.",
+  "posture_source": "https://apnews.com/article/5420cc0de7ed3d46e10c2e1cdbb03515",
+  "validation": "Independent structural checks only: all 588 prior working IDs retained, 0 duplicate IDs, 0 counted out-of-window records, no continuing-impact overlap with dated counts; incident matrix totals 219. Executable checkpoint and editorial approval outstanding."
+}
