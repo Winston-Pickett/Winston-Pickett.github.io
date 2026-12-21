@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T12:59:52-05:00",
+  "updated_at": "2026-12-21T00:44:00-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -12300,7 +12300,7 @@
       "root_cause": "Unresolved security concern; malicious cause or data loss not established.",
       "foreign_warfare_attribution": "Not established",
       "decision": "Verify clinical downtime procedures, claims backlog and cash timing; stand down on tested restoration and reconciliation. Material late correction to December 19 review candidate, not a December 19 onset.",
-      "last_review": "2026-12-20T12:59:52-05:00",
+      "last_review": "2026-12-21T00:44:00-05:00",
       "exception_revision_history": [
         {
           "date": "2026-12-19T18:01:21.028Z",
@@ -12332,7 +12332,8 @@
       "afternoon_update": "Dec19 19:59 MST/21:59 EST provider anticipates outage through at least end of Dec20; already incorporated in Dec20 review. No actual restoration or malicious cause verified.",
       "latest_review_sources": [
         "https://status.advancedmd.com/incidents/nssrqblm2jqv"
-      ]
+      ],
+      "review_status": "Dec 20 19:08 MST update targets limited phased restoration midday Dec21; not confirmed restored. Payment, e-prescribing, eligibility and some claims functions expected to remain unavailable."
     },
     {
       "candidate_id": "US-CAND-20261209-MA-SOUTH-SHORE-HOSPITAL-IT",
@@ -12513,7 +12514,7 @@
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Home health, point-of-care and hospice platforms unavailable; affected customer totals and loss unconfirmed",
       "decision": "Use approved clinical downtime procedures; reconcile encounters and claims after tested restoration",
-      "last_review": "2026-12-20T12:59:52-05:00",
+      "last_review": "2026-12-21T00:44:00-05:00",
       "additional_sources": [
         {
           "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
@@ -12550,7 +12551,7 @@
       ],
       "incident_id": "US26-0208",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-20_FULL.pdf",
-      "review_status": "December 20 published review edition bridge identifies this incident; format not certified.",
+      "review_status": "Dec 20 7 p.m. CT Home Health/Hospice restored with MFA; Personal Care still testing at Dec 20 11:02 p.m. CT. No confirmed full restoration or cause.",
       "primary_sector": "10",
       "primary_mechanism": "15",
       "register_class": "incident",
@@ -12561,7 +12562,10 @@
         "https://status.home.wellsky.com/incidents/6tk9ytvqbcts",
         "https://status.home.wellsky.com/"
       ],
-      "afternoon_update": "Dec20 10:00 CST/11:00 EST operator confirms testing security updates; MFA required on first login after restart. No confirmed return to service. Maintain downtime clinical orders and claims controls."
+      "afternoon_update": "Dec20 10:00 CST/11:00 EST operator confirms testing security updates; MFA required on first login after restart. No confirmed return to service. Maintain downtime clinical orders and claims controls.",
+      "additional_review_urls": [
+        "https://status.home.wellsky.com/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261218-CA-LAX-RADAR",
@@ -13089,6 +13093,35 @@
       "last_review": "2026-12-20T12:59:52-05:00",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "not established"
+    },
+    {
+      "candidate_id": "US-CAND-20261220-SEA-SNOW",
+      "event_name": "Seattle-Tacoma International Airport snow and ice ground stop",
+      "event_date_local": "2026-12-20",
+      "location": "SeaTac, Washington",
+      "region": "West",
+      "sector": "Aviation & airspace",
+      "status": "qualified_unpublished",
+      "proposed_incident_id": "US26-0218",
+      "first_public_source": "https://www.kiro7.com/news/local/faa-issues-ground-stop-sea-tac-airport-due-snow-ice/LQRM6WIYYVH47NL2MG7YSAPI4A/?outputType=amp",
+      "source_date": "2026-12-20",
+      "occurrence": "FAA status and airport spokesperson reporting confirm ground stop; multi-hour operational disruption; actual passenger delays and restoration unverified.",
+      "root_cause": "snow and ice, D1",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "continuity_impact": "Arrival restrictions; verify carrier-specific flight status and actual missed shipments.",
+      "last_review": "2026-12-21T00:44:00-05:00",
+      "additional_sources": [
+        {
+          "url": "https://www.fly.faa.gov/fly/flyfaa/flyfaaindex?ARPT=SEA&p=0",
+          "status": "FAA snapshot indexed; rolling page"
+        },
+        {
+          "url": "https://www.fly.faa.gov/ois/oisedit/summary_pub",
+          "status": "FAA indexed dated summary; rolling page"
+        }
+      ],
+      "duplicate_check": "Distinct from US26-0151 December 8 Alaska flight return. Prior register and queue checked."
     }
   ],
   "scan_log": [
