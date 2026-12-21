@@ -1,0 +1,69 @@
+{
+  "edition_date": "2026-12-21",
+  "revision": "working-04",
+  "reviewed_at": "2026-12-21T07:31:13.064229+00:00",
+  "status": "provisional; not accepted, frozen or release certified",
+  "reporting_window": [
+    "2026-10-23",
+    "2026-12-21"
+  ],
+  "register_sha256": "503f27c415e5ec55bab24b9980ceae8aab578e7f73ce12be2afac1633921da30",
+  "prior_register_sha256": "de909b8ff05873fa791e3ca4f78d850d4dd4d9bf24098ba262c31bd89fecf267",
+  "counts": {
+    "Incident": 217,
+    "Readiness": 28,
+    "Strategic": 122,
+    "total_dated": 367,
+    "historical": 588,
+    "nonadditive": 221,
+    "continuing_impacts_provisional": 5
+  },
+  "changes": [
+    {
+      "id": "ESP-GIJON-PORT-DIANE-20261220",
+      "date": "2026-12-20",
+      "disposition": "dated Incident; maritime; severe weather; S3",
+      "finding": "Storm damage and vehicle-terminal fire at El Musel; approximately 320 electric vehicles damaged per port authority reporting, plus breakwater damage. Municipal emergency reduced to preventive alert. Final losses, ignition cause, repair timing and throughput unknown; one event, not separate fire and storm counts.",
+      "sources": [
+        "https://drupal.gijon.es/es/pemugi-incendio-el-musel",
+        "https://www.europapress.es/asturias/noticia-temporal-afecta-dique-norte-puerto-gijon-produce-danos-320-vehiculos-electricos-almacenados-20261220103253.html"
+      ]
+    },
+    {
+      "id": "BEL-BPOST-SHIPPING-MANAGER-20261218",
+      "date": "2026-12-18",
+      "disposition": "dated Incident; logistics; cyberattack; S3",
+      "finding": "Belga reporting states shipping-label functionality unavailable from Friday evening; December 18 operational onset distinct from unknown intrusion onset. Live operator notice confirms new-shipment functions unavailable, in-network mail and parcels unaffected. Restoration and loss unknown.",
+      "sources": [
+        "https://www.bpost.be/en",
+        "https://bx1.be/categories/news/bpost-touche-par-une-cyberattaque-pas-encore-de-retour-a-la-normale/"
+      ]
+    },
+    {
+      "id": "EUR-YOTPO-CUSTOMER-DATA-DISCLOSURE-20261216",
+      "date": null,
+      "disposition": "nonadditive unknown-onset context; one shared supplier incident",
+      "finding": "Affected customers confirmed a supplier data breach December 16–17; December 10 notification not onset. No established current operating disruption.",
+      "sources": [
+        "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+        "https://store.liverpoolfc.com/jp/customer-services/yotpo-data-security-notice"
+      ]
+    },
+    {
+      "id": "BEL-SPF-FINANCES-DATA-DISCLOSURE-20261218",
+      "date": null,
+      "disposition": "nonadditive unknown-onset context",
+      "finding": "December 18 statement describes recent personal-data extraction. Exact onset and current operating impact unknown; no duplicate of resolved October incident asserted without evidence.",
+      "sources": [
+        "https://blog.oeccbb.be/fr/article/cyberattaque-spf-finances/33324",
+        "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125"
+      ]
+    }
+  ],
+  "open_review": [
+    "UKAEA current persistence after December 15 remains unsupported; final continuing-impact disposition required.",
+    "Argenta public website and Carrefour loyalty programme reports require original-source and onset review; no count assigned.",
+    "Comprehensive military posture and sector-country coverage remains incomplete."
+  ],
+  "structural_audit": "584 prior IDs retained, 4 new identities, 0 duplicates, 0 out-of-window counted records. Both incident matrices sum to 217; independent structural audit only."
+}
