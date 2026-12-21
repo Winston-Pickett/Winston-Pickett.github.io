@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T02:45:15-05:00",
+  "updated_at": "2026-12-21T03:52:00-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -4286,7 +4286,8 @@
         "checkpoint": "2026-12-08T08:27:41-05:00",
         "note": "Dec 4 county and Dec 7 LA County updates: discharges stopped, treatment partial; two LA stretches reopened, remaining closures, not Ventura-wide clearance.",
         "source_url": "https://rma.venturacounty.gov/sewage-releases-and-ocean-water-quality-monitoring-report-beach-closures-updated/"
-      }
+      },
+      "dec21_review_disposition": "December 10 county confirms sewage releases stopped and cleaned; later sampling separately pending."
     },
     {
       "candidate_id": "US-CAND-20261202-OK-TULSA-BANDWIDTH",
@@ -4508,7 +4509,8 @@
           "prior_last_review": "2026-12-13T18:02:16.981Z",
           "discovery_interval": "2026-12-15T18:04:42Z to 2026-12-15T18:07:19.597Z (run/research interval; per-source first retrieval time not instrumented)"
         }
-      ]
+      ],
+      "dec21_review_disposition": "December 14 dated 242 MW generation versus 235 MW forecast demand, not current capacity."
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -4580,7 +4582,8 @@
       "incident_id": "US26-0105",
       "private_master_ref": "https://drive.google.com/file/d/1eOXvhDApNR5MdUedO5LORMJLYGRtUWAK/view",
       "publication_qualification": "Public HTTPS verification passed. Source-bounded R4 release; incident eligibility and separate populations governed by structured register.",
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "dec21_review_disposition": "Airport transformer work interruption; mechanism 08 replaces 14."
     },
     {
       "last_review": "December 4, 2026, 3:09 p.m. EST targeted final evidence follow-up; original morning cutoff unavailable",
@@ -5419,7 +5422,8 @@
           "review": "December 5 local report attributes ransom description to board chair Dec 4, not independently authenticated. H2 remains."
         }
       ],
-      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076"
+      "repository_release_commit": "ce2ab8f79ead7358b7e94c1ca4c3287a338db076",
+      "dec21_review_disposition": "December 16 CST district-attributed report: 75% device restoration subject to verification; onset basis still pending."
     },
     {
       "candidate_id": "US26-0115",
@@ -5855,7 +5859,8 @@
       "decision": "Included in December 5 source-bounded register; public PDF, homepage, archive, dated page and manifest HTTPS verification succeeded at 09:37:31 EST.",
       "last_review": "2026-12-05T09:37:31-05:00",
       "published_date": "2026-12-05",
-      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/"
+      "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-05/",
+      "dec21_review_disposition": "Earlier acute outage, October feeder restoration, later rotations do not establish current effect of this episode; exclude from December 21 population."
     },
     {
       "candidate_id": "US26-0128",
@@ -6352,7 +6357,8 @@
         "last_review": "2026-12-07T09:04:00-05:00"
       },
       "publication_ref": "/us-readiness/2026-12-07/",
-      "release_verified_at": "2026-12-07T09:39:30-05:00"
+      "release_verified_at": "2026-12-07T09:39:30-05:00",
+      "dec21_review_disposition": "December 4 downstream carrier routing correction restored calls; engineering cause unresolved."
     },
     {
       "first_discovery_date": "2026-12-06",
@@ -6571,7 +6577,8 @@
         "last_review": "2026-12-07T09:04:00-05:00"
       },
       "publication_ref": "/us-readiness/2026-12-07/",
-      "release_verified_at": "2026-12-07T09:39:30-05:00"
+      "release_verified_at": "2026-12-07T09:39:30-05:00",
+      "dec21_review_disposition": "NWS revised EF2 track length 6.16 miles."
     },
     {
       "candidate_id": "US-CAND-20261205-VA-HOPEWELL-CHEM",
@@ -6604,7 +6611,8 @@
         "last_review": "2026-12-07T09:04:00-05:00"
       },
       "publication_ref": "/us-readiness/2026-12-07/",
-      "release_verified_at": "2026-12-07T09:39:30-05:00"
+      "release_verified_at": "2026-12-07T09:39:30-05:00",
+      "dec21_review_disposition": "Contained equipment failure; company reports no operating or environmental disruption; exclude from December 21 additive population, preserve historical safety record."
     },
     {
       "candidate_id": "US-CAND-20261205-CT-MANCHESTER-POWER",
@@ -7029,7 +7037,8 @@
       "decision": "Road crossing reopened Dec 7; rail repairs/final restoration unverified. Published in December 8 source-bounded edition; independent HTTPS verification passed.",
       "published_edition": "2026-12-08",
       "publication_url": "https://winston-pickett.github.io/us-readiness/2026-12-08/",
-      "published_at": "2026-12-08T09:00:11.9541945-05:00"
+      "published_at": "2026-12-08T09:00:11.9541945-05:00",
+      "dec21_review_disposition": "December 7 crossing clearance; eight cars derailed, full track recovery separate."
     },
     {
       "candidate_id": "US-CAND-20261206-TN-MEMPHIS-POWER",
@@ -8064,7 +8073,8 @@
           "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
           "https://statescoop.com/social-security-disables-connections-with-state-unemployment-insurance-systems-following-slew-of-cyberattacks/"
         ]
-      }
+      },
+      "dec21_review_disposition": "CT December 20 reports 9,700 payments submitted, $5.1m; receipt unverified, December 22 reopening target for existing claims."
     },
     {
       "first_discovery_date": "2026-12-10",
@@ -8555,7 +8565,8 @@
           "date": "2026-12-14",
           "status": "opened"
         }
-      ]
+      ],
+      "dec21_review_disposition": "Illinois childcare payments delayed; distinguish system restoration from cash receipt."
     },
     {
       "candidate_id": "US-CAND-20261206-GRANICUS",
@@ -9074,7 +9085,8 @@
             "https://www.sec.gov/Archives/edgar/data/101199/000010119926000076/ufcs-20261211.htm"
           ]
         }
-      ]
+      ],
+      "dec21_review_disposition": "SEC filing confirms Principal Select Savings Plan blackout ended December 15."
     },
     {
       "candidate_id": "US-CAND-20261209-BEEBE",
@@ -9536,7 +9548,8 @@
       "foreign_warfare_attribution": "unknown",
       "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending.",
+      "dec21_review_disposition": "December 17 district Wi-Fi restoration and December 18 credential reset."
     },
     {
       "candidate_id": "US-CAND-20261208-OH-UPPERARLINGTON",
@@ -9566,7 +9579,8 @@
       "foreign_warfare_attribution": "unknown",
       "decision": "Included in Dec 14 late source-bounded public edition; ID verified in recovered PDF and structured register. Underlying evidence qualifications remain.",
       "publication_ref": "/us-readiness/2026-12-14/",
-      "prior_decision": "Integrated into private Dec 13 working register; release gates pending."
+      "prior_decision": "Integrated into private Dec 13 working register; release gates pending.",
+      "dec21_review_disposition": "December 14 phone service restored; backup numbers remain."
     },
     {
       "candidate_id": "US-CAND-20261212-MO-BOTHWELL",
@@ -9606,7 +9620,8 @@
           "date": "2026-12-15",
           "status": "opened"
         }
-      ]
+      ],
+      "dec21_review_disposition": "Hospital December 17–19 clinical service restrictions; S3 replaces S2."
     },
     {
       "candidate_id": "US-CAND-20261009-FL-ISAIAS-OVERLAP",
@@ -9734,7 +9749,8 @@
       "latest_review_sources": [
         "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
         "https://cucgov.org/news-and-events/public-advisories/2026-12-17-public-advisory-re-relocation-of-water-filling-station-on-the-island-of-rota/"
-      ]
+      ],
+      "dec21_review_disposition": "December 18 water restrictions and boil-water advisory; repair target not recovery."
     },
     {
       "candidate_id": "US-CAND-20261211-GU-GPA-THEFT-DISCLOSURE",
@@ -10156,7 +10172,8 @@
       "latest_operational_review": "Dec18 WOWT confirms partial service recovery; vulnerability linkage attributed to DOTComm, not shared actor. No separate university incident.",
       "source_urls": [
         "https://www.wowt.com/2026/12/18/omaha-douglas-county-cyberattack-attempts-made-uno-systems/"
-      ]
+      ],
+      "dec21_review_disposition": "December 18 orders establish modified court operations December 21–January 4."
     },
     {
       "candidate_id": "US-CAND-20261214-IN-SILVER-CREEK",
@@ -10796,7 +10813,8 @@
       "source_urls": [
         "https://www.dosher.org/getpage.php?name=A_message_from_Lynda_Stanley__President_and_CEO_of_Dosher_Memorial_Hospital"
       ],
-      "latest_operational_review": "December 17 CEO update confirms actual patient-care disruption, potential appointment/procedure postponements, diagnostic limitations and medically indicated transfers; ED open. S2 to S3; same ID, H2 unresolved mechanism and data exposure."
+      "latest_operational_review": "December 17 CEO update confirms actual patient-care disruption, potential appointment/procedure postponements, diagnostic limitations and medically indicated transfers; ED open. S2 to S3; same ID, H2 unresolved mechanism and data exposure.",
+      "dec21_review_disposition": "Hospital December 19 email still unavailable; clinical/admin closures distinguished from full recovery."
     },
     {
       "candidate_id": "US-CAND-20261216-GU-YONA-WATER",
@@ -11540,7 +11558,8 @@
       ],
       "continuity_impact": "District December 16 FAQ confirms malicious software encrypted some computers; remote instruction December 14–15. Actual return and full technology restoration not verified. Actor, data theft and foreign direction unestablished.",
       "last_review": "2026-12-18T08:08:00-05:00",
-      "decision": "R3 targeted evidence correction: H2/mechanism 15 to H1/mechanism 04, S3/E2 unchanged. Preserve existing in-window ID and sources. Not an additive incident; publication QA pending."
+      "decision": "R3 targeted evidence correction: H2/mechanism 15 to H1/mechanism 04, S3/E2 unchanged. Preserve existing in-window ID and sources. Not an additive incident; publication QA pending.",
+      "dec21_review_disposition": "December 16 return to in-person instruction reported; full recovery unverified."
     },
     {
       "candidate_id": "US-CAND-20261216-UNIUNI-PICKUPS",
@@ -12788,7 +12807,8 @@
       ],
       "incident_id": "US26-0214",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-20_FULL.pdf",
-      "review_status": "December 20 published review edition bridge identifies this incident; format not certified."
+      "review_status": "December 20 published review edition bridge identifies this incident; format not certified.",
+      "dec21_review_disposition": "December 14 operator confirms affected services restored after security work; unauthorized access confirmed."
     },
     {
       "candidate_id": "US-CAND-20261217-FLL-FLOOD",
@@ -16087,5 +16107,37 @@
     "coverage": "NC",
     "provisional": true,
     "note": "Material late correction: US26-0207 AdvancedMD December 17 realized interruption added; existing Azure cause clarified. 164 provisional records (161 in-window, 3 continuing). December 19 review not yet released."
+  },
+  "dec21_audit_disposition": {
+    "date": "2026-12-21",
+    "collection": "incomplete",
+    "public_release": "pending",
+    "changes_by_stable_id": {
+      "US26-0133": "Contained equipment failure; company reports no operating or environmental disruption; exclude from December 21 additive population, preserve historical safety record.",
+      "US26-0035": "Earlier impact, portal restoration November 7; no verified current material operational effect; exclude from December 21 population.",
+      "US26-0017": "Older operational restriction, substantial November 20 recovery, current material U.S. effect not established; exclude from December 21 population.",
+      "US26-0020": "Older 911 routing interruption restored; exclude from December 21 population.",
+      "US26-0127": "Earlier acute outage, October feeder restoration, later rotations do not establish current effect of this episode; exclude from December 21 population.",
+      "US26-0175": "Hospital December 17–19 clinical service restrictions; S3 replaces S2.",
+      "US26-0105": "Airport transformer work interruption; mechanism 08 replaces 14.",
+      "US26-0156": "CT December 20 reports 9,700 payments submitted, $5.1m; receipt unverified, December 22 reopening target for existing claims.",
+      "US26-0184": "December 18 orders establish modified court operations December 21–January 4.",
+      "US26-0190": "Hospital December 19 email still unavailable; clinical/admin closures distinguished from full recovery.",
+      "US26-0173": "December 17 district Wi-Fi restoration and December 18 credential reset.",
+      "US26-0103": "December 10 county confirms sewage releases stopped and cleaned; later sampling separately pending.",
+      "US26-0214": "December 14 operator confirms affected services restored after security work; unauthorized access confirmed.",
+      "US26-0177": "December 18 water restrictions and boil-water advisory; repair target not recovery.",
+      "US26-0114": "December 16 CST district-attributed report: 75% device restoration subject to verification; onset basis still pending.",
+      "US26-0104": "December 14 dated 242 MW generation versus 235 MW forecast demand, not current capacity.",
+      "US26-0132": "NWS revised EF2 track length 6.16 miles.",
+      "US26-0138": "December 4 downstream carrier routing correction restored calls; engineering cause unresolved.",
+      "US26-0198": "December 16 return to in-person instruction reported; full recovery unverified.",
+      "US26-0159": "Illinois childcare payments delayed; distinguish system restoration from cash receipt.",
+      "US26-0166": "SEC filing confirms Principal Select Savings Plan blackout ended December 15.",
+      "US26-0144": "December 7 crossing clearance; eight cars derailed, full track recovery separate.",
+      "US26-0174": "December 14 phone service restored; backup numbers remain."
+    },
+    "readiness": "Hillsborough dengue emergency extended through Dec 23; nonadditive",
+    "note": "Earlier public editions preserved; current review population is provisional."
   }
 }
