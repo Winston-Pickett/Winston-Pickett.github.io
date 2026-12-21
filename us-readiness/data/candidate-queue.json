@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T03:52:00-05:00",
+  "updated_at": "2026-12-21T04:45:00-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -12432,7 +12432,7 @@
       "continuity_impact": "Fallback routing; failed emergency calls or material downstream interruption not established.",
       "duplicate_check": "No TT1126535 or Leon County match in queue or PDF",
       "review_status": "E2 operator original; nonadditive readiness watch",
-      "decision": "Confirm PSAP consequences; do not count as incident without evidence.",
+      "decision": "Operator history confirms restoration Dec18 01:48 CST, vendor network disruption, calls routed through backup. No failed calls established; nonadditive readiness.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
       "first_discovery_interval": {
@@ -12440,7 +12440,7 @@
         "end": "2026-12-19T18:01:21.028Z",
         "qualification": "Exact per-source retrieval instant not instrumented; bounded actual run interval."
       },
-      "last_review": "2026-12-19T18:01:21.028Z"
+      "last_review": "2026-12-21T04:45:00-05:00"
     },
     {
       "candidate_id": "US-CAND-20261218-GA-SNG-ELLERSLIE-712765",
@@ -13066,7 +13066,7 @@
       "continuity_impact": "Check critical site notification, backup power and outage plans; no realized customer outage established.",
       "duplicate_check": "Queue search no matching PSPS candidate; PDF Boulder term absent.",
       "review_status": "Operator notice verified; nonadditive protective watch.",
-      "decision": "Check Dec20/21 update and realized interruptions separately.",
+      "decision": "Dec20 primary operator notice: possible de-energization from 07:00 MST Dec21 for about 11,800 customers if extreme conditions occur. Nonadditive until actual service interruption.",
       "first_discovery_date": "2026-12-20",
       "first_discovery_time": null,
       "first_discovery_interval": {
@@ -13074,7 +13074,7 @@
         "end": "2026-12-20T12:59:52-05:00"
       },
       "discovery_logged_at": "2026-12-20T12:59:52-05:00",
-      "last_review": "2026-12-20T12:59:52-05:00",
+      "last_review": "2026-12-21T04:45:00-05:00",
       "foreign_warfare_attribution": "not established",
       "malicious_evidence": "not established"
     },
@@ -15802,51 +15802,48 @@
         "https://boulderreportinglab.org/2026/12/20/xcel-confirms-power-shutoffs-in-boulder-county-monday-as-wildfire-danger-rises/",
         "https://viconsortium.com/vi-wapa/virgin-islands-wapa-suspends-rotating-outages-on-st--thomas-and-st--john--but-bryan-warns--any-little-trip--could-bring-them-back"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "cutoff": "2026-12-21T04:45:00-05:00",
+      "scope": "Bounded source review: healthcare platforms, billing, water, emergency communications, protective power action, SEC, transport and other sector queries; incomplete operator history coverage",
+      "coverage": "NC",
+      "decision": "171 provisional (169 within window, two continuing). Colorado and Leon County readiness separate; Alexandria and Apopka water leads held because material business impacts not established. No new December 21 onset substantiated. Historical audit dispositions applied.",
+      "source_urls": [
+        "https://status.home.wellsky.com/",
+        "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "https://www.csgi.com/csg-service-update",
+        "https://www.trustage.com/outage",
+        "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
+        "https://redskytechnologies.statuspage.io/history",
+        "https://newsroom.xcelenergy.com/news/public-safety-power-shutoff-monday-in-boulder-northern-jefferson-counties-to-reduce-wildfire-risk",
+        "https://www.dcwater.com/about-dc-water/media/news/dc-water-lifts-precautionary-boil-water-advisory-affected-customers",
+        "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/tm2631884d1_8k.htm",
+        "https://bnsf.com/customer-notifications/industrial-products-network-update-for-friday-december-18-2026",
+        "https://alertsdetail.awapps.com/alert/149298",
+        "https://www.fox35orlando.com/news/boil-water-notice-issued-apopka-residents-here-affected-neighborhoods"
+      ]
     }
   ],
   "latest_review": {
-    "date": "2026-12-20T12:59:52-05:00",
-    "scope": "US afternoon exception scan",
+    "date": "2026-12-21",
+    "cutoff": "2026-12-21T04:45:00-05:00",
+    "scope": "Bounded source review: healthcare platforms, billing, water, emergency communications, protective power action, SEC, transport and other sector queries; incomplete operator history coverage",
     "coverage": "NC",
-    "decision": "One historical qualifying NWS candidate, four known missing DOE readiness records, WellSky recovery testing and published status reconciliation; no issue publication.",
+    "decision": "171 provisional (169 within window, two continuing). Colorado and Leon County readiness separate; Alexandria and Apopka water leads held because material business impacts not established. No new December 21 onset substantiated. Historical audit dispositions applied.",
     "source_urls": [
-      "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-20_FULL.pdf",
-      "https://winston-pickett.github.io/us-readiness/2026-12-20/",
-      "https://status.home.wellsky.com/incidents/6tk9ytvqbcts",
-      "https://www.energy.gov/ceser/2026-doe-202c-orders",
-      "https://www.pacificsurfliner.com/plan-your-trip/alerts/travel-advisories/",
+      "https://status.home.wellsky.com/",
+      "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+      "https://www.csgi.com/csg-service-update",
       "https://www.trustage.com/outage",
       "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/",
-      "https://www.nco.ncep.noaa.gov/status/messages/",
-      "https://amwater.com/ilaw/alerts",
-      "https://newsroom.xcelenergy.com/news/xcel-energy-prepares-for-extreme-fire-weather-conditions-possible-public-safety-power-shutoff-in-colorado",
-      "https://lumapr.com/news/planned-upgrade-will-allow-key-infrastructure-for-the-electricity-service-of-vieques-and-culebra-to-be-served/?lang=en",
-      "https://www.cmpco.com/w/cmp-storm-update-crews-continue-restoring-power-after-heavy-wet-snow-and-gusty-winds",
-      "https://www.centralmaine.com/2026/12/18/power-to-be-restored-to-most-maine-customers-today-cmp-says/",
-      "https://status.forte.net/",
-      "https://www.csgi.com/csg-service-update",
-      "https://status.advancedmd.com/incidents/nssrqblm2jqv",
-      "https://www.phmsa.dot.gov/newsroom",
-      "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/",
-      "https://nrc.uscg.mil/",
-      "https://www.fema.gov/disaster/declarations",
-      "https://www.cisa.gov/news-events/cybersecurity-advisories",
-      "https://www.news.uscg.mil/Press-Releases/",
-      "https://www.fly.faa.gov/adv/adv_spt",
-      "https://www.gobrightline.com/train-status",
-      "https://health.aws.amazon.com/health/status",
-      "https://status.stripe.com/",
-      "https://www.fsis.usda.gov/recalls",
-      "https://www.aspr.gov/about/law-policy-strategy/emergency-declarations/declarations-public-health-emergency/list-phe-declarations",
-      "https://bandwidth.statuspage.io/history",
       "https://redskytechnologies.statuspage.io/history",
-      "https://pipeline2.kindermorgan.com/Notices/Notices.aspx?code=SNG&type=C",
-      "https://status.donorperfect.com/",
-      "https://www.viwapa.vi/news-information/press-releases",
-      "https://cucgov.org/news-and-events/",
-      "https://www.guampowerauthority.com/news-and-media",
-      "https://www.readyharris.org/Newsroom/News-Releases/Ready-Harris-All-News-Releases/lyondellbasell-updated-media-statement-and-caer-message",
-      "https://www.scemd.org/CLOSINGS/"
+      "https://newsroom.xcelenergy.com/news/public-safety-power-shutoff-monday-in-boulder-northern-jefferson-counties-to-reduce-wildfire-risk",
+      "https://www.dcwater.com/about-dc-water/media/news/dc-water-lifts-precautionary-boil-water-advisory-affected-customers",
+      "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/tm2631884d1_8k.htm",
+      "https://bnsf.com/customer-notifications/industrial-products-network-update-for-friday-december-18-2026",
+      "https://alertsdetail.awapps.com/alert/149298",
+      "https://www.fox35orlando.com/news/boil-water-notice-issued-apopka-residents-here-affected-neighborhoods"
     ]
   },
   "latest_release": {
@@ -16124,10 +16121,10 @@
       "US26-0184": "December 18 orders establish modified court operations December 21–January 4.",
       "US26-0190": "Hospital December 19 email still unavailable; clinical/admin closures distinguished from full recovery.",
       "US26-0173": "December 17 district Wi-Fi restoration and December 18 credential reset.",
-      "US26-0103": "December 10 county confirms sewage releases stopped and cleaned; later sampling separately pending.",
+      "US26-0103": "Dec15 county sampling meets bacterial standards; no precise reopening date inferred.",
       "US26-0214": "December 14 operator confirms affected services restored after security work; unauthorized access confirmed.",
       "US26-0177": "December 18 water restrictions and boil-water advisory; repair target not recovery.",
-      "US26-0114": "December 16 CST district-attributed report: 75% device restoration subject to verification; onset basis still pending.",
+      "US26-0114": "Dec2 realized interruption retained; earlier Nov29 tips do not establish intrusion onset; Dec16 device recovery remains partial.",
       "US26-0104": "December 14 dated 242 MW generation versus 235 MW forecast demand, not current capacity.",
       "US26-0132": "NWS revised EF2 track length 6.16 miles.",
       "US26-0138": "December 4 downstream carrier routing correction restored calls; engineering cause unresolved.",
@@ -16135,7 +16132,10 @@
       "US26-0159": "Illinois childcare payments delayed; distinguish system restoration from cash receipt.",
       "US26-0166": "SEC filing confirms Principal Select Savings Plan blackout ended December 15.",
       "US26-0144": "December 7 crossing clearance; eight cars derailed, full track recovery separate.",
-      "US26-0174": "December 14 phone service restored; backup numbers remain."
+      "US26-0174": "December 14 phone service restored; backup numbers remain.",
+      "US26-0208": "WellSky Dec21 03:00 CST: Personal Care still testing; some functions will remain disabled at launch; Home Health and Hospice access restored Dec20, not full recovery.",
+      "US26-0204": "CSG Dec20 22:00 EST reports staged return; no customer-wide restoration established.",
+      "US26-0220": "Oregon and Washington combined regional storm, separate nonadditive time snapshots."
     },
     "readiness": "Hillsborough dengue emergency extended through Dec 23; nonadditive",
     "note": "Earlier public editions preserved; current review population is provisional."
