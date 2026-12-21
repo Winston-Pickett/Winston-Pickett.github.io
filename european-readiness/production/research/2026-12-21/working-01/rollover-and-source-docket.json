@@ -1,0 +1,106 @@
+{
+  "edition_date": "2026-12-21",
+  "window_start": "2026-10-23",
+  "window_end": "2026-12-21",
+  "stage": "working research; not accepted, frozen or release certified",
+  "observed_at": "2026-12-21T05:30:46.851Z",
+  "prior": {
+    "edition": "2026-12-20",
+    "register_path": "european-readiness/production/research/2026-12-20/r1/register.json.gz",
+    "register_sha256": "44ad627107a3fbedcf44caa1d444cca4f150249d4eceadea1460a538c3455fe7",
+    "snapshot_sha256": "9f88796a85bca8459fdaf69f66dc3f544d3657737c3cef21691d9da1dbb29024",
+    "identities": 580,
+    "counts": {
+      "Incident": 213,
+      "Readiness": 28,
+      "Strategic": 125
+    }
+  },
+  "rollover": {
+    "decoded_native_register": true,
+    "unique_ids": 580,
+    "age_off_ids": [
+      "DNK-MISSILES-20261022",
+      "EU-BLACKSEA-EP-20261022",
+      "DEU-ESPIONAGE-ARREST-20261022",
+      "RUS-PUTIN-TALKS-20261022"
+    ],
+    "working_counts_before_date_adjudication_and_new_records": {
+      "Incident": 213,
+      "Readiness": 28,
+      "Strategic": 121
+    },
+    "dated_total": 362,
+    "nonadditive": 218,
+    "reason": "Four strategic records dated October 22 fall outside the new inclusive window. Preserve identities and review continuing consequences separately."
+  },
+  "source_docket": [
+    {
+      "id": "UKR-SUMY-20261023",
+      "disposition": "material boundary-date review required before candidate acceptance; October 22–23 overnight episode, precise initiating time not established; do not reset date to reporting date or assert eligible onset without evidence",
+      "source": "https://www.pravda.com.ua/eng/news/2026/10/23/8059322/"
+    },
+    {
+      "id": "UKR-ZAPORIZHZHIA-POWER-20261220-PROPOSED",
+      "disposition": "candidate distinct dated electricity disruption; confirm onset and duplicate boundary against December 19 overnight event; no accepted identity yet",
+      "finding": "December 20 reporting attributes realized power disruption affecting over 40,000 consumers to damage in Zaporizhzhia; recovery underway, final restoration uncertain. Separate government-controlled city episode from December 18 occupied-area outage.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/12/20/8068583/",
+        "https://english.nv.ua/nation/russian-attack-leaves-part-of-zaporizhzhia-without-power-50669626.html"
+      ]
+    },
+    {
+      "id": "UKR-CRIMEA-BRIDGE-TRANSPORT-20261218",
+      "disposition": "material follow-up; compare December 20 attributed transport halt with existing episode; no automatic additional incident",
+      "source": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+    },
+    {
+      "id": "SRB-BARIC-INDUSTRIAL-20261212",
+      "disposition": "existing record only; intelligence attribution remains reported and contested; investigation incomplete",
+      "sources": [
+        "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/",
+        "https://abc17news.com/news/national-world/cnn-world/2026/12/20/serbia-seeks-international-help-investigating-factory-blast-amid-reports-of-russian-involvement/"
+      ]
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "disposition": "continue separate nonadditive impact, recheck live official status before closure; December 20 Lusa report 10 closed and two restricted, official listing confirms restrictions but thresholds differ; no new onset assumed",
+      "sources": [
+        "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx",
+        "https://www.nowcanal.pt/portugal/detalhe/dez-barras-encerradas-devido-a-agitacao-maritima-forte"
+      ]
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "disposition": "retain separate continuing impact; reopened operator page still describes closed customer-facing offices and significant IT disruption; no new onset",
+      "source": "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+    },
+    {
+      "id": "GBR-UKAEA-IT-20261210",
+      "disposition": "last documented restriction December 15, not newly confirmed as active today; seek later update before retain/remove decision",
+      "source": "https://www.ukaea.org/news/incident-update-15/"
+    },
+    {
+      "id": "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+      "disposition": "December 18 operator notice describes continuing freight delays and uncertain recovery; seek updated status before closing",
+      "source": "https://www.maersk.com/de-de/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december"
+    },
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "disposition": "older continuing repair program; September operator contract anticipates long restoration, seek current specific confinement status",
+      "source": "https://www.chnpp.gov.ua/en/infocenter/news/6630-chnpp-and-novarka-2-sign-contract-for-initial-engineering-work-to-restore-the-new-safe-confinement"
+    },
+    {
+      "id": "UKR-POWER-SCHEDULE-20261221",
+      "disposition": "watch/operational scheduling, not counted as a new realized incident",
+      "source": "https://www.ukrinform.ua/rubric-economy/4197291-grafiki-vidklucen-u-ponedilok-diatimut-u-bilsosti-oblastej.html"
+    },
+    {
+      "id": "NATO-POSTURE-20261220-WATCH",
+      "disposition": "attributed assessment, not independently verified new deployment; counterevidence: AP reports NATO official sees no sign of imminent attack",
+      "source": "https://apnews.com/article/5420cc0de7ed3d46e10c2e1cdbb03515"
+    }
+  ],
+  "coverage": "Initial targeted review only. All sector/country coverage, historical material exceptions, source dates, continuing-impact dispositions and actual accepted timestamps remain to be reconciled before cutoff.",
+  "next_action": "Apply versioned native-register delta; adjudicate boundary and duplicate candidates, then continue bounded source review. Do not treat preliminary counts as final or modify frozen pointer."
+}
