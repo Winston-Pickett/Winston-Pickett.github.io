@@ -1,0 +1,76 @@
+[
+  {
+    "id": "BPOST-LEAK-UNVERIFIED",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Exclude unverified leak volume/attribution from findings; document supported shipping disruption and explicitly state data exposure and financial impact remain unverified. No new count.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://www.bpost.be/en",
+      "https://bx1.be/categories/news/bpost-touche-par-une-cyberattaque-pas-encore-de-retour-a-la-normale/"
+    ]
+  },
+  {
+    "id": "ARGENTA-CARREFOUR-ONSET",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Keep both disclosures nonadditive; retain Argenta last documented website constraint; exclude inconsistent Carrefour date and claims of actual exfiltration.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://www.rd.nl/artikel/website-belgische-bank-argenta-offline-na-cyberaanval",
+      "https://support.carrefour.be/hc/nl/articles/54277313817233-IT-beveiligheidsincident"
+    ]
+  },
+  {
+    "id": "PORTUGAL-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "R2: supersede R1 with the pre-cutoff December 21 09:30 Lisbon Navy summary (36 open, 2 restricted, 9 closed; Leixões open). Retain nonadditive, no nationwide closure implication.",
+    "reviewer": "Europe editorial review, R2 correction",
+    "evidence": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+  },
+  {
+    "id": "UKAEA-CURRENT-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain historical record but omit from current continuing-impact display: latest located official update December 15 is insufficient to establish current persistence. Do not claim restoration.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://www.ukaea.org/news/incident-update-15/"
+  },
+  {
+    "id": "ROU-CREW-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Preserve earlier adjudication; no affirmative final crew outcome; contradictory evidence and uncertainty retained.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/"
+  },
+  {
+    "id": "MILITARY-POSTURE-CLAIMS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Exclude uncorroborated combat-ready deployment assertion. Distinguish attributed assessment, observed evidence and absence of independent verification. No new counted deployment.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic"
+  },
+  {
+    "id": "REALIZED-POWER-SCHEDULES",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Scheduled restrictions alone do not establish additional realized distinct occurrences; named confirmed disruptions retained.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "Local realized restrictions and restoration not comprehensive.",
+    "next_action": "Next edition targeted review, no duplicate counts."
+  },
+  {
+    "id": "SUPPLEMENTAL-LOCAL-SOURCES",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "No additional supported material occurrence established in final targeted review; no change to current supported decision layer.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "Comprehensive local and sector source collection incomplete; no zero-event inference.",
+    "next_action": "Next edition targeted collection and adjudication."
+  }
+]
