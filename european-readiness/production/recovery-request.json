@@ -1,6 +1,5 @@
 {
-  "kind": "recovery",
-  "edition_date": "2026-12-20",
-  "ready_sha256": "5d7a0c93eb41319660b3e8effcc38fa15057fc1e604796312e751a820a111dca",
-  "reason": "Late release of validated December 20 limited-collection review edition after recovery of the missing morning freeze."
+  "edition_date": "2026-12-21",
+  "kind": "correction",
+  "ready_sha256": "92b670c11ff75965ba1d4557b51b456cfc558100e253cdb501c447cb0cd30def"
 }

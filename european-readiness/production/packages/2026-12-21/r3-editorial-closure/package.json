@@ -1,0 +1,44 @@
+{
+  "edition_date": "2026-12-21",
+  "evidence_root": "european-readiness/production/packages/2026-12-21/r3-editorial-closure/evidence",
+  "gate_receipt": {
+    "bytes": 5779,
+    "path": "european-readiness/production/packages/2026-12-21/r3-editorial-closure/gate.json",
+    "sha256": "7b1d44f1663bf69bdd87a4019285e73d20062b75060c421bee79de800637857d"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "Europe, all 18 sectors and countries: Comprehensive country-by-sector coverage, including water, telecom, health, chemical, financial, manufacturing and local public-service operators outside the specifically documented records; no inference of zero incidents. Historical source links were not universally reopened. Reason: Bounded December 21 public-source collection and retained historical register. Prior source-review caveats retained; coverage cannot establish zero incidents.",
+      "Ukraine electricity and civilian continuity: All realized local outages and restoration beyond named records, including Zaporizhzhia, Odesa and other affected regions; no national outage estimate. Reason: Operator/authority reports and attributed coverage; scheduled restrictions are not new realized outages.",
+      "Black Sea shipping and airspace: Independent attribution, final crew status, final restoration and full shipping/aviation consequences. Reason: Contradictory reported crew outcomes; official response supports ongoing rescue but not final outcome; no additional duplicate counted.",
+      "Russia and NATO posture: Comprehensive independent armor (including T-90/T-90M), personnel, formation, infrastructure, sustainment and air/naval/missile/Belarusian evidence across northern, Baltic and Black Sea approaches. Reason: December 18 Estonian assessment and earlier official/attributed sources provide context, not independently verified comprehensive force readiness; no inference of absence.",
+      "Continuing impacts and recovery: Full restoration of Argenta information site, Maersk rail freight, RESE IT/customer service, and individual Portuguese entrances; completion of Chornobyl engineering restoration; UKAEA current restriction no longer supported and removed from current display. Reason: Use last documented dated evidence, current RESE and Portuguese notices, separate from dated counts; no new-onset inference.",
+      "Historical source review: BGR-GASHUSKY-SINK-20261117, BGR-CONTSHIP-JET-20261028, BGR-BETUL8-SINK-20261116, ROU-BGR-TUR-MIN-20261028, EST-AIR-ALERT-20261111, EST-AIR-ALERT-20261127, EUR-IISS-SABOTAGE-REPORT-20261126, EU-RUS-22SANCTIONS-PROPOSED-20261123, EU-PARLIAMENT-UKR-SPEECH-20261125, EU-UKR-TALKS-ANN-20261103, EU-NEGOTIATION-ASSESSMENT-20261109, EU-BLACKSEA-HUB-20261110, EU-CAN-SUMMIT-20261029-30, EUR-PORT-LABOR-20261030, DEU-BUDGET-VOTE-20261127, HUN-UKR-RAIL-SUSP-20261117, IRL-EUCO-20261113, IRL-EPC-20261112, LTU-KGD-PROTECTION-STATEMENT-20261106, LTU-UAS-ALERT-20261111, LTU-STARLINK-CASE-20261029, LTU-CORE26-ANN-20261106, NATO-BERLIN-NPA-20261123, NATO-ACT-RESILIENCE-20261127, POL-NOFLY-PROPOSAL-20261125, POL-AI-CONTRACT-20261127, NATO-POL-AWACS-20261123, POL-MNFU-EX-20261109, ROU-AIR-RADAR-20261027, SVK-MIG29-PROBE-20261030, SWE-DYNAMICMERLIN-20261109, CHE-NCSC-AI-ADVISORY-20261124, UKR-CRITICAL-INFRA-20261128, UKR-BUDGET-DRAFT-20261127, UKR-DIB-BOOKINGS-20261023, UKR-POW-EXCHANGE-20261023, UKR-OLESHKY-HUMANITARIAN-20261023, GBR-UFORCE-20261112, GBR-UKR-WIND-20261126 Reason: Retained previously documented record evidence, without asserting all historical links were reopened.",
+      "Cybersecurity, Belgium, Spain, Netherlands and cross-border providers: Exact onset and full realized financial impact for Argenta, Carrefour, GLS, Red.es, Rotterdam, SPF Finances and Yotpo; bpost intrusion date, scope of data exposure and restoration; Eurostar affected population. Reason: Operational disruptions distinguished from disclosure, containment and unverified leak assertions. No evidence establishing a coordinated campaign.",
+      "Spain, Germany, Belgium and European logistics: Full port cargo and infrastructure recovery at Gijon, financial loss and insurance outcomes, Potsdam repair completion and actual delivery disruption, bpost shipping-label restoration. Reason: Operator/municipal reports and named-source coverage support specific effects; do not extrapolate to national capacity or final losses."
+    ],
+    "publication_type": "correction",
+    "recovery_disclosure": "Editorial closure correction prepared after the 10:00 a.m. Eastern delivery deadline; original 04:38:54 a.m. Eastern research cutoff and all counts retained. No new occurrence or expanded collection. Earlier R2 preserved.",
+    "rendering_environment": "Word-derived PDF, LibreOffice headless; exact source document and per-page text verified.",
+    "research_cutoff": "2026-12-21T09:38:54.253502+00:00",
+    "summary": "Holiday logistics disruption and third-party cyber exposure; Spanish port damage and Ukrainian electricity continuity. Limited-collection correction retains the original morning research cutoff.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2159723,
+    "path": "european-readiness/production/packages/2026-12-21/r3-editorial-closure/payload.pdf",
+    "sha256": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 12622,
+    "path": "european-readiness/production/packages/2026-12-21/r3-editorial-closure/qa.json",
+    "sha256": "a6f3c21a523a5a49f7e97bfe708209cd760833e658b88b6f55026c9cfa575db5"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 23198,
+    "path": "european-readiness/production/research/2026-12-21/r3-editorial-closure/snapshot.json",
+    "sha256": "1b9f6132fb3375f99e41dbbeacde0d91f7ea6a1ec85b109ffe375efd4e440319"
+  }
+}

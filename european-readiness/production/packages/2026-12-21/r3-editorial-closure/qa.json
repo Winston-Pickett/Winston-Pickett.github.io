@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-21",
+  "snapshot_sha256": "1b9f6132fb3375f99e41dbbeacde0d91f7ea6a1ec85b109ffe375efd4e440319",
+  "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+  "artifacts": {
+    "master_docx": {
+      "path": "master.docx",
+      "sha256": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+      "bytes": 3655522
+    },
+    "pdf": {
+      "path": "master.pdf",
+      "sha256": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+      "bytes": 2159723
+    },
+    "abbreviated_docx": {
+      "path": "short.docx",
+      "sha256": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+      "bytes": 3584411
+    },
+    "abbreviated_pdf": {
+      "path": "short.pdf",
+      "sha256": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73",
+      "bytes": 988892
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Resolved the two R3 editorial blockers through exact-source rechecks and corrected public wording. Other earlier exception dispositions retained; historical links not universally reopened. No fresh occurrence, inferred attribution, or count change.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "06a8741d9e97eaeb6562b65724e367e83359daf0b08886b54e6bcfe135f9154b",
+        "bytes": 4925
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Snapshot validation and full Word handoff rechecked all 369 dated IDs in separate appendices; all 595 identities retained and 226 nonadditive.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "6929deb1f362f6c711df9b41e93bc9bf4d07a41a89422bec1c186df20f6be714",
+        "bytes": 1290
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Cover, original cutoff, public-source disclaimer, threat and sector matrices, trend with collection caveat, geographic references, business risk, executive decisions, timely source-linked intelligence, posture, all nine dashboard indicators, recovery and watch, correction disclosure, five continuing impacts and separate register appendices plus methods present.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "254cf86d4c651e5af094a8ade1cbf95fbd5cca900da78af05d2baee84a33ce70",
+        "bytes": 1277
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Exact archived R3 Word hashes reproduced; current Word-derived PDF page text hashes match the earlier R3 review on every page, and pagination, link targets, footers, geography and register scope match.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "500eabb77670d0392388fb17fbc50f6d6819bfc251a7f9902c6a1285a6186637",
+        "bytes": 2744
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Prior documented individual readable-size review of all R3 pages: changed pages checked individually and others pixel-matched to individually reviewed R2. Exact R3 Word bytes were recovered. Current rerender has different PDF file digest, all page text SHA-256s match, all-page layout montages reviewed, and changed and key pages reviewed at readable size. No visible clipping or unintended overlaps observed; automated text bounds and continuous footer checks passed. No claim of current pixel-hash equivalence.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "1e3235c928e9a1113fc1f5828a8d6df223d22c8ff74ead8cc0f4231ffc47d4fa",
+        "bytes": 4861
+      },
+      "pdf_page_count": 84,
+      "abbreviated_page_count": 19,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Exact map asset retained from previously inspected edition; current page 5 reviewed, numbered broad country references and source dispositions retained, not incident footprints.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "4a201016737ddfa59c1f97724f5ce1248e62d63b86fb22f874f89ecdd9d81d70",
+        "bytes": 3064
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "All document hyperlink targets and occurrences retained in PDF; internal navigation destinations and 84/19 continuous page numbers verified. Source URLs are not all independently live-reopened; dynamic/historical limitations disclosed. Private short reader links intentionally pending until live publication.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "b96b4efc0faf632351eaacf2519caa6492d561c8925637cf31c2fb5c30216fd9",
+        "bytes": 2851
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Exact archived Word files and fresh independently parseable Word-derived PDFs checked against SHA-256, byte size, current page count and empty PDF author metadata.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "1bf04885c84a382fe8e83ae011ebbac161a0a42dbf30900beaedc0f9cc5701c2",
+        "bytes": 2706
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "Europe Readiness editorial and production recovery review",
+      "completed_at": "2026-12-21T21:28:20.478332+00:00",
+      "finding": "Native abbreviated Word matrices match frozen register counts; shared text and sections retained, full register entries intentionally summarized as appendix pointers. The LinkedIn derivative is held pending verified dated URL.",
+      "artifact_sha256": {
+        "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+        "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+        "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+        "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+      },
+      "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "bfed743f74eb513ec82b37d0533b222f7d936389512f8d09da501ba46d6f62b8",
+        "bytes": 1298
+      }
+    }
+  }
+}

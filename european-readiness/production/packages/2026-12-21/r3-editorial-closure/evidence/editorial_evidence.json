@@ -1,0 +1,70 @@
+{
+  "edition_date": "2026-12-21",
+  "snapshot_sha256": "1b9f6132fb3375f99e41dbbeacde0d91f7ea6a1ec85b109ffe375efd4e440319",
+  "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+  "artifact_sha256": {
+    "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+    "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+    "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+    "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+  },
+  "reviewed_at": "2026-12-21T21:28:20.478332+00:00",
+  "finding": "Resolved the two R3 editorial blockers through exact-source rechecks and corrected public wording. Other earlier exception dispositions retained; historical links not universally reopened. No fresh occurrence, inferred attribution, or count change.",
+  "observations": {
+    "resolved_rechecks": [
+      {
+        "id": "UKR-ZAPORIZHZHIA-POWER-20261220",
+        "finding": "Current source review supports treating the December 20 city outage and December 18 Russian-occupied southern regional outage as distinct: Ukrainian-authority reporting describes city supply disruption following the December 19–20 incident, while Reuters December 18 syndication describes Russian-controlled areas and a different outside-area interruption. Exact initiating time remains uncertain within the two-day interval. Retain one dated city incident and no change to count; close the internal wording in a versioned correction, preserving caveats.",
+        "sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/20/8068583/",
+          "https://english.nv.ua/nation/russian-attack-leaves-part-of-zaporizhzhia-without-power-50669626.html",
+          "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-officials-say"
+        ],
+        "existing_defect": "\"assess any overlapping city reports before closure\" remains in detail and register appendix.",
+        "disposition": "No count change recommended, final editorial closure text not applied."
+      },
+      {
+        "id": "BEL-SPF-FINANCES-DATA-DISCLOSURE-20261218",
+        "finding": "December 18 Anadolu reporting and reproduced tax authority notice establish recent data extraction and notification, not exact onset or linkage to October incident. Keep nonadditive, no inferred outage or fraud. Direct official December source not located in this bounded check; same-origin reproduced statement is not independent corroboration.",
+        "sources": [
+          "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125",
+          "https://blog.oeccbb.be/fr/article/cyberattaque-spf-finances/33324"
+        ],
+        "existing_defect": "\"check relationship and official direct December source before closure\" remains in article.",
+        "disposition": "Preserve uncertainty as final published caveat rather than internal closure instruction; no count change recommended."
+      }
+    ],
+    "prior_source_review_count": 151,
+    "current_rechecks": [
+      {
+        "source": "https://www.bpost.be/en",
+        "finding": "Operator confirms shipping features unavailable and accepted mail unaffected."
+      },
+      {
+        "source": "https://drupal.gijon.es/es/pemugi-incendio-el-musel",
+        "finding": "Municipal stand-down confirmed; no full port recovery inferred."
+      },
+      {
+        "source": "https://www1.deutschebahn.com/de/presse/Newsblog-12829716",
+        "finding": "Operator confirms repair and diversions; local line retained."
+      },
+      {
+        "source": "https://press.eurostar.com/information-on-data-security-incident/?country=UK&lang=eng",
+        "finding": "December 17 supplier incident and excluded payment/passport/password compromise confirmed. Primary press item dated December 19; report describes statement reported by Reuters on December 20, not necessarily first disclosure."
+      },
+      {
+        "source": "https://www.rese.fr/actualites/cyberattaque",
+        "finding": "Utility confirms continuing water and sanitation service and IT restoration."
+      },
+      {
+        "source": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx",
+        "finding": "Dynamic later summary differs; preserve time-stamped pre-cutoff 09:30 Lisbon snapshot as historical, not current live status."
+      },
+      {
+        "source": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic",
+        "finding": "Attributed intelligence assessment retained, without inferring readiness or attack risk."
+      }
+    ],
+    "limitations": "Review is limited to original cutoff evidence; source review and collection disclosures retained."
+  }
+}

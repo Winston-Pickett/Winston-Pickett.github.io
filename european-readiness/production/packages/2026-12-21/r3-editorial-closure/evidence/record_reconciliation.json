@@ -1,0 +1,32 @@
+{
+  "edition_date": "2026-12-21",
+  "snapshot_sha256": "1b9f6132fb3375f99e41dbbeacde0d91f7ea6a1ec85b109ffe375efd4e440319",
+  "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+  "artifact_sha256": {
+    "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+    "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+    "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+    "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+  },
+  "reviewed_at": "2026-12-21T21:28:20.478332+00:00",
+  "finding": "Snapshot validation and full Word handoff rechecked all 369 dated IDs in separate appendices; all 595 identities retained and 226 nonadditive.",
+  "observations": {
+    "validation": {
+      "integrity_passed": true,
+      "errors": [],
+      "collection_mode": "limited-collection",
+      "release_status": "not_evaluated"
+    },
+    "counts": {
+      "Incident": 219,
+      "Readiness": 28,
+      "Strategic": 122
+    },
+    "historical_identities": 595,
+    "nonadditive": 226,
+    "window_start": "2026-10-23",
+    "window_end": "2026-12-21",
+    "matrices_checked_in_word": true,
+    "pdf_dated_register_scope_checked": true
+  }
+}

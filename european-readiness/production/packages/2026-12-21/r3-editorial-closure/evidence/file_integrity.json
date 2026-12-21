@@ -1,0 +1,74 @@
+{
+  "edition_date": "2026-12-21",
+  "snapshot_sha256": "1b9f6132fb3375f99e41dbbeacde0d91f7ea6a1ec85b109ffe375efd4e440319",
+  "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+  "artifact_sha256": {
+    "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+    "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+    "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+    "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+  },
+  "reviewed_at": "2026-12-21T21:28:20.478332+00:00",
+  "finding": "Exact archived Word files and fresh independently parseable Word-derived PDFs checked against SHA-256, byte size, current page count and empty PDF author metadata.",
+  "observations": {
+    "master": {
+      "pages": 84,
+      "same_prior_page_text_sha256": 84,
+      "prior_word_sha256": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+      "prior_pdf_sha256": "eae7e5a50d01e8f9e74d4bf6922cb63ad560aed37fc5c4b59e97b3ee1b20723d",
+      "current_pdf_sha256": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+      "word_uri_targets": 587,
+      "pdf_uri_targets": 587,
+      "missing_or_reduced_targets": 0,
+      "internal_destinations": [
+        5,
+        7,
+        11,
+        16,
+        58,
+        63,
+        84
+      ],
+      "continuous_footers": 84,
+      "out_of_bounds_text_blocks": 0,
+      "map_sha256": "46b5bdd6d346b8e0bbc8e079d35b5d0ff8e9363c1af0d7e332c9c2ee339d26e0",
+      "metadata_author": "empty",
+      "prior_full_visual_review_page_count": 84,
+      "prior_individually_reviewed_changed_pages": [
+        1,
+        8,
+        9,
+        16
+      ]
+    },
+    "short": {
+      "pages": 19,
+      "same_prior_page_text_sha256": 19,
+      "prior_word_sha256": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+      "prior_pdf_sha256": "c79fb36fb5aff8b832b71a35d180cc5c6001cd01f155bbce8b6ca5ea16e9d55b",
+      "current_pdf_sha256": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73",
+      "word_uri_targets": 102,
+      "pdf_uri_targets": 102,
+      "missing_or_reduced_targets": 0,
+      "internal_destinations": [
+        5,
+        7,
+        11,
+        16,
+        17,
+        18,
+        19
+      ],
+      "continuous_footers": 19,
+      "out_of_bounds_text_blocks": 0,
+      "map_sha256": "46b5bdd6d346b8e0bbc8e079d35b5d0ff8e9363c1af0d7e332c9c2ee339d26e0",
+      "metadata_author": "empty",
+      "prior_full_visual_review_page_count": 19,
+      "prior_individually_reviewed_changed_pages": [
+        1,
+        8,
+        9
+      ]
+    }
+  }
+}

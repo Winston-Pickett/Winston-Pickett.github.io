@@ -1,0 +1,64 @@
+{
+  "edition_date": "2026-12-21",
+  "snapshot_sha256": "1b9f6132fb3375f99e41dbbeacde0d91f7ea6a1ec85b109ffe375efd4e440319",
+  "dataset_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+  "artifact_sha256": {
+    "master_docx": "719ebb728d303fbee62266b83c8e7b37106c7656348adbdea56c24151b1bc6f6",
+    "pdf": "b26508d6b3464d4da1060face98f03c19cccac46722a506672f1ccbb5cad5368",
+    "abbreviated_docx": "bd37e05e4c21d323432e8bdef547fabd29777202cb5407caeabb2a0cbe49448b",
+    "abbreviated_pdf": "bcc2a6ad7a7c9a2f711eefb08a9184f98fd5a9217e848ca4d172e6e2e0d58a73"
+  },
+  "reviewed_at": "2026-12-21T21:28:20.478332+00:00",
+  "finding": "Exact map asset retained from previously inspected edition; current page 5 reviewed, numbered broad country references and source dispositions retained, not incident footprints.",
+  "observations": {
+    "sha256": "46b5bdd6d346b8e0bbc8e079d35b5d0ff8e9363c1af0d7e332c9c2ee339d26e0",
+    "record_checks": [
+      {
+        "id": "GBR-SANDWELL-DUDLEY-RAIL-20261219",
+        "number": 1,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "FRA-TRESOR-CYBER-20261210",
+        "number": 2,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "IRL-ROSSLARE-PEMBROKE-WEATHER-20261219",
+        "number": 3,
+        "source_disposition": "Prior dated operator evidence retained; dynamic page no longer displays December 19"
+      },
+      {
+        "id": "DEU-BERLIN-SBAHN-FIRE-20261218",
+        "number": 4,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+        "number": 5,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "UKR-ODESA-KYIVSKYI-POWER-20261218",
+        "number": 6,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "ROU-GMA-SULTAN-20261218",
+        "number": 7,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "POL-ORLEN-CYBER-20261217",
+        "number": 8,
+        "source_disposition": "Core geography and class supported in reopened source"
+      },
+      {
+        "id": "BGR-SOFIA-AIRPORT-DEICING-20261219",
+        "number": 9,
+        "source_disposition": "Official transport ministry confirms; secondary BTA not reopened"
+      }
+    ],
+    "finding": "Individually inspected embedded geographic map and rendered page 5. Natural Earth 1:110m attribution, NATO membership baseline December 17, scale, legible borders and labels, maritime labels, red numbered broad incident references (not precise footprints), neutral Crimea hatch. All nine dated incident IDs, locations, classes and source links reconcile to R2 and exact previous source audit. Irish Ferries dynamic notice uses retained prior documented evidence, not a new verification."
+  }
+}
