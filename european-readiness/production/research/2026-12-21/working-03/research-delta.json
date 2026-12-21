@@ -1,0 +1,85 @@
+{
+  "edition_date": "2026-12-21",
+  "revision": "working-03",
+  "status": "Provisional working research, not accepted, frozen, or release approved",
+  "reviewed_at": "2026-12-21T06:42:12.819239+00:00",
+  "window_start": "2026-10-23",
+  "window_end": "2026-12-21",
+  "baseline_working02_sha256": "8284ef940f47c63237d29cf3aec76a4a4112ad1002aa269dba7bc6ed8fa89890",
+  "working_register_sha256": "de909b8ff05873fa791e3ca4f78d850d4dd4d9bf24098ba262c31bd89fecf267",
+  "structural_audit_sha256": "540ed75c0731c796163aa6451616aad46c330a92ca9bfbc75712555dfc98b0e5",
+  "counts": {
+    "Incident": 215,
+    "Readiness": 28,
+    "Strategic": 122,
+    "dated_total": 365,
+    "nonadditive": 219,
+    "historical_identities": 584,
+    "continuing_impacts": 5
+  },
+  "new_records": [
+    {
+      "id": "EUR-EUROSTAR-SUPPLIER-DATA-20261217",
+      "date": "2026-12-17",
+      "register": "Incident",
+      "finding": "Operator confirmed supplier-application security incident, disclosed December 20; affected customers notified; payment, passport and password information not compromised. Scope and mechanism unknown; no rail outage inferred.",
+      "severity": "NR",
+      "source": "https://www.reuters.com/technology/eurostar-reports-data-security-incident-involving-supplier-app-2026-12-20/"
+    },
+    {
+      "id": "UKR-CRIMEA-KERCH-RAIL-20261220",
+      "date": "2026-12-20",
+      "register": "Incident",
+      "finding": "Fresh rail suspension reported December 20 after overnight event; Russian transport ministry confirms safety inspection and repairs. Broader transport closure claim attributed, restoration unknown. Separate from November events.",
+      "sources": [
+        "https://www.pravda.com.ua/eng/news/2026/12/20/8068635/",
+        "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/"
+      ]
+    },
+    {
+      "id": "EST-EDF-BALTIC-POSTURE-ASSESSMENT-20261218",
+      "date": "2026-12-18",
+      "register": "Strategic",
+      "finding": "Named Estonian intelligence chief assessed reported activity as broadly consistent with previous patterns; not independent verification of actual combat-ready posture.",
+      "source": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic"
+    }
+  ],
+  "continuing_impact_updates": [
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "finding": "Portuguese Navy December 20 12:36 local summary: 35 open, two restricted, ten closed; Lisbon and Sines open, Leixões restriction for vessels under 35 metres. Unknown onset; not counted.",
+      "source": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "finding": "Live operator advisory describes ongoing customer-facing office closure and maintained water and wastewater operations; detection date not onset.",
+      "source": "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+    },
+    {
+      "id": "GBR-UKAEA-IT-20261210",
+      "finding": "December 15 notice reopened; last documented constraint, current restoration unconfirmed.",
+      "source": "https://www.ukaea.org/news/incident-update-15/"
+    },
+    {
+      "id": "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+      "finding": "December 18 Maersk notice reopened; current restoration unconfirmed.",
+      "source": "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december"
+    },
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "finding": "EBRD long-horizon repair program remains documented.",
+      "source": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    }
+  ],
+  "duplicate_dispositions": [
+    "FIN-SUPO-MESSAGING-ASSESSMENT-20261217: preserve existing strategic record; no new dated attempted incident established.",
+    "EU-EESC-RESILIENCE-OPINION-20261216: official adoption date confirmed; later press release not a new event.",
+    "DNK-FE-THREAT-ASSESSMENT-20261216: original assessment reopened, later English release not a new event."
+  ],
+  "limitations": [
+    "Independent local structural reconciliation, not checkpoint.py certification.",
+    "Comprehensive historical evidence and all-country/sector coverage incomplete; current restoration of UKAEA and German/Austrian rail not confirmed.",
+    "No newly verified material change in combat-ready forward armor deployment established by this limited collection; no absence inference."
+  ],
+  "next": "Complete bounded research, material adjudication and versioned accepted candidate before document production."
+}
