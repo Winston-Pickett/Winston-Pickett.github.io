@@ -1,0 +1,39 @@
+{
+  "edition_date": "2026-12-21",
+  "revision": "working-05",
+  "reviewed_at": "2026-12-21T07:33:23.287881+00:00",
+  "status": "provisional; not accepted, frozen or release certified",
+  "register_sha256": "d2db901312db5d26bca0076b3c334690c54e19cbd516456475b21a95610e6250",
+  "prior_register_sha256": "503f27c415e5ec55bab24b9980ceae8aab578e7f73ce12be2afac1633921da30",
+  "counts": {
+    "Incident": 217,
+    "Readiness": 28,
+    "Strategic": 122,
+    "total_dated": 367,
+    "historical": 588,
+    "nonadditive": 221,
+    "continuing_impacts_provisional": 4
+  },
+  "changes": [
+    {
+      "id": "ESP-GIJON-PORT-DIANE-20261220",
+      "disposition": "retain one dated occurrence; update recovery evidence",
+      "finding": "Municipal emergency plan fully deactivated at 17:40 local December 20; municipal services returned to normal. This does not establish complete port infrastructure or cargo recovery.",
+      "source": "https://drupal.gijon.es/es/pemugi-incendio-el-musel"
+    },
+    {
+      "id": "GBR-UKAEA-IT-20261210",
+      "disposition": "remove from current continuing impacts; retain historical identity",
+      "finding": "Latest operator notice located is dated December 15; current persistence not verified. Do not infer restoration.",
+      "sources": [
+        "https://www.ukaea.org/news/incident-update-15/",
+        "https://www.ukaea.org/news/"
+      ]
+    }
+  ],
+  "strategic_context": {
+    "source": "https://apnews.com/article/5420cc0de7ed3d46e10c2e1cdbb03515",
+    "finding": "December 20 year-end reporting attributes to a NATO official no signs of imminent attack; concern about hybrid pressure remains. Context only; not a verified new deployment or dated official action."
+  },
+  "remaining": "Argenta, Carrefour, tax authority onset and coverage review; limited-collection candidate acceptance and executable validation outstanding."
+}
