@@ -1,0 +1,94 @@
+{
+  "edition_date": "2026-12-22",
+  "revision": "working-03",
+  "status": "provisional_not_accepted_or_release_approved",
+  "research_checkpoint_eastern": "2026-12-22T02:31:28.172924-05:00",
+  "window_start": "2026-10-24",
+  "window_end": "2026-12-22",
+  "counts": {
+    "Incident": 224,
+    "Readiness": 28,
+    "Strategic": 121,
+    "dated_total": 373,
+    "continuing_impacts": 3,
+    "historical_identities": 604
+  },
+  "working_register_sha256": "d00ef9a9f227584d9f0507edc01a7189665f34a2fce45ca4b64f82ab8b30d4df",
+  "previous_working_sha256": "ee4d8cba11069cd0c10bd4ab2d18bbc0cfa8557538e62f1c319ad6045d730a71",
+  "changes": [
+    {
+      "id": "POL-PSE-WEBSITE-CYBER-20261221",
+      "occurrence": "2026-12-21",
+      "disposition": "One provisional IT/data incident; operator confirms website cyberattack; power grid and market systems reported unaffected. Public homepage retrievable, not complete restoration proof.",
+      "sources": [
+        "https://www.gramwzielone.pl/trendy/20391800/pse-cyberatak-awaria-strony-potwierdzenie",
+        "https://www.polskieradio.pl/395/7784/artykul/3766073%2Cpolish-power-grid-operator-pse-hit-by-cyberattack-power-system-unaffected",
+        "https://www.pse.pl/web/home"
+      ]
+    },
+    {
+      "id": "GBR-NUNEATON-RAIL-20261221",
+      "occurrence": "2026-12-21",
+      "disposition": "Distinct resolved rail incident; operator reports attempted cable theft, not proven sabotage or state attribution. Conservative D2 pending cause classification.",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/nuneaton-20261221/"
+      ]
+    },
+    {
+      "id": "GBR-CREWE-RAIL-20261221",
+      "occurrence": "2026-12-21",
+      "disposition": "Distinct multi-operator rail interruption due to points failure; resolved.",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/crewe-20261221/"
+      ]
+    },
+    {
+      "id": "GBR-LIVERPOOL-LIME-STREET-RAIL-20261221",
+      "occurrence": "2026-12-21",
+      "disposition": "Distinct multi-operator interruption following emergency response; resolved; initiating cause unknown.",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/liverpool-lime-street-20261221/"
+      ]
+    },
+    {
+      "id": "LVA-SAB-THREAT-ASSESSMENT-20261216",
+      "occurrence": "2026-12-16",
+      "disposition": "One strategic assessment, dated to contemporaneous Reuters and Latvian public-media reports, not later indexing. Forecast heightened hybrid activity and low conventional attack likelihood; no new incident or deployment.",
+      "sources": [
+        "https://sab.gov.lv/en/news/assessment-and-forecast-of-the-security-situation-december-2026/",
+        "https://www.reuters.com/world/latvian-security-service-sees-more-larger-russian-hybrid-attacks-2027-2026-12-16/",
+        "https://www.lsm.lv/raksts/zinas/latvija/16.12.2026-satversmes-aizsardzibas-biroja-direktors-krievijas-sabotazu-un-provokaciju-skaits-un-merogs-turpinas-pieaugt.a676407/"
+      ]
+    },
+    {
+      "id": "POL-STATE-CYBER-GUIDANCE-20261221",
+      "occurrence": "2026-12-21",
+      "disposition": "Distinct strategic guidance announcement of 19 recommendations; not verified implementation or actual additional spending.",
+      "sources": [
+        "https://www.gov.pl/web/aktywa-panstwowe/wzmacniamy-cyberobrone-map-sluzby-i-strategiczne-spolki-lacza-sily",
+        "https://www.reuters.com/technology/poland-tells-state-firms-boost-cybersecurity-spending-amid-growing-threats-2026-12-21/"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "source": "https://www.nationalrail.co.uk/disruptions/holyhead-20261221/",
+      "finding": "Reopened notice confirms same-day restoration; limited disruption, no substantiated sustained ferry/freight effects."
+    },
+    {
+      "source": "https://www.reuters.com/business/aerospace-defense/poland-works-secure-natos-border-with-russian-exclave-2026-12-21/",
+      "finding": "Ongoing defensive preparations; no separately established implementation milestone."
+    },
+    {
+      "source": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/",
+      "finding": "Attributed recent defensive support; exact delivery date and operational readiness not established."
+    }
+  ],
+  "checks": {
+    "duplicate_ids": 0,
+    "lost_working_ids": 0,
+    "out_of_window_counted": 0,
+    "continuing_overlap": 0
+  },
+  "coverage": "Bounded targeted collection; full country-by-sector and independent military posture verification remain incomplete. No comprehensive certification."
+}
