@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T00:48:08-05:00",
+  "updated_at": "2026-12-22T01:43:33-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -13614,6 +13614,48 @@
       "first_discovery_date": "2026-12-22",
       "first_discovery_time": null,
       "last_review": "2026-12-22T00:48:08-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261221-PR-GAS-RECHECK",
+      "event_name": "Puerto Rico natural gas supply interruption and diesel substitution",
+      "event_date_local": "Original U.S. onset unresolved; secondary reporting places diesel substitution at Oct 31",
+      "location": "Puerto Rico",
+      "sector": "Energy, electricity & fuel",
+      "status": "needs_recheck",
+      "first_public_source": "https://www.noticel.com/noticias/gobierno/20261221/gobernadora-revela-supuesto-interes-de-new-fortress-en-reunirse/",
+      "source_date": "2026-12-21",
+      "occurrence": "Governor attributes material diesel costs to supply constraints; chronology and primary operator evidence pending",
+      "root_cause": "unresolved exact supply and contract chronology",
+      "malicious_evidence": "none established",
+      "foreign_warfare_attribution": "none established",
+      "decision": "Cross-edition duplicate and date-basis review; corroborate fuel supply and actual business impact. Do not label Dec21 reporting as new onset.",
+      "last_review": "2026-12-22T01:43:33-05:00",
+      "additional_sources": [
+        {
+          "url": "https://www.elnuevodia.com/english/news/story/delay-in-mexico-new-fortress-energy-reports-that-repairs-to-the-gas-distribution-plant-will-take-longer/",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://www.elnuevodia.com/english/news/story/negotiations-between-crowley-and-new-fortress-energy-to-secure-a-natural-gas-supply-have-collapsed/",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "candidate_id": "US-CAND-20261221-GA-KRATON",
+      "event_name": "Savannah Kraton industrial equipment fire",
+      "event_date_local": "2026-12-20 to 21",
+      "location": "Savannah, GA",
+      "sector": "Manufacturing & industrial",
+      "status": "watch_only",
+      "first_public_source": "https://www.wtoc.com/2026/12/21/savannah-fire-responds-structure-fire-kraton-industrial-plant/",
+      "source_date": "2026-12-21",
+      "occurrence": "Fire department reported localized equipment fire extinguished",
+      "root_cause": "equipment fault per fire department reporting",
+      "malicious_evidence": "none reported",
+      "foreign_warfare_attribution": "none established",
+      "decision": "Do not add: no demonstrated material production or service interruption. Recheck only if new impact evidence.",
+      "last_review": "2026-12-22T01:43:33-05:00"
     }
   ],
   "scan_log": [
@@ -16704,6 +16746,20 @@
       "US26-0021"
     ],
     "coverage": "NC",
-    "note": "Opening rollover only. Prior review edition not full certification. Two older impacts rechecked. Regional, historical, operator-history, map and document checks incomplete. No December 22 new onset independently established in limited opening review."
+    "note": "Opening rollover only. Prior review edition not full certification. Two older impacts rechecked. Regional, historical, operator-history, map and document checks incomplete. No December 22 new onset independently established in limited opening review.",
+    "r1": {
+      "review_time": "2026-12-22T01:43:33-05:00",
+      "coverage": "NC",
+      "incident_count": 172,
+      "changes_by_stable_id": {
+        "US26-0221": "Orange County Fire Rescue reports no effect on its EMS patient care; network clinical scope remains unresolved.",
+        "US26-0156": "Dec21 CTDOL says Dec11–13 claim payments sent; receipt not verified; Dec22 reopening remains target.",
+        "US26-0034": "Hospital confirms ambulance diversion ended Dec18; remaining outpatient limitations.",
+        "US26-0192": "Operator ignition cause unresolved; trade reporting indicates production interruption without restart date.",
+        "US26-0218": "Airport statement confirms lingering passenger and schedule effects.",
+        "US26-0220": "Additional earlier regional outage snapshot not additive."
+      },
+      "note": "Two additional candidates screened; no additive count change; collection open."
+    }
   }
 }
