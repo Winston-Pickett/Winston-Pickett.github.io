@@ -13608,17 +13608,18 @@
       "status": "qualified_unpublished",
       "first_public_source": "https://www.cpr.org/2026/12/21/xcel-power-shut-off-high-wildfire-risk-boulder-jefferson-county/",
       "source_urls": [
+        "https://newsroom.xcelenergy.com/news/power-restored-to-customers-affected-by-public-safety-power-shutoff-in-boulder-and-jefferson-counties",
         "https://www.cpr.org/2026/12/21/xcel-power-shut-off-high-wildfire-risk-boulder-jefferson-county/",
         "https://newsroom.xcelenergy.com/news/xcel-energy-prepares-for-extreme-fire-weather-conditions-possible-public-safety-power-shutoff-in-colorado",
         "https://www.cbsnews.com/colorado/news/american-red-cross-colorado-resource-center-power-shutoffs/"
       ],
-      "occurrence": "Actual de-energization reported Dec21; 2,600 outage snapshot versus 11,800 potential exposure. No verified full restoration.",
+      "occurrence": "Xcel Energy reported full restoration at about 5:30 p.m. local time on December 21 to approximately 2,500 customers. The earlier 2,600 figure was a preliminary snapshot. Approximately 11,800 customers had been in the plan.",
       "root_cause": "Protective utility action in response to severe fire weather.",
       "foreign_warfare_attribution": "Not established",
       "decision": "Include realized interruption once, distinct from linked nonadditive preparedness record.",
       "first_discovery_date": "2026-12-22",
       "first_discovery_time": null,
-      "last_review": "2026-12-22T00:48:08-05:00"
+      "last_review": "2026-12-22T04:03:00-05:00"
     },
     {
       "candidate_id": "US-CAND-20261221-PR-GAS-RECHECK",
@@ -16878,6 +16879,12 @@
     "latest_review": "R3 working review, 175 provisional = 173 in window + 2 earlier continuing impacts",
     "new_historical_addition": "US26-0225",
     "related_update": "US26-0220 Pacific Power operator report and T-Mobile weather-dependent communications disruption are nonadditive within existing storm episode.",
-    "collection": "Partial; no full national clearance."
+    "collection": "Partial; no full national clearance.",
+    "correction_0222": {
+      "as_of": "2026-12-22T04:03:00-05:00",
+      "source": "https://newsroom.xcelenergy.com/news/power-restored-to-customers-affected-by-public-safety-power-shutoff-in-boulder-and-jefferson-counties",
+      "result": "Xcel Energy reported full restoration at about 5:30 p.m. local time on December 21 to approximately 2,500 customers. The earlier 2,600 figure was a preliminary snapshot. Approximately 11,800 customers had been in the plan.",
+      "impact": "One historical D1 / S3 interruption, no additive change. Collection open."
+    }
   }
 }
