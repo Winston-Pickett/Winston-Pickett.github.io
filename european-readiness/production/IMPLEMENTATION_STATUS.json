@@ -130,6 +130,15 @@
         "linkedin_word": false,
         "linkedin_blurb": false
       }
+    },
+    "2026-12-22": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-22/monitor-deadline-observation.json",
+      "primary_blocker": "COUNTRYFIX six mandatory release controls not passed; no current approved package",
+      "secondary_blocker": "No final private Word and blurb; frozen pointer not found; ready pointer December 21",
+      "last_verified_public_edition": "2026-12-21",
+      "final_outcomes_verified": 0
     }
   },
   "latest_public_release_evidence": {
