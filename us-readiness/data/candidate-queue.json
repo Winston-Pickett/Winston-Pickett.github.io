@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T02:45:41-05:00",
+  "updated_at": "2026-12-22T03:49:42-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -13720,6 +13720,31 @@
       "first_public_source": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261221-Cyber-Alert-APIs",
       "decision": "Nonadditive readiness advisory, not an incident.",
       "last_review": "2026-12-22T02:45:41-05:00"
+    },
+    {
+      "candidate_id": "US-CAND-20261220-WI-TMOBILE",
+      "proposed_incident_id": "US26-0225",
+      "event_name": "Milwaukee-area T-Mobile voice and data service interruption",
+      "event_date_local": "2026-12-20",
+      "location": "Milwaukee area, Wisconsin",
+      "region": "Midwest",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "classification": "D2",
+      "severity": "S3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://wtmj.com/news/2026/12/20/t-mobile-service-outage-affecting-milwaukee-area-customers/",
+      "source_date": "2026-12-20",
+      "occurrence": "Carrier-attributed reporting confirms voice and data disruption caused by third-party fiber damage. December 21 carrier statement to TMJ4 confirms restoration; exact affected population and restoration time unavailable.",
+      "root_cause": "Proximate fiber damage established; underlying cause unresolved.",
+      "foreign_warfare_attribution": "Not established",
+      "decision": "Historical in-window addition. Do not infer intentional damage. Confirm site-specific connectivity and reconcile failed transactions.",
+      "first_discovery_date": "2026-12-22",
+      "last_review": "2026-12-22T03:49:42-05:00",
+      "additional_sources": [
+        "https://www.tmj4.com/news/local-news/county-reporting/milwaukee-county/t-mobile-confirms-service-outages-impacting-milwaukee-area-customers"
+      ]
     }
   ],
   "scan_log": [
@@ -16849,6 +16874,10 @@
       ],
       "coverage": "NC",
       "note": "Both new R2 records are historical occurrences, not December 22 onset. Both matrices structurally reconciled. No current publication yet."
-    }
+    },
+    "latest_review": "R3 working review, 175 provisional = 173 in window + 2 earlier continuing impacts",
+    "new_historical_addition": "US26-0225",
+    "related_update": "US26-0220 Pacific Power operator report and T-Mobile weather-dependent communications disruption are nonadditive within existing storm episode.",
+    "collection": "Partial; no full national clearance."
   }
 }
