@@ -1,0 +1,61 @@
+{
+  "edition_date": "2026-12-22",
+  "revision": "working-02",
+  "status": "provisional_not_accepted_or_release_approved",
+  "research_checkpoint_eastern": "2026-12-22T01:37:47.034182-05:00",
+  "window_start": "2026-10-24",
+  "window_end": "2026-12-22",
+  "counts": {
+    "Incident": 220,
+    "Readiness": 28,
+    "Strategic": 119,
+    "dated_total": 367,
+    "continuing_impacts": 3,
+    "historical_identities": 598
+  },
+  "working_register_sha256": "ee4d8cba11069cd0c10bd4ab2d18bbc0cfa8557538e62f1c319ad6045d730a71",
+  "changes": [
+    {
+      "id": "UKR-ZAPORIZHZHIA-TELECOM-20261221",
+      "occurrence": "2026-12-21",
+      "disposition": "Provisional single telecommunications incident, distinct from December 20 electricity outage; municipal contact services impaired, mobile service disruption and partial recovery reported; no duplicate emergency-service incident.",
+      "sources": [
+        "https://zp.gov.ua/news/403869-timcasovi-obmezennia-u-roboti-15-80",
+        "https://interfax.com.ua/news/telecom/1255914.html",
+        "https://interfax.com.ua/news/general/1255940.html"
+      ]
+    },
+    {
+      "id": "ESP-DGT-DIGITAL-SERVICES-20261221",
+      "disposition": "Existing record corroborated, no new count; intrusion onset unknown, date refers to documented service impairment.",
+      "sources": [
+        "https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/",
+        "https://efe.com/espana/2026-12-21/dgt-ciberataque-ciberseguridad-trafico/"
+      ]
+    }
+  ],
+  "supplemental": [
+    {
+      "topic": "European defence-firm protective measures",
+      "disposition": "Attributed background only; exact new implementation date unestablished.",
+      "source": "https://www.straitstimes.com/world/europe/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat"
+    },
+    {
+      "topic": "Latvian security service assessment",
+      "disposition": "Strategic candidate; reconcile December 16 reporting and subsequently retrieved official assessment, not an incident.",
+      "source": "https://sab.gov.lv/en/news/assessment-and-forecast-of-the-security-situation-december-2026/"
+    },
+    {
+      "topic": "Estonian military intelligence",
+      "disposition": "Retained December 18 counterevidence; no new dated record.",
+      "source": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic"
+    }
+  ],
+  "limitations": "Bounded review; full geographic and sector collection and independent force-posture corroboration not established. No claim of absence of developments.",
+  "structural_checks": {
+    "duplicate_ids": 0,
+    "lost_working_ids": 0,
+    "out_of_window_counted": 0,
+    "continuing_overlap": 0
+  }
+}
