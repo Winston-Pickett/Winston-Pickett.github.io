@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T03:49:42-05:00",
+  "updated_at": "2026-12-22",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -552,10 +552,10 @@
       }
     },
     {
-      "last_review": "2026-11-25 08:38:54 EST (research cutoff; individual retrieval times not recorded)",
+      "last_review": "2026-12-22",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
-      "publication_ref": "/us-readiness/2026-11-24/",
+      "publication_ref": "/us-readiness/2026-12-22/",
       "candidate_id": "US-CAND-20261124-MSFT-UPDATE",
       "event_name": "Microsoft 365 November 12–13 outage corrective-action update",
       "event_date_local": "2026-11-12 to 2026-11-13",
@@ -568,9 +568,9 @@
       "first_public_source": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
       "first_public_report_timestamp": "2026-11-24 11:11 EST (Reuters update, not first occurrence disclosure)",
       "first_discovery_time": "2026-11-24 afternoon scan (started 13:01 EST; exact individual retrieval times not instrumented)",
-      "root_cause": "Existing D1; Reuters confirms Microsoft attributes original disruption to latent scalability defect, not cyber activity or AI agents; final operator PIR not directly retrieved.",
+      "root_cause": "November 20 technical post-incident report supports gateway software defect; D1, no confirmed malicious cause.",
       "continuity_impact": "Reuters reports urgent internal remediation program following outage; one-hour future recovery target is aspirational, not proven SLA.",
-      "decision": "Prior revised master contains corrective action; no new outage or direct PIR reverified.",
+      "decision": "December 22 review reclassifies US26-0027 D2 to D1; original occurrence date and severity unchanged.",
       "duplicate_check": "Existing US26-0027 in Nov23 public and Nov24 private full masters.",
       "review_status": "material supplier resilience follow-up; not new incident",
       "previous_disposition": {
@@ -11895,7 +11895,7 @@
       "proposed_class": "NA",
       "severity": "NA",
       "evidence": "E3 declaration; E2 utility advisory",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.islapublic.org/news/2026-12-17/governor-issues-emergency-declaration-to-aid-rotas-water-recovery-efforts",
       "source_date": "2026-12-17",
       "first_public_report_timestamp": "2026-12-17T12:10:00+10:00 identified reporting (Dec16 21:10 EST); original publication unknown",
@@ -11910,9 +11910,12 @@
       "continuity_impact": "Emergency mobilization to restore water; alternate safe supply and sanitation.",
       "review_status": "Historical readiness discovery; before cutoff; signed order pending.",
       "duplicate_check": "No matching declaration candidate in queue; linked incident present in Dec17 public and R4; morning readiness appendix check pending.",
-      "decision": "Provisional separate readiness, confirm order and duplicate check; no incident increment.",
+      "decision": "Included in the December 22 Review edition separate readiness register as US26-RDY-CNMI-ROTA-2026-12-16; no incident increment. Regional reporting confirms that Executive Order 2026-026 authorized support for water repairs. Verify safe supply before reopening. The December 8 interruption is already counted under US26-0177.",
       "first_discovery_time": "2026-12-18 12:56:22–12:59:25 EST (17:56:22–17:59:25 UTC); individual source retrieval instants not captured",
-      "last_review": "2026-12-18T17:59:25Z"
+      "last_review": "2026-12-22",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/",
+      "readiness_id": "US26-RDY-CNMI-ROTA-2026-12-16"
     },
     {
       "candidate_id": "US-CAND-20261217-BW-APP-API",
@@ -12065,16 +12068,16 @@
       "region": "Midwest",
       "primary_sector": "01",
       "register_class": "readiness",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
       "source_urls": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
       ],
       "occurrence": "DOE issued generation availability order effective 2026-12-19; official index reopened December 19.",
-      "decision": "Reconcile into separate readiness register, not realized dispatch or incident; no incident denominator change.",
+      "decision": "Included in the December 22 Review edition separate readiness register as US26-RDY-DOE-202-26-56; no incident increment. The Department of Energy directed NIPSCO and MISO to keep Schahfer Units 17 and 18 available from December 19, 2026 through March 18, 2027. Check grid alerts before adjusting production.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
-      "last_review": "2026-12-21T13:04:55-05:00",
+      "last_review": "2026-12-22",
       "foreign_warfare_attribution": "Not established",
       "exception_revision_history": [
         {
@@ -12115,7 +12118,10 @@
       "latest_review_sources": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders"
       ],
-      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate."
+      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate.",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/",
+      "readiness_id": "US26-RDY-DOE-202-26-56"
     },
     {
       "candidate_id": "US-CAND-20261218-DOE-202C-57",
@@ -12125,16 +12131,16 @@
       "region": "Midwest",
       "primary_sector": "01",
       "register_class": "readiness",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
       "source_urls": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
       ],
       "occurrence": "DOE issued generation availability order effective 2026-12-19; official index reopened December 19.",
-      "decision": "Reconcile into separate readiness register, not realized dispatch or incident; no incident denominator change.",
+      "decision": "Included in the December 22 Review edition separate readiness register as US26-RDY-DOE-202-26-57; no incident increment. The order covers F.B. Culley Unit 2 from December 19, 2026 through March 18, 2027. CenterPoint and MISO must maintain availability. Confirm actual charges before revising energy costs.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
-      "last_review": "2026-12-21T13:04:55-05:00",
+      "last_review": "2026-12-22",
       "foreign_warfare_attribution": "Not established",
       "exception_revision_history": [
         {
@@ -12175,7 +12181,10 @@
       "latest_review_sources": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders"
       ],
-      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate."
+      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate.",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/",
+      "readiness_id": "US26-RDY-DOE-202-26-57"
     },
     {
       "candidate_id": "US-CAND-20261218-DOE-202C-58",
@@ -12185,16 +12194,16 @@
       "region": "West",
       "primary_sector": "01",
       "register_class": "readiness",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
       "source_urls": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
       ],
       "occurrence": "DOE issued generation availability order effective 2026-12-26; official index reopened December 19.",
-      "decision": "Reconcile into separate readiness register, not realized dispatch or incident; no incident denominator change.",
+      "decision": "Included in the December 22 Review edition separate readiness register as US26-RDY-DOE-202-26-58; no incident increment. Craig Unit 1 must remain available from December 26, 2026 through March 24, 2027. This directive is separate from the December 21 preventive shutoff. Check supplier notices for actual constraints.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
-      "last_review": "2026-12-21T13:04:55-05:00",
+      "last_review": "2026-12-22",
       "foreign_warfare_attribution": "Not established",
       "exception_revision_history": [
         {
@@ -12235,7 +12244,10 @@
       "latest_review_sources": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders"
       ],
-      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate."
+      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate.",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/",
+      "readiness_id": "US26-RDY-DOE-202-26-58"
     },
     {
       "candidate_id": "US-CAND-20261218-DOE-202C-59",
@@ -12245,16 +12257,16 @@
       "region": "Midwest",
       "primary_sector": "01",
       "register_class": "readiness",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block",
       "source_urls": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders?trk=article-ssr-frontend-pulse_little-text-block"
       ],
       "occurrence": "DOE issued generation availability order effective 2026-12-31; official index reopened December 19.",
-      "decision": "Reconcile into separate readiness register, not realized dispatch or incident; no incident denominator change.",
+      "decision": "Included in the December 22 Review edition separate readiness register as US26-RDY-DOE-202-26-59; no incident increment. The order covers Sherco Unit 1 from December 31, 2026 through March 31, 2027. Track MISO alerts and contract terms before budgeting for additional power costs.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
-      "last_review": "2026-12-21T13:04:55-05:00",
+      "last_review": "2026-12-22",
       "foreign_warfare_attribution": "Not established",
       "exception_revision_history": [
         {
@@ -12295,7 +12307,10 @@
       "latest_review_sources": [
         "https://www.energy.gov/ceser/2026-doe-202c-orders"
       ],
-      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate."
+      "review_status": "DOE order register reopened Dec21; prior Dec20 qualified readiness determination retained. Published Dec21 readiness appendix still lacks identified order record; preserve candidate.",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/",
+      "readiness_id": "US26-RDY-DOE-202-26-59"
     },
     {
       "candidate_id": "US-CAND-20261216-NC-GRANVILLE-RAIL",
@@ -13578,7 +13593,7 @@
       "register_class": "incident",
       "classification": "H2",
       "severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
       "source_urls": [
         "https://www.wbrc.com/2026/12/21/baptist-health-hospitals-recovering-after-cyber-event/",
@@ -13588,10 +13603,12 @@
       "occurrence": "Operator-attributed reporting confirms disruption to electronic systems and phones; affiliate clinic impact reported. Same parent event, no independent additional case.",
       "root_cause": "Unresolved; cyber event, suspected hostile mechanism, not confirmed ransomware.",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Include in Dec22 provisional baseline; verify actual clinical and contact functionality, restoration and primary source before release.",
+      "decision": "Included in December 22 Review edition as US26-0221. Include in Dec22 provisional baseline; verify actual clinical and contact functionality, restoration and primary source before release.",
       "first_discovery_date": "2026-12-21",
       "first_discovery_time": null,
-      "last_review": "2026-12-22T00:48:08-05:00"
+      "last_review": "2026-12-22",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/"
     },
     {
       "candidate_id": "US-CAND-20261221-CO-XCEL-REALIZED-PSPS",
@@ -13605,7 +13622,7 @@
       "register_class": "incident",
       "classification": "D1",
       "severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.cpr.org/2026/12/21/xcel-power-shut-off-high-wildfire-risk-boulder-jefferson-county/",
       "source_urls": [
         "https://newsroom.xcelenergy.com/news/power-restored-to-customers-affected-by-public-safety-power-shutoff-in-boulder-and-jefferson-counties",
@@ -13616,10 +13633,12 @@
       "occurrence": "Xcel Energy reported full restoration at about 5:30 p.m. local time on December 21 to approximately 2,500 customers. The earlier 2,600 figure was a preliminary snapshot. Approximately 11,800 customers had been in the plan.",
       "root_cause": "Protective utility action in response to severe fire weather.",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Include realized interruption once, distinct from linked nonadditive preparedness record.",
+      "decision": "Included in December 22 Review edition as US26-0222. Include realized interruption once, distinct from linked nonadditive preparedness record.",
       "first_discovery_date": "2026-12-22",
       "first_discovery_time": null,
-      "last_review": "2026-12-22T04:03:00-05:00"
+      "last_review": "2026-12-22",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/"
     },
     {
       "candidate_id": "US-CAND-20261221-PR-GAS-RECHECK",
@@ -13627,15 +13646,15 @@
       "event_date_local": "2026-10-31",
       "location": "Puerto Rico",
       "sector": "Energy, electricity & fuel",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.noticel.com/noticias/gobierno/20261221/gobernadora-revela-supuesto-interes-de-new-fortress-en-reunirse/",
       "source_date": "2026-12-21",
       "occurrence": "Renewed domestic supply interruption after partial October 13 resumption; stock exhausted October 31 per December 18 reporting of government letter. December 2 Senate hearing documents actual higher-cost substitute fuel.",
       "root_cause": "Supply interruption substantiated; mechanical and contractual responsibility disputed.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
-      "decision": "Include one renewed October 31 episode, not earlier September shortage or separate plants. Governor's December 21 cumulative diesel cost estimate above $120m not audited or additive to contract claim. Actual blackout not established.",
-      "last_review": "2026-12-22T02:45:41-05:00",
+      "decision": "Included in December 22 Review edition as US26-0224. Include one renewed October 31 episode, not earlier September shortage or separate plants. Governor's December 21 cumulative diesel cost estimate above $120m not audited or additive to contract claim. Actual blackout not established.",
+      "last_review": "2026-12-22",
       "additional_sources": [
         {
           "url": "https://www.elnuevodia.com/english/news/story/delay-in-mexico-new-fortress-energy-reports-that-repairs-to-the-gas-distribution-plant-will-take-longer/",
@@ -13661,7 +13680,9 @@
         "https://www.elnuevodia.com/noticias/gobierno/notas/retiro-de-crowley-no-implica-que-se-vuelva-al-punto-cero-en-las-negociaciones-sobre-gas-natural/",
         "https://wipr.pr/nfenergia-reitera-su-disposicion-a-negociar-con-crowley-el-suministro-de-gas-natural/",
         "https://787daily.com/news/2026-12-21-puerto-rico-governor-says-new-fortress-energy-wants-to-meet/"
-      ]
+      ],
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/"
     },
     {
       "candidate_id": "US-CAND-20261221-GA-KRATON",
@@ -13691,15 +13712,17 @@
       "register_class": "incident",
       "classification": "H1",
       "severity": "S2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www4.erie.gov/exec/press/poloncarz-statement-weekend-cyberattack",
       "source_date": "2026-12-21",
       "occurrence": "County confirms malicious cyber activity and impaired internal systems access. Network returned December 21; credential resets delayed employee access. Resident services remained available per county.",
       "root_cause": "Confirmed cyberattack; specific method and actor unresolved.",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Include historical December 19 onset, not December 22 new event. Verify restored internal access and transactions.",
+      "decision": "Included in December 22 Review edition as US26-0223. Include historical December 19 onset, not December 22 new event. Verify restored internal access and transactions.",
       "first_discovery_date": "2026-12-22",
-      "last_review": "2026-12-22T02:45:41-05:00"
+      "last_review": "2026-12-22",
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/"
     },
     {
       "candidate_id": "US-CAND-20261221-PA-BEAVER-AGING",
@@ -13734,18 +13757,20 @@
       "register_class": "incident",
       "classification": "D2",
       "severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://wtmj.com/news/2026/12/20/t-mobile-service-outage-affecting-milwaukee-area-customers/",
       "source_date": "2026-12-20",
       "occurrence": "Carrier-attributed reporting confirms voice and data disruption caused by third-party fiber damage. December 21 carrier statement to TMJ4 confirms restoration; exact affected population and restoration time unavailable.",
       "root_cause": "Proximate fiber damage established; underlying cause unresolved.",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Historical in-window addition. Do not infer intentional damage. Confirm site-specific connectivity and reconcile failed transactions.",
+      "decision": "Included in December 22 Review edition as US26-0225. Historical in-window addition. Do not infer intentional damage. Confirm site-specific connectivity and reconcile failed transactions.",
       "first_discovery_date": "2026-12-22",
-      "last_review": "2026-12-22T03:49:42-05:00",
+      "last_review": "2026-12-22",
       "additional_sources": [
         "https://www.tmj4.com/news/local-news/county-reporting/milwaukee-county/t-mobile-confirms-service-outages-impacting-milwaukee-area-customers"
-      ]
+      ],
+      "previous_disposition": "qualified_unpublished",
+      "publication_ref": "/us-readiness/2026-12-22/"
     }
   ],
   "scan_log": [
