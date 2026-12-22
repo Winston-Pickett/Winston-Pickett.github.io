@@ -1,0 +1,55 @@
+{
+  "edition_date": "2026-12-22",
+  "revision": "working-04",
+  "status": "provisional research checkpoint; not an accepted snapshot or release",
+  "reviewed_at": "2026-12-22T03:31:18.894996-05:00",
+  "window_start": "2026-10-24",
+  "window_end": "2026-12-22",
+  "counts": {
+    "incident": 225,
+    "readiness": 28,
+    "strategic": 121,
+    "dated_total": 374,
+    "continuing_impacts": 3,
+    "historical_identities": 607
+  },
+  "prior_working_sha256": "d00ef9a9f227584d9f0507edc01a7189665f34a2fce45ca4b64f82ab8b30d4df",
+  "working_register_sha256": "1a1c1f88fae6ffb916efd6c0e702167ca22f6ac0b42bee5fc5a115ab18c9a0b7",
+  "findings": [
+    {
+      "id": "PRT-CGD-DIGITAL-BANKING-CYBER-20261220",
+      "occurrence": "2026-12-20",
+      "disposition": "one provisional dated banking incident",
+      "finding": "CGD suspended its website and app after the December 20 attack. CNCS reported no evidence of account or customer-data compromise and continued card, ATM and MB WAY availability. CGD subsequently reported public website restoration on December 21; complete authenticated banking recovery remains unverified.",
+      "sources": [
+        "https://dyn.cncs.gov.pt/pt/detalhe/art/136194/comunicado-indisponibilidade-de-servicos-digitais-na-caixa-geral-de-depositos",
+        "https://www.reuters.com/world/portugals-caixa-geral-de-depositos-targeted-by-cyberattack-2026-12-21/",
+        "https://www.rtp.pt/noticias/economia/site-da-cgd-volta-a-estar-disponivel-apos-ciberataque_n1787163",
+        "https://www.cgd.pt/"
+      ]
+    },
+    {
+      "id": "FRA-FNAC-DARTY-CYBER-DISCLOSURE-20261221",
+      "occurrence": null,
+      "disposition": "nonadditive historical disclosure; no demonstrated continuing operational impairment",
+      "source": "https://www.boursorama.com/bourse/actualites/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-515381cdde6881319cd2bfa6ebdf29e6"
+    },
+    {
+      "id": "FRA-ELECLERC-LOYALTY-DISCLOSURE-20261220",
+      "occurrence": null,
+      "disposition": "nonadditive history; December 18 detection is not onset",
+      "source": "https://faq.e.leclerc/hc/fr/articles/54308346644369-Vos-questions-sur-la-s%C3%A9curit%C3%A9-de-vos-donn%C3%A9es-Carte-de-fid%C3%A9lit%C3%A9-E-Leclerc"
+    }
+  ],
+  "corrections": [
+    "Argenta public homepage now retrievable; no independent authenticated banking test; stale contradictory wording corrected without count change.",
+    "DGT and PSE realized service disruption dates clarified; no onset inferred from disclosure alone."
+  ],
+  "limitations": "Limited collection. Comprehensive independent Russian military posture and country/sector reviews remain incomplete. No coordinated-campaign attribution. Not a release authorization.",
+  "checks": {
+    "duplicate_ids": 0,
+    "lost_working_ids": 0,
+    "out_of_window_counted": 0,
+    "continuing_overlap": 0
+  }
+}
