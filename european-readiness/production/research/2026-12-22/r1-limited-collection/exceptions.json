@@ -1,0 +1,292 @@
+[
+  {
+    "id": "ESP-DGT-DIGITAL-SERVICES-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. Actual intrusion onset and data exposure remain unestablished. No evidence of road network closure or direct traffic safety impairment.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/",
+      "https://www.europapress.es/motor/sector-00644/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-algunos-servicios-proximos-dias-20261221174315.html",
+      "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
+      "https://efe.com/espana/2026-12-21/dgt-ciberataque-ciberseguridad-trafico/"
+    ]
+  },
+  {
+    "id": "UKR-SUMY-TERNOPIL-POWER-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. Exact asset-level incident identities, restoration, customer totals and independent attribution remain unverified. Count one grouped occurrence conservatively; do not count scheduled December 22 restrictions as realized outages.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
+      "https://www.ukrinform.net/amp/rubric-ato/4197611-widespread-power-outages-affect-sumy-and-ternopil-regions.html",
+      "https://opentg.ai/c/Ukrenergo/vnaslidok-vorozhikh-atak-na-energetichnu-infrastrukturu-u-su-5756"
+    ]
+  },
+  {
+    "id": "UKR-ZAPORIZHZHIA-TELECOM-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. No independent engineering or complete restoration confirmation. Reported emergency medical line impairment is a related consequence, not a separate counted incident. Separate from December 20 electricity disruption and December 21 Sumy/Ternopil outage; exact attack-level identities remain uncertain.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://zp.gov.ua/news/403869-timcasovi-obmezennia-u-roboti-15-80",
+      "https://interfax.com.ua/news/telecom/1255914.html",
+      "https://interfax.com.ua/news/general/1255940.html",
+      "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/"
+    ]
+  },
+  {
+    "id": "POL-PSE-WEBSITE-CYBER-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. No evidence of interrupted electricity supply or compromised control systems; independent forensic findings, complete restoration and attribution not established.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.gramwzielone.pl/trendy/20391800/pse-cyberatak-awaria-strony-potwierdzenie",
+      "https://www.polskieradio.pl/395/7784/artykul/3766073%2Cpolish-power-grid-operator-pse-hit-by-cyberattack-power-system-unaffected",
+      "https://www.pse.pl/web/home"
+    ]
+  },
+  {
+    "id": "GBR-NUNEATON-RAIL-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. The source reports attempted theft; it does not establish strategic sabotage, actual cable damage, perpetrator or motive. No quantified commercial losses.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.nationalrail.co.uk/disruptions/nuneaton-20261221/"
+    ]
+  },
+  {
+    "id": "GBR-CREWE-RAIL-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. Root engineering cause and exact passenger/freight losses not established. No evidence of hostile attribution.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.nationalrail.co.uk/disruptions/crewe-20261221/"
+    ]
+  },
+  {
+    "id": "GBR-LIVERPOOL-LIME-STREET-RAIL-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. The initiating incident and financial consequences are not established; no hostile attribution.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.nationalrail.co.uk/disruptions/liverpool-lime-street-20261221/"
+    ]
+  },
+  {
+    "id": "LVA-SAB-THREAT-ASSESSMENT-20261216",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. The SAB English page date is not visible in direct retrieval; later indexing dates are not new occurrence dates. Assessment is not proof of a deployment or a forecast of inevitable conflict.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://sab.gov.lv/en/news/assessment-and-forecast-of-the-security-situation-december-2026/",
+      "https://www.reuters.com/world/latvian-security-service-sees-more-larger-russian-hybrid-attacks-2027-2026-12-16/",
+      "https://www.lsm.lv/raksts/zinas/latvija/16.12.2026-satversmes-aizsardzibas-biroja-direktors-krievijas-sabotazu-un-provokaciju-skaits-un-merogs-turpinas-pieaugt.a676407/"
+    ]
+  },
+  {
+    "id": "POL-STATE-CYBER-GUIDANCE-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. Announced guidelines and spending implications are not proof of completed implementations or quantified incremental capital expenditure. Do not count the meeting as a new cyberattack.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.gov.pl/web/aktywa-panstwowe/wzmacniamy-cyberobrone-map-sluzby-i-strategiczne-spolki-lacza-sily",
+      "https://www.reuters.com/technology/poland-tells-state-firms-boost-cybersecurity-spending-amid-growing-threats-2026-12-21/"
+    ]
+  },
+  {
+    "id": "PRT-CGD-DIGITAL-BANKING-CYBER-20261220",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain dated record as supported for limited collection. No evidence of a generalized payment outage, losses, account compromise or complete digital-channel recovery. Public homepage retrieval does not test authenticated banking. Do not infer state attribution or count recovery as a second incident.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://dyn.cncs.gov.pt/pt/detalhe/art/136194/comunicado-indisponibilidade-de-servicos-digitais-na-caixa-geral-de-depositos",
+      "https://www.reuters.com/world/portugals-caixa-geral-de-depositos-targeted-by-cyberattack-2026-12-21/",
+      "https://www.rtp.pt/noticias/economia/site-da-cgd-volta-a-estar-disponivel-apos-ciberataque_n1787163",
+      "https://www.cgd.pt/"
+    ]
+  },
+  {
+    "id": "FRA-FNAC-DARTY-CYBER-DISCLOSURE-20261221",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain only in underlying nonadditive history. Exact occurrence date and affected population unestablished. No current service disruption or realized fraud verified. Retain in underlying nonadditive history; no new dated occurrence, public continuing-impact entry or separate count for individual brands.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.boursorama.com/bourse/actualites/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-515381cdde6881319cd2bfa6ebdf29e6",
+      "https://frenchbreaches.com/en/alertes/fnac-darty-cyberattack-hack-customer-data-leak-mxx914bgvzj1lhskvcp"
+    ]
+  },
+  {
+    "id": "FRA-ELECLERC-LOYALTY-DISCLOSURE-20261220",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain only in underlying nonadditive history. December 18 is identification/detection, not proven initiating date; number of affected customers and realized loss unknown. No evidence of current operational impairment or fraud; retain nonadditive history, not a current continuing-impact count. Separate company from Fnac Darty and prior third-party supplier cases.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://faq.e.leclerc/hc/fr/articles/54308346644369-Vos-questions-sur-la-s%C3%A9curit%C3%A9-de-vos-donn%C3%A9es-Carte-de-fid%C3%A9lit%C3%A9-E-Leclerc",
+      "https://www.europe1.fr/faits-divers/e-leclerc-victime-dune-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-1262129"
+    ]
+  },
+  {
+    "id": "DEC22-PORTUGAL-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Use 09:18 Lisbon December 22 authority summary, explicitly note inconsistencies with detail list; no new onset or throughput claim.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx",
+      "https://www.marinha.pt/pt/media-center/Noticias/Paginas/marinha-e-autoridade-maritima-nacional-alertam-para-agravamento-da-agitacao-maritima-em-portugal-continental-nos-proximos-d.aspx"
+    ]
+  },
+  {
+    "id": "DEC22-CARRYOVER",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain RESE, Chornobyl and Portuguese entrances separately. Argenta and Maersk removed from current continuing-impact display for lack of supported current effect; no full restoration claim.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+      "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+      "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+    ]
+  },
+  {
+    "id": "DEC22-POSTURE",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Exclude any unsupported claim of newly verified offensive deployment, force strength, armor or logistics changes; separate attributed assessment from observed deployment. Comprehensive military visibility remains unassessed, disclosed and must be retained in the document.",
+    "reviewer": "Europe editorial closure review",
+    "evidence": [
+      "https://sab.gov.lv/en/news/assessment-and-forecast-of-the-security-situation-december-2026/",
+      "https://www.reuters.com/world/latvian-security-service-sees-more-larger-russian-hybrid-attacks-2027-2026-12-16/",
+      "https://www.lsm.lv/raksts/zinas/latvija/16.12.2026-satversmes-aizsardzibas-biroja-direktors-krievijas-sabotazu-un-provokaciju-skaits-un-merogs-turpinas-pieaugt.a676407/"
+    ]
+  },
+  {
+    "id": "DEC22-LOCAL-COVERAGE",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "No additional supported material occurrence established in the bounded review; no inference that unsearched areas are safe.",
+    "reviewer": "Europe editorial closure review",
+    "disclosure": "Full country-by-sector collection and historical source re-opening are incomplete.",
+    "next_action": "Queue next edition targeted collection and preserve historical limitations."
+  },
+  {
+    "id": "DEC22-RESTORATION",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Potential restoration detail does not alter documented occurrence count or the qualified current decision layer.",
+    "reviewer": "Europe editorial closure review",
+    "disclosure": "Exact authenticated CGD recovery, individual port status, local power and telecom restoration unverified.",
+    "next_action": "Reassess next edition; any material correction requires versioned regeneration."
+  },
+  {
+    "id": "BPOST-LEAK-UNVERIFIED",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Exclude unverified leak volume/attribution from findings; document supported shipping disruption and explicitly state data exposure and financial impact remain unverified. No new count.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://www.bpost.be/en",
+      "https://bx1.be/categories/news/bpost-touche-par-une-cyberattaque-pas-encore-de-retour-a-la-normale/"
+    ]
+  },
+  {
+    "id": "ARGENTA-CARREFOUR-ONSET",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Keep both disclosures nonadditive; retain Argenta last documented website constraint; exclude inconsistent Carrefour date and claims of actual exfiltration.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://www.rd.nl/artikel/website-belgische-bank-argenta-offline-na-cyberaanval",
+      "https://support.carrefour.be/hc/nl/articles/54277313817233-IT-beveiligheidsincident"
+    ]
+  },
+  {
+    "id": "PORTUGAL-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "R2: supersede R1 with the pre-cutoff December 21 09:30 Lisbon Navy summary (36 open, 2 restricted, 9 closed; Leixões open). Retain nonadditive, no nationwide closure implication.",
+    "reviewer": "Europe editorial review, R2 correction",
+    "evidence": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+  },
+  {
+    "id": "UKAEA-CURRENT-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Retain historical record but omit from current continuing-impact display: latest located official update December 15 is insufficient to establish current persistence. Do not claim restoration.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://www.ukaea.org/news/incident-update-15/"
+  },
+  {
+    "id": "ROU-CREW-STATUS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Preserve earlier adjudication; no affirmative final crew outcome; contradictory evidence and uncertainty retained.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/"
+  },
+  {
+    "id": "MILITARY-POSTURE-CLAIMS",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Exclude uncorroborated combat-ready deployment assertion. Distinguish attributed assessment, observed evidence and absence of independent verification. No new counted deployment.",
+    "reviewer": "Europe editorial review",
+    "evidence": "https://news.err.ee/1610228815/edf-intel-chief-russia-waging-an-information-war-in-the-baltic"
+  },
+  {
+    "id": "REALIZED-POWER-SCHEDULES",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Scheduled restrictions alone do not establish additional realized distinct occurrences; named confirmed disruptions retained.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "Local realized restrictions and restoration not comprehensive.",
+    "next_action": "Next edition targeted review, no duplicate counts."
+  },
+  {
+    "id": "SUPPLEMENTAL-LOCAL-SOURCES",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "No additional supported material occurrence established in final targeted review; no change to current supported decision layer.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "Comprehensive local and sector source collection incomplete; no zero-event inference.",
+    "next_action": "Next edition targeted collection and adjudication."
+  },
+  {
+    "id": "R3-ZAPORIZHZHIA-EDITORIAL-CLOSURE",
+    "kind": "material_correction",
+    "status": "resolved",
+    "resolution": "Retain dated city incident, distinct from December 18 Russian-controlled regional outage. Removed internal instruction from public wording. Counts unchanged.",
+    "reviewer": "Independent Europe Readiness QA",
+    "evidence": [
+      "https://www.pravda.com.ua/eng/news/2026/12/20/8068583/",
+      "https://english.nv.ua/nation/russian-attack-leaves-part-of-zaporizhzhia-without-power-50669626.html",
+      "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-officials-say"
+    ]
+  },
+  {
+    "id": "R3-SPF-FINANCES-EDITORIAL-CLOSURE",
+    "kind": "material_correction",
+    "status": "resolved",
+    "resolution": "Retain nonadditive disclosure; precise onset, relationship and direct source limitations explicit. Removed internal closure instruction. Counts unchanged.",
+    "reviewer": "Independent Europe Readiness QA",
+    "evidence": [
+      "https://www.aa.com.tr/en/europe/data-of-600-000-belgians-stolen-in-cyberattack-on-federal-finance-department/4164125",
+      "https://blog.oeccbb.be/fr/article/cyberattaque-spf-finances/33324"
+    ]
+  }
+]

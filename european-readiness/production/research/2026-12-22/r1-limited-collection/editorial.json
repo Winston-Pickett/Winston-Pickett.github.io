@@ -1,0 +1,202 @@
+{
+  "edition": "2026-12-22",
+  "cutoff": "2026-12-22T09:39:50.022903+00:00",
+  "window_start": "2026-10-24",
+  "public_scope": "dated_with_continuing_impacts",
+  "headline": "Banking and digital-service continuity, Ukrainian power and telecom disruption, and holiday rail recovery",
+  "new_ids": [
+    "ESP-DGT-DIGITAL-SERVICES-20261221",
+    "UKR-SUMY-TERNOPIL-POWER-20261221",
+    "UKR-ZAPORIZHZHIA-TELECOM-20261221",
+    "POL-PSE-WEBSITE-CYBER-20261221",
+    "GBR-NUNEATON-RAIL-20261221",
+    "GBR-CREWE-RAIL-20261221",
+    "GBR-LIVERPOOL-LIME-STREET-RAIL-20261221",
+    "LVA-SAB-THREAT-ASSESSMENT-20261216",
+    "POL-STATE-CYBER-GUIDANCE-20261221",
+    "PRT-CGD-DIGITAL-BANKING-CYBER-20261220",
+    "FRA-FNAC-DARTY-CYBER-DISCLOSURE-20261221",
+    "FRA-ELECLERC-LOYALTY-DISCLOSURE-20261220"
+  ],
+  "new_occurrences": [],
+  "historical_discoveries": [
+    "ESP-DGT-DIGITAL-SERVICES-20261221",
+    "UKR-SUMY-TERNOPIL-POWER-20261221",
+    "UKR-ZAPORIZHZHIA-TELECOM-20261221",
+    "POL-PSE-WEBSITE-CYBER-20261221",
+    "GBR-NUNEATON-RAIL-20261221",
+    "GBR-CREWE-RAIL-20261221",
+    "GBR-LIVERPOOL-LIME-STREET-RAIL-20261221",
+    "LVA-SAB-THREAT-ASSESSMENT-20261216",
+    "POL-STATE-CYBER-GUIDANCE-20261221",
+    "PRT-CGD-DIGITAL-BANKING-CYBER-20261220"
+  ],
+  "status_updates": [
+    "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+    "FRA-RESE-CYBER-DISCLOSURE-20261203",
+    "CHORNOBYL-NSC-20250214",
+    "BEL-ARGENTA-WEBSITE-DISCLOSURE-20261220",
+    "BEL-BPOST-SHIPPING-MANAGER-20261218"
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-22T09:39:50.022903+00:00",
+      "finding": "EBRD reports ongoing engineering and repair program following February 2025 damage to protective enclosure; full functionality targeted by 2030. Verify contracted scope and engineering schedule, not a new nuclear incident.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+      "dec20_review": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search.",
+      "dec21_review": "EBRD source reopened: repair engineering and funding program remains documented, restoration target 2030. No new radiation or outage claim; retain ongoing long-horizon safety/financial remediation.",
+      "dec21_closure_review": "EBRD current project page rechecked; engineering repair contract and 2030 target remain documented. No new radiation event or current safety failure inferred.",
+      "dec22_review": "EBRD project page reopened; contracted engineering and 2030 restoration target remain documented. No current radiological incident asserted.",
+      "dec22_closure_review": "EBRD project page reopened; contracted engineering stage and 2030 target remain documented. No new radiological event inferred."
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "evidence_date_basis": "Undated live operator advisory accessed December 22; December 3 detection, not onset.",
+      "reviewed_at": "2026-12-22T09:39:50.022903+00:00",
+      "finding": "Operator notice accessed December 22 confirms progressive IT recovery and morning-only public agency reception; core water/wastewater services reported maintained. Unknown onset, excluded from dated counts.",
+      "url": "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+      "dec20_review": "Primary operator notice accessed; documented ongoing recovery and office closure, no interruption of water services.",
+      "dec21_review": "Operator page accessed December 21 displays current office closure advisory and recovery-related IT disruption; core water and wastewater functions reported maintained. No new onset; December 3 is detection date. Validate payment instructions and account-service alternatives.",
+      "dec21_closure_review": "Reopened current source; preserve distinct nonadditive population.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "dec22_closure_review": "Operator current notice confirms phased IT recovery and morning-only reception, not water-service interruption."
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "reviewed_at": "2026-12-22T09:39:50.022903+00:00",
+      "finding": "Portuguese Navy summary updated December 22 at 09:18 Lisbon time reports 40 open, three restricted and four closed harbor entrances. The published summary and some detailed entries differ, so verify the specific harbor directly before committing capacity. No new onset or nationwide closure is established.",
+      "url": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx",
+      "dec20_review": "Official status page opened; prior uncorroborated closure lead resolved as dated status, not dated onset.",
+      "dec21_review": "Portuguese Navy summary updated December 21 at 09:30 Lisbon time (04:30 Eastern), before the original research cutoff: 36 open, two restricted and nine closed harbor entrances. Leixões, Lisbon and Sines are listed open to navigation. These are the authority’s published aggregate figures; individual restrictions must be checked with local operators. No new onset or nationwide port shutdown is established.",
+      "dec21_closure_review": "R2 correction: source summary timestamp 09:30 Lisbon; earlier 08:18 figures superseded.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "prior_dec22_finding": "Portuguese Navy 19:45 Lisbon December 21 summary: 40 open, one restricted, six closed entrances. No new occurrence date; local restrictions remain.",
+      "dec22_closure_review": "Official summary reopened; no new dated occurrence."
+    }
+  ],
+  "country_assessments": {
+    "Portugal": "Elevated for dependent banking and maritime operations; directional banking recovery partial, maritime specific access varies. Confirm fallback treasury and carrier channels.",
+    "Spain": "Elevated for fleet administrators dependent on digital transactions; direction deteriorating for affected channels, not general transport. Validate deadline alternatives.",
+    "Poland": "Elevated for exposed digital-service dependencies; no grid interruption established; direction not established on a comparable country baseline. Prioritize CISO controls and scenario budgets.",
+    "Ukraine": "Critical for directly affected energy and communication dependencies; deterioration in documented local services; confirm backup power, staff contact and alternate communication.",
+    "United Kingdom": "Moderate for named rail corridors after reported restoration; improving for affected services, not a general country forecast. Confirm live journey status.",
+    "France": "Elevated for affected customer-data and RESE IT dependencies; direction not established. Validate communications, privacy response and billing alternatives.",
+    "Latvia": "Moderate for general business exposure subject to hybrid-risk preparedness; direction not established; distinguish SAB assessment from confirmed incidents.",
+    "Belgium": "Elevated for affected shipping and vendor-data dependencies; direction not established on comparable baseline. Check shipping labels and validated payment instructions."
+  },
+  "source_reviewed": [
+    "https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/",
+    "https://www.europapress.es/motor/sector-00644/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-algunos-servicios-proximos-dias-20261221174315.html",
+    "https://elpais.com/economia/2026-12-21/la-dgt-sufre-un-ciberataque-que-puede-provocar-limitaciones-temporales-en-sus-servicios-durante-los-proximos-dias.html",
+    "https://efe.com/espana/2026-12-21/dgt-ciberataque-ciberseguridad-trafico/",
+    "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
+    "https://www.ukrinform.net/amp/rubric-ato/4197611-widespread-power-outages-affect-sumy-and-ternopil-regions.html",
+    "https://opentg.ai/c/Ukrenergo/vnaslidok-vorozhikh-atak-na-energetichnu-infrastrukturu-u-su-5756",
+    "https://zp.gov.ua/news/403869-timcasovi-obmezennia-u-roboti-15-80",
+    "https://interfax.com.ua/news/telecom/1255914.html",
+    "https://interfax.com.ua/news/general/1255940.html",
+    "https://www.gramwzielone.pl/trendy/20391800/pse-cyberatak-awaria-strony-potwierdzenie",
+    "https://www.polskieradio.pl/395/7784/artykul/3766073%2Cpolish-power-grid-operator-pse-hit-by-cyberattack-power-system-unaffected",
+    "https://www.pse.pl/web/home",
+    "https://www.nationalrail.co.uk/disruptions/nuneaton-20261221/",
+    "https://www.nationalrail.co.uk/disruptions/crewe-20261221/",
+    "https://www.nationalrail.co.uk/disruptions/liverpool-lime-street-20261221/",
+    "https://sab.gov.lv/en/news/assessment-and-forecast-of-the-security-situation-december-2026/",
+    "https://www.reuters.com/world/latvian-security-service-sees-more-larger-russian-hybrid-attacks-2027-2026-12-16/",
+    "https://www.lsm.lv/raksts/zinas/latvija/16.12.2026-satversmes-aizsardzibas-biroja-direktors-krievijas-sabotazu-un-provokaciju-skaits-un-merogs-turpinas-pieaugt.a676407/",
+    "https://www.gov.pl/web/aktywa-panstwowe/wzmacniamy-cyberobrone-map-sluzby-i-strategiczne-spolki-lacza-sily",
+    "https://www.reuters.com/technology/poland-tells-state-firms-boost-cybersecurity-spending-amid-growing-threats-2026-12-21/",
+    "https://dyn.cncs.gov.pt/pt/detalhe/art/136194/comunicado-indisponibilidade-de-servicos-digitais-na-caixa-geral-de-depositos",
+    "https://www.reuters.com/world/portugals-caixa-geral-de-depositos-targeted-by-cyberattack-2026-12-21/",
+    "https://www.rtp.pt/noticias/economia/site-da-cgd-volta-a-estar-disponivel-apos-ciberataque_n1787163",
+    "https://www.cgd.pt/",
+    "https://www.boursorama.com/bourse/actualites/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises-515381cdde6881319cd2bfa6ebdf29e6",
+    "https://frenchbreaches.com/en/alertes/fnac-darty-cyberattack-hack-customer-data-leak-mxx914bgvzj1lhskvcp",
+    "https://faq.e.leclerc/hc/fr/articles/54308346644369-Vos-questions-sur-la-s%C3%A9curit%C3%A9-de-vos-donn%C3%A9es-Carte-de-fid%C3%A9lit%C3%A9-E-Leclerc",
+    "https://www.europe1.fr/faits-divers/e-leclerc-victime-dune-cyberattaque-des-donnees-de-cartes-de-fidelite-compromises-1262129",
+    "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+    "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+    "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+  ],
+  "source_review_scope": "Current record evidence from documented December 22 targeted reviews, supplemented by closure rechecks of CNCS, RTP, Interior Ministry, Ukrinform, Zaporizhzhia municipality, Interfax, National Rail, Polish public radio/Gramwzielone, State Assets Ministry, SAB/Reuters, E.Leclerc, AFP/Boursorama, RESE, Portuguese Navy, EBRD. Not every historical URL reopened. Some direct source retrievals failed and alternate named sources were used.",
+  "map_instruction": "Map selected source-supported eligible dated incident IDs only; no unknown-onset continuing impacts; general geographic context only. Verify actual basemap, classifications, markers and attribution before release.",
+  "limitations": [
+    {
+      "scope": "Europe, all 18 sectors and countries",
+      "what_was_not_assessed": "Comprehensive country-by-sector coverage, including water, telecom, health, chemical, financial, manufacturing and local public-service operators outside the specifically documented records; no inference of zero incidents. Historical source links were not universally reopened.",
+      "reason": "Bounded December 22 public-source collection plus retained corrected December 21 historical register; coverage cannot establish zero events."
+    },
+    {
+      "scope": "Ukraine electricity and civilian continuity",
+      "what_was_not_assessed": "All realized local outages, exact asset-level incident identities and complete power/telecom restoration beyond named records in Sumy, Ternopil, Zaporizhzhia, Odesa and other areas.",
+      "reason": "Operator/authority reports and attributed coverage; scheduled restrictions are not new realized outages."
+    },
+    {
+      "scope": "Black Sea shipping and airspace",
+      "what_was_not_assessed": "Independent attribution, final crew status, final restoration and full shipping/aviation consequences.",
+      "reason": "Contradictory reported crew outcomes; official response supports ongoing rescue but not final outcome; no additional duplicate counted."
+    },
+    {
+      "scope": "Russia and NATO posture",
+      "what_was_not_assessed": "Comprehensive independent armor (including T-90/T-90M), personnel, formation, infrastructure, sustainment and air/naval/missile/Belarusian evidence across northern, Baltic and Black Sea approaches.",
+      "reason": "Earlier Estonian assessment and December 16 Latvian SAB assessment provide attributed context, not independently verified comprehensive force readiness; no inference of absence."
+    },
+    {
+      "scope": "Continuing impacts and recovery",
+      "what_was_not_assessed": "Complete authenticated CGD banking recovery, bpost labels, Argenta banking functionality, Maersk rail freight recovery, RESE IT and individual Portuguese entrances, and Chornobyl engineering completion.",
+      "reason": "Current primary RESE, Portuguese Navy and EBRD evidence support three distinct continuing effects; Argenta and Maersk removed from current continuing display without asserting full restoration."
+    },
+    {
+      "scope": "Historical source review",
+      "what_was_not_assessed": "BGR-GASHUSKY-SINK-20261117, BGR-CONTSHIP-JET-20261028, BGR-BETUL8-SINK-20261116, ROU-BGR-TUR-MIN-20261028, EST-AIR-ALERT-20261111, EST-AIR-ALERT-20261127, EUR-IISS-SABOTAGE-REPORT-20261126, EU-RUS-22SANCTIONS-PROPOSED-20261123, EU-PARLIAMENT-UKR-SPEECH-20261125, EU-UKR-TALKS-ANN-20261103, EU-NEGOTIATION-ASSESSMENT-20261109, EU-BLACKSEA-HUB-20261110, EU-CAN-SUMMIT-20261029-30, EUR-PORT-LABOR-20261030, DEU-BUDGET-VOTE-20261127, HUN-UKR-RAIL-SUSP-20261117, IRL-EUCO-20261113, IRL-EPC-20261112, LTU-KGD-PROTECTION-STATEMENT-20261106, LTU-UAS-ALERT-20261111, LTU-STARLINK-CASE-20261029, LTU-CORE26-ANN-20261106, NATO-BERLIN-NPA-20261123, NATO-ACT-RESILIENCE-20261127, POL-NOFLY-PROPOSAL-20261125, POL-AI-CONTRACT-20261127, NATO-POL-AWACS-20261123, POL-MNFU-EX-20261109, ROU-AIR-RADAR-20261027, SVK-MIG29-PROBE-20261030, SWE-DYNAMICMERLIN-20261109, CHE-NCSC-AI-ADVISORY-20261124, UKR-CRITICAL-INFRA-20261128, UKR-BUDGET-DRAFT-20261127, UKR-DIB-BOOKINGS-20261023, UKR-POW-EXCHANGE-20261023, UKR-OLESHKY-HUMANITARIAN-20261023, GBR-UFORCE-20261112, GBR-UKR-WIND-20261126",
+      "reason": "Retained previously documented record evidence, without asserting all historical links were reopened."
+    },
+    {
+      "scope": "Cybersecurity, Belgium, Spain, Netherlands and cross-border providers",
+      "what_was_not_assessed": "Exact onset and full realized financial impact for Argenta, Carrefour, GLS, Red.es, Rotterdam, SPF Finances and Yotpo; bpost intrusion date, scope of data exposure and restoration; Eurostar affected population.",
+      "reason": "Operational disruptions distinguished from disclosure, containment and unverified leak assertions. No evidence establishing a coordinated campaign."
+    },
+    {
+      "scope": "Spain, Germany, Belgium and European logistics",
+      "what_was_not_assessed": "Full port cargo and infrastructure recovery at Gijon, financial loss and insurance outcomes, Potsdam repair completion and actual delivery disruption, bpost shipping-label restoration.",
+      "reason": "Operator/municipal reports and named-source coverage support specific effects; do not extrapolate to national capacity or final losses."
+    },
+    {
+      "scope": "Portugal banking, Spain traffic services, Poland energy cyber and France retail",
+      "what_was_not_assessed": "Precise intrusion onset, forensic attribution, full customer impact, losses and authenticated service recovery; onset not established for Fnac Darty and E.Leclerc.",
+      "reason": "Named authority/operator statements and dated reporting support the specific documented disruptions or disclosures only. No claim of coordinated campaign."
+    },
+    {
+      "scope": "United Kingdom railway and European logistics",
+      "what_was_not_assessed": "Root engineering causes, financial losses and comprehensive freight/customer disruption beyond named service notices.",
+      "reason": "Three distinct December 21 operator notices confirm disruptions and clearance; no evidence establishing strategic sabotage."
+    }
+  ],
+  "corrections": {
+    "prior_working_cutoff": "2026-12-22T08:31:18.894996+00:00",
+    "closure": "2026-12-22T09:39:50.022903+00:00",
+    "stale_release_disposition_summary_corrected": true,
+    "port_status": "40 open, 3 restricted, 4 closed per December 22 09:18 Lisbon summary; local-detail discrepancies disclosed",
+    "counts_unchanged_by_closure": true
+  },
+  "reconciliation": {
+    "Strategic": 121,
+    "Incident": 225,
+    "Readiness": 28
+  },
+  "upcoming": [
+    "24 hours: verify CGD authenticated payment and approvals, DGT digital availability, Ukrainian power/telecom recovery and holiday staffing. Use fallbacks if service constraint persists.",
+    "30 days: quantify actual interruption costs and privacy-response obligations, update cash scenarios and supplier recovery assumptions.",
+    "90 days: test supplier and payment failover, alternative transport and communications; review cyber-control expenditure against actual dependencies."
+  ],
+  "editorial_materiality": "Limited-collection path selected. Unsupported material claims excluded or qualified. All 12 new identities dispositioned individually; earlier evidence caveats retained. No mandatory artifact, visual, map or release certification implied.",
+  "executive_brief": "The immediate issue for finance leaders is dependency availability, not the number of cyberattack headlines. Portugal’s Caixa Geral de Depósitos suspended online and mobile access after a December 20 cybersecurity incident, while card and ATM transactions remained available. Its public website was restored on December 21, but that does not establish full authenticated banking recovery. Poland’s transmission operator PSE reported a public website outage on December 21 without loss of grid or internal systems. Spain’s traffic authority warned of temporary digital administrative restrictions. In Ukraine, widespread December 21 power disruption in Sumy and Ternopil and separate municipal communications impairment in Zaporizhzhia affect production, workforce access and emergency continuity. Three UK railway disruptions were reported cleared the same day. Budget contingency should be linked to actual service loss, recovery milestones and exposure by supplier rather than inferred attribution. The limited-collection register retains 225 incidents, 28 readiness actions and 121 strategic developments across 60 calendar dates, with three continuing impacts reported separately. Validate holiday-period payment authorization, liquidity, alternate routes and incident escalation coverage before assuming operations will proceed normally.",
+  "posture_assessment": "No newly verified material change in independently confirmed Russian offensive deployment in the bounded review. Comprehensive independent armor, formations, personnel, base/logistics, air/naval/missile and Belarusian posture evidence is incomplete across Finland, Norway, Baltics, Poland/Kaliningrad and Black Sea approaches. December 16 Latvian SAB assessment projects more hybrid activity while assessing conventional attack risk as low. Earlier official and attributed evidence is context, not proof of imminent conflict or readiness. Keep NATO defensive preparations distinct."
+}
