@@ -1,0 +1,91 @@
+{
+  "edition_date": "2026-12-22",
+  "revision": "working-01",
+  "status": "provisional_initial_research_not_release_approved",
+  "reviewed_at": "2026-12-22T00:30:35.943009-05:00",
+  "window_start": "2026-10-24",
+  "window_end": "2026-12-22",
+  "baseline_register_sha256": "1a75ecac23a5d48e671610f8bfb0f119e94ed9d50261c43a95b5d768bc0f69d5",
+  "working_register_sha256": "e41945855ccb5ceff893e0444830027c4a23276e0e5b2b90eea4ac36197bb912",
+  "provisional_counts": {
+    "Incident": 219,
+    "Readiness": 28,
+    "Strategic": 119,
+    "continuing_impacts": 3,
+    "identities": 597
+  },
+  "aged_off": [
+    "ROU-KHORYV-SINKING-20261023",
+    "RUS-ORYOL-STRIKE-20261023",
+    "UKR-DIB-BOOKINGS-20261023",
+    "UKR-POW-EXCHANGE-20261023",
+    "UKR-OLESHKY-HUMANITARIAN-20261023"
+  ],
+  "new_provisional": [
+    {
+      "id": "ESP-DGT-DIGITAL-SERVICES-20261221",
+      "date": "2026-12-21",
+      "finding": "Reported digital administrative service impairment; intrusion onset and exposure unverified.",
+      "sources": [
+        "https://www.interior.gob.es/opencms/es/detalle/articulo/Ciberataque/",
+        "https://www.europapress.es/motor/sector-00644/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-algunos-servicios-proximos-dias-20261221174315.html"
+      ]
+    },
+    {
+      "id": "UKR-SUMY-TERNOPIL-POWER-20261221",
+      "date": "2026-12-21",
+      "finding": "Named grid operator reports widespread power outages; conservatively grouped pending identity adjudication.",
+      "sources": [
+        "https://www.reuters.com/world/russian-strikes-cause-power-cuts-across-ukraine-2026-12-21/",
+        "https://www.ukrinform.net/amp/rubric-ato/4197611-widespread-power-outages-affect-sumy-and-ternopil-regions.html"
+      ]
+    }
+  ],
+  "status_changes": [
+    {
+      "id": "BEL-BPOST-SHIPPING-MANAGER-20261218",
+      "finding": "Partial restoration reported; operator banner still indicates some restrictions, full restoration unverified.",
+      "sources": [
+        "https://www.bpost.be/en",
+        "https://www.retaildetail.eu/news/general/bpost-resumes-package-delivery-after-cyberattack-christmas-deliveries-seem-to-be-saved/"
+      ]
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "finding": "December 21 19:45 Lisbon update: 40 open, 1 restricted, 6 closed.",
+      "sources": [
+        "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx"
+      ]
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "finding": "Progressive IT recovery, morning agency reception, core water operations maintained.",
+      "sources": [
+        "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+      ]
+    },
+    {
+      "id": "BEL-ARGENTA-WEBSITE-DISCLOSURE-20261220",
+      "finding": "Public homepage retrievable; full functionality not tested. Current takedown no longer supported.",
+      "sources": [
+        "https://www.argenta.be/",
+        "https://www.argenta.be/nl/over-argenta/persberichten/2026/website-argenta-tijdelijk-offline-veiligheidsoverwegingen.html"
+      ]
+    }
+  ],
+  "continuing_removed": [
+    {
+      "id": "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+      "reason": "No independently established current effect beyond dated advisory."
+    },
+    {
+      "id": "BEL-ARGENTA-WEBSITE-DISCLOSURE-20261220",
+      "reason": "Public homepage retrievable; full restoration not asserted."
+    }
+  ],
+  "limitations": [
+    "Initial bounded sweep, not complete country-sector collection.",
+    "No certification of military posture or current source review across history.",
+    "No accepted snapshot or release approval; continue material source adjudication."
+  ]
+}
