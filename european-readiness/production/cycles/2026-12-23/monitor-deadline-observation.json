@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-23",
+  "observed_at_eastern": "2026-12-23T10:03:08-05:00",
+  "deadline_eastern": "2026-12-23T10:00:00-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "last_verified_public_edition": "2026-12-21",
+  "last_public_verification_eastern": "2026-12-21T16:31:10.077197-05:00",
+  "candidate": "european-readiness/production/candidates/2026-12-23.json",
+  "revision": "R2 limited-collection MAPFIX / monitor contract repair",
+  "primary_blocker": "Official candidate and private production register differ in record content; map source cross-reference mismatch; full-master inspection, editorial certification and parity incomplete; no approved same-date package.",
+  "secondary_blocker": "Frozen pointer absent; ready and manifest remain December 21; exact final private filenames absent.",
+  "visual_qa": "Working article 16 pages and abbreviated layout 15 pages documented; no final certification.",
+  "last_producer_progress_eastern": "2026-12-23T09:33:06.092087-05:00",
+  "private_delivery": {
+    "word": "QA pending",
+    "blurb": "Publication pending; no verified dated reader link"
+  },
+  "last_known_failed_verifier": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/51348200394",
+  "recovery": "Preserve recent editorial ownership. Reconcile record differences and map source citations, complete mandatory QA, freeze and stage exact approved package, then deploy and finalize both private deliverables.",
+  "public_scope": "dated_with_continuing_impacts",
+  "no_email_or_linkedin_post": true
+}
