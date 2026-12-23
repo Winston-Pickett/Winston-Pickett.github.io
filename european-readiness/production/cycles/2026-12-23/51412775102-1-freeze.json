@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-23",
+  "phase": "freeze",
+  "recorded_at": "2026-12-23T18:57:40+00:00",
+  "publication_verified": false,
+  "status": "blocked",
+  "errors": [
+    "A morning cutoff cannot disguise a recovery/correction as an ordinary scheduled snapshot"
+  ]
+}
