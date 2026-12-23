@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T08:45:21-05:00",
+  "updated_at": "2026-12-23T18:05:19.476Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -3464,9 +3464,9 @@
       "root_cause": "Officials quoted confirming malicious cyberattack; exact intrusion date and actor unknown.",
       "foreign_warfare_attribution": "None established",
       "first_discovery_time": "2026-12-01 targeted finalization review; individual retrieval times not captured",
-      "last_review": "2026-12-22T13:02:26-05:00",
+      "last_review": "2026-12-23T18:05:19.476Z",
       "duplicate_check": "No matching name in candidate queue; R2 register comparison required before final public release",
-      "decision": "Retain separately for current December estimated bills; reconcile receipts and estimated charges. Remove public carryover when current effect no longer supported.",
+      "decision": "Retain separate continuing billing-cycle impact while supported; exclude when current effect no longer supported.",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-04/",
       "review_history": [
         {
@@ -3576,6 +3576,26 @@
             "end": "2026-12-22T13:02:26-05:00",
             "individual_timestamp": null
           }
+        },
+        {
+          "review_date": "2026-12-23",
+          "review_checkpoint": "2026-12-23T18:05:19.476Z",
+          "previous_fields": {
+            "eligibility_review_20261223": null,
+            "decision": "Retain separately for current December estimated bills; reconcile receipts and estimated charges. Remove public carryover when current effect no longer supported."
+          },
+          "changes": {
+            "eligibility_review_20261223": "Dec15 town-attributed statement documents current December estimated billing using September data and pending reconciliation; current billing-cycle effect supported, no physical water outage. Town site inaccessible; newer restoration not recovered. Recheck before next publication.",
+            "decision": "Retain separate continuing billing-cycle impact while supported; exclude when current effect no longer supported."
+          },
+          "source_urls": [
+            "https://nm.news/2026/12/15/bernalillo-residents-required-to-pay-estimated-water-bills-until-computers-restored-from-cyber-attack/"
+          ],
+          "discovery_interval": {
+            "start": "2026-12-23T13:01:43-05:00",
+            "end": "2026-12-23T18:05:19.476Z",
+            "individual_timestamp": null
+          }
         }
       ],
       "eligibility_review_20261218": "Older Oct10 reference; Dec15 municipal-notice reporting documents current-cycle estimated water bills and electronic payment restrictions; reopened Dec18, no later contrary evidence recovered.",
@@ -3597,7 +3617,8 @@
         "remaining_effect": "Dec15 report states estimated municipal water bills required until systems restored. No newer contrary evidence recovered; dated source supports remaining billing effect, not water supply outage. Reconcile receipts and estimated bills; daily recheck."
       },
       "eligibility_review_20261221": "Retain separately for current billing cycle, original Oct10; Dec15 town-notice-based reporting supports estimated bills and omitted payments, not a water-service outage. Recheck next day, no assumed perpetual persistence.",
-      "eligibility_review_20261222": "Dec15 town-attributed statement documents December monthly billing estimated from September usage; remaining current billing-cycle reconciliation exposure supported, no water service outage. Recheck each day; no newer restoration evidence recovered."
+      "eligibility_review_20261222": "Dec15 town-attributed statement documents December monthly billing estimated from September usage; remaining current billing-cycle reconciliation exposure supported, no water service outage. Recheck each day; no newer restoration evidence recovered.",
+      "eligibility_review_20261223": "Dec15 town-attributed statement documents current December estimated billing using September data and pending reconciliation; current billing-cycle effect supported, no physical water outage. Town site inaccessible; newer restoration not recovered. Recheck before next publication."
     },
     {
       "candidate_id": "US26-0098",
@@ -10262,10 +10283,10 @@
       "first_public_source": "https://www.trustage.com/outage",
       "source_date": "2026-07-11",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-22T13:02:26-05:00",
+      "last_review": "2026-12-23T18:05:19.476Z",
       "review_status": "Opened source; integrated private Dec 15 register, pending release",
       "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
-      "decision": "Retain separately; reconcile actual claims and payments before stand-down.",
+      "decision": "Reconcile claims and payments; preserve July11 onset.",
       "pre_release_decision_20261217": "H1/S4; preserve stable ID, no foreign attribution established.",
       "publication_ref": "/us-readiness/2026-12-17/",
       "review_history": [
@@ -10365,6 +10386,28 @@
             "end": "2026-12-22T13:02:26-05:00",
             "individual_timestamp": null
           }
+        },
+        {
+          "review_date": "2026-12-23",
+          "review_checkpoint": "2026-12-23T18:05:19.476Z",
+          "previous_fields": {
+            "eligibility_review_20261223": null,
+            "operational_status": "recovering",
+            "decision": "Retain separately; reconcile actual claims and payments before stand-down."
+          },
+          "changes": {
+            "eligibility_review_20261223": "Operator page dated Dec23, current partial servicing/disbursement capabilities, Dec15 dated update on backlogs. Retain separate older impact, not new onset.",
+            "operational_status": "recovering",
+            "decision": "Reconcile claims and payments; preserve July11 onset."
+          },
+          "source_urls": [
+            "https://www.trustage.com/outage"
+          ],
+          "discovery_interval": {
+            "start": "2026-12-23T13:01:43-05:00",
+            "end": "2026-12-23T18:05:19.476Z",
+            "individual_timestamp": null
+          }
         }
       ],
       "eligibility_review_20261218": "Older July11 occurrence; operator Dec15 claims update and Dec18 retrieval confirm partial claims processing and residual backlogs.",
@@ -10386,7 +10429,8 @@
         "remaining_effect": "Dec15 dated operator claims update; Dec20 page continues to show partial claims processing and substantial delayed decisions/payouts. CFO validate cash timing and claims."
       },
       "eligibility_review_20261221": "Retain earlier continuing impact US26-0186 (July11); Dec21 operator page documents services unavailable, Dec15 claims backlog and restricted payments documented in public master; not new onset.",
-      "eligibility_review_20261222": "Retain older continuing impact: operator page dated Dec22 with Dec15 claims update documents substantial backlog, partial processing, longer decisions and payments. July11 onset preserved; no new event."
+      "eligibility_review_20261222": "Retain older continuing impact: operator page dated Dec22 with Dec15 claims update documents substantial backlog, partial processing, longer decisions and payments. July11 onset preserved; no new event.",
+      "eligibility_review_20261223": "Operator page dated Dec23, current partial servicing/disbursement capabilities, Dec15 dated update on backlogs. Retain separate older impact, not new onset."
     },
     {
       "candidate_id": "US-CAND-20261214-DOE-TVA-CUMBERLAND",
@@ -12472,10 +12516,10 @@
         "https://www.campdoc.com/product-announcements/payment-delays/"
       ],
       "occurrence": "CSG confirmed service disruption and protective shutdown; DC Water independently confirms paper and online billing restrictions, temporarily waiving late fees and disconnections; water supply unaffected. CSG assesses possible AI-assisted cyberattack; actor, mechanism and data impact remain unestablished.",
-      "decision": "Retain H1/S4; CFO/treasury reconcile declined transactions and settlement, do not assume receipt; complete provider-required steps.",
+      "decision": "Retain H1/S4; treasury verify settlement and funding before stand-down.",
       "first_discovery_date": "2026-12-19",
       "first_discovery_time": null,
-      "last_review": "2026-12-22T13:02:26-05:00",
+      "last_review": "2026-12-23T18:05:19.476Z",
       "foreign_warfare_attribution": "Not established",
       "exception_revision_history": [
         {
@@ -12559,15 +12603,38 @@
             "end": "2026-12-22T13:02:26-05:00",
             "individual_timestamp": null
           }
+        },
+        {
+          "review_date": "2026-12-23",
+          "review_checkpoint": "2026-12-23T18:05:19.476Z",
+          "previous_fields": {
+            "operational_status": "recovering",
+            "review_status": "Dec22 12:40 EST CSG confirms phased recovery varies by customer/platform. Forte Dec21 15:30 PST instructions for DEX, REST API and AGI require customer actions; all submitted transactions declined until completed. No verified universal settlement.",
+            "decision": "Retain H1/S4; CFO/treasury reconcile declined transactions and settlement, do not assume receipt; complete provider-required steps."
+          },
+          "changes": {
+            "operational_status": "recovering/degraded",
+            "review_status": "Dec23 direct Forte status still shows settlement and funding degraded; Dec21 incident unresolved. No new onset or completed settlement inferred.",
+            "decision": "Retain H1/S4; treasury verify settlement and funding before stand-down."
+          },
+          "source_urls": [
+            "https://status.forte.net/",
+            "https://www.csgi.com/csg-service-update"
+          ],
+          "discovery_interval": {
+            "start": "2026-12-23T13:01:43-05:00",
+            "end": "2026-12-23T18:05:19.476Z",
+            "individual_timestamp": null
+          }
         }
       ],
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-20_FULL.pdf",
-      "operational_status": "recovering",
+      "operational_status": "recovering/degraded",
       "afternoon_update": "CampDoc documents missed Dec17 payouts and ongoing payment restrictions; additional downstream consequence of existing incident, no duplicate. Forte status unresolved.",
-      "review_status": "Dec22 12:40 EST CSG confirms phased recovery varies by customer/platform. Forte Dec21 15:30 PST instructions for DEX, REST API and AGI require customer actions; all submitted transactions declined until completed. No verified universal settlement.",
+      "review_status": "Dec23 direct Forte status still shows settlement and funding degraded; Dec21 incident unresolved. No new onset or completed settlement inferred.",
       "latest_review_sources": [
-        "https://www.csgi.com/csg-service-update",
-        "https://status.forte.net/"
+        "https://status.forte.net/",
+        "https://www.csgi.com/csg-service-update"
       ]
     },
     {
@@ -12656,8 +12723,8 @@
       "occurrence": "December 17 precautionary clinical and billing platform shutdown confirmed by operator and downstream provider. December 18 operator update indicates continuing outage; restoration unverified.",
       "root_cause": "Precautionary shutdown confirmed; underlying initiating concern unresolved; operator expressly attributes restoration delay to proactive security measures, not intrusion.",
       "foreign_warfare_attribution": "Not established",
-      "decision": "Retain D2/S4; clinical downtime and claims controls until tested recovery.",
-      "last_review": "2026-12-22T13:02:26-05:00",
+      "decision": "Retain D2/S4; verify actual claim acceptance and receipts.",
+      "last_review": "2026-12-23T18:05:19.476Z",
       "exception_revision_history": [
         {
           "date": "2026-12-19T18:01:21.028Z",
@@ -12736,17 +12803,39 @@
             "end": "2026-12-22T13:02:26-05:00",
             "individual_timestamp": null
           }
+        },
+        {
+          "review_date": "2026-12-23",
+          "review_checkpoint": "2026-12-23T18:05:19.476Z",
+          "previous_fields": {
+            "operational_status": "degraded",
+            "review_status": "Dec21 19:04 MST update: no Dec22 operational return expected; already included in Dec22 published master. No later restoration recovered; initiating cause unresolved.",
+            "decision": "Retain D2/S4; clinical downtime and claims controls until tested recovery."
+          },
+          "changes": {
+            "operational_status": "recovering",
+            "review_status": "Dec22 evening phased EHR, API, e-prescribing and clearinghouse restoration with lab/fax/attachments/printing limitations. Already in Dec23 public PDF; no new restoration milestone retrieved.",
+            "decision": "Retain D2/S4; verify actual claim acceptance and receipts."
+          },
+          "source_urls": [
+            "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+          ],
+          "discovery_interval": {
+            "start": "2026-12-23T13:01:43-05:00",
+            "end": "2026-12-23T18:05:19.476Z",
+            "individual_timestamp": null
+          }
         }
       ],
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-20_FULL.pdf",
-      "operational_status": "degraded",
+      "operational_status": "recovering",
       "first_public_report_timestamp": "2026-12-17T07:08:00-07:00",
       "malicious_evidence": "Not established",
       "afternoon_update": "Dec19 19:59 MST/21:59 EST provider anticipates outage through at least end of Dec20; already incorporated in Dec20 review. No actual restoration or malicious cause verified.",
       "latest_review_sources": [
         "https://status.advancedmd.com/incidents/nssrqblm2jqv"
       ],
-      "review_status": "Dec21 19:04 MST update: no Dec22 operational return expected; already included in Dec22 published master. No later restoration recovered; initiating cause unresolved.",
+      "review_status": "Dec22 evening phased EHR, API, e-prescribing and clearinghouse restoration with lab/fax/attachments/printing limitations. Already in Dec23 public PDF; no new restoration milestone retrieved.",
       "duplicate_check": "Matched US26-0207 in published Dec21 PDF, cutoff 04:58 EST; post-cutoff material status change."
     },
     {
@@ -12927,8 +13016,8 @@
       "malicious_evidence": "Not confirmed",
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Home Health and Hospice access returned December 20 at 8 p.m. EST with MFA; dashboard remains partial outage. December 21 04:00 EST update: Personal Care final testing; payroll and scheduling prioritized, functionality staged. No full restoration or confirmed malicious mechanism.",
-      "decision": "Retain D2/S4; reconcile payroll, scheduling, claims and clinical workflows after MFA.",
-      "last_review": "2026-12-22T13:02:26-05:00",
+      "decision": "Maintain function-level testing; verify payroll and claims.",
+      "last_review": "2026-12-23T18:05:19.476Z",
       "additional_sources": [
         {
           "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
@@ -13017,11 +13106,33 @@
             "end": "2026-12-22T13:02:26-05:00",
             "individual_timestamp": null
           }
+        },
+        {
+          "review_date": "2026-12-23",
+          "review_checkpoint": "2026-12-23T18:05:19.476Z",
+          "previous_fields": {
+            "operational_status": "recovering",
+            "review_status": "Dec22 10:09 CST Home Health/Hospice update repeats Dec20 19:00 CST access return; Personal Care status reports Dec21 05:00 CST access return with incomplete functionality, timing discrepancy already noted in morning PDF. No full functionality verified.",
+            "decision": "Retain D2/S4; reconcile payroll, scheduling, claims and clinical workflows after MFA."
+          },
+          "changes": {
+            "operational_status": "recovering",
+            "review_status": "Dec23 10:00 CST Home Health/Hospice notice reiterates Dec20 access restoration; no new confirmation of complete Personal Care restoration. No additional incident.",
+            "decision": "Maintain function-level testing; verify payroll and claims."
+          },
+          "source_urls": [
+            "https://status.home.wellsky.com/incidents/6tk9ytvqbcts"
+          ],
+          "discovery_interval": {
+            "start": "2026-12-23T13:01:43-05:00",
+            "end": "2026-12-23T18:05:19.476Z",
+            "individual_timestamp": null
+          }
         }
       ],
       "incident_id": "US26-0208",
       "publication_ref": "https://winston-pickett.github.io/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-20_FULL.pdf",
-      "review_status": "Dec22 10:09 CST Home Health/Hospice update repeats Dec20 19:00 CST access return; Personal Care status reports Dec21 05:00 CST access return with incomplete functionality, timing discrepancy already noted in morning PDF. No full functionality verified.",
+      "review_status": "Dec23 10:00 CST Home Health/Hospice notice reiterates Dec20 access restoration; no new confirmation of complete Personal Care restoration. No additional incident.",
       "primary_sector": "10",
       "primary_mechanism": "15",
       "register_class": "incident",
@@ -13029,12 +13140,14 @@
       "severity": "S4",
       "operational_status": "recovering",
       "latest_review_sources": [
-        "https://status.home.wellsky.com/incidents/6tk9ytvqbcts",
-        "https://status.home.wellsky.com/incidents/6x9dp8bdw320"
+        "https://status.home.wellsky.com/incidents/6tk9ytvqbcts"
       ],
       "afternoon_update": "Dec20 10:00 CST/11:00 EST operator confirms testing security updates; MFA required on first login after restart. No confirmed return to service. Maintain downtime clinical orders and claims controls.",
       "additional_review_urls": [
         "https://status.home.wellsky.com/"
+      ],
+      "source_urls": [
+        "https://status.home.wellsky.com/incidents/6tk9ytvqbcts"
       ]
     },
     {
@@ -13690,7 +13803,9 @@
         "https://www.fox13seattle.com/news/nearly-140000-without-power-western-wa-snow-hits-region",
         "https://watchers.news/2026/12/21/over-427-000-customers-without-power-in-washington-as-winter-storm-hits-puget-sound-usa/",
         "https://madhyamamonline.com/world/us-winter-storm-cuts-power-to-more-than-230000-in-washington-and-oregon-1583961",
-        "https://www.kptv.com/2026/12/20/latest-updates-heavy-rain-causes-power-outages-oregon-coast/"
+        "https://www.kptv.com/2026/12/20/latest-updates-heavy-rain-causes-power-outages-oregon-coast/",
+        "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493",
+        "https://economictimes.indiatimes.com/world/us/power-outages-across-us-washington-texas-iowa-kansas-california-and-other-states-face-severe-weather-ahead-of-christmas-why-sean-duffy-warns-of-flight-delays-and-cancellations/articleshow/136989125.cms"
       ],
       "occurrence": "PSE confirms over 100,000 customers affected due to storm; regional report near 400,000 statewide snapshot; map accuracy caveat. Full recovery unverified. Oregon scope also substantiated by regional reporting: secondary tracker snapshot 60,849 Oregon and 171,208 Washington at 6 p.m. Pacific; KPTV cites PGE >10,000 customers at 9:30 and 10:30 p.m. Pacific. Nonadditive snapshots, same regional storm and primary dependency.",
       "root_cause": "Wind, snow and falling trees, operator confirmed weather mechanism.",
@@ -13705,8 +13820,8 @@
         "start": "2026-12-21T01:45:43-05:00",
         "end": "2026-12-21T01:49:13-05:00"
       },
-      "last_review": "2026-12-22T13:02:26-05:00",
-      "decision": "Retain D1/S4 and US26-0220. Test site power, backup fuel and restart before stand-down.",
+      "last_review": "2026-12-23T18:05:19.476Z",
+      "decision": "Retain US26-0220 D1/S4; site-specific restart checks.",
       "exception_revision_history": [
         {
           "review_time": "2026-12-21T13:04:55-05:00",
@@ -13775,14 +13890,39 @@
             "end": "2026-12-22T13:02:26-05:00",
             "individual_timestamp": null
           }
+        },
+        {
+          "review_date": "2026-12-23",
+          "review_checkpoint": "2026-12-23T18:05:19.476Z",
+          "previous_fields": {
+            "operational_status": "recovering",
+            "review_status": "PSE Dec22 06:00 local (09:00 EST) reported 220,000 cumulative customer restorations and 109 crews; complete restoration not established. Dec21 Pacific Power reports 117,000 affected over event, 77,000 restored and >40,000 remaining Monday morning across Oregon/northern California; do not add overlapping snapshots.",
+            "decision": "Retain D1/S4 and US26-0220. Test site power, backup fuel and restart before stand-down."
+          },
+          "changes": {
+            "operational_status": "recovering",
+            "review_status": "Dec23 local reporting and secondary utility-feed snapshot: Washington 53,351 affected at reported 10:08 snapshot, PSE 46,408; timestamp zone not independently verified. Do not add to Oregon or previous totals. Direct PSE page accessed; exact current count not certified.",
+            "decision": "Retain US26-0220 D1/S4; site-specific restart checks."
+          },
+          "source_urls": [
+            "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493",
+            "https://economictimes.indiatimes.com/world/us/power-outages-across-us-washington-texas-iowa-kansas-california-and-other-states-face-severe-weather-ahead-of-christmas-why-sean-duffy-warns-of-flight-delays-and-cancellations/articleshow/136989125.cms",
+            "https://www.pse.com/en/outage/alerts-and-advisories"
+          ],
+          "discovery_interval": {
+            "start": "2026-12-23T13:01:43-05:00",
+            "end": "2026-12-23T18:05:19.476Z",
+            "individual_timestamp": null
+          }
         }
       ],
       "incident_id": "US26-0220",
       "publication_ref": "/us-readiness/2026-12-21/",
-      "review_status": "PSE Dec22 06:00 local (09:00 EST) reported 220,000 cumulative customer restorations and 109 crews; complete restoration not established. Dec21 Pacific Power reports 117,000 affected over event, 77,000 restored and >40,000 remaining Monday morning across Oregon/northern California; do not add overlapping snapshots.",
+      "review_status": "Dec23 local reporting and secondary utility-feed snapshot: Washington 53,351 affected at reported 10:08 snapshot, PSE 46,408; timestamp zone not independently verified. Do not add to Oregon or previous totals. Direct PSE page accessed; exact current count not certified.",
       "latest_review_sources": [
-        "https://www.pse.com/en/outage/outage-map?lat=47.67183&lng=-122.13919&type=Outage",
-        "https://www.pacificpower.net/about/newsroom/news-releases/pp-crews-restoring-power-oregon-california.html"
+        "https://mynorthwest.com/pacific-northwest-weather/power-washington/4314493",
+        "https://economictimes.indiatimes.com/world/us/power-outages-across-us-washington-texas-iowa-kansas-california-and-other-states-face-severe-weather-ahead-of-christmas-why-sean-duffy-warns-of-flight-delays-and-cancellations/articleshow/136989125.cms",
+        "https://www.pse.com/en/outage/alerts-and-advisories"
       ]
     },
     {
@@ -14127,6 +14267,197 @@
       "continuity_impact": "Potential onboarding delays; material US downstream interruption not established.",
       "review_status": "Nonadditive resolved watch.",
       "decision": "Keep watch; no 911 failure or material customer outage inferred."
+    },
+    {
+      "first_discovery_date": "2026-12-23",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-23T13:01:43-05:00",
+        "end": "2026-12-23T18:05:19.476Z",
+        "individual_timestamp": null
+      },
+      "last_review": "2026-12-23T18:05:19.476Z",
+      "foreign_warfare_attribution": "None established",
+      "malicious_evidence": "None established",
+      "candidate_id": "US-CAND-20261223-TX-HOUSTON-STORM-POWER",
+      "event_name": "Greater Houston storm electricity interruption",
+      "event_date_local": "2026-12-22 evening to 2026-12-23 morning CST",
+      "location": "Greater Houston, Texas",
+      "region": "South/Central",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "business_relevance": "R4",
+      "evidence_grade": "E3 operator-attributed reporting; direct notice not recovered",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.houstonchronicle.com/news/houston-texas/trending/article/houston-storms-grand-parkway-outages-22594870.php",
+      "first_public_report_timestamp": "Dec23 article; exact first report unavailable; Dec22 17:37 local prior-wave report separate",
+      "source_urls": [
+        "https://www.houstonchronicle.com/news/houston-texas/trending/article/houston-storms-grand-parkway-outages-22594870.php",
+        "https://www.houstonpress.com/news/storms-pass-through-houston-with-little-damage/",
+        "https://www.houstonchronicle.com/news/houston-texas/trending/article/centerpoint-houston-severe-storms-22593044.php"
+      ],
+      "occurrence": "Overnight storms interrupted widespread electricity; operator-attributed 119,000 cumulative restorations reported since midnight, not peak. Conflicting snapshot timestamps and counts; no current count certified.",
+      "root_cause": "Severe thunderstorms, lightning and wind; specific equipment damage unverified.",
+      "operational_status": "recovering; current site status unverified",
+      "continuity_impact": "Facility downtime, cold-weather continuity, inventory/restart costs. Test service before reopening.",
+      "review_status": "Material candidate, likely post-cutoff evidence; onset exact time uncertain.",
+      "duplicate_check": "Compared existing 312 queue names/locations and Dec23 97-page public PDF targeted searches; no exact incident match found; permanent ID and storm-parent reconciliation pending.",
+      "decision": "Recommend inclusion after reconciliation; link broader storm without duplicating same utility impact."
+    },
+    {
+      "first_discovery_date": "2026-12-23",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-23T13:01:43-05:00",
+        "end": "2026-12-23T18:05:19.476Z",
+        "individual_timestamp": null
+      },
+      "last_review": "2026-12-23T18:05:19.476Z",
+      "foreign_warfare_attribution": "None established",
+      "malicious_evidence": "None established",
+      "candidate_id": "US-CAND-20261222-IA-INTERSTATE-BLIZZARD",
+      "event_name": "Iowa interstate closures during blizzard",
+      "event_date_local": "2026-12-22 21:00 CST I-80; I-35 announced 22:00 CST",
+      "location": "Iowa",
+      "region": "Midwest",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "business_relevance": "R4",
+      "evidence_grade": "E1 I-80 implementation; I-35 implementation not independently confirmed",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://iowadot.gov/news/2026-12-22/iowa-dot-closing-portions-i-35-and-i-80-advance-winter-storm",
+      "first_public_report_timestamp": "2026-12-22; time unavailable",
+      "source_urls": [
+        "https://iowadot.gov/news/2026-12-22/iowa-dot-closing-portions-i-35-and-i-80-advance-winter-storm",
+        "https://klin.com/2026/12/23/blizzard-conditions-close-113-miles-of-i-80-in-iowa-lincoln-escapes-heaviest-snow/"
+      ],
+      "occurrence": "Iowa DOT announced closures; KLIN Dec23 confirms 113 miles I-80 closed overnight and remained closed early morning; I-35 and associated routes announced. Current reopening unverified.",
+      "root_cause": "Blizzard, snow and wind; protective closures implemented on I-80.",
+      "operational_status": "last documented closed early Dec23; current unknown",
+      "continuity_impact": "Freight delay, route access, workforce mobility; dispatch verify 511 and avoid unsafe bypasses.",
+      "review_status": "Pre-cutoff realized closure; material historical gap; do not count announced-only routes separately.",
+      "duplicate_check": "Compared existing 312 queue names/locations and Dec23 97-page public PDF targeted searches; no exact incident match found; permanent ID and storm-parent reconciliation pending.",
+      "decision": "Include one regional transport incident; verify current closures and reconcile other storm effects."
+    },
+    {
+      "first_discovery_date": "2026-12-23",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-23T13:01:43-05:00",
+        "end": "2026-12-23T18:05:19.476Z",
+        "individual_timestamp": null
+      },
+      "last_review": "2026-12-23T18:05:19.476Z",
+      "foreign_warfare_attribution": "None established",
+      "malicious_evidence": "None established",
+      "candidate_id": "US-CAND-20261222-TX-JASPER-TORNADO",
+      "event_name": "Jasper County tornado damage and transport disruption",
+      "event_date_local": "2026-12-22 overnight local",
+      "location": "Jasper County, Texas; Buna/Evadale",
+      "region": "South/Central",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "business_relevance": "R3",
+      "evidence_grade": "E3 official-attributed local reporting",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://kfdm.com/news/local/officials-give-update-one-dead-several-injured-after-tornado-tears-through-jasper-co",
+      "first_public_report_timestamp": "Dec23 dated report; earlier sheriff Dec22 statement reproduced, exact timestamp unavailable",
+      "source_urls": [
+        "https://kfdm.com/news/local/officials-give-update-one-dead-several-injured-after-tornado-tears-through-jasper-co",
+        "https://kmph.com/news/nation-world/deadly-jasper-county-texas-tornado-damages-up-to-150-homes-as-storms-threaten-christmas-travel",
+        "https://www.houstonpress.com/news/storms-pass-through-houston-with-little-damage/"
+      ],
+      "occurrence": "Officials report destructive tornado, road debris and overturned railcars in local reporting; extent of rail service interruption unverified. Homes damaged, emergency response mobilized.",
+      "root_cause": "Tornado per local officials; precise NWS survey not recovered.",
+      "operational_status": "unknown/stale; response reported",
+      "continuity_impact": "Local access, freight routing, site safety and emergency response; verify rail carrier service before assuming network interruption.",
+      "review_status": "Material localized safety/access event; severity/primary sector provisional, linked to broader TX storm; separate additive decision requires reconciliation.",
+      "duplicate_check": "Compared existing 312 queue names/locations and Dec23 97-page public PDF targeted searches; no exact incident match found; permanent ID and storm-parent reconciliation pending.",
+      "decision": "Qualified candidate; reconcile parent storm and confirm access/rail effect; no unsupported outage estimate."
+    },
+    {
+      "first_discovery_date": "2026-12-23",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-23T13:01:43-05:00",
+        "end": "2026-12-23T18:05:19.476Z",
+        "individual_timestamp": null
+      },
+      "last_review": "2026-12-23T18:05:19.476Z",
+      "foreign_warfare_attribution": "None established",
+      "malicious_evidence": "None established",
+      "candidate_id": "US-CAND-20261223-NJ-EO36-STORM",
+      "event_name": "New Jersey EO 36 statewide storm emergency",
+      "event_date_local": "2026-12-23 announcement; effective 22:00 EST",
+      "location": "New Jersey, 21 counties",
+      "region": "Northeast",
+      "primary_sector": "16",
+      "primary_mechanism": "11",
+      "register_class": "readiness",
+      "proposed_class": "NA",
+      "severity": "NA",
+      "business_relevance": "R3",
+      "evidence_grade": "E2 official governor notice",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.nj.gov/governor/",
+      "first_public_report_timestamp": "2026-12-23; exact official posting time unavailable; ABC report 11:08 ET",
+      "source_urls": [
+        "https://www.nj.gov/governor/",
+        "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
+      ],
+      "occurrence": "Governor announces statewide emergency effective tonight; Dec24 state office closure/remote work announced, not yet realized.",
+      "root_cause": "Protective action for forecast storm.",
+      "operational_status": "planned/preventive",
+      "continuity_impact": "Check public agency availability, holiday staffing and deliveries; actual closure/impact separately verify.",
+      "review_status": "Post-cutoff readiness; signed full order not recovered.",
+      "duplicate_check": "Compared existing 312 queue names/locations and Dec23 97-page public PDF targeted searches; no exact incident match found; permanent ID and storm-parent reconciliation pending.",
+      "decision": "Separate readiness register only; no incident increment."
+    },
+    {
+      "first_discovery_date": "2026-12-23",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2026-12-23T13:01:43-05:00",
+        "end": "2026-12-23T18:05:19.476Z",
+        "individual_timestamp": null
+      },
+      "last_review": "2026-12-23T18:05:19.476Z",
+      "foreign_warfare_attribution": "None established",
+      "malicious_evidence": "None established",
+      "candidate_id": "US-CAND-20261222-BANDWIDTH-BUILD",
+      "event_name": "Bandwidth Build SIP settings impairment December 22",
+      "event_date_local": "2026-12-22 14:36 EST",
+      "location": "Provider platform; domestic footprint unverified",
+      "region": "National/multiregion",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "business_relevance": "R2",
+      "evidence_grade": "E2",
+      "status": "watch_only",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "first_public_report_timestamp": "2026-12-22 14:36 EST",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "SIP configuration impairment resolved 22:48 EST Dec22; distinct status entry from Dec21.",
+      "root_cause": "Operator identifies source without published details.",
+      "operational_status": "resolved",
+      "continuity_impact": "Provisioning impairment; material actual calling or emergency-call interruption not established.",
+      "review_status": "Nonadditive watch",
+      "duplicate_check": "Distinct Dec22 incident notice; Dec21 Build watch preserved; no additive customer outage inferred.",
+      "decision": "Monitor recurrence; no additive count."
     }
   ],
   "scan_log": [
@@ -16896,70 +17227,135 @@
         "US-CAND-20261221-BANDWIDTH-BUILD"
       ],
       "decision": "One proposed additive historical candidate; 174 in-window + 2 continuing = 176 provisional if admitted; no new publication. Alert PSE restoration and Forte conditional transaction recovery. Review map deficiencies."
+    },
+    {
+      "date": "2026-12-23",
+      "review_time": "2026-12-23T18:05:19.476Z",
+      "scan_start": "2026-12-23T13:01:43-05:00",
+      "scope": "Bounded 72h Dec20 13:01 EST to actual review; seven calendar dates Dec17–23; individual discovery instants not captured, actual collection interval recorded.",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": "AdvancedMD and WellSky notices, HHS press index; regional searches insufficient.",
+        "11": "Industrial fire category queries; no adequate facility-level review.",
+        "12": "FSIS inaccessible; food category searches insufficient.",
+        "13": "PHMSA newsroom and NRC USCG homepage; case-level data not reviewed.",
+        "14": "No dedicated commercial facilities source sweep; storm business impacts only.",
+        "15": "Bernalillo billing; category searches partial.",
+        "16": "NJ governor notice and Texas local response; FEMA inaccessible; local jurisdictions incomplete.",
+        "17": "Defense/military category query insufficient.",
+        "18": "Partial storm and provider dependency reconciliation.",
+        "01": "Houston/PSE utility-attributed reporting; SNG list and PHMSA index accessed; no complete pipeline history.",
+        "02": "WAPA Dec22 and Bernalillo recheck; category searches insufficient.",
+        "03": "Nuclear NRC event index inaccessible.",
+        "04": "Bandwidth direct history reviewed; RedSky history shell no records.",
+        "05": "Azure history accessed; CISA inaccessible, AWS no readable lines; category searches partial.",
+        "06": "Forte, TruStage direct; Stripe loading shell.",
+        "07": "FAA dated operations plans and advisory; no full historic sweep.",
+        "08": "USCG news inaccessible; National Response Center homepage only.",
+        "09": "Iowa DOT plus corroboration, Texas rail/access reporting; Brightline and BNSF direct access failed."
+      },
+      "region_coverage": {
+        "Northeast": "NJ and FAA; incomplete",
+        "Southeast": "FAA and broad water/health category searches; limited independent collection",
+        "Midwest": "Iowa DOT and weather reporting; partial",
+        "South/Central": "Houston, Jasper, Bernalillo, SNG; partial",
+        "West incl AK/HI": "PSE/WA and Arizona DOT; AK/HI not independently assessed",
+        "National/multiregion": "Telecom, clinical, finance and agency sources partial",
+        "Territories": "St Croix WAPA Dec22 notice recovered; Guam, Rota, Puerto Rico and American Samoa queries insufficient"
+      },
+      "public_comparison": {
+        "date": "2026-12-23",
+        "cutoff": "2026-12-23T04:47:00-05:00",
+        "pages": 97,
+        "in_window": 180,
+        "continuing_impacts": 2,
+        "total": 182,
+        "window": "2026-10-25 through 2026-12-23 inclusive",
+        "status": "published-review",
+        "map": "Page 5 inspected: genuine geographic basemap, state and country borders, country/water labels, scale and legend present. Relevant state labels absent; H1/H2/D1/D2 colors rather than required red/gold/blue register classes; basemap version/date attribution incomplete; no full marker certification. No reissue authorized."
+      },
+      "historical_discoveries": "Iowa I-80 closure pre-cutoff; Houston storm power and Jasper tornado material candidates pending reconciliation; NJ readiness and Dec22 Bandwidth watch nonadditive. No certified revised count.",
+      "added": [
+        "US-CAND-20261223-TX-HOUSTON-STORM-POWER",
+        "US-CAND-20261222-IA-INTERSTATE-BLIZZARD",
+        "US-CAND-20261222-TX-JASPER-TORNADO",
+        "US-CAND-20261223-NJ-EO36-STORM",
+        "US-CAND-20261222-BANDWIDTH-BUILD"
+      ],
+      "records_revised": [
+        "US-CAND-20261220-WA-STORM-ELECTRICITY",
+        "US-CAND-20261217-CSG-BILLING",
+        "US-CAND-20261217-ADVANCEDMD-PLATFORM",
+        "US-CAND-20261220-WELLSKY",
+        "US-CAND-20261215-TRUSTAGE-OVERLAP",
+        "US26-0097"
+      ],
+      "decision": "Notify 3 material incident candidates and NJ readiness; reconcile storm grouping, no new permanent IDs; 182 public baseline unchanged; map compliance gap persists."
     }
   ],
   "latest_review": {
-    "date": "2026-12-22",
-    "review_time": "2026-12-22T13:02:26-05:00",
-    "scan_start": "2026-12-22T13:01:05-05:00",
-    "scope": "Bounded 72h from Dec19 13:01 EST and 7-calendar-date retrospective Dec16–22; individual discovery instants unavailable; later checks during same run; NC",
+    "date": "2026-12-23",
+    "review_time": "2026-12-23T18:05:19.476Z",
+    "scan_start": "2026-12-23T13:01:43-05:00",
+    "scope": "Bounded 72h Dec20 13:01 EST to actual review; seven calendar dates Dec17–23; individual discovery instants not captured, actual collection interval recorded.",
     "coverage": "NC",
     "sector_coverage": {
-      "10": "AdvancedMD, WellSky, Orlando and HHS index; incomplete",
-      "11": "Painesville category discovery; incomplete",
-      "12": "Food/agriculture category query, no usable case-specific collection",
-      "13": "PHMSA newsroom, NRC USCG homepage, case data not reviewed",
-      "14": "No dedicated commercial facility sweep",
-      "15": "Bernalillo and local emergency queries; incomplete",
-      "16": "FEMA inaccessible; Whatcom, Humboldt, CA/OR pages partial",
-      "17": "Category query insufficient",
-      "18": "Partial duplicate and dependency reconciliation",
-      "01": "Partial PSE/Pacific Power/Niles/SNG/PHMSA, PR operator-attributed evidence; no complete pipeline history",
-      "02": "Bernalillo and category queries only; direct water histories incomplete",
-      "03": "Nuclear NRC inaccessible; search insufficient",
-      "04": "Bandwidth/RedSky operator histories; new resolved Build watch",
-      "05": "Azure history, CSG; AWS unreadable, CISA inaccessible",
-      "06": "Forte and TruStage; Stripe loading shell",
-      "07": "FAA latest advisory, no complete historical sweep",
-      "08": "USCG releases inaccessible",
-      "09": "BNSF Dec18 operator notices; Brightline inaccessible"
+      "10": "AdvancedMD and WellSky notices, HHS press index; regional searches insufficient.",
+      "11": "Industrial fire category queries; no adequate facility-level review.",
+      "12": "FSIS inaccessible; food category searches insufficient.",
+      "13": "PHMSA newsroom and NRC USCG homepage; case-level data not reviewed.",
+      "14": "No dedicated commercial facilities source sweep; storm business impacts only.",
+      "15": "Bernalillo billing; category searches partial.",
+      "16": "NJ governor notice and Texas local response; FEMA inaccessible; local jurisdictions incomplete.",
+      "17": "Defense/military category query insufficient.",
+      "18": "Partial storm and provider dependency reconciliation.",
+      "01": "Houston/PSE utility-attributed reporting; SNG list and PHMSA index accessed; no complete pipeline history.",
+      "02": "WAPA Dec22 and Bernalillo recheck; category searches insufficient.",
+      "03": "Nuclear NRC event index inaccessible.",
+      "04": "Bandwidth direct history reviewed; RedSky history shell no records.",
+      "05": "Azure history accessed; CISA inaccessible, AWS no readable lines; category searches partial.",
+      "06": "Forte, TruStage direct; Stripe loading shell.",
+      "07": "FAA dated operations plans and advisory; no full historic sweep.",
+      "08": "USCG news inaccessible; National Response Center homepage only.",
+      "09": "Iowa DOT plus corroboration, Texas rail/access reporting; Brightline and BNSF direct access failed."
     },
     "region_coverage": {
-      "Northeast": "Category query attempted; no adequate independent operator collection",
-      "Southeast": "Orlando operator and regional reports; partial",
-      "Midwest": "Niles and Painesville; partial",
-      "South/Central": "Bernalillo and SNG; regional query partial",
-      "West incl AK/HI": "PSE/Pacific Power, Whatcom, Humboldt, BNSF; AK/HI insufficient",
-      "National/multiregion": "Healthcare, payment, telecom and agency sources partial",
-      "Territories": "Puerto Rico operator-attributed generation reporting; Guam/Rota/WAPA queries insufficient; American Samoa not independently assessed"
+      "Northeast": "NJ and FAA; incomplete",
+      "Southeast": "FAA and broad water/health category searches; limited independent collection",
+      "Midwest": "Iowa DOT and weather reporting; partial",
+      "South/Central": "Houston, Jasper, Bernalillo, SNG; partial",
+      "West incl AK/HI": "PSE/WA and Arizona DOT; AK/HI not independently assessed",
+      "National/multiregion": "Telecom, clinical, finance and agency sources partial",
+      "Territories": "St Croix WAPA Dec22 notice recovered; Guam, Rota, Puerto Rico and American Samoa queries insufficient"
     },
     "public_comparison": {
-      "date": "2026-12-22",
-      "cutoff": "2026-12-22T04:03:00-05:00",
-      "pages": 87,
-      "in_window": 173,
+      "date": "2026-12-23",
+      "cutoff": "2026-12-23T04:47:00-05:00",
+      "pages": 97,
+      "in_window": 180,
       "continuing_impacts": 2,
-      "total": 175,
-      "window": "2026-10-24 through 2026-12-22",
+      "total": 182,
+      "window": "2026-10-25 through 2026-12-23 inclusive",
       "status": "published-review",
-      "map": "Page 5 rendered inspected: real basemap, state/country borders, country/water labels, scale and legend. Relevant state names absent or incomplete, cause-class marker colors instead of prescribed register-class encoding, source/version attribution incomplete; no complete marker certification. No reissue authorized."
+      "map": "Page 5 inspected: genuine geographic basemap, state and country borders, country/water labels, scale and legend present. Relevant state labels absent; H1/H2/D1/D2 colors rather than required red/gold/blue register classes; basemap version/date attribution incomplete; no full marker certification. No reissue authorized."
     },
-    "historical_discoveries": "Niles qualifies provisional historical omission; Painesville pending materiality adjudication; Bandwidth Build resolved watch; no Dec22 onset established in bounded collection.",
+    "historical_discoveries": "Iowa I-80 closure pre-cutoff; Houston storm power and Jasper tornado material candidates pending reconciliation; NJ readiness and Dec22 Bandwidth watch nonadditive. No certified revised count.",
+    "added": [
+      "US-CAND-20261223-TX-HOUSTON-STORM-POWER",
+      "US-CAND-20261222-IA-INTERSTATE-BLIZZARD",
+      "US-CAND-20261222-TX-JASPER-TORNADO",
+      "US-CAND-20261223-NJ-EO36-STORM",
+      "US-CAND-20261222-BANDWIDTH-BUILD"
+    ],
     "records_revised": [
       "US-CAND-20261220-WA-STORM-ELECTRICITY",
       "US-CAND-20261217-CSG-BILLING",
       "US-CAND-20261217-ADVANCEDMD-PLATFORM",
       "US-CAND-20261220-WELLSKY",
-      "US-CAND-20261221-FL-AL-ORLANDO-HEALTH",
       "US-CAND-20261215-TRUSTAGE-OVERLAP",
       "US26-0097"
     ],
-    "added": [
-      "US-CAND-20261218-OH-NILES-ELECTRIC",
-      "US-CAND-20261217-OH-PAINESVILLE-INDUSTRIAL-RESCUE",
-      "US-CAND-20261221-BANDWIDTH-BUILD"
-    ],
-    "decision": "One proposed additive historical candidate; 174 in-window + 2 continuing = 176 provisional if admitted; no new publication. Alert PSE restoration and Forte conditional transaction recovery. Review map deficiencies."
+    "decision": "Notify 3 material incident candidates and NJ readiness; reconcile storm grouping, no new permanent IDs; 182 public baseline unchanged; map compliance gap persists."
   },
   "latest_release": {
     "date": "2026-12-17",
