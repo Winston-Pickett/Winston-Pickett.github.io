@@ -1,0 +1,30 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "All European countries / 18 sectors",
+      "what_was_not_assessed": "Exhaustive operator, regulator and sector coverage, especially healthcare, financial services, telecommunications, chemical, manufacturing, food and local essential services; full historical source-by-source revalidation.",
+      "reason": "Bounded morning review; counts describe supported collection, not real-world incidence or comparative rates."
+    },
+    {
+      "scope": "Russian and NATO strategic posture",
+      "what_was_not_assessed": "Comprehensive independently verified personnel, formations, armour, construction, sustainment, air, naval, missile and Belarusian posture across northern, Baltic and Black Sea approaches.",
+      "reason": "Dated intelligence assessments and reporting are context, not fresh independent force-readiness verification; no claim of absence or imminence."
+    },
+    {
+      "scope": "Ukraine utility and transport continuity",
+      "what_was_not_assessed": "Final restoration, duration, customer exposure and losses for Kyiv and incremental bridge-service interruption in Zaporizhzhia.",
+      "reason": "City authority and attributed reporting support occurrence, not comprehensive impact or final recovery."
+    },
+    {
+      "scope": "Germany/Austria and Portugal logistics",
+      "what_was_not_assessed": "Final repair of affected German rail, air-travel backlog, individual freight routing, holiday staffing effects and actual shipping throughput.",
+      "reason": "Operator/police/government notices establish selected impacts, not full recovery or costs."
+    },
+    {
+      "scope": "Black Sea and cybersecurity",
+      "what_was_not_assessed": "Realized commercial navigation improvement, final cyber recovery, financial losses and all affected individuals.",
+      "reason": "Diplomatic discussion does not establish implementation; operator reports cover only specific documented services."
+    }
+  ]
+}

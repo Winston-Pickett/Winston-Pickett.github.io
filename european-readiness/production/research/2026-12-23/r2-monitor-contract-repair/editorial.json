@@ -1,0 +1,352 @@
+{
+  "edition": "2026-12-23",
+  "cutoff": "2026-12-23T08:36:47.585673+00:00",
+  "window_start": "2026-10-25",
+  "public_scope": "dated_with_continuing_impacts",
+  "headline": "European rail scheduling disruption, Kyiv utility continuity and holiday workforce exposure",
+  "new_ids": [
+    "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+    "DEU-KIRKEL-RAIL-20261220",
+    "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE",
+    "EU-BLACKSEA-DIPLOMACY-20261222",
+    "POL-PSE-RESILIENCE-LOAN-20261218",
+    "PRT-MTS-STRIKE-20261222",
+    "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+    "UKR-ZAPORIZHZHIA-BRIDGE-20261222"
+  ],
+  "new_occurrences": [],
+  "historical_discoveries": [
+    "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+    "DEU-KIRKEL-RAIL-20261220",
+    "EU-BLACKSEA-DIPLOMACY-20261222",
+    "POL-PSE-RESILIENCE-LOAN-20261218",
+    "PRT-MTS-STRIKE-20261222",
+    "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+    "UKR-ZAPORIZHZHIA-BRIDGE-20261222",
+    "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE"
+  ],
+  "status_updates": [
+    "CHORNOBYL-NSC-20250214",
+    "FRA-RESE-CYBER-DISCLOSURE-20261203",
+    "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+    "CHE-AXPO-CYBER-DISCLOSURE-20261216"
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-23T08:36:47.585673+00:00",
+      "finding": "EBRD reports ongoing engineering and repair program following February 2025 damage to protective enclosure; full functionality targeted by 2030. Verify contracted scope and engineering schedule, not a new nuclear incident.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+      "dec20_review": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search.",
+      "dec21_review": "EBRD source reopened: repair engineering and funding program remains documented, restoration target 2030. No new radiation or outage claim; retain ongoing long-horizon safety/financial remediation.",
+      "dec21_closure_review": "EBRD current project page rechecked; engineering repair contract and 2030 target remain documented. No new radiation event or current safety failure inferred.",
+      "dec22_review": "EBRD project page reopened; contracted engineering and 2030 restoration target remain documented. No current radiological incident asserted.",
+      "dec22_closure_review": "EBRD project page reopened; contracted engineering stage and 2030 target remain documented. No new radiological event inferred.",
+      "dec23_review": "EBRD current project page reopened; contracted engineering and restoration target 2030 remain documented. No new radiological incident inferred.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts."
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "onset": null,
+      "evidence_date": "2026-12-23",
+      "evidence_date_basis": "Undated live operator advisory accessed December 23; detection December 3 not occurrence.",
+      "reviewed_at": "2026-12-23T08:36:47.585673+00:00",
+      "finding": "Operator notice confirms phased IT recovery and limited morning reception; core water and wastewater services reportedly maintained. Unknown onset; no new dated count.",
+      "url": "https://www.rese.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+      "dec20_review": "Primary operator notice accessed; documented ongoing recovery and office closure, no interruption of water services.",
+      "dec21_review": "Operator page accessed December 21 displays current office closure advisory and recovery-related IT disruption; core water and wastewater functions reported maintained. No new onset; December 3 is detection date. Validate payment instructions and account-service alternatives.",
+      "dec21_closure_review": "Reopened current source; preserve distinct nonadditive population.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "dec22_closure_review": "Operator current notice confirms phased IT recovery and morning-only reception, not water-service interruption.",
+      "dec23_review": "Current primary operator advisory reopened.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts."
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "reviewed_at": "2026-12-23T08:36:47.585673+00:00",
+      "finding": "Portuguese Navy December 22 update at 16:40 Lisbon time reports 45 open, one restricted and one closed harbor entrance. Local restrictions persist; confirm vessel-specific access with port authorities. Aggregate status does not establish throughput or a new incident onset.",
+      "url": "https://www.marinha.pt/pt/servicos/informacao-maritima/Paginas/Estado-das-Barras.aspx",
+      "dec20_review": "Official status page opened; prior uncorroborated closure lead resolved as dated status, not dated onset.",
+      "dec21_review": "Portuguese Navy summary updated December 21 at 09:30 Lisbon time (04:30 Eastern), before the original research cutoff: 36 open, two restricted and nine closed harbor entrances. Leixões, Lisbon and Sines are listed open to navigation. These are the authority’s published aggregate figures; individual restrictions must be checked with local operators. No new onset or nationwide port shutdown is established.",
+      "dec21_closure_review": "R2 correction: source summary timestamp 09:30 Lisbon; earlier 08:18 figures superseded.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "prior_dec22_finding": "Portuguese Navy 19:45 Lisbon December 21 summary: 40 open, one restricted, six closed entrances. No new occurrence date; local restrictions remain.",
+      "dec22_closure_review": "Official summary reopened; no new dated occurrence.",
+      "dec23_review": "Official current status reopened; improvement from prior 40 open, three restricted and four closed. No new onset.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts."
+    },
+    {
+      "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "evidence_date_basis": "Indexed December 22 follow-up; full statement retrieved December 23 without visible body timestamp.",
+      "reviewed_at": "2026-12-23T08:36:47.585673+00:00",
+      "finding": "Data breach notification and continued monitoring are documented response effects; no electricity or gas delivery impairment. No new incident onset.",
+      "url": "https://www.axpo.com/ch/en/newsroom/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts."
+    }
+  ],
+  "source_review_scope": "Bounded current-source sweep, prior historical evidence retained with gaps. No comprehensive country-sector or military-posture coverage claimed. Material source-date correction reviewed separately after original cutoff; no optional research reopened.",
+  "source_reviewed": [
+    {
+      "record": "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+      "sources": [
+        "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-22-ta-v-nich-na-23-hrudnia",
+        "https://interfax.com.ua/news/general/1256617.html"
+      ]
+    },
+    {
+      "record": "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+      "sources": [
+        "https://www.aerotelegraph.com/sicherheit/it-ausfall-am-flughafen-duesseldorf-fuehrt-zu-betriebsstopp-und-flugumleitungen/3s7y161"
+      ]
+    },
+    {
+      "record": "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE",
+      "sources": [
+        "https://www.dhl.com/fi-en/home/important-information/2026/15122026.html",
+        "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december"
+      ]
+    },
+    {
+      "record": "DEU-KIRKEL-RAIL-20261220",
+      "sources": [
+        "https://www.presseportal.de/blaulicht/pm/70140/6414513"
+      ]
+    },
+    {
+      "record": "PRT-MTS-STRIKE-20261222",
+      "sources": [
+        "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027",
+        "https://www.rtp.pt/noticias/noticiario-antena1/07h-greve-na-cp-e-no-metro-sul-do-tejo_a1_1787223",
+        "https://www.noticiasaominuto.com/pais/3103676/greve-na-metro-transportes-do-sul-com-adesao-total-sindicato"
+      ]
+    },
+    {
+      "record": "UKR-ZAPORIZHZHIA-BRIDGE-20261222",
+      "sources": [
+        "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/"
+      ]
+    },
+    {
+      "record": "EU-BLACKSEA-DIPLOMACY-20261222",
+      "sources": [
+        "https://audiovisual.ec.europa.eu/en/media/video/I-299840"
+      ]
+    },
+    {
+      "record": "POL-PSE-RESILIENCE-LOAN-20261218",
+      "sources": [
+        "https://www.gov.pl/web/energia/300-mln-zl-pozyczki-z-bgk-dla-pse-na-smiglowce-ochrone-sieci-przesylowej-i-lacznosc"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "scope": "All European countries / 18 sectors",
+      "what_was_not_assessed": "Exhaustive operator, regulator and sector coverage, especially healthcare, financial services, telecommunications, chemical, manufacturing, food and local essential services; full historical source-by-source revalidation.",
+      "reason": "Bounded morning review; counts describe supported collection, not real-world incidence or comparative rates."
+    },
+    {
+      "scope": "Russian and NATO strategic posture",
+      "what_was_not_assessed": "Comprehensive independently verified personnel, formations, armour, construction, sustainment, air, naval, missile and Belarusian posture across northern, Baltic and Black Sea approaches.",
+      "reason": "Dated intelligence assessments and reporting are context, not fresh independent force-readiness verification; no claim of absence or imminence."
+    },
+    {
+      "scope": "Ukraine utility and transport continuity",
+      "what_was_not_assessed": "Final restoration, duration, customer exposure and losses for Kyiv and incremental bridge-service interruption in Zaporizhzhia.",
+      "reason": "City authority and attributed reporting support occurrence, not comprehensive impact or final recovery."
+    },
+    {
+      "scope": "Germany/Austria and Portugal logistics",
+      "what_was_not_assessed": "Final repair of affected German rail, air-travel backlog, individual freight routing, holiday staffing effects and actual shipping throughput.",
+      "reason": "Operator/police/government notices establish selected impacts, not full recovery or costs."
+    },
+    {
+      "scope": "Black Sea and cybersecurity",
+      "what_was_not_assessed": "Realized commercial navigation improvement, final cyber recovery, financial losses and all affected individuals.",
+      "reason": "Diplomatic discussion does not establish implementation; operator reports cover only specific documented services."
+    }
+  ],
+  "corrections": [
+    "Polish signed loan moved from provisional Readiness to Strategic under V2; no change to total or incident matrices.",
+    "Benghazi is outside geographic European occurrence totals; preserve nonadditive history.",
+    "One dated rail scheduling disruption, December 13; Maersk follow-up linked without added count. Ongoing effects remain in dated incident narrative, not separate continuing-impact population."
+  ],
+  "reconciliation": {
+    "previous_edition": "2026-12-22",
+    "previous_identities": 607,
+    "new_ids": [
+      "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+      "DEU-KIRKEL-RAIL-20261220",
+      "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE",
+      "EU-BLACKSEA-DIPLOMACY-20261222",
+      "POL-PSE-RESILIENCE-LOAN-20261218",
+      "PRT-MTS-STRIKE-20261222",
+      "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+      "UKR-ZAPORIZHZHIA-BRIDGE-20261222"
+    ],
+    "missing_ids": [],
+    "retained_previous_ids": 607,
+    "current_identities": 615,
+    "populations": {
+      "Incident": {
+        "previous": 225,
+        "additions": [
+          "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+          "DEU-KIRKEL-RAIL-20261220",
+          "PRT-MTS-STRIKE-20261222",
+          "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+          "UKR-ZAPORIZHZHIA-BRIDGE-20261222",
+          "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE"
+        ],
+        "exclusions": [
+          "RUS-BRYANSK-DRONE-20261024",
+          "RUS-MERKURY-BENGHAZI-20261122",
+          "UKR-CRIMEA-POWER-20261024",
+          "UKR-DNP-SYNELNYKOVE-20261024",
+          "UKR-SUMY-FARM-20261024"
+        ],
+        "current": 226
+      },
+      "Readiness": {
+        "previous": 28,
+        "additions": [],
+        "exclusions": [],
+        "current": 28
+      },
+      "Strategic": {
+        "previous": 121,
+        "additions": [
+          "EU-BLACKSEA-DIPLOMACY-20261222",
+          "POL-PSE-RESILIENCE-LOAN-20261218"
+        ],
+        "exclusions": [],
+        "current": 123
+      }
+    },
+    "transitions": [
+      {
+        "id": "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+        "from": "New identity",
+        "to": "Incident",
+        "reason": "Airport spokesperson quoted in specialist aviation reporting confirms realized interruption and resumed core operations; no cyber cause established. Do not infer full clearance of delay backlog."
+      },
+      {
+        "id": "DEU-KIRKEL-RAIL-20261220",
+        "from": "New identity",
+        "to": "Incident",
+        "reason": "December 21 federal police release expressly dates event December 20, confirms safe evacuation and partial reopening. Preliminary electrical fault; no evidence of external interference. Final restoration unknown."
+      },
+      {
+        "id": "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE",
+        "from": "New identity",
+        "to": "Incident",
+        "reason": "One dated rail scheduling disruption, December 13; Maersk follow-up linked without added count. Ongoing effects remain in dated incident narrative, not separate continuing-impact population."
+      },
+      {
+        "id": "EU-BLACKSEA-DIPLOMACY-20261222",
+        "from": "New identity",
+        "to": "Strategic",
+        "reason": "European Commission December 22 briefing confirms diplomatic discussion. No implemented shipping agreement or verified recovery. Strategic, not readiness or incident."
+      },
+      {
+        "id": "POL-PSE-RESILIENCE-LOAN-20261218",
+        "from": "New identity",
+        "to": "Strategic",
+        "reason": "Official Ministry release confirms signed PLN 300 million loan on December 18. V2 classifies financial commitments as Strategic; planned acquisitions and implementation are not executed procurement. Reclassify from provisional Readiness, preserve stable ID and original finding."
+      },
+      {
+        "id": "PRT-MTS-STRIKE-20261222",
+        "from": "New identity",
+        "to": "Incident",
+        "reason": "Government minimum-service decision and RTP public broadcaster report corroborate actual December 22 strike and restricted operation; Lusa attributes full participation to union. Future strike dates are not new occurrences."
+      },
+      {
+        "id": "RUS-BRYANSK-DRONE-20261024",
+        "from": "Incident",
+        "to": "Nonadditive",
+        "reason": "60-date rollover: occurrence 2026-10-24 precedes 2026-10-25. No current effect specifically attributable to this historic occurrence established in initial review; retained in cumulative history."
+      },
+      {
+        "id": "RUS-MERKURY-BENGHAZI-20261122",
+        "from": "Incident",
+        "to": "Nonadditive",
+        "reason": "Benghazi record location is Libya; European strategic relevance does not make it a geographically European incident. Retain stable identity and prior evidence, exclude from geographic occurrence totals under controlling European-only rule; retain as nonadditive strategic context. This is a scope correction, not denial of occurrence."
+      },
+      {
+        "id": "UKR-CRIMEA-POWER-20261024",
+        "from": "Incident",
+        "to": "Nonadditive",
+        "reason": "60-date rollover: occurrence 2026-10-24 precedes 2026-10-25. No current effect specifically attributable to this historic occurrence established in initial review; retained in cumulative history."
+      },
+      {
+        "id": "UKR-DNP-SYNELNYKOVE-20261024",
+        "from": "Incident",
+        "to": "Nonadditive",
+        "reason": "60-date rollover: occurrence 2026-10-24 precedes 2026-10-25. No current effect specifically attributable to this historic occurrence established in initial review; retained in cumulative history."
+      },
+      {
+        "id": "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+        "from": "New identity",
+        "to": "Incident",
+        "reason": "City authority directly documents infrastructure damage and electricity, heating and water disruption on December 22; emergency outages ordered. Group this local utility occurrence once; geographic extent, duration and restoration not established."
+      },
+      {
+        "id": "UKR-SUMY-FARM-20261024",
+        "from": "Incident",
+        "to": "Nonadditive",
+        "reason": "60-date rollover: occurrence 2026-10-24 precedes 2026-10-25. No current effect specifically attributable to this historic occurrence established in initial review; retained in cumulative history."
+      },
+      {
+        "id": "UKR-ZAPORIZHZHIA-BRIDGE-20261222",
+        "from": "New identity",
+        "to": "Incident",
+        "reason": "December 22 Reuters report confirms a distinct bridge strike; existing regional crossing disruption and transit mitigation do not establish incremental closure or loss. NR; attributed reporting retained."
+      }
+    ],
+    "r2_correction": {
+      "reviewed_at": "2026-12-23T10:29:34.887441+00:00",
+      "original_research_cutoff": "2026-12-23T08:36:47.585673+00:00",
+      "prior_register_sha256": "30e112f6fbc5904f3c5f9af6bba4f036669ebac071bbe407ec559c7a7578465e",
+      "canonical_id": "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE",
+      "linked_followup_id": "DEU-AUT-RAIL-PATHOS-EFFECT-20261218",
+      "reason": "One dated rail scheduling disruption, December 13; Maersk follow-up linked without added count. Ongoing effects remain in dated incident narrative, not separate continuing-impact population.",
+      "evidence": [
+        "https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-kw51-fahrplanwechsel-2026-2027-14117450",
+        "https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-kw51-fahrplanwechsel-26-27-aktueller-stand-und-massnahmen-14119156",
+        "https://www.dhl.com/fi-en/home/important-information/2026/15122026.html",
+        "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december"
+      ],
+      "counts": {
+        "Strategic": 123,
+        "Incident": 226,
+        "Readiness": 28
+      },
+      "continuing_impacts": 4,
+      "identity_count": 615,
+      "review_status": "local reconciliation; official audit pending"
+    }
+  },
+  "map_instruction": "Use same accepted register with a geographic basemap; only source-grounded European locations; continuing impacts distinct, no extraregional counted marker. Full map certification remains outstanding.",
+  "country_assessments": {
+    "Germany": "Elevated for rail-dependent logistics; direction Not Established on comparable country baseline. Confirm carrier ETA, alternate route and premium freight exposure before adjusting inventory or cash forecasts.",
+    "Ukraine": "Critical for directly affected utility-dependent sites; Deteriorating for named local Kyiv services after December 22 damage, not a national assessment. Verify site electricity/heating/water and worker access before resuming operations.",
+    "Portugal": "Elevated for affected commuter-dependent operations; Deteriorating on the specific light-rail corridor during the strike, not nationwide. Confirm shift coverage and alternate travel costs; harbor-specific access separately.",
+    "Poland": "Elevated for exposed grid and data dependencies; Not Established on comparable baseline. Track financing implementation and verify recovery of digital services before revising contingency spend.",
+    "Switzerland": "Elevated for data-exposed counterparties; Not Established countrywide. Confirm notification scope, remediation and supplier contact authenticity; operator reports energy supply unaffected."
+  },
+  "executive_brief": "German rail scheduling problems remain a concrete cross-border supply-chain issue rather than an abstract threat forecast. DHL’s December 22 update warns that disruption could continue into coming weeks, while Maersk has documented delays and cancellations affecting German and Austrian links. Finance and operations teams should validate shipment-specific transit assumptions, compare alternate freight quotes, and calculate inventory and cash exposure before increasing safety stock. Kyiv’s documented electricity, heating and water interruptions warrant site-specific continuity checks, not a national downtime assumption. In Portugal, light-rail industrial action affects commuter access and shift coverage; employers should check service availability and price alternatives. Poland’s signed grid resilience financing is a strategic commitment, not evidence of installed protection. Separately, Axpo reports data theft and ongoing notification but unchanged electricity and gas supply, illustrating why cyber response costs and physical operating continuity require separate assessments. Black Sea diplomatic discussions do not establish a shipping recovery. Leadership decisions should be tied to observable operating triggers and the verified dependencies of each organization. Collection remains limited and historical counts are not a threat level.",
+  "upcoming": [
+    "Verify carrier ETAs and delayed shipments daily; review working-capital scenarios if transit commitments slip.",
+    "Review Portuguese strike service arrangements and workforce access through holiday period.",
+    "Review implementation evidence for Polish grid resilience financing and Black Sea navigation announcements."
+  ],
+  "posture_assessment": "No newly verified material change in combat-ready posture was established in the bounded current review. This is a visibility limitation, not evidence of absence. Retain dated Danish intelligence assessment and AP reporting of NATO counterevidence; no imminent invasion inference. Distinguish planned or announced measures from verified implementation; regional independent verification remains incomplete.",
+  "editorial_materiality": "Material date correction, original cutoff retained; mandatory executable and artifact QA pending.",
+  "correction_reviewed_at": "2026-12-23T10:29:34.887441+00:00"
+}

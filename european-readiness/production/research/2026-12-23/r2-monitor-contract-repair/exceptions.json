@@ -1,0 +1,98 @@
+[
+  {
+    "id": "UKR-KYIV-UTILITY-DISRUPTION-20261222",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "City authority directly documents infrastructure damage and electricity, heating and water disruption on December 22; emergency outages ordered. Group this local utility occurrence once; geographic extent, duration and restoration not established.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://dnipr.kyivcity.gov.ua/news/vorozha-ataka-na-stolytsiu-22-ta-v-nich-na-23-hrudnia",
+      "https://interfax.com.ua/news/general/1256617.html"
+    ]
+  },
+  {
+    "id": "DEU-DUESSELDORF-AIRPORT-IT-20261221",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "Airport spokesperson quoted in specialist aviation reporting confirms realized interruption and resumed core operations; no cyber cause established. Do not infer full clearance of delay backlog.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://www.aerotelegraph.com/sicherheit/it-ausfall-am-flughafen-duesseldorf-fuehrt-zu-betriebsstopp-und-flugumleitungen/3s7y161"
+    ]
+  },
+  {
+    "id": "DEU-RAIL-FREIGHT-TIMETABLE-20261215-DISCLOSURE",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "DB InfraGO dated the timetable transition to December 13 and documented isolated cancellations and timetable delays in its December 14 notice. Its December 17 notice confirms that the Elbtal operating procedure was suspended from December 13 afternoon through December 14 because of unreleased train numbers. Freight scheduling constraints continued, with Maersk documenting terminal and Austrian connection disruption on December 18 and DHL confirming ongoing effects on December 22. Earliest documented operational impairment date December 13, not the December 15 reporting date. DB InfraGO described overall operations as largely stable on December 14. No nationwide closure, malicious attribution, quantified cargo loss or final restoration established. Subsequent effects are linked to this occurrence, not additional incident counts.",
+    "reviewer": "Europe editorial material correction review",
+    "evidence": [
+      "https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-kw51-fahrplanwechsel-2026-2027-14117450",
+      "https://www.dbinfrago.com/web/aktuelles/kund-inneninformationen/kund-inneninformationen/2026-kw51-fahrplanwechsel-26-27-aktueller-stand-und-massnahmen-14119156",
+      "https://www.dhl.com/fi-en/home/important-information/2026/15122026.html",
+      "https://www.maersk.com/news/articles/2026/12/18/rail-service-disruptions-germany-austria-december"
+    ]
+  },
+  {
+    "id": "DEU-KIRKEL-RAIL-20261220",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "December 21 federal police release expressly dates event December 20, confirms safe evacuation and partial reopening. Preliminary electrical fault; no evidence of external interference. Final restoration unknown.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://www.presseportal.de/blaulicht/pm/70140/6414513"
+    ]
+  },
+  {
+    "id": "PRT-MTS-STRIKE-20261222",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "Government minimum-service decision and RTP public broadcaster report corroborate actual December 22 strike and restricted operation; Lusa attributes full participation to union. Future strike dates are not new occurrences.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://www.dgert.gov.pt/despacho-sm-n-o-80-18-12-smaq_mts-greve-de-22-de-dezembro-de-2026-a-1-de-janeiro-de-2027",
+      "https://www.rtp.pt/noticias/noticiario-antena1/07h-greve-na-cp-e-no-metro-sul-do-tejo_a1_1787223",
+      "https://www.noticiasaominuto.com/pais/3103676/greve-na-metro-transportes-do-sul-com-adesao-total-sindicato"
+    ]
+  },
+  {
+    "id": "UKR-ZAPORIZHZHIA-BRIDGE-20261222",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "December 22 Reuters report confirms a distinct bridge strike; existing regional crossing disruption and transit mitigation do not establish incremental closure or loss. NR; attributed reporting retained.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://www.reuters.com/world/russia-hits-bridge-ukraines-zaporizhzhia-cargo-ships-defence-ministry-says-2026-12-22/"
+    ]
+  },
+  {
+    "id": "EU-BLACKSEA-DIPLOMACY-20261222",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "European Commission December 22 briefing confirms diplomatic discussion. No implemented shipping agreement or verified recovery. Strategic, not readiness or incident.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://audiovisual.ec.europa.eu/en/media/video/I-299840"
+    ]
+  },
+  {
+    "id": "POL-PSE-RESILIENCE-LOAN-20261218",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "resolution": "Official Ministry release confirms signed PLN 300 million loan on December 18. V2 classifies financial commitments as Strategic; planned acquisitions and implementation are not executed procurement. Reclassify from provisional Readiness, preserve stable ID and original finding.",
+    "reviewer": "Europe editorial source review",
+    "evidence": [
+      "https://www.gov.pl/web/energia/300-mln-zl-pozyczki-z-bgk-dla-pse-na-smiglowce-ochrone-sieci-przesylowej-i-lacznosc"
+    ]
+  },
+  {
+    "id": "DEC23-SUPPLEMENTAL-COLLECTION",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Additional country-sector leads and comparative trends are outside the supported claims; no inferred zero incident counts or completed recovery. No newly supported specific additive record beyond accepted set in this bounded pass.",
+    "reviewer": "Europe editorial source review",
+    "disclosure": "Collection gaps listed explicitly; continue reviewing additional operator reports and historical links in subsequent edition.",
+    "next_action": "Review supplemental leads in next edition; material verified corrections require versioned correction."
+  }
+]
