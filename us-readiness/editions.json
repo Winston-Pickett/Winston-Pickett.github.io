@@ -6,6 +6,23 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-23",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-23/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-23_FULL.pdf",
+      "status": "published-review",
+      "revision": "Review edition | December 23, 2026 | Restored dated evidence and updated Omaha ransomware disclosure",
+      "pages": 97,
+      "bytes": 2087852,
+      "sha256": "35b1cdfddf8804afcce6879c2f24a674cd4c6b802862861b6fd9e72602fea651",
+      "format_certified": false,
+      "research_cutoff": "December 23, 2026, 4:47 a.m. EST",
+      "note": "The October 25 through December 23 window covers 180 incidents. Two earlier disruptions still affect insurance claims and municipal billing. Both matrices cover the same 182 provisional records. Eight historical additions and one removal explain the change from 175. The 33 readiness actions and six strategic developments are separate. Coverage is incomplete. Historical evidence, links and layout remain under review. December 22 Omaha and Douglas County ransomware and data theft confirmation incorporated after cutoff.",
+      "incident_count": 182,
+      "in_window": 180,
+      "continuing_impacts": 2
+    },
+    {
       "date": "2026-12-22",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-22/",

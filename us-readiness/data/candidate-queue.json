@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T13:02:26-05:00",
+  "updated_at": "2026-12-23T08:45:21-05:00",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -11441,7 +11441,7 @@
       "first_discovery_time": null,
       "last_review": "2026-12-18T06:06:24-05:00",
       "foreign_warfare_attribution": "not established",
-      "publication_ref": null,
+      "publication_ref": "/us-readiness/2026-12-23/",
       "candidate_id": "US-CAND-20261216-KY-PAINTSVILLE-PAYMENTS",
       "proposed_incident_id": "US26-0194",
       "event_name": "Paintsville Utilities Commission payment disruption",
@@ -11455,7 +11455,7 @@
       "severity": "S2",
       "occurrence_evidence": "E3",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://wmdjfm.com/local-news/971401",
         "https://dysruptionhub.com/incidents/profiles/paintsville-utilities-commission-2026-01/"
@@ -11478,14 +11478,19 @@
           "previous_class": "H2",
           "previous_mechanism": "04"
         }
-      ]
+      ],
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished",
+        "publication_ref": null
+      },
+      "incident_id": "US26-0194"
     },
     {
       "first_discovery_date": "2026-12-18",
       "first_discovery_time": null,
       "last_review": "2026-12-18T06:06:24-05:00",
       "foreign_warfare_attribution": "not established",
-      "publication_ref": null,
+      "publication_ref": "/us-readiness/2026-12-23/",
       "candidate_id": "US-CAND-20261118-METLIFE-GROUPBENEFITS",
       "proposed_incident_id": "US26-0195",
       "event_name": "MetLife U.S. Group Benefits portal security event",
@@ -11499,7 +11504,7 @@
       "severity": "S2",
       "occurrence_evidence": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm"
       ],
@@ -11519,7 +11524,12 @@
           "previous_class": "H2",
           "previous_mechanism": "04"
         }
-      ]
+      ],
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished",
+        "publication_ref": null
+      },
+      "incident_id": "US26-0195"
     },
     {
       "first_discovery_date": "2026-12-18",
@@ -11587,7 +11597,7 @@
       "event_name": "Resy restaurant reservations platform interruption",
       "event_date_local": "2026-12-16",
       "location": "National",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0196",
       "primary_sector": 5,
       "primary_mechanism": 15,
@@ -11605,14 +11615,19 @@
       ],
       "continuity_impact": "Operator confirms Dec16 disruption and Dec17 restoration; suspicious activity reported; unknown mechanism and scope.",
       "last_review": "2026-12-18T06:06:24-05:00",
-      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending."
+      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending.",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0196",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261208-INTELLISTACK",
       "event_name": "Intellistack Salesforce integration suspension",
       "event_date_local": "2026-12-08",
       "location": "National",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0197",
       "primary_sector": 5,
       "primary_mechanism": 15,
@@ -11632,14 +11647,19 @@
       ],
       "continuity_impact": "Operator confirms Dec8–16 actual integration outage and restoration. No core Salesforce outage established.",
       "last_review": "2026-12-18T06:06:24-05:00",
-      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending."
+      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending.",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0197",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261204-PA-HIGHLANDS-SCHOOLS",
       "event_name": "Highlands School District cybersecurity-related instruction disruption",
       "event_date_local": "2026-12-04",
       "location": "Pennsylvania",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0198",
       "primary_sector": 15,
       "primary_mechanism": 4,
@@ -11658,14 +11678,19 @@
       "continuity_impact": "District December 16 FAQ confirms malicious software encrypted some computers; remote instruction December 14–15. Actual return and full technology restoration not verified. Actor, data theft and foreign direction unestablished.",
       "last_review": "2026-12-18T08:08:00-05:00",
       "decision": "R3 targeted evidence correction: H2/mechanism 15 to H1/mechanism 04, S3/E2 unchanged. Preserve existing in-window ID and sources. Not an additive incident; publication QA pending.",
-      "dec21_review_disposition": "December 16 return to in-person instruction reported; full recovery unverified."
+      "dec21_review_disposition": "December 16 return to in-person instruction reported; full recovery unverified.",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0198",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261216-UNIUNI-PICKUPS",
       "event_name": "UniUni U.S. parcel pickup suspension",
       "event_date_local": "2026-12-16",
       "location": "National",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0199",
       "primary_sector": 9,
       "primary_mechanism": 13,
@@ -11683,14 +11708,19 @@
       ],
       "continuity_impact": "All new U.S. parcel pickups suspended as reported in carrier customer communication; driver capacity/backlog, restart unknown.",
       "last_review": "2026-12-18T06:06:24-05:00",
-      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending."
+      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending.",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0199",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261125-NC-OUTERBANKS",
       "event_name": "North Carolina Outer Banks road and ferry disruption",
       "event_date_local": "2026-11-25",
       "location": "Dare and Hyde counties, North Carolina",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0200",
       "primary_sector": 9,
       "primary_mechanism": 11,
@@ -11708,7 +11738,12 @@
       ],
       "continuity_impact": "EO44 confirms road closures Nov25–Dec1 and ferry suspension as of Dec14. Related readiness declaration separate.",
       "last_review": "2026-12-18T06:06:24-05:00",
-      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending."
+      "decision": "R1 dated checkpoint; eligible provisional in-window operational occurrence, not a new December 18 onset. Preserve ID; final historical evidence and release QA pending.",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0200",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261217-DC-TMOBILE",
@@ -11743,11 +11778,16 @@
       "source_urls": [
         "https://governor.nc.gov/executive-order-no-44-declaration-state-emergency"
       ],
-      "status": "qualified_unpublished",
+      "status": "published",
       "decision": "Integrated separately in Dec18 R2 readiness appendix; linked actual road/ferry interruption US26-0200; not additive incident.",
       "last_review": "2026-12-18T06:06:24-05:00",
       "register_class": "readiness",
-      "proposed_stable_id": "US26-RDY-NC-EO44-2026-12-14"
+      "proposed_stable_id": "US26-RDY-NC-EO44-2026-12-14",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-RDY-NC-EO44-2026-12-14",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261215-MO-EO26-23",
@@ -11759,14 +11799,19 @@
         "https://governor.mo.gov/actions/executive-orders",
         "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
       ],
-      "status": "qualified_unpublished",
+      "status": "published",
       "register_class": "readiness",
       "proposed_stable_id": "US26-RDY-MO-EO26-23-2026-12-15",
       "decision": "Official order protective action; state claims coordinated nationwide attacks but reports its own state systems protected. No new realized service disruption established; no independent common actor attribution. Integrated separately in R2 readiness appendix. First discovery time not separately recorded.",
       "dec18_user_referral": {
         "review_date": "2026-12-18",
         "decision": "Confirmed Dec15 order effective through Mar31 2027; Missouri reports attempted unauthorized access and disabled functions, not recent state data breaches. Preserve separate readiness entry; reconcile any operational disruption with grouped US26-0156."
-      }
+      },
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-RDY-MO-EO26-23-2026-12-15",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261216-SCHWAB-TOS",
@@ -11780,7 +11825,7 @@
         "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
         "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826"
       ],
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_stable_id": "US26-0201",
       "register_class": "incident",
       "decision": "Retain US26-0201 H2/S3 provisional; reconcile orders and test access; no confirmed breach or full recovery.",
@@ -11848,7 +11893,12 @@
         "https://www.aboutschwab.com/update-on-thinkorswim-desktop",
         "https://thinkadvisor.com/2026/12/18/some-thinkorswim-clients-say-theyre-offline-for-3rd-day/",
         "https://qz.com/charles-schwab-thinkorswim-desktop-restoring-access-outage-121826"
-      ]
+      ],
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0201",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261208-OCFA-WEB",
@@ -11868,7 +11918,7 @@
       "location": "Virginia",
       "region": "Southeast",
       "register_class": "readiness",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html",
       "source_date": "2026-12-15",
       "source_urls": [
@@ -11914,7 +11964,12 @@
       "review_status": "Official governor Dec15 announcement confirms readiness complex and cyber team mobilization; not evidence of dates/impact of separate alleged attacks.",
       "latest_review_sources": [
         "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
-      ]
+      ],
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-RDY-VA-2026-12-15",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261210-MSFT-INFRASTRUCTURE-WATCH",
@@ -12087,7 +12142,7 @@
       "proposed_class": "D2",
       "severity": "S4",
       "evidence": "E1 occurrence; disputed initiating cause",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_stable_id": "US26-0203",
       "first_public_source": "https://www.njtransit.com/press-releases/statement-nj-transit-president-and-ceo-kris-kolluri-recent-service-disruptions",
       "source_date": "2026-12-17",
@@ -12102,7 +12157,12 @@
       "foreign_warfare_attribution": "None established",
       "operational_status": "Service resumed after reported episodes; sustained reliability unverified",
       "decision": "NJ Transit Dec17 primary and Dec18 independent reporting confirm recurring disruption. Preserve one record and competing explanations; do not count each operator separately.",
-      "last_review": "2026-12-19T02:13:50-05:00"
+      "last_review": "2026-12-19T02:13:50-05:00",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0203",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261218-DOE-202C-56",
@@ -12517,7 +12577,7 @@
       "location": "Cambria County, Pennsylvania",
       "sector": "Government and public services",
       "primary_risk_type": "Cyber and Critical Infrastructure",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0205",
       "first_public_source": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20121826.pdf",
       "source_date": "2026-12-18",
@@ -12535,7 +12595,12 @@
         {
           "url": "https://wjactv.com/news/local/cambria-county-investigating-cybersecurity-incident-involving-county-computer-network"
         }
-      ]
+      ],
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0205",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261031-PA-CARBON-US209",
@@ -12544,7 +12609,7 @@
       "location": "Carbon County, Pennsylvania",
       "sector": "Rail, road and logistics",
       "primary_risk_type": "Essential Services",
-      "status": "qualified_unpublished",
+      "status": "published",
       "proposed_incident_id": "US26-0206",
       "first_public_source": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-5/2026/update-on-emergency-work-to-repair--reopen-u-s--209-in-carbon-co0",
       "source_date": "2026-11-24",
@@ -12562,7 +12627,12 @@
         {
           "url": "https://www.lgsry.com/"
         }
-      ]
+      ],
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0206",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "candidate_id": "US-CAND-20261217-ADVANCEDMD-PLATFORM",
@@ -13962,7 +14032,7 @@
       "severity": "S3",
       "business_relevance": "R3",
       "evidence_grade": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.aol.com/articles/niles-experiencing-citywide-outage-mayor-152449000.html",
       "first_public_report_timestamp": "2026-12-18; WKBN index lists 10:24 local; original timestamp not independently verified; syndicated article updated 15:36 EST",
       "source_urls": [
@@ -13974,7 +14044,12 @@
       "operational_status": "resolved",
       "continuity_impact": "Citywide power interruption, temporary business shutdown and restart risk; no loss estimate. Component replacement pending per Dec18 report.",
       "review_status": "Historical material omission; operator-attributed WKBN report recovered via syndication, no independent direct municipal notice recovered.",
-      "decision": "Include next reconciled register as historical D1/S3, preserve candidate ID, assign permanent ID only after reconciliation; verify local equipment restart."
+      "decision": "Include next reconciled register as historical D1/S3, preserve candidate ID, assign permanent ID only after reconciliation; verify local equipment restart.",
+      "previous_disposition_dec23": {
+        "status": "qualified_unpublished"
+      },
+      "incident_id": "US26-0226",
+      "publication_ref": "/us-readiness/2026-12-23/"
     },
     {
       "first_discovery_date": "2026-12-22",
@@ -17252,5 +17327,196 @@
       "result": "Xcel Energy reported full restoration at about 5:30 p.m. local time on December 21 to approximately 2,500 customers. The earlier 2,600 figure was a preliminary snapshot. Approximately 11,800 customers had been in the plan.",
       "impact": "One historical D1 / S3 interruption, no additive change. Collection open."
     }
+  },
+  "dec23_checkpoint": {
+    "date": "2026-12-23",
+    "status": "published-review",
+    "incident_count": 182,
+    "in_window": 180,
+    "continuing_impacts": 2,
+    "age_off": "US26-0022",
+    "historical_additions": [
+      {
+        "id": "US26-0226",
+        "reference": "2026-12-18",
+        "classification": "D1",
+        "severity": "S3",
+        "heading": "Essential Services | US26-0226 | Niles, Ohio citywide electricity interruption",
+        "sources": [
+          "https://www.aol.com/articles/niles-experiencing-citywide-outage-mayor-152449000.html"
+        ]
+      },
+      {
+        "id": "US26-0227",
+        "reference": "2026-12-20 to 2026-12-22",
+        "classification": "D1",
+        "severity": "S3",
+        "heading": "Water and wastewater | US26-0227 | St. Croix water service interruption",
+        "sources": [
+          "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/20/wapa-addresses-water-service-interruptions-west-of-estate-carlton-on-st.-croix",
+          "https://www.viwapa.vi/news-information/press-releases/press-release-details/2026/12/22/wapa-reports-seven-seas-water-group-returns-to-full-production-water-distribution-improves-in-parts-of-west-st.-croix"
+        ]
+      },
+      {
+        "id": "US26-0228",
+        "reference": "2026-12-21",
+        "classification": "D1",
+        "severity": "S3",
+        "heading": "Transportation and Logistics | US26-0228 | PortMiami rail service interruption",
+        "sources": [
+          "https://www.seaboardmarine.com/customer-advisories/service-advisory-portmiami-rail-disruption/"
+        ]
+      },
+      {
+        "id": "US26-0229",
+        "reference": "2026-12-21",
+        "classification": "D2",
+        "severity": "S2",
+        "heading": "Transportation and Logistics | US26-0229 | Red River Parish derailment and road closure",
+        "sources": [
+          "https://wwwapps.dotd.la.gov/administration/announcements/announcement.aspx?key=53482"
+        ]
+      },
+      {
+        "id": "US26-0230",
+        "reference": "2026-12-21",
+        "classification": "D1",
+        "severity": "S3",
+        "heading": "Transportation and Logistics | US26-0230 | Seattle-Portland passenger rail suspension",
+        "sources": [
+          "https://www.kptv.com/2026/12/22/amtrak-service-between-portland-seattle-suspended-due-issues-severe-weather/",
+          "https://www.amtrak.com/Alerts",
+          "https://lynnwoodtimes.com/2026/12/22/amtrak/",
+          "https://amtrakcascades.com/"
+        ]
+      },
+      {
+        "id": "US26-0231",
+        "reference": "2026-11-13 to 2026-12-22",
+        "classification": "D2",
+        "severity": "S3",
+        "heading": "US26-0231 | Northern Natural Gas Carlton area capacity reduction",
+        "sources": [
+          "https://www.northernnaturalgas.com/notice-detail/?noticeId=112710",
+          "https://www.northernnaturalgas.com/notice-detail/?noticeId=112789",
+          "https://www.northernnaturalgas.com/notice-detail/?noticeId=113164",
+          "https://www.piperiv.com/feed/notice/northern/113390/58238"
+        ]
+      },
+      {
+        "id": "US26-0232",
+        "reference": "2026-10-26 to 2026-10-27",
+        "classification": "H1",
+        "severity": "S3",
+        "heading": "US26-0232 | Voya Financial advisor data compromise",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm",
+          "https://oag.ca.gov/system/files/Sample%20Notice%20Letter_9.pdf"
+        ]
+      },
+      {
+        "id": "US26-0233",
+        "reference": "2026-12-21 to 2026-12-22",
+        "classification": "D1",
+        "severity": "S3",
+        "heading": "Water and wastewater | US26-0233 | Greenfield, Tennessee municipal water interruption",
+        "sources": [
+          "https://www.wbbjtv.com/2026/12/22/major-water-main-break-prompts-boil-water-advisory-greenfield/",
+          "https://www.thunderboltradio.com/2026/12/22/water-service-restored-in-greenfield-following-water-main-break/"
+        ]
+      }
+    ],
+    "reconciled_candidates": [
+      {
+        "candidate_id": "US-CAND-20261216-KY-PAINTSVILLE-PAYMENTS",
+        "register_id": "US26-0194",
+        "event_name": "Paintsville Utilities Commission payment disruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261118-METLIFE-GROUPBENEFITS",
+        "register_id": "US26-0195",
+        "event_name": "MetLife U.S. Group Benefits portal security event"
+      },
+      {
+        "candidate_id": "US-CAND-20261216-RESY-OUTAGE",
+        "register_id": "US26-0196",
+        "event_name": "Resy restaurant reservations platform interruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261208-INTELLISTACK",
+        "register_id": "US26-0197",
+        "event_name": "Intellistack Salesforce integration suspension"
+      },
+      {
+        "candidate_id": "US-CAND-20261204-PA-HIGHLANDS-SCHOOLS",
+        "register_id": "US26-0198",
+        "event_name": "Highlands School District cybersecurity-related instruction disruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261216-UNIUNI-PICKUPS",
+        "register_id": "US26-0199",
+        "event_name": "UniUni U.S. parcel pickup suspension"
+      },
+      {
+        "candidate_id": "US-CAND-20261125-NC-OUTERBANKS",
+        "register_id": "US26-0200",
+        "event_name": "North Carolina Outer Banks road and ferry disruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261214-NC-EO44",
+        "register_id": "US26-RDY-NC-EO44-2026-12-14",
+        "event_name": "North Carolina EO44 Outer Banks protective response"
+      },
+      {
+        "candidate_id": "US-CAND-20261215-MO-EO26-23",
+        "register_id": "US26-RDY-MO-EO26-23-2026-12-15",
+        "event_name": "Missouri Executive Order 26-23 cybersecurity emergency"
+      },
+      {
+        "candidate_id": "US-CAND-20261216-SCHWAB-TOS",
+        "register_id": "US26-0201",
+        "event_name": "Charles Schwab thinkorswim Desktop precautionary shutdown and trading workflow disruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261215-VA-CYBER-GUARD",
+        "register_id": "US26-RDY-VA-2026-12-15",
+        "event_name": "Virginia National Guard Cyber Team mobilization and Commonwealth Readiness Complex"
+      },
+      {
+        "candidate_id": "US-CAND-20261212-NY-NJ-RAIL-RECURRING-SIGNAL",
+        "register_id": "US26-0203",
+        "event_name": "New York/New Jersey recurring rail signal disruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261210-PA-CAMBRIA-COUNTY-NETWORK",
+        "register_id": "US26-0205",
+        "event_name": "Cambria County government network interruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261031-PA-CARBON-US209",
+        "register_id": "US26-0206",
+        "event_name": "Carbon County US 209 and adjacent rail disruption"
+      },
+      {
+        "candidate_id": "US-CAND-20261218-OH-NILES-ELECTRIC",
+        "register_id": "US26-0226",
+        "event_name": "Niles citywide electricity interruption following substation equipment fire"
+      }
+    ],
+    "watch": [
+      {
+        "candidate_id": "US-CAND-20261217-OH-PAINESVILLE-INDUSTRIAL-RESCUE",
+        "reason": "December 17 worker rescue confirmed by local reporting. No material production outage, multi-site exposure or wider access interruption established. Retain for new evidence.",
+        "source_urls": [
+          "https://www.aol.com/articles/firefighters-spend-6-hours-rescuing-210736000.html",
+          "https://newsletter.mentorlocalbuzz.com/p/issue1081"
+        ]
+      },
+      {
+        "candidate_id": "US-CAND-20261221-BANDWIDTH-BUILD",
+        "reason": "Limited portal effects. No material interruption of underlying services established."
+      }
+    ],
+    "coverage": "Partial. Counts reflect documented disruptions, not the national incidence rate."
   }
 }
