@@ -139,6 +139,19 @@
       "secondary_blocker": "No final private Word and blurb; frozen pointer not found; ready pointer December 21",
       "last_verified_public_edition": "2026-12-21",
       "final_outcomes_verified": 0
+    },
+    "2026-12-23": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-23/monitor-deadline-observation.json",
+      "primary_blocker": "Private and repository register contents differ; map cross-reference mismatch; mandatory final editorial/visual/parity QA incomplete; no approved current package.",
+      "secondary_blocker": "Frozen pointer absent; ready and manifest December 21; exact private final filenames absent.",
+      "last_verified_public_edition": "2026-12-21",
+      "final_outcomes_verified": 0,
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      }
     }
   },
   "latest_public_release_evidence": {
