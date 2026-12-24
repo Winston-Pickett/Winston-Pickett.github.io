@@ -1,0 +1,233 @@
+{
+  "edition": "2026-12-24",
+  "cutoff": "2026-12-24T09:36:20.255246+00:00",
+  "window_start": "2026-10-26",
+  "public_scope": "dated_with_continuing_impacts",
+  "headline": "Humanitarian facility continuity, European electricity planning and holiday transport reliability",
+  "new_ids": [
+    "EUR-ENTSOE-2027-WORK-PROGRAMME-20261223",
+    "FIN-AIRSPACE-INTERCEPTION-20261223",
+    "GBR-BISHOPTON-WIRES-20261223",
+    "GBR-LOSTOCK-POINTS-20261223",
+    "POL-BALTIC-AIR-RESPONSE-20261223",
+    "UKR-KYIV-ICRC-OFFICE-20261223",
+    "UKR-ZAPORIZHZHIA-URCS-CENTRE-20261222"
+  ],
+  "new_occurrences": [],
+  "historical_discoveries": [
+    "UKR-KYIV-ICRC-OFFICE-20261223",
+    "FIN-AIRSPACE-INTERCEPTION-20261223",
+    "EUR-ENTSOE-2027-WORK-PROGRAMME-20261223",
+    "GBR-LOSTOCK-POINTS-20261223",
+    "GBR-BISHOPTON-WIRES-20261223",
+    "POL-BALTIC-AIR-RESPONSE-20261223"
+  ],
+  "status_updates": [
+    "Ukraine utility continuity and holiday truce updates retained without duplicate count",
+    "German railway schedule constraints remain documented; not new onset",
+    "Zaporizhzhia community center damage and remote support: nonadditive facility effect"
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-24T08:35:34.815202+00:00",
+      "finding": "EBRD current project page rechecked. Engineering restoration contract dates to September 16 and pledging conference to November 9, 2026; full-functionality target 2030. Ongoing repair-program exposure, not a current radiation incident or new onset.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+      "dec20_review": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search.",
+      "dec21_review": "EBRD source reopened: repair engineering and funding program remains documented, restoration target 2030. No new radiation or outage claim; retain ongoing long-horizon safety/financial remediation.",
+      "dec21_closure_review": "EBRD current project page rechecked; engineering repair contract and 2030 target remain documented. No new radiation event or current safety failure inferred.",
+      "dec22_review": "EBRD project page reopened; contracted engineering and 2030 restoration target remain documented. No current radiological incident asserted.",
+      "dec22_closure_review": "EBRD project page reopened; contracted engineering stage and 2030 target remain documented. No new radiological event inferred.",
+      "dec23_review": "EBRD current project page reopened; contracted engineering and restoration target 2030 remain documented. No new radiological incident inferred.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "evidence_date_basis": "Last dated milestone 2026-11-09; page accessed December 24; no fresh outage assertion.",
+      "dec24_review": "Retain separate nonadditive impact; EBRD current project page rechecked. Engineering restoration contract dates to September 16 and pledging conference to November 9, 2026; full-functionality target 2030. Ongoing repair-program exposure, not a current radiation incident or new onset.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event."
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "onset": null,
+      "evidence_date": "2026-12-24",
+      "evidence_date_basis": "Live undated operator advisory accessed December 24; not a new occurrence.",
+      "reviewed_at": "2026-12-24T08:35:34.815202+00:00",
+      "finding": "Official water authority live advisory confirms exposure of data of 191,000 subscribers, continuing constrained IT and customer services, and ongoing core drinking-water and wastewater functions. December 3 detection date does not establish intrusion onset.",
+      "url": "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+      "dec20_review": "Primary operator notice accessed; documented ongoing recovery and office closure, no interruption of water services.",
+      "dec21_review": "Operator page accessed December 21 displays current office closure advisory and recovery-related IT disruption; core water and wastewater functions reported maintained. No new onset; December 3 is detection date. Validate payment instructions and account-service alternatives.",
+      "dec21_closure_review": "Reopened current source; preserve distinct nonadditive population.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "dec22_closure_review": "Operator current notice confirms phased IT recovery and morning-only reception, not water-service interruption.",
+      "dec23_review": "Current primary operator advisory reopened.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "dec24_review": "Retain separate nonadditive impact; Official water authority live advisory confirms exposure of data of 191,000 subscribers, continuing constrained IT and customer services, and ongoing core drinking-water and wastewater functions. December 3 detection date does not establish intrusion onset.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event."
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "onset": null,
+      "evidence_date": "2026-12-24",
+      "reviewed_at": "2026-12-24T08:35:34.815202+00:00",
+      "finding": "Portuguese National Maritime Authority live status, updated 01:11 Lisbon local time December 24 (20:11 Eastern December 23), reports 40 open, three restricted and four closed entrances. Local access restrictions persist; Lisbon, Leixões and Sines listed open. No new onset or quantified throughput loss.",
+      "url": "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx",
+      "dec20_review": "Official status page opened; prior uncorroborated closure lead resolved as dated status, not dated onset.",
+      "dec21_review": "Portuguese Navy summary updated December 21 at 09:30 Lisbon time (04:30 Eastern), before the original research cutoff: 36 open, two restricted and nine closed harbor entrances. Leixões, Lisbon and Sines are listed open to navigation. These are the authority’s published aggregate figures; individual restrictions must be checked with local operators. No new onset or nationwide port shutdown is established.",
+      "dec21_closure_review": "R2 correction: source summary timestamp 09:30 Lisbon; earlier 08:18 figures superseded.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "prior_dec22_finding": "Portuguese Navy 19:45 Lisbon December 21 summary: 40 open, one restricted, six closed entrances. No new occurrence date; local restrictions remain.",
+      "dec22_closure_review": "Official summary reopened; no new dated occurrence.",
+      "dec23_review": "Official current status reopened; improvement from prior 40 open, three restricted and four closed. No new onset.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "evidence_date_basis": "Official page timestamp, not occurrence; no new dated count.",
+      "dec24_review": "Retain separate nonadditive impact; Portuguese National Maritime Authority live status, updated 01:11 Lisbon local time December 24 (20:11 Eastern December 23), reports 40 open, three restricted and four closed entrances. Local access restrictions persist; Lisbon, Leixões and Sines listed open. No new onset or quantified throughput loss.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event."
+    },
+    {
+      "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "evidence_date_basis": "Dated December 22 notice reopened December 24; do not assert fresh December 24 impairment.",
+      "reviewed_at": "2026-12-24T08:35:34.815202+00:00",
+      "finding": "Axpo Poland dated December 22 update confirms theft of Polish counterparty/representative data and some local employee identifiers, notification and security monitoring; energy delivery and grids unaffected. No current indication of unauthorized activity per operator.",
+      "url": "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "dec24_review": "Retain separate nonadditive impact; Axpo Poland dated December 22 update confirms theft of Polish counterparty/representative data and some local employee identifiers, notification and security monitoring; energy delivery and grids unaffected. No current indication of unauthorized activity per operator.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event. No indication of continued unauthorized activity; ongoing data exposure, notifications and monitoring, not live energy disruption."
+    }
+  ],
+  "source_review_scope": "Limited collection; editorial closure completed with explicit deferred leads, no claim of comprehensive European coverage.",
+  "source_reviewed": [
+    {
+      "id": "UKR-KYIV-ICRC-OFFICE-20261223",
+      "sources": [
+        "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured",
+        "https://www.reuters.com/world/russia-strikes-kyiv-offices-international-committee-red-cross-ukrainian-minister-2026-12-23/"
+      ],
+      "assessment": "ICRC dated 23 Dec confirms staff member lightly injured and partial office unavailability. No wider aid cessation or independent attribution established. Retain H2 for attributed hostile activity, S3 localized facility impairment."
+    },
+    {
+      "id": "FIN-AIRSPACE-INTERCEPTION-20261223",
+      "sources": [
+        "https://yle.fi/a/74-20263893",
+        "https://www.reuters.com/business/aerospace-defense/finlands-air-force-intercepts-suspected-unmanned-aircraft-2026-12-23/",
+        "https://www.verkkouutiset.fi/a/ilmavoimat-torjui-kohteen-suomen-ilmatilassa/"
+      ],
+      "assessment": "Yle dated 23 Dec cites Finnish authorities and reports suspected object crossing the border and interception. Object identity, origin and intent unresolved; local investigation, no demonstrated wider business disruption. Retain D2/S2, not proof of offensive intent."
+    },
+    {
+      "id": "EUR-ENTSOE-2027-WORK-PROGRAMME-20261223",
+      "sources": [
+        "https://www.entsoe.eu/news/2026/12/23/entso-es-annual-work-programme-2027-advancing-europe-s-electricity-system-and-bringing-its-benefit-to-european-citizens-and-our-wider-economy/"
+      ],
+      "assessment": "Primary ENTSO-E announcement dated 23 Dec supports published 2027 work programme. Strategic planning only; no realized capacity gain or outage."
+    },
+    {
+      "id": "GBR-LOSTOCK-POINTS-20261223",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/lostock-20261223/"
+      ],
+      "assessment": "National Rail dated 23 Dec confirms localized points failure and normal running by 11:33. Distinct resolved event, D1 equipment failure and S2."
+    },
+    {
+      "id": "GBR-BISHOPTON-WIRES-20261223",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/bishopton-20261223/",
+        "https://www.inverclydenow.com/rail-service-between-inverclyde-and-glasgow-disrupted/"
+      ],
+      "assessment": "National Rail dated December 23 reports damage to overhead wires between Bishopton and Langbank, disruption to Glasgow Central–Gourock/Wemyss Bay passenger services, incident reported at 11:42 and cleared at 16:08 local. Normal running restored. Operator notice recovered in indexed primary-source text during post-cutoff verification; direct page reopening failed in this run. Cause of damage, freight effects and financial loss remain unestablished. S2 and unresolved cause retained."
+    },
+    {
+      "id": "POL-BALTIC-AIR-RESPONSE-20261223",
+      "sources": [
+        "https://www.polskieradio.pl/399/7977/Artykul/3767065,incydent-nad-baltykiem-polskie-mysliwce-w-akcji",
+        "https://www.rp.pl/bezpieczenstwo/art45680651-kolejny-incydent-nad-baltykiem-polskie-mysliwce-przechwycily-rosyjskiego-su-24mr"
+      ],
+      "assessment": "Polskie Radio dated 23 Dec quotes defense minister on response in international airspace and no violation of Polish airspace. Readiness action only; no realized commercial interruption established."
+    },
+    {
+      "id": "UKR-ZAPORIZHZHIA-URCS-CENTRE-20261222",
+      "sources": [
+        "https://redcross.org.ua/en/uncategorized/2026/12/172010/",
+        "https://en.interfax.com.ua/news/general/1257017.html"
+      ],
+      "assessment": "Operator attribution retained as attributed. Relationship to other December 22 strikes is not established, so retain distinct facility-level effect as nonadditive, not a separate counted occurrence. No total assistance loss or repair duration established."
+    }
+  ],
+  "limitations": [
+    {
+      "scope": "All European countries and 18 sectors",
+      "what_was_not_assessed": "Comprehensive historical link reopening, country-by-sector incident surveillance beyond named sources, including financial, health, telecom, chemicals, manufacturing and local water operators. No national or sector-wide zero-event inference.",
+      "reason": "Bounded collection and retained cumulative evidence; incomplete source coverage."
+    },
+    {
+      "scope": "Russia, Belarus and NATO posture",
+      "what_was_not_assessed": "Comprehensive independent armor, formation, personnel, garrison/depot, sustainment, air/naval/missile evidence, particularly Norway, Belarus and Black Sea approaches.",
+      "reason": "Bounded source collection; recycled storage reporting does not establish fresh combat-ready deployment."
+    },
+    {
+      "scope": "Ukraine",
+      "what_was_not_assessed": "Full local outage and restoration status, humanitarian repair duration, and whether Zaporizhzhia facility and bridge damage are distinct strike occurrences. Holiday pause compliance not verified.",
+      "reason": "Operator and attributed official reporting; avoid duplicate counts and unverified restoration."
+    },
+    {
+      "scope": "Transport and financial network services",
+      "what_was_not_assessed": "Bishopton underlying cause, freight and financial effects unassessed; Dutch/German signaling notice no longer recoverable as dated record; ICE operator original not retrieved and actual client disruption not established.",
+      "reason": "Mutable/inaccessible operator pages and bounded coverage."
+    }
+  ],
+  "corrections": [
+    "Two October 25 occurrences aged off",
+    "Bishopton S2 retained; post-cutoff primary-source indexed text confirms 16:08 local clearance on December 23; direct reopening failed; cause and wider effects unknown",
+    "Zaporizhzhia facility consequence retained without new count"
+  ],
+  "reconciliation": {
+    "previous_identities": 615,
+    "retained_previous_ids": 615,
+    "current_identities": 622,
+    "new_ids": [
+      "EUR-ENTSOE-2027-WORK-PROGRAMME-20261223",
+      "FIN-AIRSPACE-INTERCEPTION-20261223",
+      "GBR-BISHOPTON-WIRES-20261223",
+      "GBR-LOSTOCK-POINTS-20261223",
+      "POL-BALTIC-AIR-RESPONSE-20261223",
+      "UKR-KYIV-ICRC-OFFICE-20261223",
+      "UKR-ZAPORIZHZHIA-URCS-CENTRE-20261222"
+    ],
+    "missing_ids": [],
+    "aged_off": [
+      "RUS-BELGOROD-20261025",
+      "USA-UKR-WARNINGS-20261025"
+    ],
+    "populations": {
+      "Strategic": 123,
+      "Incident": 229,
+      "Readiness": 29
+    },
+    "nonadditive": 241,
+    "continuing_impacts": 4,
+    "mechanism_total": 229,
+    "sector_total": 229
+  },
+  "map_instruction": "Generate from exact accepted dataset, source-supported locations only; geographic basemap, nine markers only if references actually match; no invented geographic evidence.",
+  "executive_brief": "The December 23 ICRC announcement confirms damage at its Kyiv office and partial loss of building functionality. Separately, Ukrainian Red Cross reported damage at its Zaporizhzhia community center on December 22 and a move to remote consultations. Both illustrate why continuity plans must test service availability separately from staff safety and building access. The reports do not establish total humanitarian service cessation. ENTSO-E published its 2027 work programme on December 23, identifying cybersecurity, network development and system adequacy as planning priorities, not completed capacity improvements. British rail disruptions demonstrate localized holiday transport exposure; recovery reporting should not be confused with a guarantee of normal service across Europe. Finance and operations leaders should validate site-specific dependencies, alternative workspace, payroll and transport contingencies, and avoid recording projected disruption losses as realized expenses. Where verified continuity controls are effective, scale actions proportionately. Limited collection cannot establish that unreviewed countries or sectors experienced no disruptions.",
+  "country_assessments": {
+    "Ukraine": "Elevated exposure for organizations with affected facilities and electricity dependencies; validate remote operations and alternative workspace, no national restoration claim.",
+    "United Kingdom": "Localized rail exposure; check actual operator notices and contingency travel, not an assumed national outage.",
+    "Finland": "Documented airspace interception and investigation; monitor official civil aviation updates, no generalized threat inference.",
+    "Poland": "Protective air response; no Polish airspace violation established. Monitor official aviation guidance.",
+    "Germany": "Existing railway scheduling constraint; validate delivery promises and freight alternatives against carrier updates."
+  },
+  "upcoming": [
+    "Holiday rail timetable changes: verify actual service",
+    "Holiday ceasefire: verify compliance and realized service restoration before revising assumptions",
+    "ENTSO-E 2027 programme: track implementation and capital-planning milestones"
+  ],
+  "posture_assessment": "No newly verified material change in combat-ready forward formations established by reviewed evidence. Storage reports and protective interceptions are not proof of imminent conflict; comprehensive independent posture collection incomplete.",
+  "editorial_materiality": "Bounded editorial closure, current six additions accepted and new humanitarian effect explicitly nonadditive. Mandatory official scripts, document generation, map and QA not yet certified.",
+  "post_cutoff_verification": {
+    "at": "2026-12-24T10:35:53.609260+00:00",
+    "scope": "Bishopton confirmation only; original cutoff and counts preserved",
+    "source": "https://www.nationalrail.co.uk/disruptions/bishopton-20261223/"
+  }
+}

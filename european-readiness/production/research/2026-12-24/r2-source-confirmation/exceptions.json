@@ -1,0 +1,85 @@
+[
+  {
+    "id": "NS-RAIL-DATED-EVIDENCE",
+    "kind": "optional_source",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "No dated route-specific notice recovered; earlier mutable claim not used; no evidence that omission changes the documented ongoing regional logistics assessment.",
+    "reviewer": "Europe editorial production",
+    "disclosure": "Cross-border signalling report not counted; specific onset and effects unverified.",
+    "next_action": "Review dated operator archive next edition."
+  },
+  {
+    "id": "ICE-MIRROR-20261223",
+    "kind": "optional_source",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Third-party mirror reports service degradation resolved December 23; potential packet loss is not observed client loss. No documented material current constraint; no count.",
+    "reviewer": "Europe editorial production",
+    "disclosure": "ICE original notice not independently recovered; actual customer impact unverified.",
+    "next_action": "Seek operator notice next edition."
+  },
+  {
+    "id": "RUS-ARMOR-RECYCLED",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Previously reported storage evidence not a new verified deployment. Retain existing identity; regional posture gaps explicit.",
+    "reviewer": "Europe editorial production",
+    "disclosure": "No new combat-ready forward deployment verified in bounded review; incomplete coverage.",
+    "next_action": "Review newly dated reliable primary evidence next edition."
+  },
+  {
+    "id": "UKR-LENDING-DISCUSSION",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Policy discussion does not establish binding lending or insurance facility; no count pending distinction from earlier policy record.",
+    "reviewer": "Europe editorial production",
+    "disclosure": "Policy discussions reported; no newly implemented facility established.",
+    "next_action": "Reconcile policy record next edition."
+  },
+  {
+    "id": "HOLIDAY-UK-RAIL-PLAN",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Future planned/anticipated timetable constraints are not realized events.",
+    "reviewer": "Europe editorial production",
+    "disclosure": "Monitor planned holiday service changes; no additional incident.",
+    "next_action": "Check realized interruption and actual dates next edition."
+  },
+  {
+    "id": "URCS-ZAPORIZHZHIA-20261222",
+    "kind": "source_reconciliation",
+    "status": "resolved",
+    "resolution": "Primary operator report confirms premises damage and remote work; record as separate nonadditive facility observation, not duplicate occurrence. Include current narrative and uncertainty about relationship to same-day strikes.",
+    "reviewer": "Europe editorial production",
+    "evidence": [
+      "https://redcross.org.ua/en/uncategorized/2026/12/172010/",
+      "https://en.interfax.com.ua/news/general/1257017.html"
+    ]
+  },
+  {
+    "id": "GBR-BISHOPTON-SOURCE-CONFIRMATION",
+    "kind": "source_reconciliation",
+    "status": "resolved",
+    "resolution": "National Rail dated December 23 reports damage to overhead wires between Bishopton and Langbank, disruption to Glasgow Central–Gourock/Wemyss Bay passenger services, incident reported at 11:42 and cleared at 16:08 local. Normal running restored. Operator notice recovered in indexed primary-source text during post-cutoff verification; direct page reopening failed in this run. Cause of damage, freight effects and financial loss remain unestablished. S2 and unresolved cause retained.",
+    "reviewer": "Europe editorial production",
+    "evidence": [
+      "https://www.nationalrail.co.uk/disruptions/bishopton-20261223/"
+    ],
+    "verified_at": "2026-12-24T10:35:53.609260+00:00"
+  },
+  {
+    "id": "EU-HOLIDAY-CEASEFIRE-STATEMENT-20261224",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "European leaders endorse already reported holiday pauses and call for monitoring and continuous ceasefire. Statement does not establish verified compliance, new realized disruption or restoration; does not change operational judgment. Discovered after bounded cutoff.",
+    "reviewer": "Europe editorial production",
+    "disclosure": "Later-discovered European Council statement not incorporated as a new counted record; compliance still unverified.",
+    "next_action": "Reconcile strategic statement in December 25 review.",
+    "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+  }
+]

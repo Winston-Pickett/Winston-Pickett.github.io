@@ -1,0 +1,25 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "All European countries and 18 sectors",
+      "what_was_not_assessed": "Comprehensive historical link reopening, country-by-sector incident surveillance beyond named sources, including financial, health, telecom, chemicals, manufacturing and local water operators. No national or sector-wide zero-event inference.",
+      "reason": "Bounded collection and retained cumulative evidence; incomplete source coverage."
+    },
+    {
+      "scope": "Russia, Belarus and NATO posture",
+      "what_was_not_assessed": "Comprehensive independent armor, formation, personnel, garrison/depot, sustainment, air/naval/missile evidence, particularly Norway, Belarus and Black Sea approaches.",
+      "reason": "Bounded source collection; recycled storage reporting does not establish fresh combat-ready deployment."
+    },
+    {
+      "scope": "Ukraine",
+      "what_was_not_assessed": "Full local outage and restoration status, humanitarian repair duration, and whether Zaporizhzhia facility and bridge damage are distinct strike occurrences. Holiday pause compliance not verified.",
+      "reason": "Operator and attributed official reporting; avoid duplicate counts and unverified restoration."
+    },
+    {
+      "scope": "Transport and financial network services",
+      "what_was_not_assessed": "Bishopton underlying cause, freight and financial effects unassessed; Dutch/German signaling notice no longer recoverable as dated record; ICE operator original not retrieved and actual client disruption not established.",
+      "reason": "Mutable/inaccessible operator pages and bounded coverage."
+    }
+  ]
+}
