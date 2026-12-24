@@ -152,6 +152,19 @@
         "linkedin_word": false,
         "linkedin_blurb": false
       }
+    },
+    "2026-12-24": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-24/monitor-deadline-observation.json",
+      "primary_blocker": "Incomplete master readable-page inspection and render equivalence, editorial/map/parity/navigation QA; no approved current package.",
+      "secondary_blocker": "Frozen pointer absent; ready and repository manifest December 21; exact private final names absent.",
+      "last_verified_public_edition": "2026-12-21",
+      "final_outcomes_verified": 0,
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      }
     }
   },
   "latest_public_release_evidence": {
