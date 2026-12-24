@@ -6,6 +6,23 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-24",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-24/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-24_FULL.pdf",
+      "status": "published-review",
+      "revision": "Review edition | December 24, 2026 | Five historical additions, updated service recovery evidence and Pacific Power observation date corrected | Regional map labels and continuing impact guidance clarified",
+      "pages": 99,
+      "bytes": 2292676,
+      "sha256": "37337536573639a79b7c71ab0ac5ee5b8a0ef8c124fe80fc6e27c6f1b1f088d0",
+      "format_certified": false,
+      "research_cutoff": "December 24, 2026, 4:47 a.m. EST",
+      "note": "The October 26 through December 24 window covers 185 incidents. Two earlier disruptions still affect insurance claims and municipal billing. Both matrices cover the same 187 provisional records. Five historical additions explain the increase from 182. The 36 readiness actions and six strategic developments are separate. Coverage is incomplete. Historical evidence, links and layout remain under review. Pacific Power’s 3,100 remaining outages were reported Wednesday morning, December 23.",
+      "incident_count": 187,
+      "in_window": 185,
+      "continuing_impacts": 2
+    },
+    {
       "date": "2026-12-23",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-23/",
