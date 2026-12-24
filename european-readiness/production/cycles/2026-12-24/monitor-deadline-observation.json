@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-24",
+  "observed_at_eastern": "2026-12-24T10:04:22-05:00",
+  "deadline_eastern": "2026-12-24T10:00:00-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "last_verified_public_edition": "2026-12-21",
+  "last_public_verification_eastern": "2026-12-21T16:31:10.077197-05:00",
+  "candidate": "european-readiness/production/candidates/2026-12-24.json",
+  "revision": "R2-source-confirmation",
+  "primary_blocker": "Mandatory master full-page QA and render equivalence, editorial/map/parity/navigation certification and approved same-date package remain incomplete.",
+  "secondary_blocker": "Frozen pointer absent; ready and repository manifest December 21; exact final private filenames absent; direct live verification inaccessible.",
+  "visual_qa": "12 new page-image hashes (31-42) independently matched; prior renderer mismatch unresolved; final certification not claimed.",
+  "last_producer_progress_eastern": "2026-12-24T09:37:12.425490-05:00",
+  "private_delivery": {
+    "word": "QA pending; binary hash matched; zero native tables, eight inline images",
+    "blurb": "Publication pending; five hashtags, no verified dated link"
+  },
+  "last_known_failed_verifier": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/51567641532",
+  "recovery": "Preserve recent editorial ownership; complete remaining inspection and render equivalence, resolve counting-unit language and navigation, freeze and stage exact approved package, deploy and finalize both private files.",
+  "public_scope": "dated_with_continuing_impacts",
+  "no_email_or_linkedin_post": true
+}
