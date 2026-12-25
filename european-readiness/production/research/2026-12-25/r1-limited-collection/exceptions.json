@@ -1,0 +1,38 @@
+[
+  {
+    "id": "R1-ONSET-ADJUDICATION",
+    "kind": "editorial",
+    "status": "resolved",
+    "resolution": "Krakow and ANTAI count realized service disruption; HESPERIS and Baltic disclosure excluded from additive counts. Kyiv date and distinct disruption disposition retained.",
+    "reviewer": "Europe editorial worker",
+    "evidence": [
+      "https://krakow.pl/aktualnosci/351169,29,komunikat,czesc_uslug_mkrakow_chwilowo_niedostepna.html",
+      "https://lovekrakow.pl/incydent-cyberbezpieczenstwa-w-krakowskim-magistracie-czesc-miejskich-uslug-nie-dziala",
+      "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa",
+      "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+      "https://yle.fi/a/74-20263960",
+      "https://t.me/s/dtek_ua/4991",
+      "https://t.me/s/dtek_ua/4995"
+    ]
+  },
+  {
+    "id": "R1-NBU-PRIMARY",
+    "kind": "optional_source",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Regulatory claim explicitly attributed to secondary full-text corroboration; no executed transaction or unverified eligibility asserted. Primary gap does not justify unsupported action.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Original resolution 148 unavailable; confirm with bank.",
+    "next_action": "Recheck official regulator text in next edition."
+  },
+  {
+    "id": "R1-COVERAGE",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "No claim of full collection, national zero-event status or comprehensive posture; supported records remain bounded. Potentially significant unverified cable and intrusion claims are explicitly disclosed nonadditively.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Country-sector and independent posture coverage partial as stated in coverage.json.",
+    "next_action": "Review named gaps in next edition."
+  }
+]

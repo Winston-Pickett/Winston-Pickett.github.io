@@ -1,0 +1,25 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "Europe, all countries and 18 sectors",
+      "what_was_not_assessed": "Country-sector complete coverage and full historical source reopening; particularly health, telecom, agriculture, chemical, manufacturing, banking and local utilities; no zero-event inference.",
+      "reason": "Bounded collection, holiday reporting and retained historical evidence."
+    },
+    {
+      "scope": "Russian, Belarusian and NATO posture",
+      "what_was_not_assessed": "Independent comprehensive current armor, formation, strength, storage, sustainment, air, maritime and missile changes across northern, Baltic, Polish and Black Sea approaches.",
+      "reason": "Limited accessible current primary evidence; existing infrastructure reporting is not proof of fresh deployable capability."
+    },
+    {
+      "scope": "Ukraine and European payments",
+      "what_was_not_assessed": "Stable restoration of Kyiv grid, exact local truce compliance, original NBU resolution 148 text and financial outcomes.",
+      "reason": "Operator evidence and credible attributed reporting; no inference of causality, full recovery or executed financial transactions."
+    },
+    {
+      "scope": "France, Poland and Baltic Sea",
+      "what_was_not_assessed": "Intrusion onset and attribution, data exposure, restoration duration and original Baltic cable magazine account.",
+      "reason": "Documented service interruptions separated from attributed security allegations; original cable report unavailable."
+    }
+  ]
+}
