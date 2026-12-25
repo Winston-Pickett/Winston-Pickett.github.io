@@ -6,6 +6,23 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-25",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-25/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-25_FULL.pdf",
+      "status": "published-review",
+      "revision": "Review edition | December 25, 2026 | Updated DeepHealth and ExamSoft recovery status and removed completed October 26 maintenance from readiness actions",
+      "pages": 103,
+      "bytes": 2303345,
+      "sha256": "58d4793b477260118506eda99a425ab539ede7d3ca7f677c8cfd2a958d741650",
+      "format_certified": false,
+      "research_cutoff": "December 25, 2026, 4:48 a.m. EST",
+      "note": "The October 27 through December 25 window includes 192 incidents. Two older disruptions still affect claims processing and municipal billing. Both matrices cover 194 provisional records. Eight historical additions and one removal explain the change from 187. The 35 readiness actions and eight strategic developments are separate. Coverage is incomplete. Historical evidence, external links and layout remain under review.",
+      "incident_count": 194,
+      "in_window": 192,
+      "continuing_impacts": 2
+    },
+    {
       "date": "2026-12-24",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-24/",
