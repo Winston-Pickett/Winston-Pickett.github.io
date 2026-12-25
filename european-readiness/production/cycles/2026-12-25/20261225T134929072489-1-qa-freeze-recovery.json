@@ -1,0 +1,15 @@
+{
+  "candidate_sha256": "7c3fadecf9c208486a35bd247654e4b7a335fe84b1909ee7725df5bbbb683e8c",
+  "edition_date": "2026-12-25",
+  "errors": [],
+  "finding": "Recovered the missing morning freeze from the exact approved candidate. Actual freeze time recorded; prior failed attempts and research cutoff preserved.",
+  "frozen_pointer_sha256": "0492cbb8826b134f29ab526bbf5607ff468d4d07f7c4bd32d0366022b00af37a",
+  "phase": "freeze",
+  "publication_verified": false,
+  "recorded_at": "2026-12-25T13:49:29+00:00",
+  "recovered": true,
+  "schema_version": 1,
+  "snapshot_sha256": "ca1ce8ca1adb81234491c2b7ed67a3bbd6e42f49fe8e44b4cd2497db611273ab",
+  "status": "passed",
+  "trigger_phase": "qa"
+}
