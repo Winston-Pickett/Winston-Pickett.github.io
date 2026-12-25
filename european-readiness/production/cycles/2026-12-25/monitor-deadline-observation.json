@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-25",
+  "observed_at_eastern": "2026-12-25T10:05:07.928350-05:00",
+  "deadline_eastern": "2026-12-25T10:00:00-05:00",
+  "status": "public_verified",
+  "verified_by_deadline": true,
+  "first_public_verified_eastern": "2026-12-25T09:08:12.238685-05:00",
+  "public_release_receipt": "european-readiness/production/cycles/2026-12-25/51797044509-1-release.json",
+  "public_pdf_sha256": "84a140637bb708ff21b8105b34a3204ae81bb5576ab796877175fcb57607d376",
+  "package_sha256": "8fb45a16359c07008e17ddf201347501d6004030cdff120de939380cff6a2747",
+  "release_status": "limited-collection",
+  "final_outcomes_verified": 3,
+  "private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "first_private_final_verified_eastern": "2026-12-25T09:38:33.203115-05:00",
+  "verification_basis": "Authenticated live workflow receipt and matching approved package/repository manifest; independently downloaded private deliverables matched stored metadata and prior verified final delivery record. Direct public endpoint recheck unavailable from monitor; search showed older cached landing page and local DNS failed. No new live PDF digest claimed by monitor.",
+  "full_unattended_production_operational": false
+}
