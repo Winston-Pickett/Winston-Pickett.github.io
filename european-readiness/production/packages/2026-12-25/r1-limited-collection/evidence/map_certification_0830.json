@@ -1,0 +1,190 @@
+{
+  "review_at": "2026-12-25T08:41:57.360285-05:00",
+  "map_image_sha256": "423576fab63ddae785afa207ae4b1b32b7840cb03a790e18695eb765d16aea48",
+  "rendered_master_page": 4,
+  "rendered_page_png_sha256": "51463b0dc5be16967741c98a8298c1b02455ecdfccba4fd14831f5c2375fc654",
+  "visual_finding": "Genuine Natural Earth 1:110m geographic basemap, visible international borders and readable country labels, scale, legend, NATO membership outline, red incident references and attribution; neutral Crimea hatching; no clipped labels at reviewed size. Generalized country references expressly distinguished from facility or vessel positions; selected nine incidents, not a complete geospatial inventory.",
+  "markers": [
+    {
+      "id": "GBR-SANDWELL-DUDLEY-RAIL-20261219",
+      "loc": "United Kingdom - Birmingham New Street / Wolverhampton",
+      "date": "2026-12-19",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.nationalrail.co.uk/disruptions/sandwell-dudley-20261219/"
+        ]
+      ]
+    },
+    {
+      "id": "FRA-TRESOR-CYBER-20261210",
+      "loc": "France - national Treasury",
+      "date": "2026-12-10",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source reviewed 2026-12-13",
+          "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+        ]
+      ]
+    },
+    {
+      "id": "IRL-ROSSLARE-PEMBROKE-WEATHER-20261219",
+      "loc": "Ireland / United Kingdom - Rosslare–Pembroke ferry route",
+      "date": "2026-12-19",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.irishferries.com/ie-en/sailing-updates/rosslare-pembroke/"
+        ]
+      ]
+    },
+    {
+      "id": "DEU-BERLIN-SBAHN-FIRE-20261218",
+      "loc": "Germany - Berlin S-Bahn",
+      "date": "2026-12-18",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-stadtbahn-rauch-unterbrochen.html"
+        ],
+        [
+          "Source 2",
+          "https://www.tagesspiegel.de/berlin/brand-auf-der-strecke-am-hackeschen-markt-berliner-s-bahn-zwischen-ostbahnhof-und-friedrichstrasse-eingeschrankt-16427546.html"
+        ]
+      ]
+    },
+    {
+      "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+      "loc": "Spain - Toledo, Madrid–Andalusia rail corridor",
+      "date": "2026-12-19",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Renfe December 19 operator notice",
+          "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/12/restablecida-parcialmente-la-circulacion-ferroviaria-en-el-corredor-sur"
+        ],
+        [
+          "Source 1",
+          "https://efe.com/economia/2026-12-19/interrumpida-alta-velocidad-madrid-andalucia/"
+        ],
+        [
+          "Source 2",
+          "https://www.europapress.es/sociedad/noticia-interrumpida-circulacion-trenes-madrid-andalucia-falta-tension-catenaria-causa-viento-20261219171806.html"
+        ]
+      ]
+    },
+    {
+      "id": "UKR-ODESA-KYIVSKYI-POWER-20261218",
+      "loc": "Ukraine - Odesa",
+      "date": "2026-12-18",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "December 18 operator onset",
+          "https://www.dtek-oem.com.ua/ua/news/u-kijivskomu-rayoni-odesi-vidsutnye-svitlo-cherez-avariyu-na-obladnanni"
+        ],
+        [
+          "December 19 operator recovery",
+          "https://www.dtek-oem.com.ua/ua/news/energetiki-povernuli-svitlo-dlya-mayzhe-40-tis-kliyentiv-v-kijivskomu-rayoni-odesi-remontni-roboti-trivayut"
+        ],
+        [
+          "December 19 Suspilne corroboration",
+          "https://suspilne.media/odesa/1467550-361-tisaci-rodin-dosi-bez-svitla-naslidki-avarii-v-odesi/"
+        ]
+      ]
+    },
+    {
+      "id": "ROU-GMA-SULTAN-20261218",
+      "loc": "Romania / western Black Sea - GMA Sultan",
+      "date": "2026-12-18",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source 1",
+          "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623961"
+        ],
+        [
+          "Source 2",
+          "https://www.news.ro/social/update-misiune-arsvom-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-pericol-zona-barei-sulina-nava-transmis-apelul-mayday-incendiu-bord-incendiul-stins-video-1922400518002026121923067325"
+        ],
+        [
+          "Source 3",
+          "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/"
+        ],
+        [
+          "December 19 Reuters update",
+          "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/"
+        ],
+        [
+          "December 19 AP update",
+          "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b"
+        ],
+        [
+          "December 20 source review",
+          "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/"
+        ]
+      ]
+    },
+    {
+      "id": "POL-ORLEN-CYBER-20261217",
+      "loc": "Poland / Czechia / Lithuania - ORLEN group",
+      "date": "2026-12-17",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source 1",
+          "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations"
+        ],
+        [
+          "Source 2",
+          "https://www.pb.pl/cyberatak-na-infrastrukture-orlenu-rafineria-pracuje-bez-zaklocen-1272418"
+        ],
+        [
+          "Source 3",
+          "https://xyz.pl/dzieje-sie/orlen-wznowil-wydawanie-paliw-po-cyberataku-wciaz-trwa-przywracanie-systemu-1414"
+        ],
+        [
+          "Source 4",
+          "https://www.lrt.lt/naujienos/eismas/7/3148062/lietuvoje-jau-atkurta-25-iu-orlen-degaliniu-veikla"
+        ],
+        [
+          "Source 5",
+          "https://www.polskieradio.pl/395/7786/Artykul/3765310%2Cpolands-orlen-restores-operations-at-all-fuel-depots-after-cyberattack"
+        ],
+        [
+          "Source 6",
+          "https://www.pb.pl/orlen-po-cyberataku-przywrocono-prace-wszystkich-baz-paliwowych-1272493"
+        ]
+      ]
+    },
+    {
+      "id": "BGR-SOFIA-AIRPORT-DEICING-20261219",
+      "loc": "Bulgaria - Sofia",
+      "date": "2026-12-19",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "urls": [
+        [
+          "Source",
+          "https://www.mtc.government.bg/bg/category/1/ministr-georgi-peev-naznachi-proverka-na-letishche-vasil-levski-zaradi-novite-zaksneniya-na-poleti"
+        ],
+        [
+          "Source",
+          "https://www.bta.bg/en/news/economy/1270901-transport-minister-orders-sofia-airport-inspection-after-further-flight-delays"
+        ]
+      ]
+    }
+  ]
+}

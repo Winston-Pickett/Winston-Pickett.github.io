@@ -1,0 +1,23 @@
+{
+  "master": {
+    "docx_crc": "passed",
+    "pdf_page_count": 79,
+    "all_pages_selectable_text": true,
+    "docx_sha256": "ce63e37d1c9f001417efb835fb5c589470702cc716254974bbc13eaa9ed6e213",
+    "pdf_sha256": "84a140637bb708ff21b8105b34a3204ae81bb5576ab796877175fcb57607d376"
+  },
+  "abbreviated": {
+    "docx_crc": "passed",
+    "pdf_page_count": 14,
+    "all_pages_selectable_text": true,
+    "docx_sha256": "600948dbfc40a075efa1108fde2ee41797828fab93063ee7ff2fda950408d840",
+    "pdf_sha256": "6a3a1fc19847cfb4da45ab31d41bbf7cfeffdf9d102139de9afc9d248667763f"
+  },
+  "linkedin": {
+    "docx_crc": "passed",
+    "pdf_page_count": 14,
+    "all_pages_selectable_text": true,
+    "docx_sha256": "0f07c5c6384bd9ea411ad4d74adf7946ff8e26b76ee69af136ad06a70634a625",
+    "pdf_sha256": "8edd23d7c3d2bb9a215b6fc27c4aa0e0536910786c8f2ad03df68be09007496d"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "edition_date": "2026-12-25",
+  "evidence_root": "european-readiness/production/packages/2026-12-25/r1-limited-collection/evidence",
+  "gate_receipt": {
+    "bytes": 2956,
+    "path": "european-readiness/production/packages/2026-12-25/r1-limited-collection/gate.json",
+    "sha256": "79c8175e0423968d613718df81a11240bff95b475e86e4c4d0fe13d60a391f87"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "Europe, all countries and 18 sectors: Country-sector complete coverage and full historical source reopening; particularly health, telecom, agriculture, chemical, manufacturing, banking and local utilities; no zero-event inference. Reason: Bounded collection, holiday reporting and retained historical evidence.",
+      "Russian, Belarusian and NATO posture: Independent comprehensive current armor, formation, strength, storage, sustainment, air, maritime and missile changes across northern, Baltic, Polish and Black Sea approaches. Reason: Limited accessible current primary evidence; existing infrastructure reporting is not proof of fresh deployable capability.",
+      "Ukraine and European payments: Stable restoration of Kyiv grid, exact local truce compliance, original NBU resolution 148 text and financial outcomes. Reason: Operator evidence and credible attributed reporting; no inference of causality, full recovery or executed financial transactions.",
+      "France, Poland and Baltic Sea: Intrusion onset and attribution, data exposure, restoration duration and original Baltic cable magazine account. Reason: Documented service interruptions separated from attributed security allegations; original cable report unavailable."
+    ],
+    "publication_type": "scheduled",
+    "recovery_disclosure": "",
+    "research_cutoff": "2026-12-25T03:37:41-05:00",
+    "summary": "Limited-collection review edition. Documented municipal digital-service and payment-channel restrictions, rail interruptions and Ukrainian electricity disruption warrant proportionate continuity planning without assuming common hostile attribution. The rolling 60-day collection contains 229 incidents, 29 readiness actions, 121 strategic developments and four separate continuing impacts.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2179453,
+    "path": "european-readiness/production/packages/2026-12-25/r1-limited-collection/payload.pdf",
+    "sha256": "84a140637bb708ff21b8105b34a3204ae81bb5576ab796877175fcb57607d376"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 13376,
+    "path": "european-readiness/production/packages/2026-12-25/r1-limited-collection/qa.json",
+    "sha256": "a06107109bcdcbcbdfb17a253987005f0d6771a9a67544a48bb04e4aad074e07"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 22654,
+    "path": "european-readiness/production/research/2026-12-25/r1-limited-collection/snapshot.json",
+    "sha256": "ca1ce8ca1adb81234491c2b7ed67a3bbd6e42f49fe8e44b4cd2497db611273ab"
+  }
+}

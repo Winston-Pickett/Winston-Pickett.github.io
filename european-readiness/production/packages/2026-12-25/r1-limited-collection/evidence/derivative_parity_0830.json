@@ -1,0 +1,42 @@
+{
+  "short": {
+    "missing_nonregister_paragraphs": [],
+    "native_tables": 6,
+    "inline_images": 2,
+    "all_native_tables_equal": true
+  },
+  "linkedin": {
+    "missing_nonregister_paragraphs": [],
+    "native_tables": 0,
+    "inline_images": 8,
+    "inline_image_sha256": [
+      "5e8e43cafe5a4f09df525bb7951694f2f568b657aebaab332b7004774a945b80",
+      "304f13035188e7fbcd58df103546f1f729e018cd25b26fadb2cf988738d8089c",
+      "88379517d1946c203b5ad8670cbaf65eff44b25eca1d2e68b22518ba7ac09d3e",
+      "15ad596046faa806d5ef52a4bc16246ba3d60e75fc1e1a04a65c37450797bb75",
+      "e4e7e5301cd538dcffe36ec72955089abf5586079c98b5e9679d745141d9c2e3",
+      "423576fab63ddae785afa207ae4b1b32b7840cb03a790e18695eb765d16aea48",
+      "5ff23db3a3e4b230def34e736892a6d769b37bc0d7e264619a80e837ff552953",
+      "20761394320bd325031819c93ff33308e020660fdf4401bbd0fd2410ba893cc8"
+    ],
+    "official_table_jpegs_matched": [
+      true,
+      true,
+      true
+    ]
+  },
+  "review_at": "2026-12-25T08:41:57.360285-05:00",
+  "current_docx_hashes": {
+    "master_docx": "ce63e37d1c9f001417efb835fb5c589470702cc716254974bbc13eaa9ed6e213",
+    "abbreviated_docx": "600948dbfc40a075efa1108fde2ee41797828fab93063ee7ff2fda950408d840",
+    "linkedin_docx": "0f07c5c6384bd9ea411ad4d74adf7946ff8e26b76ee69af136ad06a70634a625"
+  },
+  "current_render_equivalence_pages": {
+    "abbreviated": 14,
+    "linkedin": 14
+  },
+  "three_remaining_table_jpegs_reviewed": "Frequency, country risk and upcoming decisions table images visually matched every row/cell to the master; readable with no clipped text.",
+  "register_removed_only": true,
+  "continuing_impacts_retained": true,
+  "publication_link_note": "Explicitly marked planned/pending; final private files require verified dated link after deployment."
+}

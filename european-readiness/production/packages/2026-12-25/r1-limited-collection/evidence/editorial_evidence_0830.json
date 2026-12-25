@@ -1,0 +1,414 @@
+{
+  "review_at": "2026-12-25T08:41:57.360285-05:00",
+  "cutoff": "2026-12-25T03:37:41-05:00",
+  "review_mode": "Limited collection; no post-cutoff data accepted. Retained record-level adjudications checked against exact Word register.",
+  "all_release_findings_and_limitations_exact_after_whitespace_punctuation_normalization": 379,
+  "mismatches": [],
+  "new_records": [
+    {
+      "id": "NLD-RANDSTAD-STAFFING-20261224",
+      "date": "2026-12-24",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "evidence": "E2 operator confirmation; NL Times corroborates announcement, not independent observation",
+      "event_date_basis": "Source explicitly dates underlying action or realized interruption to December 24, 2026.",
+      "release_finding": "ProRail confirmed twelve fewer early services on December 24 because illness and holiday staffing prevented coverage. Its updated notice confirms ordinary service resumed.",
+      "release_limitations": "Not normal planned festive timetable; no quantified passenger or financial loss. No safety event or hostile mechanism evidenced.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.prorail.nl/nieuws/minder-treinen-in-de-randstad-op-donderdag-24-december"
+        ],
+        [
+          "Source 2",
+          "https://nltimes.nl/2026/12/24/prorail-cancels-12-early-randstad-trains-thursday-amid-staff-shortages"
+        ]
+      ]
+    },
+    {
+      "id": "NLD-ROTTERDAM-BREDA-TRAINFAIL-20261224",
+      "date": "2026-12-24",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "evidence": "E3 credible archive of NS operator messages; methodology confirms NS provenance; direct event-page access failed, indexed text read",
+      "event_date_basis": "Source explicitly dates underlying action or realized interruption to December 24, 2026.",
+      "release_finding": "NS-derived disruption archive documents a failed train on December 24, with domestic and international service diversions/cancellations. It reports normal service resumed at 22:30 local.",
+      "release_limitations": "No freight impact, stranded-passenger count, or monetary loss established. Archive source not independently corroborated.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.rijdendetreinen.nl/en/disruptions/70540-december-24-2026-broken-down-train-rotterdam-breda"
+        ],
+        [
+          "Source 2",
+          "https://www.rijdendetreinen.nl/en/open-data/disruptions"
+        ]
+      ]
+    },
+    {
+      "id": "UKR-NBU-ENERGY-FX-20261224",
+      "date": "2026-12-24",
+      "primary_register": "Strategic",
+      "eligibility": "dated",
+      "evidence": "E3 credible reporting quoting central bank and resolution 148; original NBU link inaccessible",
+      "event_date_basis": "Source explicitly dates underlying action or realized interruption to December 24, 2026.",
+      "release_finding": "National Bank of Ukraine reportedly adopted resolution 148 on December 24, effective December 25, permitting specified energy-fund guarantees, foreign-currency advance repayments by the gas transmission operator and returns of unused foreign grants.",
+      "release_limitations": "English Interfax full article confirms resolution number/date and restricted scope for guarantees, gas transmission advance refunds and unused foreign grants. Primary NBU amendment not located on repeated searches; treat as attributed regulatory report and confirm eligibility with bank; no completed transaction claimed.",
+      "urls": [
+        [
+          "Source 1",
+          "https://interfax.com.ua/news/economic/1257706.html"
+        ],
+        [
+          "Source 2",
+          "https://www.ukrinform.ua/rubric-economy/4198680-nacbank-pomaksiv-nizku-valutnih-obmezen.html"
+        ],
+        [
+          "Source 3",
+          "https://en.lb.ua/news/2026/12/24/56056_nbu_ease_currency_restrictions.html"
+        ],
+        [
+          "Interfax English full report",
+          "https://en.interfax.com.ua/news/economic/1257732.html"
+        ]
+      ]
+    },
+    {
+      "id": "UKR-KYIV-LEFTBANK-FAILURE-20261224",
+      "date": "2026-12-24",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "evidence": "E2 direct operator statements plus corroborating reporting; root cause not established",
+      "event_date_basis": "Source explicitly dates underlying action or realized interruption to December 24, 2026.",
+      "release_finding": "On December 24, DTEK reported a separate major grid failure after technical supply capability had been restored to households directly affected by the previous attack. Approximately 350,000 residents lost power in the new failure; electricity was restored to 300,000 people by the evening. Additional local overload failures followed; aggregate them into the new failure rather than counting each separately.",
+      "release_limitations": "Operator explicitly distinguishes new failure from direct strike outages. Ultimate causal relationship to prior grid damage remains unresolved; no additional hostile attribution. People and dwellings are not interchangeable. Full stable restoration not verified.",
+      "urls": [
+        [
+          "Source 1",
+          "https://en.lb.ua/news/2026/12/24/56058_dtek_restores_power_some.html"
+        ],
+        [
+          "Source 2",
+          "https://hromadske.ua/en/kyyiv/276498-almost-all-of-eastern-kyiv-without-power-dtek-aims-to-restore-electricity-by-evening"
+        ],
+        [
+          "Source 3",
+          "https://interfax.com.ua/news/general/1257482.html"
+        ],
+        [
+          "DTEK operator morning status",
+          "https://t.me/s/dtek_ua/4991"
+        ],
+        [
+          "DTEK operator restoration update",
+          "https://t.me/s/dtek_ua/4995"
+        ]
+      ]
+    },
+    {
+      "id": "POL-KRAKOW-MKRAKOW-SUSPENSION-20261224",
+      "date": "2026-12-24",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "evidence": "E2 city confirmation with local corroboration",
+      "event_date_basis": "December 24 realized service interruption documented; intrusion onset not established.",
+      "release_finding": "On December 24 Krakow restricted municipal digital services after detecting a cybersecurity incident. Affected services include season ticket purchasing/display and municipal open data.",
+      "release_limitations": "The December 25 city update confirms continuing restrictions. Intrusion onset, attribution, extent and personal-data exposure are not established; do not count a distinct attack.",
+      "urls": [
+        [
+          "Source 1",
+          "https://krakow.pl/aktualnosci/351169,29,komunikat,czesc_uslug_mkrakow_chwilowo_niedostepna.html"
+        ],
+        [
+          "Source 2",
+          "https://lovekrakow.pl/incydent-cyberbezpieczenstwa-w-krakowskim-magistracie-czesc-miejskich-uslug-nie-dziala"
+        ]
+      ]
+    },
+    {
+      "id": "FRA-ANTAI-PAYMENT-SUSPENSION-20261224",
+      "date": "2026-12-24",
+      "primary_register": "Incident",
+      "eligibility": "dated",
+      "evidence": "E3 AFP report quoting Interior Ministry",
+      "event_date_basis": "December 24 realized service interruption documented; intrusion onset not established.",
+      "release_finding": "France temporarily suspended the ANTAI online fines payment service on December 24 following suspected cybersecurity concerns.",
+      "release_limitations": "AFP quotes the ministry as saying unauthorized access was not established and no personal data was involved. Alternative payments remain available; duration and financial loss unknown.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa"
+        ]
+      ]
+    },
+    {
+      "id": "FRA-HESPERIS-CYBER-DISCLOSURE-20261224",
+      "date": null,
+      "primary_register": "Incident",
+      "eligibility": "unknown onset disclosure",
+      "evidence": "E2 official ministry statement; malicious access characterization attributed",
+      "event_date_basis": "Underlying occurrence date not independently established; disclosure date not substituted.",
+      "release_finding": "Interior Ministry disclosed suspicious connections involving administrative mobile-device management and announced precautionary interruption and corrective measures.",
+      "release_limitations": "Operational police and gendarmerie systems were reported unaffected. No independently established occurrence date or current business-service interruption duration; retain nonadditively.",
+      "urls": [
+        [
+          "Source 1",
+          "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+        ],
+        [
+          "Source 2",
+          "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa"
+        ]
+      ]
+    },
+    {
+      "id": "FIN-BALTIC-CABLE-THWARTED-CLAIM-DISCLOSURE-20261224",
+      "date": null,
+      "primary_register": "Incident",
+      "eligibility": "unknown onset disclosure",
+      "evidence": "E4 attributed media report; original reporting not accessible",
+      "event_date_basis": "Underlying occurrence date not independently established; disclosure date not substituted.",
+      "release_finding": "Yle reported a magazine account of a suspected thwarted cable-damage attempt.",
+      "release_limitations": "Original report not retrieved; exact onset, intent and actual damage not established. No new incident or continuing operational effect asserted.",
+      "urls": [
+        [
+          "Source 1",
+          "https://yle.fi/a/74-20263960"
+        ]
+      ]
+    }
+  ],
+  "previous_source_assessments": [
+    {
+      "id": "NLD-RANDSTAD-STAFFING-20261224",
+      "sources": [
+        "https://www.prorail.nl/nieuws/minder-treinen-in-de-randstad-op-donderdag-24-december",
+        "https://nltimes.nl/2026/12/24/prorail-cancels-12-early-randstad-trains-thursday-amid-staff-shortages"
+      ],
+      "assessment": "ProRail confirmed twelve fewer early services on December 24 because illness and holiday staffing prevented coverage. Its updated notice confirms ordinary service resumed. Not normal planned festive timetable; no quantified passenger or financial loss. No safety event or hostile mechanism evidenced."
+    },
+    {
+      "id": "NLD-ROTTERDAM-BREDA-TRAINFAIL-20261224",
+      "sources": [
+        "https://www.rijdendetreinen.nl/en/disruptions/70540-december-24-2026-broken-down-train-rotterdam-breda",
+        "https://www.rijdendetreinen.nl/en/open-data/disruptions"
+      ],
+      "assessment": "NS-derived disruption archive documents a failed train on December 24, with domestic and international service diversions/cancellations. It reports normal service resumed at 22:30 local. No freight impact, stranded-passenger count, or monetary loss established. Archive source not independently corroborated."
+    },
+    {
+      "id": "UKR-NBU-ENERGY-FX-20261224",
+      "sources": [
+        "https://interfax.com.ua/news/economic/1257706.html",
+        "https://www.ukrinform.ua/rubric-economy/4198680-nacbank-pomaksiv-nizku-valutnih-obmezen.html",
+        "https://en.lb.ua/news/2026/12/24/56056_nbu_ease_currency_restrictions.html",
+        "https://en.interfax.com.ua/news/economic/1257732.html"
+      ],
+      "assessment": "National Bank of Ukraine reportedly adopted resolution 148 on December 24, effective December 25, permitting specified energy-fund guarantees, foreign-currency advance repayments by the gas transmission operator and returns of unused foreign grants. English Interfax full article confirms resolution number/date and restricted scope for guarantees, gas transmission advance refunds and unused foreign grants. Primary NBU amendment not located on repeated searches; treat as attributed regulatory report and confirm eligibility with bank; no completed transaction claimed."
+    },
+    {
+      "id": "UKR-KYIV-LEFTBANK-FAILURE-20261224",
+      "sources": [
+        "https://en.lb.ua/news/2026/12/24/56058_dtek_restores_power_some.html",
+        "https://hromadske.ua/en/kyyiv/276498-almost-all-of-eastern-kyiv-without-power-dtek-aims-to-restore-electricity-by-evening",
+        "https://interfax.com.ua/news/general/1257482.html",
+        "https://t.me/s/dtek_ua/4991",
+        "https://t.me/s/dtek_ua/4995"
+      ],
+      "assessment": "On December 24, DTEK reported a separate major grid failure after technical supply capability had been restored to households directly affected by the previous attack. Approximately 350,000 residents lost power in the new failure; electricity was restored to 300,000 people by the evening. Additional local overload failures followed; aggregate them into the new failure rather than counting each separately. Operator explicitly distinguishes new failure from direct strike outages. Ultimate causal relationship to prior grid damage remains unresolved; no additional hostile attribution. People and dwellings are not interchangeable. Full stable restoration not verified."
+    },
+    {
+      "id": "POL-KRAKOW-MKRAKOW-SUSPENSION-20261224",
+      "sources": [
+        "https://krakow.pl/aktualnosci/351169,29,komunikat,czesc_uslug_mkrakow_chwilowo_niedostepna.html",
+        "https://lovekrakow.pl/incydent-cyberbezpieczenstwa-w-krakowskim-magistracie-czesc-miejskich-uslug-nie-dziala"
+      ],
+      "assessment": "On December 24 Krakow restricted municipal digital services after detecting a cybersecurity incident. Affected services include season ticket purchasing/display and municipal open data. The December 25 city update confirms continuing restrictions. Intrusion onset, attribution, extent and personal-data exposure are not established; do not count a distinct attack."
+    },
+    {
+      "id": "FRA-ANTAI-PAYMENT-SUSPENSION-20261224",
+      "sources": [
+        "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa"
+      ],
+      "assessment": "France temporarily suspended the ANTAI online fines payment service on December 24 following suspected cybersecurity concerns. AFP quotes the ministry as saying unauthorized access was not established and no personal data was involved. Alternative payments remain available; duration and financial loss unknown."
+    },
+    {
+      "id": "FRA-HESPERIS-CYBER-DISCLOSURE-20261224",
+      "sources": [
+        "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+        "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa"
+      ],
+      "assessment": "Interior Ministry disclosed suspicious connections involving administrative mobile-device management and announced precautionary interruption and corrective measures. Operational police and gendarmerie systems were reported unaffected. No independently established occurrence date or current business-service interruption duration; retain nonadditively."
+    },
+    {
+      "id": "FIN-BALTIC-CABLE-THWARTED-CLAIM-DISCLOSURE-20261224",
+      "sources": [
+        "https://yle.fi/a/74-20263960"
+      ],
+      "assessment": "Yle reported a magazine account of a suspected thwarted cable-damage attempt. Original report not retrieved; exact onset, intent and actual damage not established. No new incident or continuing operational effect asserted."
+    },
+    {
+      "id": "POL-KRAKOW-MKRAKOW-SUSPENSION-20261224",
+      "assessment": "Count realized service suspension once, not detection of an attack.",
+      "sources": [
+        "https://krakow.pl/aktualnosci/351169,29,komunikat,czesc_uslug_mkrakow_chwilowo_niedostepna.html",
+        "https://lovekrakow.pl/incydent-cyberbezpieczenstwa-w-krakowskim-magistracie-czesc-miejskich-uslug-nie-dziala"
+      ]
+    },
+    {
+      "id": "FRA-ANTAI-PAYMENT-SUSPENSION-20261224",
+      "assessment": "Count realized channel suspension; no confirmed attack or duplicate with HESPERIS.",
+      "sources": [
+        "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa"
+      ]
+    },
+    {
+      "id": "FRA-HESPERIS-CYBER-DISCLOSURE-20261224",
+      "assessment": "Preserve dated disclosure separately; do not infer onset or additive disruption.",
+      "sources": [
+        "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+        "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa"
+      ]
+    },
+    {
+      "id": "FIN-BALTIC-CABLE-THWARTED-CLAIM-DISCLOSURE-20261224",
+      "assessment": "Retain attributed context only; no confirmed qualifying attempted incident or service loss.",
+      "sources": [
+        "https://yle.fi/a/74-20263960"
+      ]
+    },
+    {
+      "id": "FIN-AIRSPACE-INTERCEPTION-20261223",
+      "assessment": "Finnish Border Guard reports a continuing investigation, object located; identification and origin not established. Next update expected December 28. No new incident counted.",
+      "sources": [
+        "https://www.epressi.com/tiedotteet/turvallisuus/the-finnish-border-guard-is-investigating-a-suspected-airspace-violation-of-23-december-2026.html?c=Laki"
+      ]
+    },
+    {
+      "id": "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "assessment": "AFP reports a relative lull and disputed violations; neither durable compliance nor reliable service restoration established. No new strategic count.",
+      "sources": [
+        "https://www.afp.com/en/ukraine-and-russia-say-christmas-truce-holds-despite-violations-0"
+      ]
+    }
+  ],
+  "exceptions": [
+    {
+      "id": "R1-ONSET-ADJUDICATION",
+      "kind": "editorial",
+      "status": "resolved",
+      "resolution": "Krakow and ANTAI count realized service disruption; HESPERIS and Baltic disclosure excluded from additive counts. Kyiv date and distinct disruption disposition retained.",
+      "reviewer": "Europe editorial worker",
+      "evidence": [
+        "https://krakow.pl/aktualnosci/351169,29,komunikat,czesc_uslug_mkrakow_chwilowo_niedostepna.html",
+        "https://lovekrakow.pl/incydent-cyberbezpieczenstwa-w-krakowskim-magistracie-czesc-miejskich-uslug-nie-dziala",
+        "https://www.boursorama.com/bourse/actualites/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-2f0f73f94461368ee2eb36f5ae3762aa",
+        "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion",
+        "https://yle.fi/a/74-20263960",
+        "https://t.me/s/dtek_ua/4991",
+        "https://t.me/s/dtek_ua/4995"
+      ]
+    },
+    {
+      "id": "R1-NBU-PRIMARY",
+      "kind": "optional_source",
+      "status": "deferred",
+      "materiality": "not_material",
+      "assessment": "Regulatory claim explicitly attributed to secondary full-text corroboration; no executed transaction or unverified eligibility asserted. Primary gap does not justify unsupported action.",
+      "reviewer": "Europe editorial worker",
+      "disclosure": "Original resolution 148 unavailable; confirm with bank.",
+      "next_action": "Recheck official regulator text in next edition."
+    },
+    {
+      "id": "R1-COVERAGE",
+      "kind": "supplementary_research",
+      "status": "deferred",
+      "materiality": "not_material",
+      "assessment": "No claim of full collection, national zero-event status or comprehensive posture; supported records remain bounded. Potentially significant unverified cable and intrusion claims are explicitly disclosed nonadditively.",
+      "reviewer": "Europe editorial worker",
+      "disclosure": "Country-sector and independent posture coverage partial as stated in coverage.json.",
+      "next_action": "Review named gaps in next edition."
+    }
+  ],
+  "coverage": {
+    "status": "limited",
+    "disclosures": [
+      {
+        "scope": "Europe, all countries and 18 sectors",
+        "what_was_not_assessed": "Country-sector complete coverage and full historical source reopening; particularly health, telecom, agriculture, chemical, manufacturing, banking and local utilities; no zero-event inference.",
+        "reason": "Bounded collection, holiday reporting and retained historical evidence."
+      },
+      {
+        "scope": "Russian, Belarusian and NATO posture",
+        "what_was_not_assessed": "Independent comprehensive current armor, formation, strength, storage, sustainment, air, maritime and missile changes across northern, Baltic, Polish and Black Sea approaches.",
+        "reason": "Limited accessible current primary evidence; existing infrastructure reporting is not proof of fresh deployable capability."
+      },
+      {
+        "scope": "Ukraine and European payments",
+        "what_was_not_assessed": "Stable restoration of Kyiv grid, exact local truce compliance, original NBU resolution 148 text and financial outcomes.",
+        "reason": "Operator evidence and credible attributed reporting; no inference of causality, full recovery or executed financial transactions."
+      },
+      {
+        "scope": "France, Poland and Baltic Sea",
+        "what_was_not_assessed": "Intrusion onset and attribution, data exposure, restoration duration and original Baltic cable magazine account.",
+        "reason": "Documented service interruptions separated from attributed security allegations; original cable report unavailable."
+      }
+    ]
+  },
+  "post_cutoff_confirmation": [
+    {
+      "id": "POL-KRAKOW-MKRAKOW-SUSPENSION-20261224",
+      "finding": "Municipal primary notice reopened; Dec 24 detection and service restrictions supported; no hostile attribution."
+    },
+    {
+      "id": "NLD-RANDSTAD-STAFFING-20261224",
+      "finding": "ProRail primary notice confirms staffing shortfall and normal service restoration."
+    },
+    {
+      "id": "FRA-ANTAI-PAYMENT-SUSPENSION-20261224",
+      "finding": "AFP syndicated report supports precautionary payment-channel suspension and alternatives; unauthorized access not established."
+    },
+    {
+      "id": "UKR-NBU-ENERGY-FX-20261224",
+      "finding": "English Interfax reports attributed amendment; original NBU text remains unavailable; no transaction asserted."
+    },
+    {
+      "id": "UKR-KYIV-LEFTBANK-FAILURE-20261224",
+      "finding": "Hromadske report supports distinct operator-described failure; DTEK original Telegram and LB direct links not successfully reopened in this pass. Retain earlier operator evidence and stated limits; no new corroboration of numbers claimed."
+    },
+    {
+      "id": "NLD-ROTTERDAM-BREDA-TRAINFAIL-20261224",
+      "finding": "Same exact disruption archive indexed result supports mechanical interruption and service restoration; direct open failed. Preserve archive-only evidence caveat."
+    }
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "finding": "EBRD project source reopened; contracted repair engineering and 2030 full-functionality target remain documented. No current radiation incident asserted.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "onset": null,
+      "evidence_date": "2026-12-25",
+      "finding": "Live operator advisory accessed; phased IT recovery and morning reception continue; 191,000 subscribers affected by data exposure. No new onset or water outage asserted.",
+      "url": "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "onset": null,
+      "evidence_date": "2026-12-24",
+      "finding": "AMN latest displayed update 24 December 11:34 Lisbon: 40 open, 2 restricted, 5 closed. Local access restrictions, not a national port shutdown. No new onset or throughput loss inferred.",
+      "url": "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx"
+    },
+    {
+      "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "finding": "Axpo Poland dated 22 December disclosure reopened; data theft, notifications and monitoring, energy supply unaffected. Not evidence of ongoing unauthorized access.",
+      "url": "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html"
+    }
+  ],
+  "historical_source_limitation": "No universal historical reopening. Prior dated release adjudications retained; no escalation or zero-event inference. No fresh occurrence or expanded collection accepted in this recovery."
+}

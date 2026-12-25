@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-25T08:41:57.360285-05:00",
+  "documents": {
+    "master": {
+      "links": 951,
+      "unique_external_destinations": 641,
+      "bookmark_count": 446,
+      "native_anchor_count": 7,
+      "missing_native_anchors": [],
+      "bad_internal_destinations": [],
+      "invalid_external_syntax": [],
+      "invalid_bookmarks": [],
+      "actual_dated_reader_verified": false,
+      "publication_pending_disclosure": false
+    },
+    "abbreviated": {
+      "links": 257,
+      "unique_external_destinations": 134,
+      "bookmark_count": 67,
+      "native_anchor_count": 7,
+      "missing_native_anchors": [],
+      "bad_internal_destinations": [],
+      "invalid_external_syntax": [],
+      "invalid_bookmarks": [],
+      "actual_dated_reader_verified": false,
+      "publication_pending_disclosure": true
+    },
+    "linkedin": {
+      "links": 258,
+      "unique_external_destinations": 135,
+      "bookmark_count": 67,
+      "native_anchor_count": 7,
+      "missing_native_anchors": [],
+      "bad_internal_destinations": [],
+      "invalid_external_syntax": [],
+      "invalid_bookmarks": [],
+      "actual_dated_reader_verified": false,
+      "publication_pending_disclosure": true
+    }
+  },
+  "source_access_caveat": "Current evidence recovery recorded in editorial assessment. Not every historical source was reopened; unavailable sources not silently asserted live. Dated private reader link explicitly pending publication."
+}

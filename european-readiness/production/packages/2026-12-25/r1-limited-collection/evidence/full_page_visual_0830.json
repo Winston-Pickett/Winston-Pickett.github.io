@@ -1,0 +1,908 @@
+{
+  "visual_evidence": {
+    "master": [
+      {
+        "page": 1,
+        "png_sha256": "e48387500e5006919e966477a04cd1383c8ed4cbde1aeffc2aa5a53fd7c56f74",
+        "finding": "Previously visually inspected; exact pixel match with preserved prior image; cover, executive identification, summary and disclosure.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 2,
+        "png_sha256": "335cb8fa6f2ea03ca25286804e1d3f156fa8f173f6a58b26d7fd34645bec18e4",
+        "finding": "Previously visually inspected; exact pixel match; mechanism matrix.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 3,
+        "png_sha256": "6fb001d559836af110c72f32dbf3cb5f6c32c32dca0d6d23e4f6f4aeb9204b82",
+        "finding": "Previously visually inspected; exact pixel match; severity matrix and trend analysis.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 4,
+        "png_sha256": "51463b0dc5be16967741c98a8298c1b02455ecdfccba4fd14831f5c2375fc654",
+        "finding": "Previously visually inspected; exact pixel match; geographic map and source references.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 5,
+        "png_sha256": "eaf536b64dc66ca0e475c312e24092273682538ce44e6a5e896c5335065fc3c5",
+        "finding": "Country table readable, executive action sections legible, no clipping.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 6,
+        "png_sha256": "0779c841d08789f65c198e567cf761cc114dae46ea1115130cca833a002815b8",
+        "finding": "Current detailed intelligence and citations readable, no clipping; section continues naturally.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 7,
+        "png_sha256": "7b03d2eb3ea3686c30a2c80eb56cb081a2394d0898888f2f684fcfa585eb1e84",
+        "finding": "Attributed/nonadditive disclosures and current intelligence readable; next source line continues on next page.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 8,
+        "png_sha256": "dbd621c18e55484558b75cfe2b46b2c0b5963f67361621a763abdc409b555da4",
+        "finding": "Current intelligence and evidence limits legible; no clipping; last source block continues on next page.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 9,
+        "png_sha256": "298963c3b818ab416dc89fe278e788b8498e68603d2f7d1e46f8398dc00c94af",
+        "finding": "Current intelligence and posture heading readable; paragraph continues naturally.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 10,
+        "png_sha256": "9277c15b3ddb82edb5ea24a8408683e401c5d2eeed5e1c4408b837a9e2b8fee0",
+        "finding": "Geographic posture and dashboard opening readable; no overlap.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 11,
+        "png_sha256": "d3d752c823619d97917594cdba772bd16c65758fa4762a771bde3f10097684a7",
+        "finding": "Remaining standing indicators and source labels legible; no clipping.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 12,
+        "png_sha256": "9b49285575fbca718fdf6f6ff1981a64779cfac5cb59def944044d94f71efc54",
+        "finding": "Recovery table and coverage limitations readable; no clipping.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 13,
+        "png_sha256": "95b077be7e965dda6ce360d60feded8ed9c8352fce068cc5dd4939e94702ed83",
+        "finding": "Separate continuing impacts and first incident register entries legible; last source block continues.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 14,
+        "png_sha256": "4efefef79af6c6de4cbaab25ae850e153ebd622d2edb18494b31deb1c2c39692",
+        "finding": "Records 004–009, readable links and natural continuation",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 15,
+        "png_sha256": "212cc8b266446df5849a82ea845618ea457dff36b82ad9123208ee8c90812ff1",
+        "finding": "Records 010–013, metadata and sources legible",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 16,
+        "png_sha256": "0eed917958ea1c26104f9ed38bc38fb2ca70e962c573736feff02cb9ead7b246",
+        "finding": "Records 014–019, no overlap",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 17,
+        "png_sha256": "6d381af10c0426b4b3a2e89c34b598264c13f6c8a67a9ab17df727fbadcd62cc",
+        "finding": "Records 020–024, wrapped metadata legible",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 18,
+        "png_sha256": "f648e55ada736d89bacc82087dc95aa6a6162f66ad29f1035b5b1c03257b0b25",
+        "finding": "Records 025–029, footer clear",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 19,
+        "png_sha256": "1944ec304fe47e70de174d1bd5c0c15c701f5c17d09333acfa2e2396772a65b5",
+        "finding": "Records 030–035, readable continuation",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 20,
+        "png_sha256": "286da83c6599c2df844c0c0275a898883894cab8743d8200c12410d2a84ddea4",
+        "finding": "Records 036–040, clear source labels",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 21,
+        "png_sha256": "09aaa0d6174d9cde31de6e845e2c2050563afca2e0bec3dcb8f1a932399fe79a",
+        "finding": "Records 041–045, source links legible",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 22,
+        "png_sha256": "bfe0ed641f4f54df3a1d49c8b6916f68b1181138f6d920c3d1addb3ab25d3a2c",
+        "finding": "Records 046–050, no overlap",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 23,
+        "png_sha256": "105263aad1369f0585dcf945c6d55c54ea556a1f0300e23bfe6e80f8e7f05ac6",
+        "finding": "Records 051–055, long narrative fits",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 24,
+        "png_sha256": "0135d33eeac1b13c9ce8b48c4d8d826eb0879885d3c3111f9bf520ae6302eea7",
+        "finding": "Records 056–060, links visible",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 25,
+        "png_sha256": "e69ea10692ca5f2e4d8d0b96e66f8cf6faad0d26ff4e1bccbb6089c94be3342d",
+        "finding": "Records 061–066, footer clear",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 26,
+        "png_sha256": "05d8081b907e19d24a69ddd05a233f02baf4ea73259c9961393a935e8a9f360d",
+        "finding": "Records 067–072, no clipping",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 27,
+        "png_sha256": "99d31c2ab5d451caa29b0d89e4e5f6b3b7ee44417b9b766c6216f026c92e4206",
+        "finding": "Records 073–078, links and text readable",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 28,
+        "png_sha256": "6fffb0b7ee8bd71561c210f5c131d80301530deacd0ac2f533db9666784eda2c",
+        "finding": "Records 079–083, caveats fit",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 29,
+        "png_sha256": "c1124c3fda483bc8fbc7c074b92a96a55e50b6c4f4f842d9eb21c8289bf90931",
+        "finding": "Records 084–088, long narrative fits",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 30,
+        "png_sha256": "159ff57423066c82170d52f94217a4e0ca7ec5b9d08efae748952ef38d065800",
+        "finding": "Records 089–094, readable sources and footer",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 31,
+        "png_sha256": "b4c8686004cb19c987c09278489aaaf4d62ccbf7f9945abb717b6fd9dc2330ef",
+        "finding": "Records 095–100, natural continuation",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 32,
+        "png_sha256": "700f023ff1188999a1bf38169e4d90e2b8f8e99b0e05039147e9f5f184488574",
+        "finding": "Records 101–105, metadata legible",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 33,
+        "png_sha256": "c0cb047e6b7ee8a8055c8bac58eb13b534b6c765bd368c62eb6812b2e099cb18",
+        "finding": "Records 106–110, no clipping",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 34,
+        "png_sha256": "886f6c46f6669189bda21735d1048b528d831b47a0710c441b6e2e88a59a7979",
+        "finding": "Records 111–116, readable page",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 35,
+        "png_sha256": "ddd68dd95e3880a7570a0305367489592250d886d66ef97e94a92b020f6f90a7",
+        "finding": "Records 117–123, natural continuation",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 36,
+        "png_sha256": "a869880c0ee790ff88152355d70f9702554c5cf27e2978a12d755d99419ac933",
+        "finding": "Corrected layout: record 128 ends page; orphan heading 129 removed",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 37,
+        "png_sha256": "57ad4dde41cab300e03d4b7260dc7978ea6f35218dabde99fea61e833ba733b2",
+        "finding": "Corrected layout: record 129 heading and body begin together; 134 continues",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 38,
+        "png_sha256": "68b22a4a6e36edc9ba9a788366d1a90f3472e90466612a211ba4d17504868f1c",
+        "finding": "Corrected layout: 134 continuation and records 135–140 readable",
+        "reviewed_at_eastern": "2026-12-25T06:35:02.450651-05:00"
+      },
+      {
+        "page": 39,
+        "png_sha256": "1e676e8f299410817375f66263ca9c75e11e3d58ea37ecc9d7450fecf965238f",
+        "finding": "Incident records 141–146; record 146 continues, no isolated heading. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 40,
+        "png_sha256": "6666eb295b7ca7ca08af85a5309db7fa8face73b9e613d595dd5433e30050576",
+        "finding": "Incident 146 continuation, records 147–151, clear text and source labels. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 41,
+        "png_sha256": "befeb41d1ed1b77664871ad617e3ccb72a3b17baa4ee27dc7700b52a24dc7a39",
+        "finding": "Incident 151 continuation, records 152–157; source links and date metadata legible. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 42,
+        "png_sha256": "601e65c50e9ce66d3929e06fd085eba42750901dd1fdf28ca740e578ece7a793",
+        "finding": "Incident 157 continuation, records 158–162; readable multi-line metadata and citations. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 43,
+        "png_sha256": "b919b9909a02ab52e5801ab0875b24bb1d417b8818f14814ebb37e66290ef3c4",
+        "finding": "Incident records 163–167; readable, no clipping. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 44,
+        "png_sha256": "170173165495cf6e56603dc9be59fdd16a6ac6595c296202242415db6aac5591",
+        "finding": "Incident records 168–173; heading 173 has date/metadata and body continues page 45. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 45,
+        "png_sha256": "da824002e829a5d41f797e41e5c712e69cffec9092a1cd26cb7a20ac756fe6bf",
+        "finding": "Incident 173 continuation and records 174–178; no clipped lines. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 46,
+        "png_sha256": "ecbc57572ee9bd8a9bd1fad8f81798d26b7afc53bc5688fc65ce9200016d14ff",
+        "finding": "Incident 178 continuation and records 179–183; readable. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 47,
+        "png_sha256": "d614d5a5d900754d5adef8abf47314c9cf0f7fb32beccee38eeb9bd95b858926",
+        "finding": "Incident records 184–189; heading 189 has date/metadata and continues page 48. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 48,
+        "png_sha256": "5808aacfffe6441d64cc2fd26096fd20bc5461b282edd6485b561d50c122b2e3",
+        "finding": "Incident 189 continuation and records 190–194; wrapped record heading readable. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 49,
+        "png_sha256": "4f4da8cd466b89e828b7afa2bf75e725e825ec381428ce55810fa5cc8863260a",
+        "finding": "Incident records 195–200; natural continuation of record 200. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 50,
+        "png_sha256": "fa60011de97a563f43e9281ec395751d548722149b64b17ac2efacfcd8a0b76a",
+        "finding": "Incident 200 continuation and records 201–206; links legible. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 51,
+        "png_sha256": "2dd2dd542d225f44942fcbe7f965b571fb0e1fc815599ee8fc00f17e6917d4b7",
+        "finding": "Incident records 207–213; record 213 heading and metadata together, body continues. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 52,
+        "png_sha256": "9a42bf7dd1c5cdea167c764a2ebb7b43b42f6b55a402551e844655344e2bf684",
+        "finding": "Incident 213 continuation and records 214–219; record 219 date/metadata together. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 53,
+        "png_sha256": "0bb3a18e7fcd8821d15bcd1517f71a31305e52efafd8e08717378d1b7da05d1f",
+        "finding": "Incident 219 continuation and records 220–225; record 225 metadata present before continuation. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 54,
+        "png_sha256": "42a0542a8ab2043b27a00ae3f88321575babe3f71886c11d737034dc3453eefe",
+        "finding": "Incident 225 continuation, records 226–229 and Appendix B opening with 29 entries and record 230. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 55,
+        "png_sha256": "9381b027c1d55267a0a930266672d93127d99ff831680d6423925ba612d14a06",
+        "finding": "Readiness 230 continuation, records 231–236; readable. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 56,
+        "png_sha256": "b4a8b5112fddd673263a39879d657248f1db5c03faa4710a49c08b2210ba77bd",
+        "finding": "Readiness 236 continuation, records 237–243; natural continuation. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 57,
+        "png_sha256": "e0cbb15893a94a141dc69d69fc7630fa9cb2a5ce4ca19b782e031839fff32ada",
+        "finding": "Readiness 243 continuation, records 244–249; long heading wraps without clipping. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 58,
+        "png_sha256": "959d0cf7ff6d32a7ba47c07115c4fbd99caa5681bf575080aed0fe33e0ca9828",
+        "finding": "Readiness records 250–256; no overlap or truncation. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 59,
+        "png_sha256": "60f51d339c5815ffd058610f5c2f7142a30a52fe57ab38f79b7d7e894a09db65",
+        "finding": "Readiness 256 continuation and records 257–258; Appendix C begins with 121 dated entries, records 259–261. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 60,
+        "png_sha256": "becb77f36b4ce2cfca3a455975960e18a315c8f821f8c44aa3a41d2a29316803",
+        "finding": "Strategic records 262–267; sources for 267 continue on next page. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 61,
+        "png_sha256": "4f316d83390ce9a60b11f5faa686a2f207ff56b5ceec2d679fc649437f864e85",
+        "finding": "Strategic 267 source continuation, records 268–273; record 273 heading and metadata remain together. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 62,
+        "png_sha256": "16d706bc97ca2ee32681dd03a8279330e45fc779e3bae041c88d89d76acac098",
+        "finding": "Strategic 273 continuation, records 274–278; date and source lines clear. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 63,
+        "png_sha256": "ab41d984105d4bdfbd7bbf3e85840ee39d23ab72bdd402208d302e480bb0d577",
+        "finding": "Strategic records 279–284, clean spacing. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 64,
+        "png_sha256": "120bd068c640e5c1d7737ba084a3eca7dc7ce55601749b856b753863dc4028d2",
+        "finding": "Strategic records 285–289; longer ceasefire update and citations fit; 289 continues. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 65,
+        "png_sha256": "86718e3cebda92d2e792fbedfdd0165582584fb45dae423460c490d3396cc77a",
+        "finding": "Strategic 289 continuation and records 290–295; heading/metadata and narrative present. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 66,
+        "png_sha256": "5a2666917d8607c318a7913aa2256cc6ede25189d8f31297e5a9857794ce35f2",
+        "finding": "Strategic 295 continuation and records 296–301, no overlap. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 67,
+        "png_sha256": "a4ae1d6c1168dfeb5a83d2aa051c0ee2a1e738e265ed1ebb604eb7f545ea61f1",
+        "finding": "Strategic 301 continuation and records 302–307; readable. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 68,
+        "png_sha256": "118221d1be4bc26ea81645e26f7de858fdacf6f7661a7c9ab29059d1a987668b",
+        "finding": "Strategic 307 continuation and records 308–314; record 314 date/metadata present. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 69,
+        "png_sha256": "af0b9543c17436181287d538e76af3377b5db1b9d6414a496787b750332a55ac",
+        "finding": "Strategic 314 continuation and records 315–320; next page holds source line. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 70,
+        "png_sha256": "e5a97fe74aa19ea288ccade3ad0f3fc6346251d21f93449be88e71fc120f461e",
+        "finding": "Strategic 320 source continuation and records 321–327; record 327 date/metadata present. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 71,
+        "png_sha256": "675865be0c97ba3175ae0a889a6779e89c94e377b2049cbdbbfabce7292c5cfe",
+        "finding": "Strategic 327 continuation and records 328–333; clean source treatment. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 72,
+        "png_sha256": "a33fd704fe33753001fc1e597eea94d13700b1bff9121d79ba9c07144f04c4ff",
+        "finding": "Strategic 333 source continuation and records 334–339; readable. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 73,
+        "png_sha256": "d94cee48e61eeab9f4533650500ed59d4630c0fbe73b22e8df7bee8eeaa21bb5",
+        "finding": "Strategic records 340–346; last source line continues. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 74,
+        "png_sha256": "77da3314412d07b5ca58f8e8db0156c8c84c73736206ed6d62023dd105e68f8d",
+        "finding": "Strategic 346 source continuation and records 347–352; clean spacing. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 75,
+        "png_sha256": "59f6df28d6e3994b0434448a6de8f757a1a2c6f03d42135c8b42c0bef95c36bb",
+        "finding": "Strategic records 353–359; record 359 narrative continues. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 76,
+        "png_sha256": "fc37cab63a401527c09f1b7636fd5b6eca33e09dd81dd1feeb7d551096ff1ea1",
+        "finding": "Strategic 359 continuation and records 360–365; last source line continues. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 77,
+        "png_sha256": "eeec66bf0798f28a2bf8c352b66746b0b434d0a56bd30c463b720e3e3d11efde",
+        "finding": "Strategic 365 source continuation and records 366–371; clean spacing. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 78,
+        "png_sha256": "71ee72c6d29c513d51fe4b5feb1c655223cf4e382e722aa93efce38e50a1c937",
+        "finding": "Strategic records 372–378; last limits and source continue. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      },
+      {
+        "page": 79,
+        "png_sha256": "b68c8dbb964fbad31ec91ef42a1491b92ff42a253d467941a7ff1dc3baff3f88",
+        "finding": "Strategic 378 continuation, record 379, Appendix D methodology, counting bridge, definitions and geographic sources. Final footer 79/79 and no clipping. Header/footer present and readable; no visible clipping or overlap.",
+        "reviewed_at_eastern": "2026-12-25T07:30:47.352278-05:00"
+      }
+    ],
+    "short": [
+      {
+        "page": 1,
+        "png_sha256": "f254db040e741f96ffad895f1333852136ec9c11dbf4b348595ac908abe81cc9",
+        "finding": "Cover, date, summary metrics and accurate publication pending wording directly inspected.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 2,
+        "png_sha256": "5970e13f8cbf01173096a15458f348a7c7222a8d4ddc4078aae60cbe45b3daf0",
+        "finding": "Body and header pixel-identical to reviewed master page 2 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 2 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 3,
+        "png_sha256": "dd45b871b3d352850239d2e4144f473fe7a9455ee98ebfa98b291e10fffaa45a",
+        "finding": "Body and header pixel-identical to reviewed master page 3 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 3 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 4,
+        "png_sha256": "ea786fb90eec65a41f04be76012cf18965bf80d517302594d1b0b8666936caad",
+        "finding": "Body and header pixel-identical to reviewed master page 4 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 4 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 5,
+        "png_sha256": "6b67fc539a72a989af5fbf6668cb2b055e2c80d3a246b9d294bfee2a4b011295",
+        "finding": "Body and header pixel-identical to reviewed master page 5 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 5 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 6,
+        "png_sha256": "9cd03b8de6afc3f06934a03f2f84b8d395263758c3b322b00702b616b0f3056d",
+        "finding": "Body and header pixel-identical to reviewed master page 6 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 6 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 7,
+        "png_sha256": "1be34eb9df18b29c893fa2be139ae4da61af04c321f92b7e61dac768d5d619da",
+        "finding": "Body and header pixel-identical to reviewed master page 7 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 7 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 8,
+        "png_sha256": "5ae6d96e8c301240950ab48435ac164eea1acc66d934c72cbfafcae7edd112bb",
+        "finding": "Body and header pixel-identical to reviewed master page 8 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 8 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 9,
+        "png_sha256": "984c75129707ebcc91d8b9c2739a6d9c8eb7297835802d1db429943b5bdeb535",
+        "finding": "Body and header pixel-identical to reviewed master page 9 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 9 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 10,
+        "png_sha256": "1884c2fb425e19e5dbd279c9083c2458713b0349febd7dbe3fe332cd5f0422d3",
+        "finding": "Body and header pixel-identical to reviewed master page 10 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 10 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 11,
+        "png_sha256": "85450ca83661800df91268dc4cb2c75065e02ea24da4f02f6537a1fad8b87a8f",
+        "finding": "Body and header pixel-identical to reviewed master page 11 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 11 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 12,
+        "png_sha256": "0fabc8527234f25a3848bf07e76c12d3cf77cab04a8c477f7c3f948ed462fbbe",
+        "finding": "Body and header pixel-identical to reviewed master page 12 through y=1190 of 1268; different footer separately visually inspected in footer strip; correct page 12 of 14.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 13,
+        "png_sha256": "205034f47c853ea4e4eae85a9273a1d02d42fbb5cfd11af50b07591ce7879913",
+        "finding": "Continuing impacts, omitted-register notices and methods visible; no overlap.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 14,
+        "png_sha256": "6a091817685be559ff3ae72ae903313a97add3da34ba64494e56790cf797d744",
+        "finding": "Final methodology and geographic sources, footer readable.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      }
+    ],
+    "linkedin": [
+      {
+        "page": 1,
+        "png_sha256": "f46e95494687710b4de611ec3dde02fdcafe57586bbdc91f5a32757455620308",
+        "finding": "Previously inspected, pixel-identical cover and pending notice.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 2,
+        "png_sha256": "779f4ca519c5add485a1a583754b41fe0220c6c184eb6ad4c7b779c538efe633",
+        "finding": "Previously inspected, pixel-identical matrix JPEG.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 3,
+        "png_sha256": "171354d5fb0700b3425537eb32f3660780fe5b7aead47d095040db9f34605c19",
+        "finding": "Sector and frequency JPEGs readable; table totals and legend visible.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 4,
+        "png_sha256": "32e4fd8d3c68e3305c3794c79583305bab997a889a6e93b6591779f97c91cfde",
+        "finding": "Map, country boundaries, labels, scale, legend, attribution and references visible.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 5,
+        "png_sha256": "a1c8b5eb732f77580351248878f7e01809eba2206c0fa7079a5ab6a65563e5bd",
+        "finding": "Country exposure JPEG and executive sections readable.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 6,
+        "png_sha256": "f22091ee7e908ead08953b71a48a724d5940c88c6eb251cc2e0cf7bc61085f1b",
+        "finding": "Executive action and newly accepted developments readable; references continue naturally.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 7,
+        "png_sha256": "4a009d3c4448864b54eb1591067b3c9132413fe3256c52cfcccb0da8022f40b2",
+        "finding": "Current developments, caveats and references readable.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 8,
+        "png_sha256": "bcb9e6a0a4c207547fe51ffe994ea7541e1925352773503e7c475eba019b6a9a",
+        "finding": "Current intelligence, evidence limits and citations legible.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 9,
+        "png_sha256": "f2845ed8fd167f9a7afa99b5788d6e9495ba79c9c0b877b31f95ead421defaa3",
+        "finding": "Current intelligence, evidence limits and citations legible.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 10,
+        "png_sha256": "556a800493258dc19cae816d36af0ab3f25e37a84e68a418a358ddd6a794979a",
+        "finding": "Distinct posture section and geographic caveats readable.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 11,
+        "png_sha256": "6cf0894adf5501897567a2c3433479b97799a49b0ead9c95069dc8c2f2419793",
+        "finding": "Standing indicator dashboard and posture source references legible.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 12,
+        "png_sha256": "275bcd865b3493b8d7a54506cfe4b4b6e295af88c9807886c02b95eb53221a2d",
+        "finding": "Recovery JPEG, standing indicators, coverage and register counts readable.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 13,
+        "png_sha256": "6171f10e773c0741da1326d324002bba3aa84d351084a5420f46e0518f8787b9",
+        "finding": "Coverage, four continuing effects and pending appendices notices legible.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      },
+      {
+        "page": 14,
+        "png_sha256": "224a03aa819e7c04c19e113b4155dfa83f561b09a1102db07238d1019c01835e",
+        "finding": "Methodology, count reconciliation, legends and map references readable; no clipping.",
+        "reviewed_at_eastern": "2026-12-25T05:35:29.914697-05:00"
+      }
+    ]
+  },
+  "current_render_results": {
+    "master": {
+      "docx_sha256": "ce63e37d1c9f001417efb835fb5c589470702cc716254974bbc13eaa9ed6e213",
+      "pdf_sha256": "4157386a5e1dde8cec8fae691c7beb44ceadf24288ea464af024a03245dc0c6b",
+      "pages": 79,
+      "missing_paragraphs": [],
+      "missing_table_cells": [],
+      "png_hash_matches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "png_hash_mismatches": [],
+      "crc_error": null,
+      "empty_pages": [],
+      "bad_page_footers": [],
+      "bad_internal_destinations": [],
+      "headings": [
+        "Common rolling 60-day threat-mechanism matrix",
+        "Common rolling 60-day sector severity heatmap",
+        "Incident frequency and trend analysis",
+        "Geographic exposure assessment and location evidence",
+        "Sector exposure and operational status",
+        "Executive decisions and financial implications",
+        "Detailed current intelligence: December 25",
+        "Russian Military Force Posture and NATO Border Readiness",
+        "Standing Indicator Dashboard",
+        "Recovery, readiness and upcoming developments",
+        "Collection coverage, evidence quality, corrections and balanced conclusion",
+        "Appendix A | Incident register",
+        "Appendix B | Readiness register",
+        "Appendix C | Strategic register",
+        "Appendix D | Sources and method"
+      ]
+    },
+    "short": {
+      "docx_sha256": "600948dbfc40a075efa1108fde2ee41797828fab93063ee7ff2fda950408d840",
+      "pdf_sha256": "c21201f45d579efdeaaf7b0f25eefac08c4fdbecae2c4d493a0e9cc6e81857d2",
+      "pages": 14,
+      "missing_paragraphs": [],
+      "missing_table_cells": [],
+      "png_hash_matches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "png_hash_mismatches": [],
+      "crc_error": null,
+      "empty_pages": [],
+      "bad_page_footers": [],
+      "bad_internal_destinations": [],
+      "headings": [
+        "Common rolling 60-day threat-mechanism matrix",
+        "Common rolling 60-day sector severity heatmap",
+        "Incident frequency and trend analysis",
+        "Geographic exposure assessment and location evidence",
+        "Sector exposure and operational status",
+        "Executive decisions and financial implications",
+        "Detailed current intelligence: December 25",
+        "Russian Military Force Posture and NATO Border Readiness",
+        "Standing Indicator Dashboard",
+        "Recovery, readiness and upcoming developments",
+        "Collection coverage, evidence quality, corrections and balanced conclusion",
+        "Appendix A | Incident register",
+        "Appendix B | Readiness register",
+        "Appendix C | Strategic register",
+        "Appendix D | Sources and method"
+      ]
+    },
+    "linkedin": {
+      "docx_sha256": "0f07c5c6384bd9ea411ad4d74adf7946ff8e26b76ee69af136ad06a70634a625",
+      "pdf_sha256": "798e3de02ee088682404e6330827d8e291097f593d1fc5a4fdd62b2941f2464c",
+      "pages": 14,
+      "missing_paragraphs": [],
+      "missing_table_cells": [],
+      "png_hash_matches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "png_hash_mismatches": [],
+      "crc_error": null,
+      "empty_pages": [],
+      "bad_page_footers": [],
+      "bad_internal_destinations": [],
+      "headings": [
+        "Common rolling 60-day threat-mechanism matrix",
+        "Common rolling 60-day sector severity heatmap",
+        "Incident frequency and trend analysis",
+        "Geographic exposure assessment and location evidence",
+        "Sector exposure and operational status",
+        "Executive decisions and financial implications",
+        "Detailed current intelligence: December 25",
+        "Russian Military Force Posture and NATO Border Readiness",
+        "Standing Indicator Dashboard",
+        "Recovery, readiness and upcoming developments",
+        "Collection coverage, evidence quality, corrections and balanced conclusion",
+        "Appendix A | Incident register",
+        "Appendix B | Readiness register",
+        "Appendix C | Strategic register",
+        "Appendix D | Sources and method"
+      ]
+    }
+  },
+  "prior_master_comparisons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "recovery_render_equivalence": {
+    "verified_at": "2026-12-25T08:41:57.360285-05:00",
+    "pdf_hashes": {
+      "pdf": "84a140637bb708ff21b8105b34a3204ae81bb5576ab796877175fcb57607d376",
+      "abbreviated_pdf": "6a3a1fc19847cfb4da45ab31d41bbf7cfeffdf9d102139de9afc9d248667763f",
+      "linkedin_pdf": "8edd23d7c3d2bb9a215b6fc27c4aa0e0536910786c8f2ad03df68be09007496d"
+    },
+    "matched_page_counts": {
+      "master": 79,
+      "abbreviated": 14,
+      "linkedin": 14
+    },
+    "renderer": "LibreOffice 25.2.3.2; PyMuPDF PNG 1.6x"
+  }
+}

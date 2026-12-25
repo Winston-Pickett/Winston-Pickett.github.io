@@ -1,0 +1,60 @@
+{
+  "artifact_observations": {
+    "abbreviated_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 14,
+      "parse": "passed"
+    },
+    "master_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "pdf": {
+      "page_count": 79,
+      "parse": "passed"
+    }
+  },
+  "artifact_sha256": {
+    "abbreviated_docx": "600948dbfc40a075efa1108fde2ee41797828fab93063ee7ff2fda950408d840",
+    "abbreviated_pdf": "6a3a1fc19847cfb4da45ab31d41bbf7cfeffdf9d102139de9afc9d248667763f",
+    "linkedin_docx": "0f07c5c6384bd9ea411ad4d74adf7946ff8e26b76ee69af136ad06a70634a625",
+    "linkedin_pdf": "8edd23d7c3d2bb9a215b6fc27c4aa0e0536910786c8f2ad03df68be09007496d",
+    "master_docx": "ce63e37d1c9f001417efb835fb5c589470702cc716254974bbc13eaa9ed6e213",
+    "pdf": "84a140637bb708ff21b8105b34a3204ae81bb5576ab796877175fcb57607d376"
+  },
+  "checked_at": "2026-12-25T13:42:15+00:00",
+  "collection_disclosures": [
+    {
+      "reason": "Bounded collection, holiday reporting and retained historical evidence.",
+      "scope": "Europe, all countries and 18 sectors",
+      "what_was_not_assessed": "Country-sector complete coverage and full historical source reopening; particularly health, telecom, agriculture, chemical, manufacturing, banking and local utilities; no zero-event inference."
+    },
+    {
+      "reason": "Limited accessible current primary evidence; existing infrastructure reporting is not proof of fresh deployable capability.",
+      "scope": "Russian, Belarusian and NATO posture",
+      "what_was_not_assessed": "Independent comprehensive current armor, formation, strength, storage, sustainment, air, maritime and missile changes across northern, Baltic, Polish and Black Sea approaches."
+    },
+    {
+      "reason": "Operator evidence and credible attributed reporting; no inference of causality, full recovery or executed financial transactions.",
+      "scope": "Ukraine and European payments",
+      "what_was_not_assessed": "Stable restoration of Kyiv grid, exact local truce compliance, original NBU resolution 148 text and financial outcomes."
+    },
+    {
+      "reason": "Documented service interruptions separated from attributed security allegations; original cable report unavailable.",
+      "scope": "France, Poland and Baltic Sea",
+      "what_was_not_assessed": "Intrusion onset and attribution, data exposure, restoration duration and original Baltic cable magazine account."
+    }
+  ],
+  "dataset_sha256": "2daad9209b13d3b758be64124c666211d2a7599ffea37fdaa5243b4d19cf7298",
+  "edition_date": "2026-12-25",
+  "errors": [],
+  "public_verification": "not_performed",
+  "qa_sha256": "a06107109bcdcbcbdfb17a253987005f0d6771a9a67544a48bb04e4aad074e07",
+  "release_approved": true,
+  "release_mode": "limited-collection",
+  "schema_version": 1,
+  "snapshot_sha256": "ca1ce8ca1adb81234491c2b7ed67a3bbd6e42f49fe8e44b4cd2497db611273ab"
+}
