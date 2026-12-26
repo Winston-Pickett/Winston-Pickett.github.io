@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T09:07:29Z",
+  "updated_at": "2026-12-26T10:05:11Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -15161,6 +15161,34 @@
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
       "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established."
+    },
+    {
+      "candidate_id": "US-CAND-20261225-CA-BART-POWER",
+      "event_name": "San Francisco Bay Area BART rail service disruption",
+      "incident_id": "US26-0251",
+      "event_date_local": "2026-12-25",
+      "register_class": "incident",
+      "primary_sector": "09",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.cbsnews.com/sanfrancisco/news/bart-christmas-san-francisco-daly-city-delays/",
+      "source_urls": [
+        "https://www.cbsnews.com/sanfrancisco/news/bart-christmas-san-francisco-daly-city-delays/",
+        "https://www.sfchronicle.com/bayarea/article/bart-service-stopped-22597782.php",
+        "https://www.bart.gov/news/articles/2026/news20261217",
+        "https://www.bart.gov/schedules/advisories"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_time": null,
+      "first_discovery_date": "2026-12-26",
+      "last_review": "2026-12-26T10:05:11Z",
+      "occurrence": "Regional reporting citing BART describes a December 25 interruption between Daly City and 24th Street Mission, substitute buses and subsequent delays.",
+      "root_cause": "Power problems reported. Initiating fault unresolved.",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "decision": "Include once. Distinct from US26-0164 and scheduled holiday service. Check service restoration before release. Earliest report and discovery times unverified."
     }
   ],
   "scan_log": [
