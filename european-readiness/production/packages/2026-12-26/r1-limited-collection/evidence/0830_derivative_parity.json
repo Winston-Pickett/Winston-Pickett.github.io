@@ -1,0 +1,160 @@
+{
+  "master_to_abbreviated": [
+    {
+      "operation": "replace",
+      "master_count": 1,
+      "short_count": 1,
+      "master_excerpt": [
+        [
+          "p",
+          "Review edition | Limited collection. Public-source awareness and planning brief. Not an official intelligence bulletin. Collection and historical-source limitations apply."
+        ]
+      ],
+      "short_excerpt": [
+        [
+          "p",
+          "Review edition | Limited collection. Public-source awareness and planning brief. Not an official intelligence bulletin. Collection and historical-source limitations apply. December 26 publication pending."
+        ]
+      ]
+    },
+    {
+      "operation": "replace",
+      "master_count": 2280,
+      "short_count": 1,
+      "master_excerpt": [
+        [
+          "p",
+          "Appendix A | Incident register"
+        ]
+      ],
+      "short_excerpt": [
+        [
+          "p",
+          "Full dated registers are available in the complete edition. December 26 publication pending; no live dated link has yet been verified."
+        ]
+      ]
+    }
+  ],
+  "abbreviated_to_linkedin": [
+    {
+      "operation": "replace",
+      "short_count": 1,
+      "linkedin_count": 1,
+      "short_excerpt": [
+        [
+          "tbl",
+          "INCIDENTS231READINESS / STRATEGIC28 / 120DATA QUALITYNC | Limited collection"
+        ]
+      ],
+      "linkedin_excerpt": [
+        [
+          "p",
+          ""
+        ]
+      ]
+    },
+    {
+      "operation": "replace",
+      "short_count": 1,
+      "linkedin_count": 1,
+      "short_excerpt": [
+        [
+          "tbl",
+          "#Primary initiating mechanismH1H2D1D2Total01Military or kinetic action2053017402Physical sabotage0200203Terrorism and deliberate violence1300404Cyberattack166002205Malicious operational technology interference0100106Espionage and hybrid activity0000007Electronic interference0000008Equipment or mechanical failure002112209Software or technical failure0061710Human or contractor error0000011Severe weather and natural hazards0050512Financial distress0000013Workforce or capacity constraints0060614Supply-chain interruption0000015Unresolved cause0008888TOTAL37653891231"
+        ]
+      ],
+      "linkedin_excerpt": [
+        [
+          "p",
+          ""
+        ]
+      ]
+    },
+    {
+      "operation": "replace",
+      "short_count": 1,
+      "linkedin_count": 1,
+      "short_excerpt": [
+        [
+          "tbl",
+          "#Primary sectorS5S4S3S2S1NR01Energy, electricity & fuel1179401402Water & wastewater00000003Nuclear facilities & safety01000004Telecommunications00100005Information technology & data00210106Banking & financial services00400007Aviation & airspace00342808Maritime, shipping & ports00850509Rail, road & logistics20332401310Healthcare & public health00211011Manufacturing & industrial00310012Food & agriculture00240413Chemical & hazardous materials10000014Commercial facilities & retail203001015Government & public services01430216Emergency services & civil protection00200217Defence & military00101118Multi-sector / undetermined028305TOTAL6218550465"
+        ]
+      ],
+      "linkedin_excerpt": [
+        [
+          "p",
+          ""
+        ]
+      ]
+    },
+    {
+      "operation": "replace",
+      "short_count": 1,
+      "linkedin_count": 1,
+      "short_excerpt": [
+        [
+          "tbl",
+          "Comparison periodIncident-frequency resultReasonLatest 7 days: Dec 20–26NC - withheldUneven coverage prevents a comparable rate.Prior 7 days: Dec 13–19NC - withheldUneven coverage prevents a comparable rate.Rolling 60 days231 documented incidentsCount of eligible collected records only.Change since Dec 25+2 net incidentsTwo new dated incident identities; no incident age-offs; not a daily rate."
+        ]
+      ],
+      "linkedin_excerpt": [
+        [
+          "p",
+          ""
+        ]
+      ]
+    },
+    {
+      "operation": "replace",
+      "short_count": 1,
+      "linkedin_count": 1,
+      "short_excerpt": [
+        [
+          "tbl",
+          "AreaRecorded developmentExecutive implicationUkraineElevated | DeterioratingReported electricity and water interruptionReconfirm site power/water and production assumptions.FinlandInsufficient evidence | Not establishedSeparate suspected violation under investigationMonitor official investigation and aviation notices.PortugalModerate | Improving as last reportedLocalized maritime restrictions; December 25 observationConfirm individual harbor access before dispatch.FranceModerate | Not establishedRESE phased IT recoveryConfirm alternate account-service channels.Switzerland / PolandModerate | Not establishedAxpo data mitigation; energy supply unaffectedVerify trusted customer and supplier channels.Other countriesInsufficient evidence | Not establishedUneven country-sector coverageValidate dependencies directly; no zero-event inference.United KingdomModerate | Not establishedProspective December 27 rail restrictionsCheck individual carrier notices."
+        ]
+      ],
+      "linkedin_excerpt": [
+        [
+          "p",
+          ""
+        ]
+      ]
+    },
+    {
+      "operation": "replace",
+      "short_count": 1,
+      "linkedin_count": 1,
+      "short_excerpt": [
+        [
+          "tbl",
+          "WindowVerified baseline / watch itemDecision trigger24 hoursUkraine site power and waterAuthenticated site/operator notice24 hoursCrossCountry planned service disruptionCarrier confirmation and alternatives30 daysUkraine sourcing restrictions effective Dec 30Legal and supplier-origin confirmation30 daysFinnish investigation and aviation updatesOfficial findings or realized disruption90 daysResilience investment and critical dependenciesActual implementation and capacity milestones"
+        ]
+      ],
+      "linkedin_excerpt": [
+        [
+          "p",
+          ""
+        ]
+      ]
+    }
+  ],
+  "linkedin_images": 8,
+  "native_tables": 0,
+  "canonical_jpeg_sha256": [
+    "bcfaade8e4626d205e7ebe3f8245da132e8f11a5b8b132a38e94a4c6926b1e76",
+    "7e0ca3b988c8b3d3bb23c73746b1f5bacd22cfb0e42f54592079ae68cfd25332",
+    "7ccc829b68d0b622122d7a8933ccfb2d13fe1bd102cec46f598d38784a08f0b9"
+  ],
+  "blurb_sha256": "5725df15aa79cac106e1be0479848546320b510453d80a170f2017d8abf93664",
+  "dated_reader": "pending public deployment",
+  "snapshot_sha256": "fefc655052411e80b156f6125869fe954f8599de90f850c4e53410b1b2f08078",
+  "dataset_sha256": "ebd77697ea28e24e85e17186269a64d4a1746a47f2718a2e2b0e4086a4a0dcf3",
+  "artifact_sha256": {
+    "master_docx": "7e334a41f0820593ec6de86dc167ed3e62e8d393ce1649233a1842634bd35833",
+    "abbreviated_docx": "6f949462741bf94b78f8800522941d5f9e1cb4022dbabbd28de088e81f0132c1",
+    "pdf": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986",
+    "abbreviated_pdf": "5ca68c4b9253f5711352caaec301f80dd3afb718fe265c21556d1d443cf24d26"
+  },
+  "reviewed_at": "2026-12-26T08:40:10.336750-05:00"
+}

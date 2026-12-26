@@ -1,0 +1,68 @@
+{
+  "headings": [
+    "Common rolling 60-day threat-mechanism matrix",
+    "Common rolling 60-day sector severity heatmap",
+    "Incident frequency and trend analysis",
+    "Geographic exposure assessment and location evidence",
+    "Sector exposure and operational status",
+    "Executive decisions and financial implications",
+    "Detailed current intelligence: December 26",
+    "Russian Military Force Posture and NATO Border Readiness",
+    "Standing Indicator Dashboard",
+    "Recovery, readiness and upcoming developments",
+    "Collection coverage, evidence quality, corrections and balanced conclusion",
+    "Appendix A | Incident register",
+    "Appendix B | Readiness register",
+    "Appendix C | Strategic register",
+    "Appendix D | Sources and method"
+  ],
+  "standing_indicators": [
+    "Russian military force posture near NATO",
+    "Troops and readiness",
+    "Exercises",
+    "Mobilization",
+    "Industry and logistics",
+    "Air, missile and nuclear posture",
+    "Civil defence",
+    "Sabotage and hybrid incidents",
+    "Diplomacy"
+  ],
+  "coverage": {
+    "status": "limited",
+    "disclosures": [
+      {
+        "scope": "Europe, all countries and 18 sectors",
+        "what_was_not_assessed": "Comprehensive country-sector surveillance and historical source reopening, especially health, telecom, manufacturing, agriculture, chemical, financial services and local utilities. No zero-event inference.",
+        "reason": "Bounded holiday source review; historical evidence retained."
+      },
+      {
+        "scope": "Russian, Belarusian and NATO posture",
+        "what_was_not_assessed": "Comprehensive current armor, formations, personnel, depot, logistics, aviation, naval and missile force posture in northern, Baltic, Polish and Black Sea approaches. New Finnish airspace report under investigation.",
+        "reason": "Limited current primary evidence; reported airspace incidents and policy statements do not prove newly deployable capability or imminent conflict."
+      },
+      {
+        "scope": "Ukraine",
+        "what_was_not_assessed": "Exact Kherson fire onset, ZNPP tanker incident date, strike attribution at individual sites, full outage magnitude and restoration, and exact World Bank cash settlement date.",
+        "reason": "Official or attributed findings support scoped context, not unsupported onset, separate counts or quantified loss."
+      },
+      {
+        "scope": "France, Switzerland, Poland and Portugal",
+        "what_was_not_assessed": "Full cyber remediation duration and intrusion onset, financial impact, exact harbor restriction onset and full closure effects.",
+        "reason": "Latest operator evidence retained; continuing impacts separately disclosed, no new incident counts."
+      }
+    ]
+  },
+  "original_approved_artwork_git_blob": "a3eaf3448a7ed9006bfa1188b813a0febdc45d82",
+  "window": "2026-10-28 to 2026-12-26",
+  "research_cutoff": "2026-12-26T04:35:54.468203-05:00",
+  "same_day_template_recovery": "Existing corrected same-day document, no restyling or reconstruction; direct template locator currently unavailable.",
+  "snapshot_sha256": "fefc655052411e80b156f6125869fe954f8599de90f850c4e53410b1b2f08078",
+  "dataset_sha256": "ebd77697ea28e24e85e17186269a64d4a1746a47f2718a2e2b0e4086a4a0dcf3",
+  "artifact_sha256": {
+    "master_docx": "7e334a41f0820593ec6de86dc167ed3e62e8d393ce1649233a1842634bd35833",
+    "abbreviated_docx": "6f949462741bf94b78f8800522941d5f9e1cb4022dbabbd28de088e81f0132c1",
+    "pdf": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986",
+    "abbreviated_pdf": "5ca68c4b9253f5711352caaec301f80dd3afb718fe265c21556d1d443cf24d26"
+  },
+  "reviewed_at": "2026-12-26T08:40:10.336750-05:00"
+}

@@ -1,0 +1,58 @@
+{
+  "artifact_observations": {
+    "abbreviated_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 15,
+      "parse": "passed"
+    },
+    "master_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "pdf": {
+      "page_count": 82,
+      "parse": "passed"
+    }
+  },
+  "artifact_sha256": {
+    "abbreviated_docx": "6f949462741bf94b78f8800522941d5f9e1cb4022dbabbd28de088e81f0132c1",
+    "abbreviated_pdf": "5ca68c4b9253f5711352caaec301f80dd3afb718fe265c21556d1d443cf24d26",
+    "master_docx": "7e334a41f0820593ec6de86dc167ed3e62e8d393ce1649233a1842634bd35833",
+    "pdf": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986"
+  },
+  "checked_at": "2026-12-26T13:40:56+00:00",
+  "collection_disclosures": [
+    {
+      "reason": "Bounded holiday source review; historical evidence retained.",
+      "scope": "Europe, all countries and 18 sectors",
+      "what_was_not_assessed": "Comprehensive country-sector surveillance and historical source reopening, especially health, telecom, manufacturing, agriculture, chemical, financial services and local utilities. No zero-event inference."
+    },
+    {
+      "reason": "Limited current primary evidence; reported airspace incidents and policy statements do not prove newly deployable capability or imminent conflict.",
+      "scope": "Russian, Belarusian and NATO posture",
+      "what_was_not_assessed": "Comprehensive current armor, formations, personnel, depot, logistics, aviation, naval and missile force posture in northern, Baltic, Polish and Black Sea approaches. New Finnish airspace report under investigation."
+    },
+    {
+      "reason": "Official or attributed findings support scoped context, not unsupported onset, separate counts or quantified loss.",
+      "scope": "Ukraine",
+      "what_was_not_assessed": "Exact Kherson fire onset, ZNPP tanker incident date, strike attribution at individual sites, full outage magnitude and restoration, and exact World Bank cash settlement date."
+    },
+    {
+      "reason": "Latest operator evidence retained; continuing impacts separately disclosed, no new incident counts.",
+      "scope": "France, Switzerland, Poland and Portugal",
+      "what_was_not_assessed": "Full cyber remediation duration and intrusion onset, financial impact, exact harbor restriction onset and full closure effects."
+    }
+  ],
+  "dataset_sha256": "ebd77697ea28e24e85e17186269a64d4a1746a47f2718a2e2b0e4086a4a0dcf3",
+  "edition_date": "2026-12-26",
+  "errors": [],
+  "public_verification": "not_performed",
+  "qa_sha256": "e9f0894f75d0af430c78902ec6ac1e7c88569c16fb9764a26a27034b5db8eea3",
+  "release_approved": true,
+  "release_mode": "limited-collection",
+  "schema_version": 1,
+  "snapshot_sha256": "fefc655052411e80b156f6125869fe954f8599de90f850c4e53410b1b2f08078"
+}

@@ -1,0 +1,200 @@
+{
+  "accepted_source_assessments": [
+    {
+      "id": "UKR-SLOVIANSK-CIVILIAN-DAMAGE-20261224",
+      "sources": [
+        "https://dn.npu.gov.ua/news/dvoie-liudei-zahynuly-shestero-zaznaly-poranen-vnaslidok-obstriliv-donechchyny",
+        "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+      ],
+      "assessment": "Donetsk regional police reported on December 25 that civilian premises and gas infrastructure were damaged in Sloviansk on December 24, with civilian harm. The account establishes a dated local safety and asset exposure; service interruption duration or extent was not reported. Official police account, not independent attribution or damage assessment. No separate regional aggregate count; no assumption of gas service loss or monetary damage. Retained with stated source limitations."
+    },
+    {
+      "id": "NB8-FIN-AIRSPACE-STATEMENT-20261225",
+      "sources": [
+        "https://www.presidentti.fi/joint-statement-by-the-leaders-of-the-nordic-baltic-eight/",
+        "https://www.valitsus.ee/en/news/joint-statement-leaders-nordic-and-baltic-countries-25-december-2026"
+      ],
+      "assessment": "Nordic and Baltic leaders issued a joint statement of solidarity on December 25 after the December 23 Finnish airspace incident, reaffirming regional defence commitments and intentions to reinforce capabilities. Policy declaration, not evidence of a new deployed unit or a separate airspace violation. No claim of Article 5 activation or imminent conflict."
+    },
+    {
+      "id": "IAEA-ROSATOM-KALININGRAD-TALKS-20261221",
+      "sources": [
+        "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine"
+      ],
+      "assessment": "IAEA confirmed a December 21 meeting with Rosatom concerning backup fuel, external electricity connections and staff conditions at Zaporizhzhia nuclear plant. Meeting is a diplomatic/safety coordination action, not a newly observed outage or independently dated fuel delivery. No guarantee of restored redundant supply."
+    },
+    {
+      "id": "UKR-RUS-IMPORT-BAN-EXTENSION-20261224",
+      "sources": [
+        "https://www.kmu.gov.ua/npas/pro-vnesennia-zmin-do-postanovy-kabinetu-s1628241226",
+        "https://www.ukrinform.net/amp/rubric-economy/4198800-ukraine-extends-ban-on-imports-of-russian-goods-through-2027.html"
+      ],
+      "assessment": "Ukraine Cabinet Resolution 1628, dated December 24, extends the restrictions in Resolution 1147 on listed Russian-origin imports through December 31, 2027. The amendment enters into force December 30, 2026. Review country-of-origin controls, supplier contracts and import compliance for 2027. Extension of an existing legal measure, not a newly realized supply interruption. Separate restrictions under other legal acts are not superseded by this amendment. Product-level scope requires the underlying schedule; do not assume a new product list or quantified financial impact."
+    },
+    {
+      "id": "UKR-ENERGY-UTILITY-ATTACK-20261226",
+      "sources": [
+        "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+        "https://unn.ua/en/news/russias-deliberate-strike-on-energy-infrastructure-left-parts-of-kyiv-and-three-regions-without-power-ministry-of-energy",
+        "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+      ],
+      "assessment": "Reuters and AP report renewed strikes after the Christmas ceasefire ended. Ukraine’s Energy Ministry, as reported by UNN, described new electricity interruptions in Kyiv and the Volyn, Zhytomyr and Zaporizhzhia regions on December 26. Kyiv authorities also reported water-supply disruption. Restoration was underway where feasible. Grouped as one occurrence; no independent full extent, duration, restoration, attribution to individual targets, or quantified business losses established. Distinct from December 22 attack and December 24 separate grid failure."
+    },
+    {
+      "id": "FIN-PORVOO-SUSPECTED-AIRSPACE-20261225",
+      "sources": [
+        "https://www.afp.com/en/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+        "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+      ],
+      "assessment": "Finland’s defence ministry reported a separate suspected airspace violation on December 25; an investigation was initiated, according to AFP and AP. Actual infringement, identity and intent remain under investigation; no commercial interruption established. Separate from December 23 interception; no new incident count."
+    },
+    {
+      "id": "FIN-AIRSPACE-INTERCEPTION-20261223",
+      "assessment": "Presidency assessed likely Russian missile; intent not established, no direct military threat identified. Separate December 25 suspected incident not counted.",
+      "sources": [
+        "https://www.presidentti.fi/tp-utvassa-esilla-23-12-2026-tapahtunut-alueloukkaus/"
+      ]
+    },
+    {
+      "id": "UKR-RUS-HOLIDAY-TRUCE-20261211",
+      "assessment": "Relative lull in long-range strikes during the pause did not ensure sustained operational continuity; renewed December 26 utility disruption separately counted.",
+      "sources": [
+        "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/",
+        "https://unn.ua/en/news/russias-deliberate-strike-on-energy-infrastructure-left-parts-of-kyiv-and-three-regions-without-power-ministry-of-energy",
+        "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+      ]
+    }
+  ],
+  "current_check_findings": [
+    "Ukraine Cabinet resolution 1628: adoption December 24; effective December 30; extends existing restrictions through 2027.",
+    "Donetsk regional police: dated December 24 Sloviansk damage, no quantified service interruption.",
+    "IAEA: December 21 meeting documented in December 23 report; conditional backup fuel; no separate dated tanker event.",
+    "Nordic-Baltic December 25 joint statement: solidarity and commitments, not deployed formations.",
+    "Finnish Presidency: December 23 likely Russian missile, deliberate targeting unestablished; separate suspected December 25 not counted.",
+    "Reuters/AP: renewed strike and utility interruption, Kyiv water effects; UNN exact source retrieval unavailable on recheck, historical accepted source remains attributed. No additional outage magnitude or restoration assumption."
+  ],
+  "exceptions": [
+    {
+      "id": "KHERS-ONSET",
+      "kind": "late_incident",
+      "status": "resolved",
+      "reviewer": "Europe editorial production",
+      "resolution": "Explicitly disclose corroborated fire and response as context; exact onset remains unclear, no dated addition or injury count.",
+      "evidence": [
+        "https://www.ukrinform.net/rubric-ato/4198764-russian-drone-attack-on-kherson-highrise-injures-two-overnight.html",
+        "https://en.lb.ua/news/2026/12/25/56100_russia_strikes_kherson_apartment.html",
+        "https://www.ukrinform.net/rubric-ato/4198959-russian-forces-continue-attacks-on-kherson-region-on-christmas-five-civilians-injured.html"
+      ]
+    },
+    {
+      "id": "ZNPP-TANKER-ONSET",
+      "kind": "late_incident",
+      "status": "resolved",
+      "reviewer": "Europe editorial production",
+      "resolution": "IAEA observed damage; exact occurrence date unestablished. Disclose context, no additive count or loss of fuel capacity claim.",
+      "evidence": [
+        "https://www.iaea.org/newscenter/pressreleases/update-381-iaea-director-general-statement-on-situation-in-ukraine"
+      ]
+    },
+    {
+      "id": "FIN-SUSPECTED-INCURSION",
+      "kind": "late_incident",
+      "status": "resolved",
+      "reviewer": "Europe editorial production",
+      "resolution": "Material report disclosed; preserve nonadditive identity pending actual incursion confirmation; no verified commercial disruption.",
+      "evidence": [
+        "https://www.afp.com/en/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+        "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+      ]
+    },
+    {
+      "id": "WB-SETTLEMENT",
+      "kind": "supplementary_research",
+      "status": "resolved",
+      "reviewer": "Europe editorial production",
+      "resolution": "Receipt announcement only; no dated new transaction without settlement date.",
+      "evidence": [
+        "https://mof.gov.ua/en/news/ukraine_received_over_usd_14_billion_through_four_world_bank_projects_backed_by_japan-6108"
+      ]
+    },
+    {
+      "id": "SCOPE-LIMIT",
+      "kind": "supplementary_research",
+      "status": "deferred",
+      "materiality": "not_material",
+      "reviewer": "Europe editorial production",
+      "assessment": "Additional source collection could improve coverage but no unsupported comprehensive or no-change conclusion is made; material current developments explicitly described.",
+      "disclosure": "Incomplete geographic, sector and military posture coverage as enumerated in coverage.json.",
+      "next_action": "Review next edition; no reopening for optional leads."
+    }
+  ],
+  "coverage": {
+    "status": "limited",
+    "disclosures": [
+      {
+        "scope": "Europe, all countries and 18 sectors",
+        "what_was_not_assessed": "Comprehensive country-sector surveillance and historical source reopening, especially health, telecom, manufacturing, agriculture, chemical, financial services and local utilities. No zero-event inference.",
+        "reason": "Bounded holiday source review; historical evidence retained."
+      },
+      {
+        "scope": "Russian, Belarusian and NATO posture",
+        "what_was_not_assessed": "Comprehensive current armor, formations, personnel, depot, logistics, aviation, naval and missile force posture in northern, Baltic, Polish and Black Sea approaches. New Finnish airspace report under investigation.",
+        "reason": "Limited current primary evidence; reported airspace incidents and policy statements do not prove newly deployable capability or imminent conflict."
+      },
+      {
+        "scope": "Ukraine",
+        "what_was_not_assessed": "Exact Kherson fire onset, ZNPP tanker incident date, strike attribution at individual sites, full outage magnitude and restoration, and exact World Bank cash settlement date.",
+        "reason": "Official or attributed findings support scoped context, not unsupported onset, separate counts or quantified loss."
+      },
+      {
+        "scope": "France, Switzerland, Poland and Portugal",
+        "what_was_not_assessed": "Full cyber remediation duration and intrusion onset, financial impact, exact harbor restriction onset and full closure effects.",
+        "reason": "Latest operator evidence retained; continuing impacts separately disclosed, no new incident counts."
+      }
+    ]
+  },
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "evidence_date": "2026-11-09",
+      "finding": "EBRD project page reopened: contracted engineering and 2030 full-functionality target remain documented; repair funding exposure continues. No new radiation event asserted.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "evidence_date": "2026-12-26",
+      "finding": "Live RESE advisory accessed December 26: phased IT recovery, morning reception and 191,000 subscribers exposed; core water production and treatment not affected. Detection is not onset.",
+      "url": "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "evidence_date": "2026-12-25",
+      "finding": "AMN status updated December 25 17:34 Lisbon: 45 open, one restricted and one closed. Improved access compared with December 24; local limitations remain, no national port shutdown or new onset.",
+      "url": "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx"
+    },
+    {
+      "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+      "evidence_date": "2026-12-22",
+      "finding": "Axpo dated December 22 release reopened; data theft notification and monitoring, no indication of ongoing unauthorized activity; power and gas supply unaffected. Retain data exposure and mitigation, not ongoing system intrusion.",
+      "url": "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html"
+    }
+  ],
+  "cutoff": "2026-12-26T04:35:54.468203-05:00",
+  "new_ids": [
+    "FIN-PORVOO-SUSPECTED-AIRSPACE-20261225",
+    "IAEA-ROSATOM-KALININGRAD-TALKS-20261221",
+    "NB8-FIN-AIRSPACE-STATEMENT-20261225",
+    "UKR-ENERGY-UTILITY-ATTACK-20261226",
+    "UKR-RUS-IMPORT-BAN-EXTENSION-20261224",
+    "UKR-SLOVIANSK-CIVILIAN-DAMAGE-20261224"
+  ],
+  "snapshot_sha256": "fefc655052411e80b156f6125869fe954f8599de90f850c4e53410b1b2f08078",
+  "dataset_sha256": "ebd77697ea28e24e85e17186269a64d4a1746a47f2718a2e2b0e4086a4a0dcf3",
+  "artifact_sha256": {
+    "master_docx": "7e334a41f0820593ec6de86dc167ed3e62e8d393ce1649233a1842634bd35833",
+    "abbreviated_docx": "6f949462741bf94b78f8800522941d5f9e1cb4022dbabbd28de088e81f0132c1",
+    "pdf": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986",
+    "abbreviated_pdf": "5ca68c4b9253f5711352caaec301f80dd3afb718fe265c21556d1d443cf24d26"
+  },
+  "reviewed_at": "2026-12-26T08:40:10.336750-05:00"
+}

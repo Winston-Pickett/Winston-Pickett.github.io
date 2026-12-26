@@ -1,0 +1,34 @@
+{
+  "navigation": {
+    "FULL": {
+      "word_used_external_unique": 652,
+      "pdf_external_unique": 652,
+      "missing": [],
+      "invalid_internal_destinations": [],
+      "pending_dated_reader": false
+    },
+    "ABBR": {
+      "word_used_external_unique": 148,
+      "pdf_external_unique": 148,
+      "missing": [],
+      "invalid_internal_destinations": [],
+      "pending_dated_reader": true
+    },
+    "LINKEDIN": {
+      "word_used_external_unique": 148,
+      "pdf_external_unique": 148,
+      "missing": [],
+      "invalid_internal_destinations": [],
+      "pending_dated_reader": true
+    }
+  },
+  "snapshot_sha256": "fefc655052411e80b156f6125869fe954f8599de90f850c4e53410b1b2f08078",
+  "dataset_sha256": "ebd77697ea28e24e85e17186269a64d4a1746a47f2718a2e2b0e4086a4a0dcf3",
+  "artifact_sha256": {
+    "master_docx": "7e334a41f0820593ec6de86dc167ed3e62e8d393ce1649233a1842634bd35833",
+    "abbreviated_docx": "6f949462741bf94b78f8800522941d5f9e1cb4022dbabbd28de088e81f0132c1",
+    "pdf": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986",
+    "abbreviated_pdf": "5ca68c4b9253f5711352caaec301f80dd3afb718fe265c21556d1d443cf24d26"
+  },
+  "reviewed_at": "2026-12-26T08:40:10.336750-05:00"
+}
