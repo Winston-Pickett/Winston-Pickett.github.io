@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T18:00:35.727Z",
+  "updated_at": "2026-12-26T09:07:29Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -326,7 +326,12 @@
       "first_public_source": "https://redskytechnologies.statuspage.io/",
       "source_date": "2026-11-19",
       "last_review": "2026-11-24 afternoon scan (started 13:01 EST; exact individual retrieval times not instrumented)",
-      "review_status": "Original history reviewed; prior published case retained without new material change"
+      "review_status": "Original history reviewed; prior published case retained without new material change",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "source_urls": [
+        "https://redskytechnologies.statuspage.io/incidents/ck1wcc5g2t83"
+      ],
+      "reconciliation": "Readiness only. RedSky TT1112304 reports alternate routing, vendor network OC-192 and Nov 19 restoration at 23:42. Resolution posted Nov 20 at 13:54 CST. No failed calls established."
     },
     {
       "candidate_id": "US-CAND-20261120-OH-911",
@@ -14689,7 +14694,7 @@
       "register_class": "incident",
       "proposed_class": "D1",
       "severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "evidence_grade": "E3 utility-attributed reporting",
       "first_public_report_timestamp": "2026-12-24 07:52 EST updated local report; earlier notice time unknown",
       "first_public_source": "https://www.ctpost.com/connecticut/article/ct-power-outages-eversource-ui-christmas-eve-storm-22596356.php",
@@ -14714,7 +14719,11 @@
       "business_relevance": "R4",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "Include after regional storm grouping; test backup capacity and verify power before normal operations."
+      "decision": "Include after regional storm grouping; test backup capacity and verify power before normal operations.",
+      "incident_id": "US26-0239",
+      "publication_ref": "/us-readiness/2026-12-25/",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "reconciliation": "Matched to December 25 revised Review PDF. Count once under the published event ID."
     },
     {
       "candidate_id": "US-CAND-20261223-GA-AL-WIREGRASS-FLOOD",
@@ -14727,7 +14736,7 @@
       "register_class": "incident",
       "proposed_class": "D1",
       "severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "evidence_grade": "E3 multiple official-attributed reports",
       "first_public_report_timestamp": "2026-12-23 13:56 EST WALB report; exact earliest agency notice unknown",
       "first_public_source": "https://www.walb.com/2026/12/23/damage-downed-trees-power-lines-reported-severe-weather-passes-through-region/",
@@ -14753,7 +14762,11 @@
       "business_relevance": "R4",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "One provisional regional transportation incident; reconcile distinct local footprint versus broader storm; do not count emergency declaration again."
+      "decision": "One provisional regional transportation incident; reconcile distinct local footprint versus broader storm; do not count emergency declaration again.",
+      "incident_id": "US26-0240",
+      "publication_ref": "/us-readiness/2026-12-25/",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "reconciliation": "Matched to December 25 revised Review PDF. Count once under the published event ID."
     },
     {
       "candidate_id": "US-CAND-20261221-AR-WEST-STONE-WATER",
@@ -14766,7 +14779,7 @@
       "register_class": "incident",
       "proposed_class": "D1",
       "severity": "S3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "evidence_grade": "E1 state order and operator-attributed reporting",
       "first_public_report_timestamp": "2026-12-21 08:50:33 local state order; onset earlier not known",
       "first_public_source": "https://health.arkansas.gov/wa_engTraining/boilwaterorder.aspx",
@@ -14792,7 +14805,11 @@
       "business_relevance": "R4",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "Include historical incident; link separate Leslie order as dependent effect, verify official lift."
+      "decision": "Include historical incident; link separate Leslie order as dependent effect, verify official lift.",
+      "incident_id": "US26-0241",
+      "publication_ref": "/us-readiness/2026-12-25/",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "reconciliation": "Matched to December 25 revised Review PDF. Count once under the published event ID."
     },
     {
       "candidate_id": "US-CAND-20261223-US-HOLIDAY-AVIATION-WX",
@@ -14805,7 +14822,7 @@
       "register_class": "incident",
       "proposed_class": "D1",
       "severity": "S4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "evidence_grade": "E3 FAA forecast plus actual delays corroborated by reporting",
       "first_public_report_timestamp": "2026-12-23 FAA advisory; actual event reported Dec24, earliest realized notice time unknown",
       "first_public_source": "https://www.faa.gov/newsroom/faa-daily-air-traffic-report",
@@ -14831,7 +14848,11 @@
       "business_relevance": "R4",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "Reconcile grouped aviation event with existing airport-specific records; no additive count until checked."
+      "decision": "Reconcile grouped aviation event with existing airport-specific records; no additive count until checked.",
+      "incident_id": "US26-0242",
+      "publication_ref": "/us-readiness/2026-12-25/",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "reconciliation": "Matched to December 25 revised Review PDF. Count once under the published event ID."
     },
     {
       "candidate_id": "US-CAND-20261223-BW-MADISONVILLE",
@@ -14919,7 +14940,7 @@
       "register_class": "strategic",
       "proposed_class": "NA",
       "severity": "NA",
-      "status": "qualified_unpublished",
+      "status": "published",
       "evidence_grade": "E2 official operator",
       "first_public_report_timestamp": "2026-12-22; precise time unavailable",
       "first_public_source": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
@@ -14943,7 +14964,11 @@
       "business_relevance": "R3",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "Separate strategic record, not incident; assess contract exposure."
+      "decision": "Separate strategic record, not incident; assess contract exposure.",
+      "strategic_id": "US26-STR-PJM-2026-12-22",
+      "publication_ref": "/us-readiness/2026-12-25/",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "reconciliation": "Matched to December 25 revised Review PDF. Strategic only. No incident count."
     },
     {
       "candidate_id": "US-CAND-20261223-PHMSA-PIPELINE-GRANTS",
@@ -14956,7 +14981,7 @@
       "register_class": "strategic",
       "proposed_class": "NA",
       "severity": "NA",
-      "status": "qualified_unpublished",
+      "status": "published",
       "evidence_grade": "E2 agency",
       "first_public_report_timestamp": "2026-12-23; time unavailable",
       "first_public_source": "https://www.phmsa.dot.gov/news/trumps-transportation-department-invests-nearly-100-million-modernize-aging-pipeline",
@@ -14980,7 +15005,11 @@
       "business_relevance": "R3",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "Strategic grant award, not current outage or completed readiness implementation."
+      "decision": "Strategic grant award, not current outage or completed readiness implementation.",
+      "strategic_id": "US26-STR-PHMSA-2026-12-23",
+      "publication_ref": "/us-readiness/2026-12-25/",
+      "reconciled_at": "2026-12-26T09:07:29Z",
+      "reconciliation": "Matched to December 25 revised Review PDF. Strategic only. No incident count."
     },
     {
       "candidate_id": "US-CAND-20261220-AKAMAI-GUARDICORE",
@@ -15019,6 +15048,119 @@
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching named record in queue or SHA-matched PDF; no permanent incident ID.",
       "decision": "Nonadditive pending dated occurrence and business relevance; do not infer active outage."
+    },
+    {
+      "candidate_id": "US-CAND-20261225-MD-FORT-WASHINGTON-WATER",
+      "event_name": "Fort Washington, Maryland water main break and boil-water advisory",
+      "incident_id": "US26-0247",
+      "event_date_local": "2026-12-25",
+      "register_class": "incident",
+      "primary_sector": "02",
+      "primary_mechanism": "08",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.wsscwater.com/news/2026/december/wssc-water-issues-boil-water-advisory-customers-portion-fort-washington-area",
+      "source_urls": [
+        "https://www.wsscwater.com/news/2026/december/wssc-water-issues-boil-water-advisory-customers-portion-fort-washington-area",
+        "https://www.wsscwater.com/news/2026/december/update-100-pm-boil-water-advisory-remains-effect-wssc-water-customers-portion",
+        "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/prince-georges-county-health-department-urges-residents-follow-wssc-water-boil-water-advisory-fort",
+        "https://www.thebanner.com/community/public-health/boil-water-advisory-prince-georges-county-C4WLRMDQUVHLHHYFG6BHHLPMVE/",
+        "https://www.fox5dc.com/news/normal-water-service-could-return-christmas-night-after-fort-washington-main-break-boil-advisory-remains",
+        "https://www.wsscwater.com/news/2026/december/actualizacion-de-las-8-pm-continua-vigente-el-aviso-de-hervir-el-agua-para"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_time": null,
+      "first_discovery_date": "2026-12-26",
+      "last_review": "2026-12-26T09:07:29Z",
+      "occurrence": "Water main break and pressure loss. WSSC reported repairs completed but sampling still pending at 8 p.m. EST Dec 25.",
+      "root_cause": "Main failure, initiating cause not established",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established."
+    },
+    {
+      "candidate_id": "US-CAND-20261224-GA-COFFEE-DAM",
+      "event_name": "Coffee County, Georgia dam breach and inundation",
+      "incident_id": "US26-0248",
+      "event_date_local": "2026-12-24",
+      "register_class": "incident",
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.walb.com/2026/12/24/evacuation-advisory-issued-parts-douglas-due-serious-flooding/",
+      "source_urls": [
+        "https://www.walb.com/2026/12/24/evacuation-advisory-issued-parts-douglas-due-serious-flooding/",
+        "https://www.ready.noaa.gov/ready2-bin/state.pl?product=warn&state=ga",
+        "https://www.walb.com/2026/12/25/christmas-morning-flooding-update-coffee-county-officials-warn-life-threatening-conditions/",
+        "https://www.wsbtv.com/news/local/christmas-eve-forecast-temperatures-falling-fast-chance-rain-snow-flurries-mix/GG24LIIKEZAVJDANMH3VFIY3QU/"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_time": null,
+      "first_discovery_date": "2026-12-26",
+      "last_review": "2026-12-26T09:07:29Z",
+      "occurrence": "Reported partial breach and inundation near Douglas. Structural extent disputed. Separate from regional road closures.",
+      "root_cause": "Under investigation or undetermined",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established."
+    },
+    {
+      "candidate_id": "US-CAND-20261225-US-POINTCLICKCARE-EHR",
+      "event_name": "PointClickCare senior care EHR service disruption",
+      "incident_id": "US26-0249",
+      "event_date_local": "2026-12-25",
+      "register_class": "incident",
+      "primary_sector": "10",
+      "primary_mechanism": "15",
+      "proposed_class": "H2",
+      "severity": "S4",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157",
+      "source_urls": [
+        "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157",
+        "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306",
+        "https://status.tech-keys.com/",
+        "https://forethreat.com/news/pointclickcare-outage-dec-2026/",
+        "https://status.pointclickcare.com/"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_time": null,
+      "first_discovery_date": "2026-12-26",
+      "last_review": "2026-12-26T09:07:29Z",
+      "occurrence": "Operator took senior care EHR offline after suspicious activity. No confirmed compromise. Related ADT alert grouped.",
+      "root_cause": "Protective shutdown, underlying cause unresolved",
+      "malicious_evidence": "Suspicious activity reported, malicious access unconfirmed",
+      "foreign_warfare_attribution": "None established",
+      "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established."
+    },
+    {
+      "candidate_id": "US-CAND-20261224-CA-I5-SISKIYOU",
+      "event_name": "Northern California Interstate 5 winter weather closure",
+      "incident_id": "US26-0250",
+      "event_date_local": "2026-12-24",
+      "register_class": "incident",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.sfchronicle.com/california/article/snow-closes-interstate-5-northern-california-22597212.php",
+      "source_urls": [
+        "https://www.sfchronicle.com/california/article/snow-closes-interstate-5-northern-california-22597212.php",
+        "https://roads.dot.ca.gov/?roadnumber=I5"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_time": null,
+      "first_discovery_date": "2026-12-26",
+      "last_review": "2026-12-26T09:07:29Z",
+      "occurrence": "Weather closure reported reopened Dec 25. Chain screening and vehicle restrictions listed by Caltrans at 00:27 PT Dec 26.",
+      "root_cause": "Winter weather",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established."
     }
   ],
   "scan_log": [
