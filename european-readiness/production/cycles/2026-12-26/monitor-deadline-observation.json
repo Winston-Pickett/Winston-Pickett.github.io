@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-26",
+  "observed_at_eastern": "2026-12-26T10:06:23.035196-05:00",
+  "deadline_eastern": "2026-12-26T10:00:00-05:00",
+  "status": "public_verified",
+  "verified_by_deadline": true,
+  "first_public_verified_eastern": "2026-12-26T09:04:27.552867-05:00",
+  "public_release_receipt": "european-readiness/production/cycles/2026-12-26/51958279157-1-release.json",
+  "public_pdf_sha256": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986",
+  "package_sha256": "20e270cf79a910efbecb3f1be9b9d62ec2d859b328ab261145d39dbf000fa89e",
+  "release_status": "limited-collection",
+  "final_outcomes_verified": 3,
+  "private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "private_delivery_by_deadline_supported": true,
+  "first_private_final_verified_eastern": "2026-12-26T10:05:54.123309-05:00",
+  "all_three_independently_verified_by_deadline": null,
+  "verification_basis": "Authenticated live verification receipt and successful job, approved package and repository manifest match. Direct monitor public endpoint access failed; cached landing page displays December 25. Both canonical private files were present before deadline based on metadata change timestamps 09:32:08 and 09:32:12 Eastern; independent exact-name and actual binary readback at 10:05:54; no earlier exact-name independent verification timestamp established. Prior versions preserved. Private links and checksums retained privately.",
+  "full_unattended_production_operational": false
+}
