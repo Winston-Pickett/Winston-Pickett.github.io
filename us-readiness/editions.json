@@ -6,6 +6,23 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-26",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-26/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-26_FULL.pdf",
+      "status": "published-review",
+      "revision": "Review edition | December 26, 2026 | WSSC water-quality clearance supplement",
+      "pages": 106,
+      "bytes": 2336024,
+      "sha256": "6616fb88061ef29fec1f78f24ed04791a4da08c998e92bfc8e58cb1dbad4942a",
+      "format_certified": false,
+      "research_cutoff": "December 26, 2026, 4:52 a.m. EST; WSSC recovery supplement 5:30 a.m. EST",
+      "note": "October 28 through December 26 includes 195 qualifying incidents. Two earlier impacts concern municipal billing and insurance claims. Both matrices cover 197 provisional records after five historical additions and two removals. Coverage is incomplete. Historical evidence, links and layout remain under review. WSSC lifted the Fort Washington boil-water advisory at 5:30 a.m. EST December 26 after testing.",
+      "incident_count": 197,
+      "in_window": 195,
+      "continuing_impacts": 2
+    },
+    {
       "date": "2026-12-25",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-25/",
