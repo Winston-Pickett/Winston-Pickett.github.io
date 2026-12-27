@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T18:04:04.061Z",
+  "updated_at": "2026-12-27T11:05:16Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -14834,7 +14834,8 @@
       "source_urls": [
         "https://www.walb.com/2026/12/23/damage-downed-trees-power-lines-reported-severe-weather-passes-through-region/",
         "https://www.wtvy.com/2026/12/24/flood-damage-could-keep-some-houston-county-roads-closed/",
-        "https://thegeorgiasun.com/weather/floodwater-washes-out-roads-across-south-georgia-on-christmas-eve/"
+        "https://thegeorgiasun.com/weather/floodwater-washes-out-roads-across-south-georgia-on-christmas-eve/",
+        "https://www.walb.com/2026/12/26/brooks-lowndes-counties-prepare-major-flooding-withlacoochee-river-rises/"
       ],
       "first_discovery_date": "2026-12-24",
       "first_discovery_time": null,
@@ -14843,21 +14844,37 @@
         "end": "2026-12-24T18:00:35.727Z",
         "individual_timestamp": null
       },
-      "last_review": "2026-12-24T18:00:35.727Z",
+      "last_review": "2026-12-27T11:05:16Z",
       "occurrence": "GDOT-attributed multiple state road closures; county authorities report water rescues/evacuations and Houston County road washouts, overnight county-road closure with partial reopening Dec24. No confirmed full reopening.",
       "root_cause": "Severe rainfall and flooding.",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "operational_status": "Degraded; damaged roads remain impassable Dec24.",
+      "operational_status": "December 26 Lowndes County flood closures reported. Current access unverified.",
       "continuity_impact": "Freight detours, staffing, emergency access and repair costs.",
       "business_relevance": "R4",
       "review_status": "Bounded exception review; exact onset or earliest public timestamp not imputed where absent.",
       "duplicate_check": "No matching event heading in exact-hash December24 full PDF targeted text review or queue name/location search; final parent-event and permanent ID reconciliation pending.",
-      "decision": "One provisional regional transportation incident; reconcile distinct local footprint versus broader storm; do not count emergency declaration again.",
+      "decision": "Keep regional closures together. Verify current routes before dispatch.",
       "incident_id": "US26-0240",
       "publication_ref": "/us-readiness/2026-12-25/",
       "reconciled_at": "2026-12-26T09:07:29Z",
-      "reconciliation": "Matched to December 25 revised Review PDF. Count once under the published event ID."
+      "reconciliation": "Matched to December 25 revised Review PDF. Count once under the published event ID.",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "operational_status": "Degraded; damaged roads remain impassable Dec24.",
+            "decision": "One provisional regional transportation incident; reconcile distinct local footprint versus broader storm; do not count emergency declaration again."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://www.walb.com/2026/12/26/brooks-lowndes-counties-prepare-major-flooding-withlacoochee-river-rises/"
+          ]
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.walb.com/2026/12/26/brooks-lowndes-counties-prepare-major-flooding-withlacoochee-river-rises/"
+      ]
     },
     {
       "candidate_id": "US-CAND-20261221-AR-WEST-STONE-WATER",
@@ -15236,17 +15253,18 @@
         "https://www.walb.com/2026/12/24/evacuation-advisory-issued-parts-douglas-due-serious-flooding/",
         "https://www.ready.noaa.gov/ready2-bin/state.pl?product=warn&state=ga",
         "https://www.walb.com/2026/12/25/christmas-morning-flooding-update-coffee-county-officials-warn-life-threatening-conditions/",
-        "https://www.wsbtv.com/news/local/christmas-eve-forecast-temperatures-falling-fast-chance-rain-snow-flurries-mix/GG24LIIKEZAVJDANMH3VFIY3QU/"
+        "https://www.wsbtv.com/news/local/christmas-eve-forecast-temperatures-falling-fast-chance-rain-snow-flurries-mix/GG24LIIKEZAVJDANMH3VFIY3QU/",
+        "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/"
       ],
       "first_public_report_timestamp": null,
       "first_discovery_time": null,
       "first_discovery_date": "2026-12-26",
-      "last_review": "2026-12-26T18:04:04.061Z",
+      "last_review": "2026-12-27T11:05:16Z",
       "occurrence": "Reported partial breach and inundation near Douglas. Structural extent disputed. Separate from regional road closures.",
       "root_cause": "Under investigation or undetermined",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established.",
+      "decision": "Keep advisory with existing flood incident. Verify clearance locally.",
       "exception_revision_history": [
         {
           "review_time": "2026-12-26T18:04:04.061Z",
@@ -15257,11 +15275,25 @@
           },
           "reason": "Reconciled assigned ID to recovered exact release master; publication designation per manifest only.",
           "source_urls": []
+        },
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "operational_status": null,
+            "decision": "Include once under assigned ID. Recheck operator and local recovery notices before release. Individual discovery time and earliest report time not established."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/"
+          ]
         }
       ],
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-26/",
       "review_status": "Included in checksum-matched December 26 repository-designated review master; live retrieval not verified.",
-      "latest_review_sources": []
+      "latest_review_sources": [
+        "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/"
+      ],
+      "operational_status": "December 26 flood-area drinking water advisory reported. Clearance unverified."
     },
     {
       "candidate_id": "US-CAND-20261225-US-POINTCLICKCARE-EHR",
@@ -15285,12 +15317,12 @@
       "first_public_report_timestamp": null,
       "first_discovery_time": null,
       "first_discovery_date": "2026-12-26",
-      "last_review": "2026-12-26T18:04:04.061Z",
-      "occurrence": "Operator took senior care EHR offline after suspicious activity. No confirmed compromise. Related ADT alert grouped.",
+      "last_review": "2026-12-27T11:05:16Z",
+      "occurrence": "Provider confirmed a security incident and restored Senior Care EHR access December 26 at 22:49 EST. Related functions had separate service issues.",
       "root_cause": "Protective shutdown, underlying cause unresolved",
-      "malicious_evidence": "Suspicious activity reported, malicious access unconfirmed",
+      "malicious_evidence": "Security incident confirmed. Intrusion mechanism and responsibility unconfirmed.",
       "foreign_warfare_attribution": "None established",
-      "decision": "Retain existing ID, operator still lists full senior-care EHR disruption; clinical and billing contingency, no confirmed intrusion.",
+      "decision": "Retain once. Verify clinical transaction reconciliation and component recovery separately.",
       "exception_revision_history": [
         {
           "review_time": "2026-12-26T18:04:04.061Z",
@@ -15312,6 +15344,19 @@
           "source_urls": [
             "https://status.pointclickcare.com/"
           ]
+        },
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "occurrence": "Operator took senior care EHR offline after suspicious activity. No confirmed compromise. Related ADT alert grouped.",
+            "operational_status": "active",
+            "malicious_evidence": "Suspicious activity reported, malicious access unconfirmed",
+            "decision": "Retain existing ID, operator still lists full senior-care EHR disruption; clinical and billing contingency, no confirmed intrusion."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://status.pointclickcare.com/"
+          ]
         }
       ],
       "publication_ref": "https://winston-pickett.github.io/us-readiness/2026-12-26/",
@@ -15319,7 +15364,7 @@
       "latest_review_sources": [
         "https://status.pointclickcare.com/"
       ],
-      "operational_status": "active"
+      "operational_status": "EHR restored, monitoring"
     },
     {
       "candidate_id": "US-CAND-20261224-CA-I5-SISKIYOU",
@@ -15412,7 +15457,7 @@
         "2026-12-26T17:59:58Z",
         "2026-12-26T18:04:04.061Z"
       ],
-      "last_review": "2026-12-26T18:04:04.061Z",
+      "last_review": "2026-12-27T11:05:16Z",
       "first_public_report_timestamp": "2026-12-26T06:00:00-08:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
@@ -15432,16 +15477,44 @@
       "source_urls": [
         "https://www.pse.com/en/outage",
         "https://www.pse.com/outage/outage-map",
-        "https://www.pse.com/outage/alerts-and-advisories"
+        "https://www.pse.com/outage/alerts-and-advisories",
+        "https://www.pse.com/en/outage/outage-map",
+        "https://www.kiro7.com/news/local/powerful-east-winds-cause-new-power-outages-king-county-pse-crews-continue-storm-recovery/O6OC7Z46B5DUDEEFHMLSOLXR3E/?outputType=amp"
       ],
       "occurrence": "PSE 06:00 PST confirms new outages following early morning east winds; 07:24 PST map shows 53,853 affected accounts across active outages, including residual Sunday storm customers; distinct new-onset footprint not yet fully quantified.",
       "root_cause": "High winds and fallen trees/branches, utility attributed.",
-      "operational_status": "active",
+      "operational_status": "Recovery reported, site status unverified",
       "continuity_impact": "Power-dependent facility operations, staffing, refrigeration, backup power and restart costs.",
       "business_relevance": "R4",
-      "duplicate_check": "No specific new onset in checksum-matched morning PDF; link US26-0220, separate only after storm-event and affected-account reconciliation.",
-      "review_status": "Operator confirmed new interruption; exact earliest public report and independent event grouping pending.",
-      "decision": "Material post-cutoff update; provisional separate incident candidate, no additive count until reconciliation."
+      "duplicate_check": "New wind interruption distinct from US26-0220. Customer totals may overlap.",
+      "review_status": "ID reconciled. Await publication verification.",
+      "decision": "Count once. Confirm restoration at individual sites.",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "incident_id": null,
+            "proposed_class": "D1",
+            "severity": "S4",
+            "operational_status": "active",
+            "duplicate_check": "No specific new onset in checksum-matched morning PDF; link US26-0220, separate only after storm-event and affected-account reconciliation.",
+            "decision": "Material post-cutoff update; provisional separate incident candidate, no additive count until reconciliation.",
+            "review_status": "Operator confirmed new interruption; exact earliest public report and independent event grouping pending."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://www.pse.com/outage/alerts-and-advisories",
+            "https://www.pse.com/en/outage/outage-map",
+            "https://www.kiro7.com/news/local/powerful-east-winds-cause-new-power-outages-king-county-pse-crews-continue-storm-recovery/O6OC7Z46B5DUDEEFHMLSOLXR3E/?outputType=amp"
+          ]
+        }
+      ],
+      "incident_id": "US26-0252",
+      "latest_review_sources": [
+        "https://www.pse.com/outage/alerts-and-advisories",
+        "https://www.pse.com/en/outage/outage-map",
+        "https://www.kiro7.com/news/local/powerful-east-winds-cause-new-power-outages-king-county-pse-crews-continue-storm-recovery/O6OC7Z46B5DUDEEFHMLSOLXR3E/?outputType=amp"
+      ]
     },
     {
       "first_discovery_date": "2026-12-26",
@@ -15450,7 +15523,7 @@
         "2026-12-26T17:59:58Z",
         "2026-12-26T18:04:04.061Z"
       ],
-      "last_review": "2026-12-26T18:04:04.061Z",
+      "last_review": "2026-12-27T11:05:16Z",
       "first_public_report_timestamp": "2026-12-22T11:31:00-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
@@ -15469,16 +15542,43 @@
       "first_public_source": "https://www.newzjunky.com/one-dead-one-severely-burned-in-suspected-boiler-explosion-at-qubica-amf-in-lowville/",
       "source_urls": [
         "https://www.newzjunky.com/one-dead-one-severely-burned-in-suspected-boiler-explosion-at-qubica-amf-in-lowville/",
-        "https://www.northcountrypublicradio.org/news/story/54397/20261222/1-dead-1-severely-injured-in-qubica-amf-factory-explosion-in-lowville"
+        "https://www.northcountrypublicradio.org/news/story/54397/20261222/1-dead-1-severely-injured-in-qubica-amf-factory-explosion-in-lowville",
+        "https://www.wwnytv.com/2026/12/23/police-identify-worker-killed-1-critically-burned-lowville-plant-explosion/?outputType=amp"
       ],
       "occurrence": "Police statement reproduced by local outlet identifies 07:17 EST dispatch, fatal workplace explosion, other injuries and suspected boiler origin. OSHA investigating.",
       "root_cause": "Suspected boiler failure, exact cause unresolved.",
-      "operational_status": "unknown/stale",
+      "operational_status": "Restart unknown",
       "continuity_impact": "Occupational safety, potential interruption, insurance and inspection; production downtime not quantified.",
       "business_relevance": "R3",
-      "duplicate_check": "No Lowville/Qubica match in current queue or exact morning PDF. Previously reported in Dec25 exception response but not persisted.",
-      "review_status": "Reverified official-attributed reporting; primary police original and restart not retrieved.",
-      "decision": "Recover unpersisted historical candidate; permanent incident ID assigned by production after reconciliation."
+      "duplicate_check": "One facility event on December 22.",
+      "review_status": "ID reconciled. Await publication verification.",
+      "decision": "Count once. Recheck cause and restart. Boiler origin remains provisional.",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "incident_id": null,
+            "proposed_class": "D2",
+            "severity": "S3",
+            "operational_status": "unknown/stale",
+            "duplicate_check": "No Lowville/Qubica match in current queue or exact morning PDF. Previously reported in Dec25 exception response but not persisted.",
+            "decision": "Recover unpersisted historical candidate; permanent incident ID assigned by production after reconciliation.",
+            "review_status": "Reverified official-attributed reporting; primary police original and restart not retrieved."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://www.newzjunky.com/one-dead-one-severely-burned-in-suspected-boiler-explosion-at-qubica-amf-in-lowville/",
+            "https://www.northcountrypublicradio.org/news/story/54397/20261222/1-dead-1-severely-injured-in-qubica-amf-factory-explosion-in-lowville",
+            "https://www.wwnytv.com/2026/12/23/police-identify-worker-killed-1-critically-burned-lowville-plant-explosion/?outputType=amp"
+          ]
+        }
+      ],
+      "incident_id": "US26-0253",
+      "latest_review_sources": [
+        "https://www.newzjunky.com/one-dead-one-severely-burned-in-suspected-boiler-explosion-at-qubica-amf-in-lowville/",
+        "https://www.northcountrypublicradio.org/news/story/54397/20261222/1-dead-1-severely-injured-in-qubica-amf-factory-explosion-in-lowville",
+        "https://www.wwnytv.com/2026/12/23/police-identify-worker-killed-1-critically-burned-lowville-plant-explosion/?outputType=amp"
+      ]
     },
     {
       "first_discovery_date": "2026-12-26",
@@ -15487,7 +15587,7 @@
         "2026-12-26T17:59:58Z",
         "2026-12-26T18:04:04.061Z"
       ],
-      "last_review": "2026-12-26T18:04:04.061Z",
+      "last_review": "2026-12-27T11:05:16Z",
       "first_public_report_timestamp": "2026-12-25T21:48:00-05:00",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
@@ -15502,7 +15602,7 @@
       "proposed_class": "D2",
       "severity": "NR",
       "evidence_grade": "E2",
-      "status": "verifying",
+      "status": "watch_only",
       "first_public_source": "https://bandwidth.statuspage.io/",
       "source_urls": [
         "https://bandwidth.statuspage.io/",
@@ -15510,11 +15610,29 @@
       ],
       "occurrence": "Provider reports potential effect to portion of calls; carrier repairing per 08:43 EST Dec26 update.",
       "root_cause": "Carrier identified cause but not disclosed.",
-      "operational_status": "degraded",
+      "operational_status": "resolved",
       "continuity_impact": "Possible call completion impact; realized failures and materiality unknown.",
       "duplicate_check": "No Tucson matching record in current queue or PDF; no 911 impact inferred.",
-      "review_status": "Status history accessed; direct ticket inaccessible.",
-      "decision": "Nonadditive verification watch; check realized impact and closure."
+      "review_status": "Direct operator ticket retrieved. Carrier repairs complete.",
+      "decision": "Restoration confirmed December 26 at 21:28 EST. Possible call impact only. Reopen if material failed calls or emergency service effects are documented.",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "status": "verifying",
+            "review_status": "Status history accessed; direct ticket inaccessible.",
+            "operational_status": "degraded",
+            "decision": "Nonadditive verification watch; check realized impact and closure."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://bandwidth.statuspage.io/incidents/m8n853cv5xjy"
+          ]
+        }
+      ],
+      "latest_review_sources": [
+        "https://bandwidth.statuspage.io/incidents/m8n853cv5xjy"
+      ]
     },
     {
       "first_discovery_date": "2026-12-26",
@@ -15523,7 +15641,7 @@
         "2026-12-26T17:59:58Z",
         "2026-12-26T18:04:04.061Z"
       ],
-      "last_review": "2026-12-26T18:04:04.061Z",
+      "last_review": "2026-12-27T11:05:16Z",
       "first_public_report_timestamp": null,
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
@@ -15548,9 +15666,27 @@
       "root_cause": "Flooding and severe weather",
       "operational_status": "planned/preventive",
       "continuity_impact": "Resource mobilization, logistics and emergency coordination.",
-      "duplicate_check": "No exact order number or equivalent title in retrieved PDF; link US26-0240 and US26-0248; no incident count.",
+      "duplicate_check": "One readiness entry, no increment to US26-0240 or US26-0248.",
       "review_status": "Official index verified; signed order text not inspected.",
-      "decision": "Reconcile separate readiness record."
+      "decision": "Readiness only. Separate declaration from flood access and dam impacts. Recheck signed order for scope.",
+      "exception_revision_history": [
+        {
+          "review_time": "2026-12-27T11:05:16Z",
+          "previous": {
+            "readiness_id": null,
+            "decision": "Reconcile separate readiness record.",
+            "duplicate_check": "No exact order number or equivalent title in retrieved PDF; link US26-0240 and US26-0248; no incident count."
+          },
+          "reason": "December 27 evidence reconciliation",
+          "source_urls": [
+            "https://gov.georgia.gov/executive-action/executive-orders/2026"
+          ]
+        }
+      ],
+      "readiness_id": "US26-RDY-GA-EO-2026-12-24",
+      "latest_review_sources": [
+        "https://gov.georgia.gov/executive-action/executive-orders/2026"
+      ]
     },
     {
       "first_discovery_date": "2026-12-26",
@@ -15621,6 +15757,75 @@
       "duplicate_check": "No TidalHealth match in PDF or queue; no established relation to Delaware threats.",
       "review_status": "Hospital-attributed local report.",
       "decision": "Nonadditive protective action watch; no confirmed attack or material clinical interruption."
+    },
+    {
+      "candidate_id": "US-CAND-20261225-PR-WIND-POWER",
+      "event_name": "Puerto Rico weather-related electricity disruption",
+      "incident_id": "US26-0254",
+      "event_date_local": "2026-12-25",
+      "location": "Puerto Rico",
+      "region": "Territories",
+      "primary_sector": "01",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S4",
+      "evidence_grade": "E3",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://www.elnuevodia.com/noticias/locales/notas/fuertes-vientos-provocan-la-caida-de-lineas-electricas-luma-insta-a-mantenerse-alejados-de-las-zonas-afectadas/",
+      "initial_source_type": "Operator-attributed local reporting",
+      "source_urls": [
+        "https://www.elnuevodia.com/noticias/locales/notas/fuertes-vientos-provocan-la-caida-de-lineas-electricas-luma-insta-a-mantenerse-alejados-de-las-zonas-afectadas/",
+        "https://www.primerahora.com/noticias/puerto-rico/notas/miles-de-boricuas-amanecen-sin-luz-esta-es-la-razon/"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_date": "2026-12-27",
+      "first_discovery_time": null,
+      "discovery_note": "Documented by 01:48 EST December 27. Exact first discovery and earliest public timestamp unverified.",
+      "last_review": "2026-12-27T11:05:16Z",
+      "occurrence": "December 25 and 26 power interruptions. December 26 afternoon reporting put the remaining outage at 32,707 accounts at 16:20 AST.",
+      "root_cause": "Wind and rain per utility spokesperson",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "Partial restoration reported",
+      "continuity_impact": "Electricity-dependent operations and restart timing",
+      "duplicate_check": "Separate from November and October interruptions. Do not add successive snapshots.",
+      "decision": "Confirm site power before restart."
+    },
+    {
+      "candidate_id": "US-CAND-20261226-CA-SONOMA-SR12",
+      "event_name": "Sonoma County, California weather and tidal road access disruption",
+      "incident_id": "US26-0255",
+      "event_date_local": "2026-12-26",
+      "location": "Sonoma County, California",
+      "region": "West",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "evidence_grade": "E2",
+      "status": "qualified_unpublished",
+      "first_public_source": "https://roads.dot.ca.gov/?roadnumber=12&submit=Search",
+      "initial_source_type": "State transportation agency",
+      "source_urls": [
+        "https://roads.dot.ca.gov/?roadnumber=12&submit=Search",
+        "https://www.ready.noaa.gov/ready2-bin/state.pl?product=warn&state=ca",
+        "https://roadconditions.sonomacounty.gov/"
+      ],
+      "first_public_report_timestamp": null,
+      "first_discovery_date": "2026-12-27",
+      "first_discovery_time": null,
+      "discovery_note": "Documented by 01:48 EST December 27. Exact first discovery and earliest public timestamp unverified.",
+      "last_review": "2026-12-27T11:05:16Z",
+      "occurrence": "Caltrans reported a December 26 SR 12 closure near Sonoma beginning at 13:30 PST.",
+      "root_cause": "High tide per Caltrans",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "operational_status": "Reopening unverified",
+      "continuity_impact": "Detours and delivery delays possible",
+      "duplicate_check": "Separate from US26-0250. Group local tidal access restrictions.",
+      "decision": "Confirm route clearance before dispatch."
     }
   ],
   "scan_log": [
