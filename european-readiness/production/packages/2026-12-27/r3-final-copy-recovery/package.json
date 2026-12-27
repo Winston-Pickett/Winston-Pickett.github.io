@@ -1,0 +1,40 @@
+{
+  "edition_date": "2026-12-27",
+  "evidence_root": "european-readiness/production/packages/2026-12-27/r3-final-copy-recovery/evidence",
+  "gate_receipt": {
+    "bytes": 3355,
+    "path": "european-readiness/production/packages/2026-12-27/r3-final-copy-recovery/gate.json",
+    "sha256": "9c2bf9c1b295bad59997e650b5dfa126b736a9c0be1d9e979bfba637dbaa2b63"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "Europe, all countries and 18 sectors: Comprehensive country-sector surveillance and historical source reopening, particularly health, telecom, manufacturing, agriculture, chemical, financial services and local utilities outside named records. Reason: Bounded limited-collection review; no inference of zero incidents or regional rates.",
+      "Russia, Belarus and NATO border regions: Current comprehensive armor and troop formations, garrisons, depots, logistics, personnel, air/missile/naval changes and readiness near Finland, Norway, Baltic states, Poland/Kaliningrad and Black Sea approaches. Reason: Reviewed evidence does not establish a new combat-ready formation; incomplete collection is not proof of no movement.",
+      "Finland: Final investigation of separate December 25 suspected airspace violation. Reason: Official investigation pending; nonadditive disclosure only.",
+      "United Kingdom and Portugal: Realized rail cancellations and airline/airport service loss, precise easyJet advance cancellation count and date; exact Portuguese maritime closure aggregate. Reason: Forward-looking notices and inconsistent totals do not establish qualifying distinct onset; specific restrictions and management actions disclosed.",
+      "Ukraine: Independent confirmation of separate railway strike occurrence, precise residual electricity/water service status and financial losses. Reason: Operator reports substantiate linked effects, not an independent count or full restoration."
+    ],
+    "publication_type": "correction",
+    "recovery_disclosure": "Late editorial recovery after the 10:00 Eastern deadline, original 04:39:27 Eastern research cutoff retained. Copy corrections and source-scope clarifications only; no new occurrences or expanded collection.",
+    "research_cutoff": "2026-12-27T04:39:27.418011-05:00",
+    "summary": "Limited-collection review edition: documented Polish airspace occurrence and linked Ukrainian railway and utility disruptions, with holiday transport planning considerations. 230 incidents, 27 readiness actions, 117 strategic developments; four separately disclosed continuing impacts.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2256610,
+    "path": "european-readiness/production/packages/2026-12-27/r3-final-copy-recovery/payload.pdf",
+    "sha256": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 14813,
+    "path": "european-readiness/production/packages/2026-12-27/r3-final-copy-recovery/qa.json",
+    "sha256": "7c009c96a092feac71e4953f0b53e3a66d75d27e33b2905c3f8482f309f9d50b"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 19709,
+    "path": "european-readiness/production/research/2026-12-27/r3-final-copy-recovery/snapshot.json",
+    "sha256": "de95063715c67e18c34a2ff20024104296b482e840564eb420bd788cd1f8c547"
+  }
+}

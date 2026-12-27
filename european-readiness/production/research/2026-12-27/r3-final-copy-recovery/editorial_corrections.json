@@ -1,0 +1,86 @@
+{
+  "revision": "r2-editorial-recovery",
+  "recorded_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+  "original_cutoff": "2026-12-27T04:39:27.418011-05:00",
+  "deadline_missed": true,
+  "changes": [
+    {
+      "id": "UKR-KYIV-COMMERCIAL-20261203",
+      "prior_public_fields": {
+        "release_limitations": "Previously staged candidate; separate commercial asset and dated direct impact from power and transit status records. Restoration and financial loss unverified; attribution is reported."
+      },
+      "corrected_public_fields": {
+        "release_limitations": "Separate commercial asset and dated direct impact from power and transit status records. Restoration and financial loss unverified; attribution is reported."
+      },
+      "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+      "count_contribution_unchanged": 1
+    },
+    {
+      "id": "HUN-UKR-RAIL-SUSP-20261117",
+      "prior_public_fields": {
+        "release_finding": "Hungarian rail operator confirms Nov 17 service restrictions, with later update Nov 25.",
+        "release_limitations": "Not all cross-border travel ceased; service-specific restrictions and exceptions; duplicate linkage to Ukraine incident."
+      },
+      "corrected_public_fields": {
+        "release_finding": "MÁV confirmed its passenger service restriction beyond Chop on November 17; notice updated December 14.",
+        "release_limitations": "Some through sleepers and Ukrainian transfers continued. Freight suspension is not established by this notice. Distinct realized passenger-service restriction; linked to the Ukraine episode, not a second attack."
+      },
+      "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+      "count_contribution_unchanged": 1
+    },
+    {
+      "id": "POL-ALERT-EXTENSION-20261126",
+      "prior_public_fields": {
+        "release_limitations": "Heading/body discrepancy on end date requires legal text.",
+        "release_sources": [
+          "https://www.gov.pl/web/rcb/przedluzenie-obowiazywania-stopni-alarmowych-do-27-lutego-2027-r"
+        ]
+      },
+      "corrected_public_fields": {
+        "release_limitations": "RCB order summaries and Interior Ministry and Opole notices specify February 28, 2027; RCB headline says February 27. Confirm legal text for compliance.",
+        "release_sources": [
+          "https://www.gov.pl/web/rcb/przedluzenie-obowiazywania-stopni-alarmowych-do-27-lutego-2027-r",
+          "https://www.gov.pl/web/uw-opolski/przedluzenie-obowiazywania-stopni-alarmowych-bravo-bravo-crp-oraz-charlie",
+          "https://www.gov.pl/web/mswia/stopnie-alarmowe-bravo-i-bravo-crp-na-terenie-calego-kraju-wciaz-obowiazuja2"
+        ]
+      },
+      "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+      "count_contribution_unchanged": 1
+    },
+    {
+      "id": "UKR-ODESA-FOOD-20261109",
+      "prior_public_fields": {
+        "severity_rationale": "Reclassify as Incident, Food & agriculture, H2, S3. Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident."
+      },
+      "corrected_public_fields": {
+        "severity_rationale": "Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident."
+      },
+      "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+      "count_contribution_unchanged": 1
+    },
+    {
+      "id": "RUS-KIRISHI-STRIKE-20261109",
+      "prior_public_fields": {
+        "severity_rationale": "Reclassify as Incident, Energy, electricity & fuel, H2, NR. Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm."
+      },
+      "corrected_public_fields": {
+        "severity_rationale": "Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm."
+      },
+      "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+      "count_contribution_unchanged": 1
+    },
+    {
+      "id": "UKR-DNIPRO-POWER-20261108",
+      "prior_public_fields": {
+        "severity_rationale": "Reclassify as Incident, Energy, electricity & fuel, H2, S4. Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+      },
+      "corrected_public_fields": {
+        "severity_rationale": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+      },
+      "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+      "count_contribution_unchanged": 1
+    }
+  ],
+  "rail_disposition": "Keep existing dated operational incident and NR rating: official operator notice establishes actual passenger-service restriction separate from underlying strike; no second attack claimed. Freight not asserted.",
+  "poland_disposition": "End date supported by government order summaries, Interior Ministry and Opole; headline discrepancy disclosed. No new occurrence or change to counts."
+}

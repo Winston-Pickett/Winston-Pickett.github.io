@@ -1,0 +1,190 @@
+{
+  "edition_date": "2026-12-27",
+  "snapshot_sha256": "de95063715c67e18c34a2ff20024104296b482e840564eb420bd788cd1f8c547",
+  "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+  "artifact_sha256": {
+    "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+    "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+    "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+    "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+    "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+    "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+    "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+  },
+  "reviewed_at": "2026-12-27T18:52:58.819268+00:00",
+  "observations": {
+    "review_scope": "Retained Dec 26 approved baseline and actual Dec 27 source review dispositions; independent targeted recheck of existing exact sources, not a new research cycle. No post-cutoff event or additional count introduced. The dated current changes, nonadditive suspected and continuing cases, and R2 source corrections are supported as scoped. Indexed sources are labeled distinctly from direct retrieval. Comprehensive historical and country-sector source reopening not performed.",
+    "source_rechecks": [
+      {
+        "url": "https://www.polskieradio.pl/395/7784/Artykul/3767562%2Cupdate-no-one-injured-after-russian-drone-crashes-in-southeastern-poland",
+        "access": "opened dated report",
+        "finding": "Attributed official reporting confirms distinct December 26 incident and lack of reported injury; cause and intent preliminary. No new count."
+      },
+      {
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069537/",
+        "access": "opened dated report",
+        "finding": "Rail operator attributed damage and delays, continued operation; no independent onset counted."
+      },
+      {
+        "url": "https://interfax.com.ua/news/general/1258247.html",
+        "access": "opened dated report",
+        "finding": "December 26 attributed partial electricity restoration and continued utility constraints; not full recovery."
+      },
+      {
+        "url": "https://www.epressi.com/tiedotteet/turvallisuus/the-border-guard-has-launched-an-investigation-into-a-suspected-territorial-violation-in-the-gulf-of-finland.html?c=Laki",
+        "access": "opened agency statement",
+        "finding": "Agency confirms pending investigation of separate suspected occurrence, not established additional count."
+      },
+      {
+        "url": "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027",
+        "access": "indexed exact government order and indexed official PDF; direct page inaccessible in this check",
+        "finding": "Announced strike and minimum service, not realized loss."
+      },
+      {
+        "url": "https://www.nationalrail.co.uk/disruptions/northern-england-disruption-27-dec-20261223/",
+        "access": "indexed exact operator notice",
+        "finding": "Anticipated disruptions and limited services; no new realized loss count used."
+      },
+      {
+        "url": "https://www.mavcsoport.hu/mavinform/utazas-ukrajna-fele-csapon-tul-nem-kozlekednek-vonataink",
+        "access": "opened exact operator notice",
+        "finding": "November 17 restriction updated December 14; passenger-only scope, some through sleepers and transfers, freight not established."
+      },
+      {
+        "url": "https://www.gov.pl/web/rcb/przedluzenie-obowiazywania-stopni-alarmowych-do-27-lutego-2027-r",
+        "access": "indexed exact official notice, direct retrieval unavailable during this check; earlier R2 editorial source review retained",
+        "finding": "Title and order-summary date discrepancy retained. Indexed government order summaries give February 28."
+      },
+      {
+        "url": "https://www.gov.pl/web/uw-opolski/przedluzenie-obowiazywania-stopni-alarmowych-bravo-bravo-crp-oraz-charlie",
+        "access": "indexed exact provincial government notice",
+        "finding": "February 28 end date supports caveated discrepancy."
+      }
+    ],
+    "dec27_differential": {
+      "prior_ids": 636,
+      "new_ids": [
+        "POL-AIRSPACE-DRONE-20261226",
+        "UKR-RAIL-20261226-FOLLOWUP"
+      ],
+      "copy_correction": {
+        "revision": "r3-final-copy-recovery",
+        "reviewed_at": "2026-12-27T18:51:13.829277+00:00",
+        "preceding_snapshot_sha256": "1fe5f9c876611cb373388e197cfed9f99c9bd6f5302dc74086b93ac9ec365d68",
+        "id": "UKR-DNIPRO-POWER-20261108",
+        "reason": "Exact duplicated Impact and Limits wording noticed on page 49 of the corrected Word-derived PDF. Separate observed impact from evidentiary limits and duplicate-count rule. No factual, date, classification, source, threshold or count change.",
+        "old_fields": {
+          "severity_rationale": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive.",
+          "release_limitations": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+        },
+        "new_fields": {
+          "severity_rationale": "The operator documented widespread electricity interruptions across the region. The S4 rating reflects the historical service impact, not present operating conditions.",
+          "release_limitations": "Attribution and restoration have not been established. Distinguish this occurrence from the separate November 10 Kryvyi Rih event; the broader November 9 claim remains nonadditive."
+        }
+      },
+      "coverage": {
+        "status": "limited",
+        "disclosures": [
+          {
+            "scope": "Europe, all countries and 18 sectors",
+            "what_was_not_assessed": "Comprehensive country-sector surveillance and historical source reopening, particularly health, telecom, manufacturing, agriculture, chemical, financial services and local utilities outside named records.",
+            "reason": "Bounded limited-collection review; no inference of zero incidents or regional rates."
+          },
+          {
+            "scope": "Russia, Belarus and NATO border regions",
+            "what_was_not_assessed": "Current comprehensive armor and troop formations, garrisons, depots, logistics, personnel, air/missile/naval changes and readiness near Finland, Norway, Baltic states, Poland/Kaliningrad and Black Sea approaches.",
+            "reason": "Reviewed evidence does not establish a new combat-ready formation; incomplete collection is not proof of no movement."
+          },
+          {
+            "scope": "Finland",
+            "what_was_not_assessed": "Final investigation of separate December 25 suspected airspace violation.",
+            "reason": "Official investigation pending; nonadditive disclosure only."
+          },
+          {
+            "scope": "United Kingdom and Portugal",
+            "what_was_not_assessed": "Realized rail cancellations and airline/airport service loss, precise easyJet advance cancellation count and date; exact Portuguese maritime closure aggregate.",
+            "reason": "Forward-looking notices and inconsistent totals do not establish qualifying distinct onset; specific restrictions and management actions disclosed."
+          },
+          {
+            "scope": "Ukraine",
+            "what_was_not_assessed": "Independent confirmation of separate railway strike occurrence, precise residual electricity/water service status and financial losses.",
+            "reason": "Operator reports substantiate linked effects, not an independent count or full restoration."
+          }
+        ]
+      },
+      "exceptions": [
+        {
+          "id": "FIN-SUSPECTED",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "Separate suspected violation remains unconfirmed; disclosure rather than additive count. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "Final investigation pending.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        },
+        {
+          "id": "UK-RAIL",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "Scheduled rail restrictions supported, distinct unplanned realized incident not established. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "Actual service impacts not comprehensively verified.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        },
+        {
+          "id": "PRT-AVIATION",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "Announced strike and minimum service established; precise cancellation count not relied upon. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "Actual service loss and cancellation timing unverified.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        },
+        {
+          "id": "PRT-MARITIME",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "Port-specific restrictions supported; conflicting national aggregate excluded. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "Exact aggregate not used.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        },
+        {
+          "id": "UKR-RAIL",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "Linked operator-reported effects retained; no separate independent onset established. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "No additional count or full restoration assertion.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        },
+        {
+          "id": "FORCE-POSTURE",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "No new combat-ready formation established in reviewed evidence; no general absence or threat-level claim. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "Comprehensive posture collection incomplete.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        },
+        {
+          "id": "SECTOR-COVERAGE",
+          "kind": "supplementary_research",
+          "status": "deferred",
+          "materiality": "not_material",
+          "assessment": "Supported dataset retained with explicit coverage gaps; no claims about unassessed countries or sectors. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+          "reviewer": "Europe editorial worker",
+          "disclosure": "Comprehensive sector and historical revalidation incomplete.",
+          "next_action": "Reassess in next edition; material verified correction requires a new revision."
+        }
+      ]
+    },
+    "historical_baseline": "December 26 approved same-series edition; carried historical records not represented as newly re-opened."
+  }
+}

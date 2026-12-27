@@ -1,0 +1,384 @@
+{
+  "edition": "2026-12-27",
+  "cutoff": "2026-12-27T04:39:27.418011-05:00",
+  "window_start": "2026-10-29",
+  "public_scope": "dated_with_continuing_impacts",
+  "headline": "Limited-collection review edition: Polish airspace incident and Ukrainian railway continuity; holiday travel constraints",
+  "new_ids": [
+    "POL-AIRSPACE-DRONE-20261226",
+    "UKR-RAIL-20261226-FOLLOWUP"
+  ],
+  "new_occurrences": [],
+  "historical_discoveries": [
+    "POL-AIRSPACE-DRONE-20261226"
+  ],
+  "status_updates": [
+    {
+      "id": "UKR-RAIL-20261226-FOLLOWUP",
+      "assessment": "Named operator reporting confirms rail infrastructure damage and domestic/international delays on December 26, with services continuing. Linked to existing strike episode as nonadditive. Electricity restoration was partial, not a new occurrence or proof of stable supply.",
+      "sources": [
+        "https://www.ukrinform.net/rubric-ato/4199115-russia-resumes-attacks-on-ukrzaliznytsia-infrastructure-after-christmas-truce-ceo.html",
+        "https://www.pravda.com.ua/eng/news/2026/12/26/8069537/",
+        "https://en.interfax.com.ua/news/general/1258206-amp.html",
+        "https://www.ukrinform.net/rubric-ato/4199058-power-restored-to-265000-homes-in-kyiv-following-russian-attack.html"
+      ]
+    },
+    {
+      "id": "FIN-PORVOO-SUSPECTED-AIRSPACE-20261225",
+      "assessment": "December 25 official assessment concerns December 23 confirmed event, with no established intentional targeting or immediate military threat. December 25 suspected violation remains separate and nonadditive pending investigation.",
+      "sources": [
+        "https://valtioneuvosto.fi/en/-/president-and-ministerial-committee-on-foreign-and-security-policy-discuss-the-territorial-violation-on-23-december-2026?languageId=en_US",
+        "https://www.epressi.com/tiedotteet/turvallisuus/the-border-guard-has-launched-an-investigation-into-a-suspected-territorial-violation-in-the-gulf-of-finland.html?c=Laki"
+      ]
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "assessment": "Portuguese maritime authority live page updated December 27 at 08:32 local: summary gives 45 open, one restricted and one closed, but detail lists Douro and Esposende closed and Figueira da Foz restricted for vessels under 11 metres. Do not rely on aggregate closure count; verify each entrance with port authorities. No national shutdown or new onset established.",
+      "sources": [
+        "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx"
+      ]
+    }
+  ],
+  "continuing_impacts": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "onset": "2025-02-14",
+      "evidence_date": "2026-11-09",
+      "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+      "finding": "EBRD project page reopened: engineering stage and 2030 full functionality target remain documented; continuing repair-program funding and safety exposure, no new radiation event.",
+      "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+      "dec20_review": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search.",
+      "dec21_review": "EBRD source reopened: repair engineering and funding program remains documented, restoration target 2030. No new radiation or outage claim; retain ongoing long-horizon safety/financial remediation.",
+      "dec21_closure_review": "EBRD current project page rechecked; engineering repair contract and 2030 target remain documented. No new radiation event or current safety failure inferred.",
+      "dec22_review": "EBRD project page reopened; contracted engineering and 2030 restoration target remain documented. No current radiological incident asserted.",
+      "dec22_closure_review": "EBRD project page reopened; contracted engineering stage and 2030 target remain documented. No new radiological event inferred.",
+      "dec23_review": "EBRD current project page reopened; contracted engineering and restoration target 2030 remain documented. No new radiological incident inferred.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+      "dec24_review": "Retain separate nonadditive impact; EBRD current project page rechecked. Engineering restoration contract dates to September 16 and pledging conference to November 9, 2026; full-functionality target 2030. Ongoing repair-program exposure, not a current radiation incident or new onset.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event.",
+      "dec25_initial_review": "EBRD project source reopened; contracted repair engineering and 2030 full-functionality target remain documented. No current radiation incident asserted.",
+      "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. EBRD describes 2030 restoration target; no new radiation incident claimed.",
+      "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+      "dec26_initial_review": "EBRD project page reopened: contracted engineering and 2030 full-functionality target remain documented; repair funding exposure continues. No new radiation event asserted.",
+      "dec27_initial_review": "EBRD project page reopened: engineering stage and 2030 full functionality target remain documented; continuing repair-program funding and safety exposure, no new radiation event.",
+      "dec27_working03_review": "Current named primary page reopened; existing documented effects retained without new onset or new additive count.",
+      "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+      "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+    },
+    {
+      "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+      "onset": null,
+      "evidence_date": "2026-12-27",
+      "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+      "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+      "finding": "Operator live advisory reopened: phased IT recovery and morning-only reception remain displayed. No new onset or drinking water interruption claimed.",
+      "url": "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+      "dec20_review": "Primary operator notice accessed; documented ongoing recovery and office closure, no interruption of water services.",
+      "dec21_review": "Operator page accessed December 21 displays current office closure advisory and recovery-related IT disruption; core water and wastewater functions reported maintained. No new onset; December 3 is detection date. Validate payment instructions and account-service alternatives.",
+      "dec21_closure_review": "Reopened current source; preserve distinct nonadditive population.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "dec22_closure_review": "Operator current notice confirms phased IT recovery and morning-only reception, not water-service interruption.",
+      "dec23_review": "Current primary operator advisory reopened.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "dec24_review": "Retain separate nonadditive impact; Official water authority live advisory confirms exposure of data of 191,000 subscribers, continuing constrained IT and customer services, and ongoing core drinking-water and wastewater functions. December 3 detection date does not establish intrusion onset.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event.",
+      "dec25_initial_review": "Live operator advisory accessed; phased IT recovery and morning reception continue; 191,000 subscribers affected by data exposure. No new onset or water outage asserted.",
+      "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. Live advisory still describes phased IT recovery, morning agency reception; water production and treatment unaffected.",
+      "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+      "dec26_initial_review": "Live RESE advisory accessed December 26: phased IT recovery, morning reception and 191,000 subscribers exposed; core water production and treatment not affected. Detection is not onset.",
+      "dec27_initial_review": "Operator live advisory reopened: phased IT recovery and morning-only reception remain displayed. No new onset or drinking water interruption claimed.",
+      "dec27_working03_review": "Current named primary page reopened; existing documented effects retained without new onset or new additive count.",
+      "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+      "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+    },
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "onset": null,
+      "evidence_date": "2026-12-27",
+      "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+      "finding": "Portuguese maritime authority live page updated December 27 at 08:32 local: summary gives 45 open, one restricted and one closed, but detail lists Douro and Esposende closed and Figueira da Foz restricted for vessels under 11 metres. Do not rely on aggregate closure count; verify each entrance with port authorities. No national shutdown or new onset established.",
+      "url": "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx",
+      "dec20_review": "Official status page opened; prior uncorroborated closure lead resolved as dated status, not dated onset.",
+      "dec21_review": "Portuguese Navy summary updated December 21 at 09:30 Lisbon time (04:30 Eastern), before the original research cutoff: 36 open, two restricted and nine closed harbor entrances. Leixões, Lisbon and Sines are listed open to navigation. These are the authority’s published aggregate figures; individual restrictions must be checked with local operators. No new onset or nationwide port shutdown is established.",
+      "dec21_closure_review": "R2 correction: source summary timestamp 09:30 Lisbon; earlier 08:18 figures superseded.",
+      "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+      "prior_dec22_finding": "Portuguese Navy 19:45 Lisbon December 21 summary: 40 open, one restricted, six closed entrances. No new occurrence date; local restrictions remain.",
+      "dec22_closure_review": "Official summary reopened; no new dated occurrence.",
+      "dec23_review": "Official current status reopened; improvement from prior 40 open, three restricted and four closed. No new onset.",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+      "dec24_review": "Retain separate nonadditive impact; Portuguese National Maritime Authority live status, updated 01:11 Lisbon local time December 24 (20:11 Eastern December 23), reports 40 open, three restricted and four closed entrances. Local access restrictions persist; Lisbon, Leixões and Sines listed open. No new onset or quantified throughput loss.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event.",
+      "dec25_initial_review": "AMN latest displayed update 24 December 11:34 Lisbon: 40 open, 2 restricted, 5 closed. Local access restrictions, not a national port shutdown. No new onset or throughput loss inferred.",
+      "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. 24 December 11:34 Lisbon update still 40 open, 2 restricted, 5 closed.",
+      "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+      "dec26_initial_review": "AMN status updated December 25 17:34 Lisbon: 45 open, one restricted and one closed. Improved access compared with December 24; local limitations remain, no national port shutdown or new onset.",
+      "dec27_initial_review": "Maritime authority status updated Dec 26 09:27 Lisbon: 46 open, zero restricted, one closed. Improvement; local access limitation remains. No new onset or national shutdown.",
+      "dec27_second_review": "AMN indexed current status rechecked: December 26 update still reports 46 open, one closed. No independent newer status or onset established.",
+      "dec27_working03_review": "AMN summary dated December 26 09:27 Lisbon reports 46 open, zero restricted and one closed; the same page separately lists both Douro and Esposende as closed. Exact aggregate closure count is internally inconsistent and not relied upon. Local maritime restrictions remain documented; verify vessel-specific access. No nationwide shutdown or new onset established.",
+      "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+      "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+    },
+    {
+      "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+      "onset": null,
+      "evidence_date": "2026-12-22",
+      "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+      "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+      "finding": "Axpo Dec 22 notice reopened: notification and monitoring after data theft; no current unauthorized activity indicated; energy delivery unaffected. No new onset.",
+      "url": "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html",
+      "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+      "dec24_review": "Retain separate nonadditive impact; Axpo Poland dated December 22 update confirms theft of Polish counterparty/representative data and some local employee identifiers, notification and security monitoring; energy delivery and grids unaffected. No current indication of unauthorized activity per operator.",
+      "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event. No indication of continued unauthorized activity; ongoing data exposure, notifications and monitoring, not live energy disruption.",
+      "dec25_initial_review": "Axpo Poland dated 22 December disclosure reopened; data theft, notifications and monitoring, energy supply unaffected. Not evidence of ongoing unauthorized access.",
+      "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. December 22 release, energy supply unaffected, ongoing data-exposure response; no new outage.",
+      "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+      "dec26_initial_review": "Axpo dated December 22 release reopened; data theft notification and monitoring, no indication of ongoing unauthorized activity; power and gas supply unaffected. Retain data exposure and mitigation, not ongoing system intrusion.",
+      "dec27_initial_review": "Axpo Dec 22 notice reopened: notification and monitoring after data theft; no current unauthorized activity indicated; energy delivery unaffected. No new onset.",
+      "dec27_working03_review": "Current named primary page reopened; existing documented effects retained without new onset or new additive count.",
+      "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+      "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+    }
+  ],
+  "source_review_scope": "December 27 bounded review, prior validated cumulative baseline and named public sources; no full coverage or all-record reopening.",
+  "source_reviewed": [
+    {
+      "scope": "Poland",
+      "assessment": "Reuters attributed Polish military and minister statements corroborate dated December 26 incursion and crash; no injuries or damage reported. Intent and business interruption not established. One dated S1 D2 incident, no duplicate for warnings.",
+      "sources": [
+        "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/"
+      ]
+    },
+    {
+      "scope": "Ukraine",
+      "assessment": "Named operator reporting confirms rail infrastructure damage and domestic/international delays on December 26, with services continuing. Linked to existing strike episode as nonadditive. Electricity restoration was partial, not a new occurrence or proof of stable supply.",
+      "sources": [
+        "https://www.ukrinform.net/rubric-ato/4199115-russia-resumes-attacks-on-ukrzaliznytsia-infrastructure-after-christmas-truce-ceo.html",
+        "https://www.pravda.com.ua/eng/news/2026/12/26/8069537/",
+        "https://en.interfax.com.ua/news/general/1258206-amp.html",
+        "https://www.ukrinform.net/rubric-ato/4199058-power-restored-to-265000-homes-in-kyiv-following-russian-attack.html"
+      ]
+    },
+    {
+      "scope": "Finland",
+      "assessment": "December 25 official assessment concerns December 23 confirmed event, with no established intentional targeting or immediate military threat. December 25 suspected violation remains separate and nonadditive pending investigation.",
+      "sources": [
+        "https://valtioneuvosto.fi/en/-/president-and-ministerial-committee-on-foreign-and-security-policy-discuss-the-territorial-violation-on-23-december-2026?languageId=en_US",
+        "https://www.epressi.com/tiedotteet/turvallisuus/the-border-guard-has-launched-an-investigation-into-a-suspected-territorial-violation-in-the-gulf-of-finland.html?c=Laki"
+      ]
+    },
+    {
+      "scope": "UK rail",
+      "assessment": "National Rail 07:02 local update gives specific timetable withdrawals, engineering works, crew constraints and strike-related reduced service. Preserve as documented scheduled restrictions and planning advice; realized incident onset independent of those planned changes not confirmed. LNER plans full timetable. No additional additive incident.",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/northern-england-disruption-27-dec-20261223/",
+        "https://www.crosscountrytrains.co.uk/travel-information/disruption/latest-travel-information"
+      ]
+    },
+    {
+      "scope": "Portugal aviation",
+      "assessment": "Government minimum-service order 81 confirms announced easyJet strike December 30 through January 3. Order 83 also lists Ryanair/Groundlink December 27-28 strike. Neither proves realized service loss; exact advance cancellation count and timing excluded. Verify individual bookings.",
+      "sources": [
+        "https://www.dgert.gov.pt/despacho-sm-n-o-81-21-12-snpvac_easyjet-greve-30-e-31-de-dezembro-de-2026-e-1-2-e-3-de-janeiro-de-2027",
+        "https://www.dgert.gov.pt/servicos-minimos-despachos-ministeriais"
+      ]
+    },
+    {
+      "scope": "Portugal maritime",
+      "assessment": "Portuguese maritime authority live page updated December 27 at 08:32 local: summary gives 45 open, one restricted and one closed, but detail lists Douro and Esposende closed and Figueira da Foz restricted for vessels under 11 metres. Do not rely on aggregate closure count; verify each entrance with port authorities. No national shutdown or new onset established.",
+      "sources": [
+        "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx"
+      ]
+    },
+    {
+      "scope": "Continuing impacts",
+      "assessment": "EBRD engineering and restoration funding, RESE phased IT recovery, Axpo post-breach notification and monitoring with energy supply unaffected, and Portuguese maritime access restrictions retained as separate continuing effects. No new onset or nationwide outage inferred.",
+      "sources": [
+        "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+        "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+        "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx",
+        "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "scope": "Europe, all countries and 18 sectors",
+      "what_was_not_assessed": "Comprehensive country-sector surveillance and historical source reopening, particularly health, telecom, manufacturing, agriculture, chemical, financial services and local utilities outside named records.",
+      "reason": "Bounded limited-collection review; no inference of zero incidents or regional rates."
+    },
+    {
+      "scope": "Russia, Belarus and NATO border regions",
+      "what_was_not_assessed": "Current comprehensive armor and troop formations, garrisons, depots, logistics, personnel, air/missile/naval changes and readiness near Finland, Norway, Baltic states, Poland/Kaliningrad and Black Sea approaches.",
+      "reason": "Reviewed evidence does not establish a new combat-ready formation; incomplete collection is not proof of no movement."
+    },
+    {
+      "scope": "Finland",
+      "what_was_not_assessed": "Final investigation of separate December 25 suspected airspace violation.",
+      "reason": "Official investigation pending; nonadditive disclosure only."
+    },
+    {
+      "scope": "United Kingdom and Portugal",
+      "what_was_not_assessed": "Realized rail cancellations and airline/airport service loss, precise easyJet advance cancellation count and date; exact Portuguese maritime closure aggregate.",
+      "reason": "Forward-looking notices and inconsistent totals do not establish qualifying distinct onset; specific restrictions and management actions disclosed."
+    },
+    {
+      "scope": "Ukraine",
+      "what_was_not_assessed": "Independent confirmation of separate railway strike occurrence, precise residual electricity/water service status and financial losses.",
+      "reason": "Operator reports substantiate linked effects, not an independent count or full restoration."
+    }
+  ],
+  "corrections": [
+    {
+      "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+      "assessment": "Replace December 26 maritime status with December 27 port-specific evidence; conflicting aggregate withheld."
+    }
+  ],
+  "reconciliation": {
+    "prior": {
+      "Strategic": 120,
+      "Incident": 231,
+      "Readiness": 28
+    },
+    "current": {
+      "Strategic": 117,
+      "Incident": 230,
+      "Readiness": 27
+    },
+    "aged_off": [
+      "BGR-CONTSHIP-JET-20261028",
+      "ROU-BGR-TUR-MIN-20261028",
+      "DEU-LTU-EW-20261028",
+      "UKR-KHARKIV-DRONE-20261028",
+      "GBR-DEF-BUDGET-20261028",
+      "GBR-UKR-SUPPORT-20261028"
+    ],
+    "new_ids": [
+      "POL-AIRSPACE-DRONE-20261226",
+      "UKR-RAIL-20261226-FOLLOWUP"
+    ],
+    "historical_identities": 638,
+    "continuing_impacts": 4
+  },
+  "map_instruction": "Actual geographic basemap with borders; map only supported dated incident locations/classifications. Do not infer exact locations for grouped events. Map QA pending.",
+  "executive_brief": "Two separate operational exposures deserve attention. Polish authorities reported a drone incursion and crash on December 26, with no reported injury or damage. The cause and intent remain unresolved, so the event supports a review of local response procedures rather than an assumption of imminent wider conflict. In Ukraine, the railway operator reported infrastructure damage and delays while services continued. Partial power restoration in Kyiv does not establish stable utility supply, and businesses should validate electricity, water and employee access at each site before withdrawing contingency arrangements. Holiday transport also requires active planning. British rail operators have announced reduced timetables, while Portuguese authorities have set minimum services for planned industrial action. These notices justify checking bookings, contractual commitments and alternate transport rather than estimating unsupported financial losses. Finance teams should distinguish incremental travel costs and production downtime from longer-term security exposure, and update cash and operating forecasts only when supplier or site-specific evidence establishes a change. The collection is limited; it does not measure the full frequency of European incidents.",
+  "country_assessments": {
+    "Poland": "Moderate for directly exposed operations; direction not established. Check local alert procedures; no verified commercial interruption.",
+    "Ukraine": "Elevated for exposed sites; continuing constraints with partial restoration. Verify site utility and transport status before changing continuity assumptions.",
+    "Finland": "Insufficient evidence for changed commercial risk; separate suspected violation under investigation.",
+    "United Kingdom": "Moderate travel exposure; direction deteriorating on announced reduced schedules, not generalized infrastructure failure.",
+    "Portugal": "Moderate travel and maritime exposure; direction not established; check each booking and port entrance."
+  },
+  "upcoming": [
+    "December 27: British reduced rail timetables and Portuguese ground-staff strike notice; check actual operator service.",
+    "December 30 through January 3: planned easyJet strike in Portugal, subject to minimum service order.",
+    "Next 30–90 days: assess site dependencies, contingency costs, supplier liquidity and repair schedules; monitor verified changes."
+  ],
+  "posture_assessment": "No newly verified material change in deployable Russian combat formations established in the reviewed sources. Polish crash and Finnish investigations support airspace awareness, not an inference of deliberate attack on NATO or imminent war. Comprehensive armor, formation, garrison, logistics and air/naval coverage remains incomplete.",
+  "editorial_materiality": "One distinct December 26 Polish incident accepted; railway follow-up linked without duplicate counting. All uncertain claims bounded or excluded; mandatory document checks remain pending.",
+  "post_cutoff_verification": {
+    "status": "not yet performed"
+  },
+  "dec27_r2_editorial_recovery": {
+    "revision": "r2-editorial-recovery",
+    "recorded_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+    "original_cutoff": "2026-12-27T04:39:27.418011-05:00",
+    "deadline_missed": true,
+    "changes": [
+      {
+        "id": "UKR-KYIV-COMMERCIAL-20261203",
+        "prior_public_fields": {
+          "release_limitations": "Previously staged candidate; separate commercial asset and dated direct impact from power and transit status records. Restoration and financial loss unverified; attribution is reported."
+        },
+        "corrected_public_fields": {
+          "release_limitations": "Separate commercial asset and dated direct impact from power and transit status records. Restoration and financial loss unverified; attribution is reported."
+        },
+        "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+        "count_contribution_unchanged": 1
+      },
+      {
+        "id": "HUN-UKR-RAIL-SUSP-20261117",
+        "prior_public_fields": {
+          "release_finding": "Hungarian rail operator confirms Nov 17 service restrictions, with later update Nov 25.",
+          "release_limitations": "Not all cross-border travel ceased; service-specific restrictions and exceptions; duplicate linkage to Ukraine incident."
+        },
+        "corrected_public_fields": {
+          "release_finding": "MÁV confirmed its passenger service restriction beyond Chop on November 17; notice updated December 14.",
+          "release_limitations": "Some through sleepers and Ukrainian transfers continued. Freight suspension is not established by this notice. Distinct realized passenger-service restriction; linked to the Ukraine episode, not a second attack."
+        },
+        "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+        "count_contribution_unchanged": 1
+      },
+      {
+        "id": "POL-ALERT-EXTENSION-20261126",
+        "prior_public_fields": {
+          "release_limitations": "Heading/body discrepancy on end date requires legal text.",
+          "release_sources": [
+            "https://www.gov.pl/web/rcb/przedluzenie-obowiazywania-stopni-alarmowych-do-27-lutego-2027-r"
+          ]
+        },
+        "corrected_public_fields": {
+          "release_limitations": "RCB order summaries and Interior Ministry and Opole notices specify February 28, 2027; RCB headline says February 27. Confirm legal text for compliance.",
+          "release_sources": [
+            "https://www.gov.pl/web/rcb/przedluzenie-obowiazywania-stopni-alarmowych-do-27-lutego-2027-r",
+            "https://www.gov.pl/web/uw-opolski/przedluzenie-obowiazywania-stopni-alarmowych-bravo-bravo-crp-oraz-charlie",
+            "https://www.gov.pl/web/mswia/stopnie-alarmowe-bravo-i-bravo-crp-na-terenie-calego-kraju-wciaz-obowiazuja2"
+          ]
+        },
+        "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+        "count_contribution_unchanged": 1
+      },
+      {
+        "id": "UKR-ODESA-FOOD-20261109",
+        "prior_public_fields": {
+          "severity_rationale": "Reclassify as Incident, Food & agriculture, H2, S3. Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident."
+        },
+        "corrected_public_fields": {
+          "severity_rationale": "Dated localized warehouse fire and reported civilian harm; no independently established attribution or broader loss. Distinct from November 11 market incident."
+        },
+        "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+        "count_contribution_unchanged": 1
+      },
+      {
+        "id": "RUS-KIRISHI-STRIKE-20261109",
+        "prior_public_fields": {
+          "severity_rationale": "Reclassify as Incident, Energy, electricity & fuel, H2, NR. Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm."
+        },
+        "corrected_public_fields": {
+          "severity_rationale": "Named authority reported refinery fire and containment; throughput and wider impact unestablished. Do not count civilian harm elsewhere as refinery harm."
+        },
+        "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+        "count_contribution_unchanged": 1
+      },
+      {
+        "id": "UKR-DNIPRO-POWER-20261108",
+        "prior_public_fields": {
+          "severity_rationale": "Reclassify as Incident, Energy, electricity & fuel, H2, S4. Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+        },
+        "corrected_public_fields": {
+          "severity_rationale": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+        },
+        "reviewed_at_eastern": "2026-12-27T11:31:16.132582-05:00",
+        "count_contribution_unchanged": 1
+      }
+    ],
+    "rail_disposition": "Keep existing dated operational incident and NR rating: official operator notice establishes actual passenger-service restriction separate from underlying strike; no second attack claimed. Freight not asserted.",
+    "poland_disposition": "End date supported by government order summaries, Interior Ministry and Opole; headline discrepancy disclosed. No new occurrence or change to counts."
+  },
+  "dec27_r3_copy_recovery": {
+    "revision": "r3-final-copy-recovery",
+    "reviewed_at": "2026-12-27T18:51:13.829277+00:00",
+    "preceding_snapshot_sha256": "1fe5f9c876611cb373388e197cfed9f99c9bd6f5302dc74086b93ac9ec365d68",
+    "id": "UKR-DNIPRO-POWER-20261108",
+    "reason": "Exact duplicated Impact and Limits wording noticed on page 49 of the corrected Word-derived PDF. Separate observed impact from evidentiary limits and duplicate-count rule. No factual, date, classification, source, threshold or count change.",
+    "old_fields": {
+      "severity_rationale": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive.",
+      "release_limitations": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+    },
+    "new_fields": {
+      "severity_rationale": "The operator documented widespread electricity interruptions across the region. The S4 rating reflects the historical service impact, not present operating conditions.",
+      "release_limitations": "Attribution and restoration have not been established. Distinguish this occurrence from the separate November 10 Kryvyi Rih event; the broader November 9 claim remains nonadditive."
+    }
+  }
+}

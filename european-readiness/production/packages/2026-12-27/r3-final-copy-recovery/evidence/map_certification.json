@@ -1,0 +1,76 @@
+{
+  "edition_date": "2026-12-27",
+  "snapshot_sha256": "de95063715c67e18c34a2ff20024104296b482e840564eb420bd788cd1f8c547",
+  "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+  "artifact_sha256": {
+    "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+    "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+    "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+    "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+    "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+    "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+    "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+  },
+  "reviewed_at": "2026-12-27T18:52:58.819268+00:00",
+  "observations": {
+    "map_image_sha256": "5eea9aafbd99e6344bc1a67ad1308dcb397606fbfe5b3c98efc58d0e89901efd",
+    "page": 4,
+    "visual": "Reviewed page 4 at readable size: borders, labels, scale, legend, Natural Earth attribution, occupied Crimea hatching and nine approximate country reference markers. Clearly not precise installations or marine positions; labels and dates match referenced records. Same embedded map across derivatives.",
+    "records": [
+      {
+        "id": "GBR-SANDWELL-DUDLEY-RAIL-20261219",
+        "date": "2026-12-19",
+        "location": "United Kingdom - Birmingham New Street / Wolverhampton",
+        "eligible": true
+      },
+      {
+        "id": "FRA-TRESOR-CYBER-20261210",
+        "date": "2026-12-10",
+        "location": "France - national Treasury",
+        "eligible": true
+      },
+      {
+        "id": "IRL-ROSSLARE-PEMBROKE-WEATHER-20261219",
+        "date": "2026-12-19",
+        "location": "Ireland / United Kingdom - Rosslare–Pembroke ferry route",
+        "eligible": true
+      },
+      {
+        "id": "DEU-BERLIN-SBAHN-FIRE-20261218",
+        "date": "2026-12-18",
+        "location": "Germany - Berlin S-Bahn",
+        "eligible": true
+      },
+      {
+        "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+        "date": "2026-12-19",
+        "location": "Spain - Toledo, Madrid–Andalusia rail corridor",
+        "eligible": true
+      },
+      {
+        "id": "UKR-ODESA-KYIVSKYI-POWER-20261218",
+        "date": "2026-12-18",
+        "location": "Ukraine - Odesa",
+        "eligible": true
+      },
+      {
+        "id": "ROU-GMA-SULTAN-20261218",
+        "date": "2026-12-18",
+        "location": "Romania / western Black Sea - GMA Sultan",
+        "eligible": true
+      },
+      {
+        "id": "POL-ORLEN-CYBER-20261217",
+        "date": "2026-12-17",
+        "location": "Poland / Czechia / Lithuania - ORLEN group",
+        "eligible": true
+      },
+      {
+        "id": "BGR-SOFIA-AIRPORT-DEICING-20261219",
+        "date": "2026-12-19",
+        "location": "Bulgaria - Sofia",
+        "eligible": true
+      }
+    ]
+  }
+}

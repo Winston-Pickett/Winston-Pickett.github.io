@@ -1,0 +1,377 @@
+{
+  "edition_date": "2026-12-27",
+  "snapshot_sha256": "de95063715c67e18c34a2ff20024104296b482e840564eb420bd788cd1f8c547",
+  "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+  "artifact_sha256": {
+    "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+    "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+    "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+    "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+    "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+    "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+    "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+  },
+  "reviewed_at": "2026-12-27T18:52:58.819268+00:00",
+  "observations": {
+    "counts": {
+      "Incident": 230,
+      "Readiness": 27,
+      "Strategic": 117
+    },
+    "historical_identities": 638,
+    "prior_ids_preserved": 636,
+    "dated_unique_ids": 374,
+    "out_of_window": 0,
+    "continuing_impacts": [
+      {
+        "id": "CHORNOBYL-NSC-20250214",
+        "onset": "2025-02-14",
+        "evidence_date": "2026-11-09",
+        "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+        "finding": "EBRD project page reopened: engineering stage and 2030 full functionality target remain documented; continuing repair-program funding and safety exposure, no new radiation event.",
+        "url": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+        "dec20_review": "Primary source reopened; retain as dated last documented effect, not a confirmed December 20 outage. No new restoration evidence established in initial search.",
+        "dec21_review": "EBRD source reopened: repair engineering and funding program remains documented, restoration target 2030. No new radiation or outage claim; retain ongoing long-horizon safety/financial remediation.",
+        "dec21_closure_review": "EBRD current project page rechecked; engineering repair contract and 2030 target remain documented. No new radiation event or current safety failure inferred.",
+        "dec22_review": "EBRD project page reopened; contracted engineering and 2030 restoration target remain documented. No current radiological incident asserted.",
+        "dec22_closure_review": "EBRD project page reopened; contracted engineering stage and 2030 target remain documented. No new radiological event inferred.",
+        "dec23_review": "EBRD current project page reopened; contracted engineering and restoration target 2030 remain documented. No new radiological incident inferred.",
+        "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+        "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+        "dec24_review": "Retain separate nonadditive impact; EBRD current project page rechecked. Engineering restoration contract dates to September 16 and pledging conference to November 9, 2026; full-functionality target 2030. Ongoing repair-program exposure, not a current radiation incident or new onset.",
+        "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event.",
+        "dec25_initial_review": "EBRD project source reopened; contracted repair engineering and 2030 full-functionality target remain documented. No current radiation incident asserted.",
+        "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. EBRD describes 2030 restoration target; no new radiation incident claimed.",
+        "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+        "dec26_initial_review": "EBRD project page reopened: contracted engineering and 2030 full-functionality target remain documented; repair funding exposure continues. No new radiation event asserted.",
+        "dec27_initial_review": "EBRD project page reopened: engineering stage and 2030 full functionality target remain documented; continuing repair-program funding and safety exposure, no new radiation event.",
+        "dec27_working03_review": "Current named primary page reopened; existing documented effects retained without new onset or new additive count.",
+        "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+        "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+      },
+      {
+        "id": "FRA-RESE-CYBER-DISCLOSURE-20261203",
+        "onset": null,
+        "evidence_date": "2026-12-27",
+        "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+        "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+        "finding": "Operator live advisory reopened: phased IT recovery and morning-only reception remain displayed. No new onset or drinking water interruption claimed.",
+        "url": "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+        "dec20_review": "Primary operator notice accessed; documented ongoing recovery and office closure, no interruption of water services.",
+        "dec21_review": "Operator page accessed December 21 displays current office closure advisory and recovery-related IT disruption; core water and wastewater functions reported maintained. No new onset; December 3 is detection date. Validate payment instructions and account-service alternatives.",
+        "dec21_closure_review": "Reopened current source; preserve distinct nonadditive population.",
+        "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+        "dec22_closure_review": "Operator current notice confirms phased IT recovery and morning-only reception, not water-service interruption.",
+        "dec23_review": "Current primary operator advisory reopened.",
+        "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+        "dec24_review": "Retain separate nonadditive impact; Official water authority live advisory confirms exposure of data of 191,000 subscribers, continuing constrained IT and customer services, and ongoing core drinking-water and wastewater functions. December 3 detection date does not establish intrusion onset.",
+        "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event.",
+        "dec25_initial_review": "Live operator advisory accessed; phased IT recovery and morning reception continue; 191,000 subscribers affected by data exposure. No new onset or water outage asserted.",
+        "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. Live advisory still describes phased IT recovery, morning agency reception; water production and treatment unaffected.",
+        "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+        "dec26_initial_review": "Live RESE advisory accessed December 26: phased IT recovery, morning reception and 191,000 subscribers exposed; core water production and treatment not affected. Detection is not onset.",
+        "dec27_initial_review": "Operator live advisory reopened: phased IT recovery and morning-only reception remain displayed. No new onset or drinking water interruption claimed.",
+        "dec27_working03_review": "Current named primary page reopened; existing documented effects retained without new onset or new additive count.",
+        "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+        "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+      },
+      {
+        "id": "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE",
+        "onset": null,
+        "evidence_date": "2026-12-27",
+        "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+        "finding": "Portuguese maritime authority live page updated December 27 at 08:32 local: summary gives 45 open, one restricted and one closed, but detail lists Douro and Esposende closed and Figueira da Foz restricted for vessels under 11 metres. Do not rely on aggregate closure count; verify each entrance with port authorities. No national shutdown or new onset established.",
+        "url": "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx",
+        "dec20_review": "Official status page opened; prior uncorroborated closure lead resolved as dated status, not dated onset.",
+        "dec21_review": "Portuguese Navy summary updated December 21 at 09:30 Lisbon time (04:30 Eastern), before the original research cutoff: 36 open, two restricted and nine closed harbor entrances. Leixões, Lisbon and Sines are listed open to navigation. These are the authority’s published aggregate figures; individual restrictions must be checked with local operators. No new onset or nationwide port shutdown is established.",
+        "dec21_closure_review": "R2 correction: source summary timestamp 09:30 Lisbon; earlier 08:18 figures superseded.",
+        "dec22_fourth_review": "Official live source reopened; same last documented operating effects. No newly established onset or new additive count.",
+        "prior_dec22_finding": "Portuguese Navy 19:45 Lisbon December 21 summary: 40 open, one restricted, six closed entrances. No new occurrence date; local restrictions remain.",
+        "dec22_closure_review": "Official summary reopened; no new dated occurrence.",
+        "dec23_review": "Official current status reopened; improvement from prior 40 open, three restricted and four closed. No new onset.",
+        "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+        "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+        "dec24_review": "Retain separate nonadditive impact; Portuguese National Maritime Authority live status, updated 01:11 Lisbon local time December 24 (20:11 Eastern December 23), reports 40 open, three restricted and four closed entrances. Local access restrictions persist; Lisbon, Leixões and Sines listed open. No new onset or quantified throughput loss.",
+        "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event.",
+        "dec25_initial_review": "AMN latest displayed update 24 December 11:34 Lisbon: 40 open, 2 restricted, 5 closed. Local access restrictions, not a national port shutdown. No new onset or throughput loss inferred.",
+        "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. 24 December 11:34 Lisbon update still 40 open, 2 restricted, 5 closed.",
+        "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+        "dec26_initial_review": "AMN status updated December 25 17:34 Lisbon: 45 open, one restricted and one closed. Improved access compared with December 24; local limitations remain, no national port shutdown or new onset.",
+        "dec27_initial_review": "Maritime authority status updated Dec 26 09:27 Lisbon: 46 open, zero restricted, one closed. Improvement; local access limitation remains. No new onset or national shutdown.",
+        "dec27_second_review": "AMN indexed current status rechecked: December 26 update still reports 46 open, one closed. No independent newer status or onset established.",
+        "dec27_working03_review": "AMN summary dated December 26 09:27 Lisbon reports 46 open, zero restricted and one closed; the same page separately lists both Douro and Esposende as closed. Exact aggregate closure count is internally inconsistent and not relied upon. Local maritime restrictions remain documented; verify vessel-specific access. No nationwide shutdown or new onset established.",
+        "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+        "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+      },
+      {
+        "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+        "onset": null,
+        "evidence_date": "2026-12-22",
+        "evidence_date_basis": "Latest dated source update or, for undated live RESE advisory, actual access date; not onset.",
+        "reviewed_at": "2026-12-27T04:39:27.418011-05:00",
+        "finding": "Axpo Dec 22 notice reopened: notification and monitoring after data theft; no current unauthorized activity indicated; energy delivery unaffected. No new onset.",
+        "url": "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html",
+        "dec23_closure_review": "Current primary or operator source reviewed; retain separately from dated counts.",
+        "dec24_review": "Retain separate nonadditive impact; Axpo Poland dated December 22 update confirms theft of Polish counterparty/representative data and some local employee identifiers, notification and security monitoring; energy delivery and grids unaffected. No current indication of unauthorized activity per operator.",
+        "dec24_working03_review": "Reopened primary source in this run; retained latest dated effect and original onset/unknown-onset classification. No new additive event. No indication of continued unauthorized activity; ongoing data exposure, notifications and monitoring, not live energy disruption.",
+        "dec25_initial_review": "Axpo Poland dated 22 December disclosure reopened; data theft, notifications and monitoring, energy supply unaffected. Not evidence of ongoing unauthorized access.",
+        "dec25_second_review": "Source reopened in this review; same latest documented effect retained; not an additive occurrence. December 22 release, energy supply unaffected, ongoing data-exposure response; no new outage.",
+        "dec25_closure_review": "Source reopened during December 25 bounded review; latest documented effect retained separately. No new onset inferred.",
+        "dec26_initial_review": "Axpo dated December 22 release reopened; data theft notification and monitoring, no indication of ongoing unauthorized activity; power and gas supply unaffected. Retain data exposure and mitigation, not ongoing system intrusion.",
+        "dec27_initial_review": "Axpo Dec 22 notice reopened: notification and monitoring after data theft; no current unauthorized activity indicated; energy delivery unaffected. No new onset.",
+        "dec27_working03_review": "Current named primary page reopened; existing documented effects retained without new onset or new additive count.",
+        "dec27_working04_review": "Named primary page reopened; no newly established onset or material change to the last documented effect. Portugal aggregate/detail inconsistency persists; exact aggregate not used.",
+        "dec27_closure_review": "Named primary or operator source reopened; retain separately, no new additive occurrence."
+      }
+    ],
+    "mechanism_matrix": {
+      "Cyberattack": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 16,
+        "H2": 6
+      },
+      "Electronic interference": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Equipment or mechanical failure": {
+        "D1": 21,
+        "D2": 1,
+        "H1": 0,
+        "H2": 0
+      },
+      "Espionage and hybrid activity": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Financial distress": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Human or contractor error": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Malicious operational technology interference": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 1
+      },
+      "Military or kinetic action": {
+        "D1": 0,
+        "D2": 2,
+        "H1": 20,
+        "H2": 52
+      },
+      "Physical sabotage": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 2
+      },
+      "Severe weather and natural hazards": {
+        "D1": 5,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Software or technical failure": {
+        "D1": 6,
+        "D2": 1,
+        "H1": 0,
+        "H2": 0
+      },
+      "Supply-chain interruption": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      },
+      "Terrorism and deliberate violence": {
+        "D1": 0,
+        "D2": 0,
+        "H1": 1,
+        "H2": 3
+      },
+      "Unresolved cause": {
+        "D1": 0,
+        "D2": 87,
+        "H1": 0,
+        "H2": 0
+      },
+      "Workforce or capacity constraints": {
+        "D1": 6,
+        "D2": 0,
+        "H1": 0,
+        "H2": 0
+      }
+    },
+    "severity_matrix": {
+      "Aviation & airspace": {
+        "NR": 8,
+        "S1": 3,
+        "S2": 4,
+        "S3": 3,
+        "S4": 0,
+        "S5": 0
+      },
+      "Banking & financial services": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 4,
+        "S4": 0,
+        "S5": 0
+      },
+      "Chemical & hazardous materials": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 1
+      },
+      "Commercial facilities & retail": {
+        "NR": 10,
+        "S1": 0,
+        "S2": 0,
+        "S3": 3,
+        "S4": 0,
+        "S5": 2
+      },
+      "Defence & military": {
+        "NR": 1,
+        "S1": 1,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Emergency services & civil protection": {
+        "NR": 2,
+        "S1": 0,
+        "S2": 0,
+        "S3": 2,
+        "S4": 0,
+        "S5": 0
+      },
+      "Energy, electricity & fuel": {
+        "NR": 14,
+        "S1": 0,
+        "S2": 4,
+        "S3": 9,
+        "S4": 17,
+        "S5": 1
+      },
+      "Food & agriculture": {
+        "NR": 4,
+        "S1": 0,
+        "S2": 4,
+        "S3": 2,
+        "S4": 0,
+        "S5": 0
+      },
+      "Government & public services": {
+        "NR": 2,
+        "S1": 0,
+        "S2": 3,
+        "S3": 4,
+        "S4": 1,
+        "S5": 0
+      },
+      "Healthcare & public health": {
+        "NR": 0,
+        "S1": 1,
+        "S2": 1,
+        "S3": 2,
+        "S4": 0,
+        "S5": 0
+      },
+      "Information technology & data": {
+        "NR": 1,
+        "S1": 0,
+        "S2": 1,
+        "S3": 2,
+        "S4": 0,
+        "S5": 0
+      },
+      "Manufacturing & industrial": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 1,
+        "S3": 3,
+        "S4": 0,
+        "S5": 0
+      },
+      "Maritime, shipping & ports": {
+        "NR": 5,
+        "S1": 0,
+        "S2": 5,
+        "S3": 7,
+        "S4": 0,
+        "S5": 0
+      },
+      "Multi-sector / undetermined": {
+        "NR": 5,
+        "S1": 0,
+        "S2": 2,
+        "S3": 8,
+        "S4": 2,
+        "S5": 0
+      },
+      "Nuclear facilities & safety": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 1,
+        "S5": 0
+      },
+      "Rail, road & logistics": {
+        "NR": 13,
+        "S1": 0,
+        "S2": 24,
+        "S3": 33,
+        "S4": 0,
+        "S5": 2
+      },
+      "Telecommunications": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 1,
+        "S4": 0,
+        "S5": 0
+      },
+      "Water & wastewater": {
+        "NR": 0,
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0
+      }
+    },
+    "all_374_exact_master_findings_and_source_links_match": true,
+    "public_pdf_dated_scope_passed": true,
+    "R3_record_only_changes": [
+      [
+        "UKR-DNIPRO-POWER-20261108",
+        [
+          "severity_rationale",
+          "release_limitations"
+        ]
+      ]
+    ]
+  }
+}

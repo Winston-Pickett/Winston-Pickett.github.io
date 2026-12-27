@@ -1,0 +1,15 @@
+{
+  "revision": "r3-final-copy-recovery",
+  "reviewed_at": "2026-12-27T18:51:13.829277+00:00",
+  "preceding_snapshot_sha256": "1fe5f9c876611cb373388e197cfed9f99c9bd6f5302dc74086b93ac9ec365d68",
+  "id": "UKR-DNIPRO-POWER-20261108",
+  "reason": "Exact duplicated Impact and Limits wording noticed on page 49 of the corrected Word-derived PDF. Separate observed impact from evidentiary limits and duplicate-count rule. No factual, date, classification, source, threshold or count change.",
+  "old_fields": {
+    "severity_rationale": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive.",
+    "release_limitations": "Operator reported widespread regional electricity interruption; attribution and restoration unestablished. Distinct from November 10 Kryvyi Rih; broader November 9 claim remains nonadditive."
+  },
+  "new_fields": {
+    "severity_rationale": "The operator documented widespread electricity interruptions across the region. The S4 rating reflects the historical service impact, not present operating conditions.",
+    "release_limitations": "Attribution and restoration have not been established. Distinguish this occurrence from the separate November 10 Kryvyi Rih event; the broader November 9 claim remains nonadditive."
+  }
+}

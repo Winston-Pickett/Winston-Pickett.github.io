@@ -1,0 +1,30 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "Europe, all countries and 18 sectors",
+      "what_was_not_assessed": "Comprehensive country-sector surveillance and historical source reopening, particularly health, telecom, manufacturing, agriculture, chemical, financial services and local utilities outside named records.",
+      "reason": "Bounded limited-collection review; no inference of zero incidents or regional rates."
+    },
+    {
+      "scope": "Russia, Belarus and NATO border regions",
+      "what_was_not_assessed": "Current comprehensive armor and troop formations, garrisons, depots, logistics, personnel, air/missile/naval changes and readiness near Finland, Norway, Baltic states, Poland/Kaliningrad and Black Sea approaches.",
+      "reason": "Reviewed evidence does not establish a new combat-ready formation; incomplete collection is not proof of no movement."
+    },
+    {
+      "scope": "Finland",
+      "what_was_not_assessed": "Final investigation of separate December 25 suspected airspace violation.",
+      "reason": "Official investigation pending; nonadditive disclosure only."
+    },
+    {
+      "scope": "United Kingdom and Portugal",
+      "what_was_not_assessed": "Realized rail cancellations and airline/airport service loss, precise easyJet advance cancellation count and date; exact Portuguese maritime closure aggregate.",
+      "reason": "Forward-looking notices and inconsistent totals do not establish qualifying distinct onset; specific restrictions and management actions disclosed."
+    },
+    {
+      "scope": "Ukraine",
+      "what_was_not_assessed": "Independent confirmation of separate railway strike occurrence, precise residual electricity/water service status and financial losses.",
+      "reason": "Operator reports substantiate linked effects, not an independent count or full restoration."
+    }
+  ]
+}

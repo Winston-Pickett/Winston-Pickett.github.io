@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-27",
+  "snapshot_sha256": "de95063715c67e18c34a2ff20024104296b482e840564eb420bd788cd1f8c547",
+  "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+  "artifacts": {
+    "master_docx": {
+      "path": "FULL_R3.docx",
+      "sha256": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+      "bytes": 4002268
+    },
+    "pdf": {
+      "path": "FULL_R3.pdf",
+      "sha256": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+      "bytes": 2256610
+    },
+    "abbreviated_docx": {
+      "path": "ABBR_R3.docx",
+      "sha256": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+      "bytes": 3929949
+    },
+    "abbreviated_pdf": {
+      "path": "ABBR_R3.pdf",
+      "sha256": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+      "bytes": 1008368
+    },
+    "linkedin_docx": {
+      "path": "LINKEDIN_R3.docx",
+      "sha256": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+      "bytes": 5159240
+    },
+    "linkedin_pdf": {
+      "path": "LINKEDIN_R3.pdf",
+      "sha256": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+      "bytes": 1707297
+    },
+    "blurb": {
+      "path": "BLURB_R3.txt",
+      "sha256": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45",
+      "bytes": 1135
+    }
+  },
+  "checks": {
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "All 374 dated records, findings and source links match the accepted register; both matrices and date scope reconciled. 638 identities preserved, four separate continuing impacts.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "270fadab4c95a90d3910760e10880cc23e287bc115d3700de798ae8a291101be",
+        "bytes": 20894
+      }
+    },
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "Current delta and correction dispositions reviewed against retained evidence and targeted original-source checks. Limited-collection disclosures preserved, no unsupported new claim or expanded cutoff.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "bdfee1f93d367e4afc76986d60ebe743d55e8b52589c10170adf8c00c9b55a92",
+        "bytes": 12796
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "V2 section order, continuous page numbering, exact cover, awareness disclaimer, separate Russian-posture section and nine indicator headings, coverage disclosures and registers present; copy correction did not alter design.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "644e4ec9acaadff6444eb628c95d5bbfee27cc50e6925c6433ed6c29a04f029b",
+        "bytes": 5447
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "Exact Word-exported PDFs contain every nonempty body paragraph and native table cell; no missing text or page sequence discrepancy.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "90e1dcc0cab7848b405a6ca420572e38af64a5f9414da102b83da4e5317d1ca3",
+        "bytes": 1358
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "All 113 pages have byte-bound visual evidence: exact raster matches to prior reviewed images and two newly inspected pages. Corrected duplicate register wording is legible.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "6381615b0f2a20963fb5d0a3397d609d69e28bf8da6efe0ffd217c663bb41faa",
+        "bytes": 13698
+      },
+      "pdf_page_count": 81,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "abbreviated_page_count": 16,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "All nine dated incident map references reconciled and page visually reviewed; approximate country markers and geographic caveats are explicit.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "b7b4ebb33aebba63ce908ee80ee2dee9499e75caec0caacd8b7acb95979cb68f",
+        "bytes": 2990
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "Every used Word external hyperlink appears in its PDF; Word anchor and PDF bookmark destinations valid. All 374 record source sets match accepted record links. Historical accessibility limits separately disclosed.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "2ffa7dfaa84f4e36823dd965add5515fce65f207ffcbe113fc192e770c59d5c3",
+        "bytes": 1846
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "Three Word ZIP CRC checks pass; exact exported PDFs parse without encryption or repair, all pages have selectable text; anonymous core metadata retained.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "9b417d9f5be505170e1cd751a6c18d0a1beb48c649815c15e3eaf977066c080b",
+        "bytes": 1440
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "Europe readiness independent editorial recovery, December 27",
+      "finding": "Abbreviated and LinkedIn text agree, with dated register replaced by truthful pending-publication notice; exact three canonical JPEGs, eight images, zero native tables and five hashtags. Final private delivery not yet certified.",
+      "completed_at": "2026-12-27T18:52:58.819268+00:00",
+      "artifact_sha256": {
+        "master_docx": "563c1e02067ad616aa645fa8aebb6d02da82308f3d358571994ccd1260432dff",
+        "pdf": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+        "abbreviated_docx": "241bcc371192ee9a0d1752f80e504c5e79fc4e09b4f8004a8e20b430b4940f21",
+        "abbreviated_pdf": "2055e0b8d5a4a10cb5fde9e42c90720dc59b5e92fe4d24893ff228c46fc18914",
+        "linkedin_docx": "2c76b0c7e2aab84fdca9dde27abebd9565da368fab94816cdfefe26c33179540",
+        "linkedin_pdf": "0c63e1a33c1514cf115a2006b8163f62bcdd1c4a365223e05bf1436902890e05",
+        "blurb": "f2a18a7a8e4bbe01b64972e8bb7732a3ffc8c7659a97ceaa7913f9deb795fd45"
+      },
+      "dataset_sha256": "38d779fc91b51318274a1b3d28e13348e385630e802343807210b8c0e5de57de",
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "91709e20da210302301902d3ec6d2d3ee09d42a750c137fa3749238a5b8fe212",
+        "bytes": 1716
+      }
+    }
+  }
+}
