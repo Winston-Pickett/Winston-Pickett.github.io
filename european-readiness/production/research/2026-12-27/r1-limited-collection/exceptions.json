@@ -1,0 +1,72 @@
+[
+  {
+    "id": "FIN-SUSPECTED",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Separate suspected violation remains unconfirmed; disclosure rather than additive count. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Final investigation pending.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  },
+  {
+    "id": "UK-RAIL",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Scheduled rail restrictions supported, distinct unplanned realized incident not established. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Actual service impacts not comprehensively verified.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  },
+  {
+    "id": "PRT-AVIATION",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Announced strike and minimum service established; precise cancellation count not relied upon. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Actual service loss and cancellation timing unverified.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  },
+  {
+    "id": "PRT-MARITIME",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Port-specific restrictions supported; conflicting national aggregate excluded. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Exact aggregate not used.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  },
+  {
+    "id": "UKR-RAIL",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Linked operator-reported effects retained; no separate independent onset established. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "No additional count or full restoration assertion.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  },
+  {
+    "id": "FORCE-POSTURE",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "No new combat-ready formation established in reviewed evidence; no general absence or threat-level claim. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Comprehensive posture collection incomplete.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  },
+  {
+    "id": "SECTOR-COVERAGE",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Supported dataset retained with explicit coverage gaps; no claims about unassessed countries or sectors. The remaining uncertainty is nonmaterial to the limited claim actually retained, not a finding that the real-world risk is immaterial.",
+    "reviewer": "Europe editorial worker",
+    "disclosure": "Comprehensive sector and historical revalidation incomplete.",
+    "next_action": "Reassess in next edition; material verified correction requires a new revision."
+  }
+]
