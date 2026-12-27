@@ -1,0 +1,8 @@
+{
+  "edition_date": "2026-12-27",
+  "frozen_at": "2026-12-27T18:00:31+00:00",
+  "research_cutoff": "2026-12-27T04:39:27.418011-05:00",
+  "snapshot_path": "european-readiness/production/research/2026-12-27/r1-limited-collection/snapshot.json",
+  "snapshot_sha256": "dcae69837336865ea412c9a8fa556fd08859b0ca1fd5fd28d685c84f5a793bd7",
+  "target_cutoff": "2026-12-27T07:15:00-05:00"
+}
