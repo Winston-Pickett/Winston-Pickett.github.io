@@ -195,6 +195,23 @@
       "private_delivery_by_deadline_supported": true,
       "all_three_independently_verified_by_deadline": null,
       "verification_limitation": "Fresh direct public access failed; successful live verifier receipt matches approved package. Exact-name private readback after deadline, both canonical file timestamps before deadline."
+    },
+    "2026-12-27": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-27/monitor-deadline-observation.json",
+      "primary_blocker": "Mandatory editorial/content/map/navigation/Word-PDF/derivative parity certification not complete; no frozen pointer or approved December 27 package located.",
+      "secondary_blocker": "Direct public endpoint and DNS checks unavailable; repository manifest and ready pointer December 26; known public verification jobs failed. Both exact-name private files verified as interim publication-pending only.",
+      "last_verified_public_edition": "2026-12-26",
+      "final_outcomes_verified": 0,
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      },
+      "interim_private_delivery_verified": {
+        "linkedin_word": true,
+        "linkedin_blurb": true
+      }
     }
   },
   "latest_public_release_evidence": {
@@ -251,6 +268,6 @@
     "not_yet_verified_public": 3,
     "original_deadline_summary_preserved": true
   },
-  "latest_required_three_outcomes_complete": true,
-  "latest_required_three_outcomes_edition": "2026-12-26"
+  "latest_required_three_outcomes_complete": false,
+  "latest_required_three_outcomes_edition": "2026-12-27"
 }
