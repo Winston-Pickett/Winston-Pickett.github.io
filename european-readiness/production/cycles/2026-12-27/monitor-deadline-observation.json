@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "publication": "Europe Readiness Daily",
+  "edition_date": "2026-12-27",
+  "observed_at_eastern": "2026-12-27T10:06:09.950277-05:00",
+  "deadline_eastern": "2026-12-27T10:00:00-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "primary_blocker": "Mandatory editorial/content/map/navigation/Word-PDF/derivative parity certification not complete; no frozen pointer or approved December 27 package located.",
+  "secondary_blocker": "Direct public endpoint and DNS checks unavailable; repository manifest and ready pointer December 26; known public verification jobs failed. Both exact-name private files verified as interim publication-pending only.",
+  "last_verified_public_edition": "2026-12-26",
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "interim_private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "candidate_path": "european-readiness/production/candidates/2026-12-27.json",
+  "snapshot_sha256": "dcae69837336865ea412c9a8fa556fd08859b0ca1fd5fd28d685c84f5a793bd7",
+  "collection_status": "limited-collection",
+  "visual_evidence_note": "Preserved monitor record covers 113/113 pages of the unchanged working documents; latest editorial report records 83/113. Reconciliation and exact final render parity remain open. No final visual gate certification claimed.",
+  "recovery_instruction": "Reconcile visual evidence with editorial owner, resolve editorial and parity controls, submit approved package, then deploy and verify exact current bytes; finalize existing private files after verification.",
+  "full_unattended_production_operational": false
+}
