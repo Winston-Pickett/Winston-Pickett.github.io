@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-27",
+  "phase": "qa",
+  "recorded_at": "2026-12-27T18:32:11+00:00",
+  "publication_verified": false,
+  "status": "blocked",
+  "errors": [
+    "Approved package is for 2026-12-26; expected 2026-12-27"
+  ]
+}
