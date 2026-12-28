@@ -1067,6 +1067,78 @@
       ],
       "resultingRecordCount": 224,
       "note": "Added exact findings published December 15-18, 2026. Records preserve respondent populations or explicitly state when public sources omit coverage, field periods, weighting, current-versus-forward-looking status, forecast horizons and reported qualifiers such as about and almost; secondary coverage, undated reports, advice, gated unsupported metrics and vendor marketing were excluded."
+    },
+    {
+      "date": "2026-12-28",
+      "action": "weekly-research-update",
+      "recordsAdded": 15,
+      "recordsUpdated": 0,
+      "recordsArchived": 0,
+      "recordIdsAdded": [
+        "P-31",
+        "D-30",
+        "D-31",
+        "A-61",
+        "A-62",
+        "A-63",
+        "A-64",
+        "R-51",
+        "R-52",
+        "C-19",
+        "O-38",
+        "R-53",
+        "R-54",
+        "C-20",
+        "P-32"
+      ],
+      "categoriesAffected": [
+        "Planning & forecasting",
+        "Data & systems",
+        "AI in finance",
+        "Operating model",
+        "Risk & resilience",
+        "Cash & working capital"
+      ],
+      "sourcesUsed": [
+        "Grant Thornton US, Grant Thornton survey: CFO profit expectations reach new high as AI investment accelerates",
+        "Deloitte LLP, Deloitte CFO Signals™ Survey (Q426): North American CFOs Temper Optimism with Pragmatism"
+      ],
+      "candidatesRejected": [
+        {
+          "source": "Grant Thornton US Q4 2026 CFO Survey: 90% expecting net-profit growth",
+          "reason": "Duplicates P-30 from the same survey. Only distinct metrics from the newly public release were added."
+        },
+        {
+          "source": "Secondary Deloitte and Grant Thornton coverage",
+          "reason": "Excluded in favor of the original publisher releases. Deloitte's dated edition-specific release retains more precision than its rolling dashboard for selected metrics."
+        },
+        {
+          "source": "Grant Thornton Bharat India Finance Leaders Barometer",
+          "reason": "December coverage revisits the August study already represented in the Lab."
+        },
+        {
+          "source": "AFP 2026 Treasury Benchmarking Survey and GrowCFO Q4 2026 AI in Planning, Budgeting and Forecasting",
+          "reason": "Original publications predate the research window."
+        },
+        {
+          "source": "Gartner 2027 CFO Priority: Building the AI-Enabled Finance Function of the Future",
+          "reason": "Public page lists December 17 as its last update, outside the window."
+        },
+        {
+          "source": "IQ-EQ CFO Survey 2026, Chapter 1",
+          "reason": "Public page gives only the month; publication in the current window could not be established."
+        },
+        {
+          "source": "Global B2B Payments Automation and Embedded Finance Market Report 2026",
+          "reason": "Public release does not give a verifiable derivation or benchmark population for its working-capital opportunity estimate."
+        },
+        {
+          "source": "GoLimelight annual budgeting-process guide",
+          "reason": "Implementation guidance, not a new benchmark study."
+        }
+      ],
+      "resultingRecordCount": 239,
+      "note": "Added distinct findings from December 21 publisher releases. Deloitte was released after the prior research window; the newly public Grant Thornton release verifies metrics beyond P-30. Preserved thresholds, comparators, forecast horizons and respondent subgroups. No existing records changed."
     }
   ]
 }
