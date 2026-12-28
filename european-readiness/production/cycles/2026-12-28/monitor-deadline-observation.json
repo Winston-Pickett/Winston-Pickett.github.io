@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-28",
+  "deadline_eastern": "2026-12-28T10:00:00-05:00",
+  "observed_at_eastern": "2026-12-28T10:06:05-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "primary_blocker": "Exact final PDF and mandatory factual/content/navigation/map/derivative parity release certification not approved; no current approved package. Earlier editorial visual completion recorded, but latest independent rerender checkpoint documents 52 of 120 pages independently reviewed or carried forward and 68 full-master pages remaining; PDF byte hashes differ despite reported identical raster hashes.",
+  "secondary_blocker": "Frozen pointer not located; ready and repository manifest remain December 27. Current public search lists December 27; direct live endpoint retrieval and DNS failed. Both exact-name private derivatives verified as interim publication-pending only.",
+  "last_verified_public_edition": "2026-12-27",
+  "final_outcomes_verified": 0,
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "interim_private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "first_interim_private_verified_eastern": "2026-12-28T08:03:24.979064-05:00",
+  "public_verification_workflow": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52309496885",
+  "candidate_path": "european-readiness/production/candidates/2026-12-28.json",
+  "candidate_sha256": "efd086fd49619b8032132dd8f21fc40afa987beca72c6c4ba661519104f4db5e",
+  "latest_previous_release_receipt": "european-readiness/production/cycles/2026-12-27/52155774545-1-release.json",
+  "release_retry": "No same-date approved package available; no release retry authorized. Preserve active editorial recovery and exact candidate.",
+  "all_three_independently_verified_by_deadline": false
+}
