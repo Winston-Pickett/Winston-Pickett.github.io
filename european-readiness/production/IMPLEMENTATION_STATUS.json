@@ -212,6 +212,24 @@
         "linkedin_word": true,
         "linkedin_blurb": true
       }
+    },
+    "2026-12-28": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-28/monitor-deadline-observation.json",
+      "primary_blocker": "Exact final PDF and mandatory factual/content/navigation/map/derivative parity release certification not approved; no current approved package. Earlier editorial visual completion recorded, but latest independent rerender checkpoint documents 52 of 120 pages independently reviewed or carried forward and 68 full-master pages remaining; PDF byte hashes differ despite reported identical raster hashes.",
+      "secondary_blocker": "Frozen pointer not located; ready and repository manifest remain December 27. Current public search lists December 27; direct live endpoint retrieval and DNS failed. Both exact-name private derivatives verified as interim publication-pending only.",
+      "last_verified_public_edition": "2026-12-27",
+      "final_outcomes_verified": 0,
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      },
+      "interim_private_delivery_verified": {
+        "linkedin_word": true,
+        "linkedin_blurb": true
+      },
+      "all_three_independently_verified_by_deadline": false
     }
   },
   "latest_public_release_evidence": {
@@ -275,5 +293,5 @@
     "original_deadline_summary_preserved": true
   },
   "latest_required_three_outcomes_complete": false,
-  "latest_required_three_outcomes_edition": "2026-12-27"
+  "latest_required_three_outcomes_edition": "2026-12-28"
 }
