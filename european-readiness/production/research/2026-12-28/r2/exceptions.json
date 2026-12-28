@@ -1,0 +1,42 @@
+[
+  {
+    "id": "FRA-RAIL-UNCONFIRMED",
+    "kind": "optional_source",
+    "status": "open",
+    "materiality": "not_material",
+    "assessment": "No distinct dated operator-confirmed interruption in reviewed material; no established broader operational consequence; current register unchanged.",
+    "reviewer": "editorial production review",
+    "disclosure": "France rail power and signaling sources not directly verified.",
+    "next_action": "Recheck operator next edition."
+  },
+  {
+    "id": "MDA-REZINA-DATE",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Conflicting report dates and no additional verified operational impact; existing Moldova restriction retained; no added occurrence.",
+    "reviewer": "editorial production review",
+    "disclosure": "Separate incident not counted.",
+    "next_action": "Resolve primary event date next edition."
+  },
+  {
+    "id": "FIN-PRIMARY-REOPEN",
+    "kind": "optional_source",
+    "status": "open",
+    "materiality": "not_material",
+    "assessment": "Direct reopening failed in this run; prior saved source review supports bounded update, no new verified conclusion concerning intent.",
+    "reviewer": "editorial production review",
+    "disclosure": "Primary police page could not be reopened during closure; prior attribution retained.",
+    "next_action": "Reopen in next edition."
+  },
+  {
+    "id": "SUPPLEMENTAL-STRATEGIC-LEADS",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Media index mentions diplomatic and intelligence policy developments but does not establish a new realized commercial interruption; no new claim incorporated.",
+    "reviewer": "editorial production review",
+    "disclosure": "Supplemental German policy and Russia ceasefire reporting not fully adjudicated.",
+    "next_action": "Check official law and statements in next edition."
+  }
+]

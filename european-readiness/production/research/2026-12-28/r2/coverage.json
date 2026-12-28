@@ -1,0 +1,35 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "Europe: all countries and all 18 sectors",
+      "what_was_not_assessed": "Exhaustive surveillance and all historical source reopening; especially health, water, telecommunications, financial services, agriculture, chemical and industrial sectors outside named records. France rail power/signaling candidates lack direct operator confirmation.",
+      "reason": "Bounded collection; absence of a record is not zero real-world events."
+    },
+    {
+      "scope": "Russia, Belarus and NATO border regions",
+      "what_was_not_assessed": "Comprehensive armor, force formation, personnel, garrison/depot, logistics and air/naval changes across northern, Baltic, Polish and Black Sea approaches.",
+      "reason": "Limited public source coverage; no newly verified material change in deployable formations established in reviewed material; not proof of no change."
+    },
+    {
+      "scope": "Ukraine",
+      "what_was_not_assessed": "Complete local electricity/water restoration, separate onset of linked regional energy/rail impacts and verified financial loss; some primary-source access failed.",
+      "reason": "Named attributed reporting and linked updates only."
+    },
+    {
+      "scope": "Finland and Moldova",
+      "what_was_not_assessed": "Intent and final results of Finnish investigations, separate December 25 suspected violation, distinct onset/date of Rezina report and fragment linkage.",
+      "reason": "Investigations incomplete; conflicting dates or uncertain linkage. No extra occurrence count."
+    },
+    {
+      "scope": "United Kingdom, Portugal, Netherlands and Italy",
+      "what_was_not_assessed": "Exact cancellation, freight and economic loss totals; Portuguese maritime restriction aggregate inconsistent; prospective repair and strike outcomes not established.",
+      "reason": "Only operator-documented realized service constraints counted; dates and estimates are not completion."
+    },
+    {
+      "scope": "France and UK cyber disclosures",
+      "what_was_not_assessed": "Actual intrusion onset, full scope and quantified loss for HESPERIS and Vodafone; ongoing investigation and response.",
+      "reason": "Unknown-onset disclosures excluded from dated frequency; no inferred fraud loss or telecommunications outage."
+    }
+  ]
+}
