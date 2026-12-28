@@ -46,7 +46,7 @@
     "static_content_inspection": "no_targeted_active_content_found; not_an_antivirus_clearance",
     "email": "not_sent; provider_PDF_classification_unresolved"
   },
-  "last_verified_public_edition": "2026-12-26",
+  "last_verified_public_edition": "2026-12-27",
   "release_evidence": {
     "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/49409949404",
     "publication_commit": "400c7b0d5ba9564995c895a145acde3c931c86db",
@@ -215,14 +215,14 @@
     }
   },
   "latest_public_release_evidence": {
-    "edition_date": "2026-12-26",
-    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/51958279157",
-    "receipt": "european-readiness/production/cycles/2026-12-26/51958279157-1-release.json",
-    "verified_at_eastern": "2026-12-26T09:04:27.552867-05:00",
-    "pdf_sha256": "f9185be0af93f936431c81b006a97f6519ec2725c5bdc6758aa432b70bca5986",
-    "pages": 82,
+    "edition_date": "2026-12-27",
+    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52155774545",
+    "receipt": "european-readiness/production/cycles/2026-12-27/52155774545-1-release.json",
+    "verified_at_eastern": "2026-12-27T13:57:06.974722-05:00",
+    "pdf_sha256": "324717f7c889e374f0c6b11b44dc9f90214f3e91c6c8c9b9c8ea8955d0118abb",
+    "pages": 81,
     "status": "limited-collection",
-    "verified_by_deadline": true
+    "verified_by_deadline": false
   },
   "monitoring_late_releases": {
     "2026-12-17": {
@@ -247,6 +247,12 @@
       "status": "public_verified_late_recovery",
       "verified_at_eastern": "2026-12-21T16:31:10.077197-05:00",
       "receipt": "european-readiness/production/cycles/2026-12-21/50903578499-1-release.json",
+      "original_deadline_exception_preserved": true
+    },
+    "2026-12-27": {
+      "status": "public_verified_late_recovery",
+      "verified_at_eastern": "2026-12-27T13:57:06.974722-05:00",
+      "receipt": "european-readiness/production/cycles/2026-12-27/52155774545-1-release.json",
       "original_deadline_exception_preserved": true
     }
   },
