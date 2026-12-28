@@ -15818,7 +15818,7 @@
       "proposed_class": "NA",
       "severity": "NR",
       "evidence_grade": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://gov.georgia.gov/executive-action/executive-orders/2026",
       "source_urls": [
         "https://gov.georgia.gov/executive-action/executive-orders/2026",
@@ -15830,7 +15830,7 @@
       "continuity_impact": "Resource mobilization, logistics and emergency coordination.",
       "duplicate_check": "One readiness entry, no increment to US26-0240 or US26-0248.",
       "review_status": "Official index verified; signed order text not inspected.",
-      "decision": "Readiness only. Separate declaration from flood access and dam impacts. Recheck signed order for scope.",
+      "decision": "Readiness only. Separate declaration from flood access and dam impacts. Recheck signed order for scope. Included in December 28 review edition; public deployment verification separate.",
       "exception_revision_history": [
         {
           "review_time": "2026-12-27T11:05:16Z",
@@ -15848,7 +15848,8 @@
       "readiness_id": "US26-RDY-GA-EO-2026-12-24",
       "latest_review_sources": [
         "https://gov.georgia.gov/executive-action/executive-orders/2026"
-      ]
+      ],
+      "publication_edition": "2026-12-28"
     },
     {
       "first_discovery_date": "2026-12-26",
@@ -16070,7 +16071,7 @@
       "proposed_class": "D2",
       "severity": "S3",
       "evidence_grade": "E3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://abc7ny.com/post/massive-overnight-fire-con-edison-substation-queens/20195076/?cmp=emc-wabc-eyewitness-news-midday-update-12%2F25%2F2026",
       "initial_source_type": "Utility and emergency-service attributed local reporting",
       "source_urls": [
@@ -16086,7 +16087,9 @@
       "business_relevance": "R3",
       "duplicate_check": "No matching Queens/Rainey/Con Edison fire identified in 339-record queue or extracted December 27 R8 full master. Do not count subway impacts or Christmas Eve storm outages as part of fire without evidence.",
       "review_status": "Historical material candidate; permanent incident ID pending production reconciliation.",
-      "decision": "Add after duplicate adjudication. Verify asset availability and alternate access; no claims of widespread outage or hostile action."
+      "decision": "Add after duplicate adjudication. Verify asset availability and alternate access; no claims of widespread outage or hostile action. Included in December 28 review edition; public deployment verification separate.",
+      "incident_id": "US26-0256",
+      "publication_edition": "2026-12-28"
     },
     {
       "first_discovery_date": "2026-12-27",
@@ -16111,7 +16114,7 @@
       "proposed_class": "NA",
       "severity": "NA",
       "evidence_grade": "E2",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_source": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional",
       "source_urls": [
         "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional"
@@ -16124,7 +16127,9 @@
       "business_relevance": "R4 conditional on affected lots",
       "duplicate_check": "No Abbott nutrition recall match in queue or extracted R8 master. Distinct from Ballerina Farm recall. Nonadditive to incident denominator.",
       "review_status": "Verified protective action; separate readiness candidate.",
-      "decision": "Screen lot inventory, stop use/distribution of recalled lots per FDA, confirm substitutes."
+      "decision": "Screen lot inventory, stop use/distribution of recalled lots per FDA, confirm substitutes. Included in December 28 review edition; public deployment verification separate.",
+      "readiness_id": "US26-RDY-ABBOTT-2026-12-23",
+      "publication_edition": "2026-12-28"
     },
     {
       "first_discovery_date": "2026-12-27",
