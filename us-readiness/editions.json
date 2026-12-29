@@ -6,6 +6,23 @@
   "operational_standard": "us-readiness/WORKFLOW.md + us-readiness/FORMAT_STANDARD.md",
   "editions": [
     {
+      "date": "2026-12-29",
+      "title": "U.S. Domestic Threat & Business Readiness Daily",
+      "page": "/us-readiness/2026-12-29/",
+      "pdf": "/us-readiness/editions/US_Domestic_Readiness_Daily_2026-12-29_FULL.pdf",
+      "status": "published-review",
+      "revision": "Review edition | December 29, 2026",
+      "pages": 106,
+      "bytes": 2363327,
+      "sha256": "43997f23ee9cfe1939c9f6538b3c3962d093fd52869d65f655282e69afca127b",
+      "format_certified": false,
+      "research_cutoff": "December 29, 2026, 4:46 a.m. EST",
+      "note": "October 31 through December 29 includes 216 incidents. Two earlier disruptions still affect claims and municipal billing. Both matrices cover 218 provisional records. Thirteen additions and one removal reconcile the previous 206. Coverage is incomplete. Historical evidence, links and layout remain under review.",
+      "incident_count": 218,
+      "in_window": 216,
+      "continuing_impacts": 2
+    },
+    {
       "date": "2026-12-28",
       "title": "U.S. Domestic Threat & Business Readiness Daily",
       "page": "/us-readiness/2026-12-28/",
