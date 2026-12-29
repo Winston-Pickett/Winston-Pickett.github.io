@@ -230,6 +230,23 @@
         "linkedin_blurb": true
       },
       "all_three_independently_verified_by_deadline": false
+    },
+    "2026-12-29": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-29/monitor-deadline-observation.json",
+      "primary_blocker": "Approved current R1 Build02 package and repository manifest exist, but live public deployment and verification pending. Latest completed verifier at 10:03:37 Eastern reports December 29 absent; retry in progress.",
+      "secondary_blocker": "Both private exact-name files remain Build01 publication-pending; final Build02 with verified link outstanding.",
+      "last_verified_public_edition": "2026-12-27",
+      "final_outcomes_verified": 0,
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      },
+      "interim_private_delivery_verified": {
+        "linkedin_word": true,
+        "linkedin_blurb": true
+      }
     }
   },
   "latest_public_release_evidence": {
