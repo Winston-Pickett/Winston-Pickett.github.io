@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-29",
+  "checked_at": "2026-12-29T14:47:21+00:00",
+  "snapshot_sha256": "3029d71021c591a3eba61172131d237eef0bebec6b9d5ae1c4d29717924d970d",
+  "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+  "qa_sha256": "fd5630efb9f95210860b3d7fd0f0240c67e901415a47d7cf861e84a322ae6330",
+  "artifact_sha256": {
+    "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+    "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+    "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+    "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+    "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+    "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+  },
+  "artifact_observations": {
+    "master_docx": {
+      "zip_integrity": "passed",
+      "document_xml": "parsed"
+    },
+    "abbreviated_docx": {
+      "zip_integrity": "passed",
+      "document_xml": "parsed"
+    },
+    "pdf": {
+      "page_count": 86,
+      "parse": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 20,
+      "parse": "passed"
+    }
+  },
+  "release_mode": "limited-collection",
+  "release_approved": true,
+  "errors": [],
+  "collection_disclosures": [
+    {
+      "scope": "European country-sector coverage",
+      "what_was_not_assessed": "Comprehensive independent coverage across all 18 sectors, especially municipal water, health, manufacturing, finance, telecommunications, energy and cyber operators outside documented sources.",
+      "reason": "Bounded research and incomplete historical source reopening; no inference of zero incidents."
+    },
+    {
+      "scope": "Russian/NATO border force posture",
+      "what_was_not_assessed": "Comprehensive independently corroborated armored formations, garrisons, depot, personnel, logistics, and naval/air posture changes across Nordic, Baltic, Polish and Black Sea regions.",
+      "reason": "Selected official and press checks do not establish new combat-ready formations; coverage incomplete, not a finding of absence."
+    },
+    {
+      "scope": "Ukraine utility and Finland airspace",
+      "what_was_not_assessed": "Complete local restoration, independent onset of linked Kherson outage, final Finnish investigation and intent, exact financial losses.",
+      "reason": "Named reporting supports described effects; evidence does not support separate onset or final attribution."
+    },
+    {
+      "scope": "Poland, UK, Spain and Portugal transport",
+      "what_was_not_assessed": "Complete cancellation, freight and financial loss totals, all operator services, Portuguese aggregate restriction count and Spanish theft intent.",
+      "reason": "Local operator/named reporting and official alert evidence only; aggregate inconsistencies and uncertain causation retained."
+    },
+    {
+      "scope": "European cyber, water and other legacy disclosures",
+      "what_was_not_assessed": "Full historical reopening, unknown-onset cyber intrusion dates, complete restoration and quantified losses.",
+      "reason": "Limited collection; older continuing effects retained separately only when documented."
+    }
+  ],
+  "public_verification": "not_performed"
+}

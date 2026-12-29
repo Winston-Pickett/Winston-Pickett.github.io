@@ -1,0 +1,40 @@
+{
+  "edition_date": "2026-12-29",
+  "evidence_root": "european-readiness/production/packages/2026-12-29/r1-build02/evidence",
+  "gate_receipt": {
+    "bytes": 3357,
+    "path": "european-readiness/production/packages/2026-12-29/r1-build02/gate.json",
+    "sha256": "bb501199362a77d202d88fcbf5cb8b480bb4155849523febb846854171c16afb"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "European country-sector coverage: Comprehensive independent coverage across all 18 sectors, especially municipal water, health, manufacturing, finance, telecommunications, energy and cyber operators outside documented sources. Reason: Bounded research and incomplete historical source reopening; no inference of zero incidents.",
+      "Russian/NATO border force posture: Comprehensive independently corroborated armored formations, garrisons, depot, personnel, logistics, and naval/air posture changes across Nordic, Baltic, Polish and Black Sea regions. Reason: Selected official and press checks do not establish new combat-ready formations; coverage incomplete, not a finding of absence.",
+      "Ukraine utility and Finland airspace: Complete local restoration, independent onset of linked Kherson outage, final Finnish investigation and intent, exact financial losses. Reason: Named reporting supports described effects; evidence does not support separate onset or final attribution.",
+      "Poland, UK, Spain and Portugal transport: Complete cancellation, freight and financial loss totals, all operator services, Portuguese aggregate restriction count and Spanish theft intent. Reason: Local operator/named reporting and official alert evidence only; aggregate inconsistencies and uncertain causation retained.",
+      "European cyber, water and other legacy disclosures: Full historical reopening, unknown-onset cyber intrusion dates, complete restoration and quantified losses. Reason: Limited collection; older continuing effects retained separately only when documented."
+    ],
+    "publication_type": "scheduled",
+    "recovery_disclosure": "",
+    "research_cutoff": "2026-12-29T04:33:15.363614-05:00",
+    "summary": "Limited-collection review. Kyiv electricity restrictions continued while precautionary airport restrictions in Poland and rail interruptions in Britain and Spain cleared. The 60-day registers cover 233 incidents, 27 readiness actions and 112 strategic developments. Five continuing impacts are reported separately.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2348941,
+    "path": "european-readiness/production/packages/2026-12-29/r1-build02/payload.pdf",
+    "sha256": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 13540,
+    "path": "european-readiness/production/packages/2026-12-29/r1-build02/qa.json",
+    "sha256": "fd5630efb9f95210860b3d7fd0f0240c67e901415a47d7cf861e84a322ae6330"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 20135,
+    "path": "european-readiness/production/research/2026-12-29/r1/snapshot.json",
+    "sha256": "3029d71021c591a3eba61172131d237eef0bebec6b9d5ae1c4d29717924d970d"
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "snapshot_sha256": "3029d71021c591a3eba61172131d237eef0bebec6b9d5ae1c4d29717924d970d",
+  "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+  "artifacts": {
+    "master_docx": {
+      "path": "FULL.docx",
+      "sha256": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+      "bytes": 823868
+    },
+    "pdf": {
+      "path": "FULL.pdf",
+      "sha256": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+      "bytes": 2348941
+    },
+    "abbreviated_docx": {
+      "path": "ABBR.docx",
+      "sha256": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+      "bytes": 729179
+    },
+    "abbreviated_pdf": {
+      "path": "ABBR.pdf",
+      "sha256": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+      "bytes": 1086766
+    },
+    "linkedin_docx": {
+      "path": "LINKEDIN.docx",
+      "sha256": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+      "bytes": 2183114
+    },
+    "blurb": {
+      "path": "post.txt",
+      "sha256": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c",
+      "bytes": 1108
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Limited review of frozen source dispositions and coverage. December 28 transport interruptions distinguished from continuing Kyiv restrictions. Kherson linked to December 26 episode. Finland investigation and diplomatic discussions qualified. No claim of comprehensive source reopening.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "372 numbered dated entries across three assigned appendices. 646 earlier IDs retained, 652 total. Five continuing impacts in separate section. Removed noncounted Kherson identifier from parent prose, preserved explanation and source history.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Cover and actual cutoff on page 1, matrices on 2 and 3, geography 4, management and intelligence 5 onward, posture 15, dashboard 16, limitations and continuing impacts 18, register boundaries 19/62/66 and methods 85.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Direct LibreOffice exports of the bound documents. Current page 21 of full version inspected for revised Kherson text. Page counts and footer sequence confirmed.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Reviewed changed renders including tables, source lines and appendix transitions. Reconciled unchanged pages against December 29 visual checkpoint with identical render hashes or identical body plus footer check. No material clipping observed.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      },
+      "pdf_page_count": 86,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "abbreviated_page_count": 20,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Full page 4 shows country boundaries, scale, labels, legend and attribution. Nine selected country markers reconciled to dated incidents and cited URLs, not precise facilities.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Internal destinations within each PDF. Source link formats inspected. Independent live retrieval of all historical targets incomplete, as disclosed.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Container and digest review with checkpoint parser. Frozen research references match. PDF derived from master, no repair.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery review",
+      "finding": "Canonical handoff reconciled master, abbreviated copy, LinkedIn images and post. Short forms refer to dated reader. Native LinkedIn tables absent.",
+      "completed_at": "2026-12-29T14:47:20+00:00",
+      "dataset_sha256": "53f4771654e4ec02a5ac61a5cae2808f2565dc6a419b838a7b22a4fba49a2600",
+      "artifact_sha256": {
+        "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+        "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+        "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+        "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+        "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+        "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+      },
+      "evidence": {
+        "path": "review.json",
+        "sha256": "6dce91e585c9ac1868363db93dbaa53b6dbf05ed375fa899e2f0b3e8e1545e26",
+        "bytes": 49444
+      }
+    }
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "review": [
+    "Limited review of frozen source dispositions and coverage. December 28 transport interruptions distinguished from continuing Kyiv restrictions. Kherson linked to December 26 episode. Finland investigation and diplomatic discussions qualified. No claim of comprehensive source reopening.",
+    "372 numbered dated entries across three assigned appendices. 646 earlier IDs retained, 652 total. Five continuing impacts in separate section. Removed noncounted Kherson identifier from parent prose, preserved explanation and source history.",
+    "Cover and actual cutoff on page 1, matrices on 2 and 3, geography 4, management and intelligence 5 onward, posture 15, dashboard 16, limitations and continuing impacts 18, register boundaries 19/62/66 and methods 85.",
+    "Direct LibreOffice exports of the bound documents. Current page 21 of full version inspected for revised Kherson text. Page counts and footer sequence confirmed.",
+    "Reviewed changed renders including tables, source lines and appendix transitions. Reconciled unchanged pages against December 29 visual checkpoint with identical render hashes or identical body plus footer check. No material clipping observed.",
+    "Full page 4 shows country boundaries, scale, labels, legend and attribution. Nine selected country markers reconciled to dated incidents and cited URLs, not precise facilities.",
+    "Internal destinations within each PDF. Source link formats inspected. Independent live retrieval of all historical targets incomplete, as disclosed.",
+    "Container and digest review with checkpoint parser. Frozen research references match. PDF derived from master, no repair.",
+    "Canonical handoff reconciled master, abbreviated copy, LinkedIn images and post. Short forms refer to dated reader. Native LinkedIn tables absent."
+  ],
+  "visual": {
+    "FULL": [
+      {
+        "page": 1,
+        "rgb_sha256": "56ad8939fb7329da3057a79508a3dfa7d268aa2db5546e47466ba72fcb724de2",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 2,
+        "rgb_sha256": "556b9b0540b24b0f9a4dc2cf1830ab7640121be21ec68b6185389c76f9b3fd90",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 3,
+        "rgb_sha256": "da67b7a60160eb002da365be111f1e5148a651b0ef99ad7564b4a8009f4298d2",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 4,
+        "rgb_sha256": "00dc0d3c3ffe255d13ea629066209d3e088ea9181f1a8bd4bc63bd4e174b7aaf",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 5,
+        "rgb_sha256": "fe61b4baad4edfe7cdc5fbd0d3ab5c080ea35aa72f56899603721f3d991bebc1",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 6,
+        "rgb_sha256": "464374552c404a146640fb018353e90da11925445ee3161fad38279c15e84103",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 7,
+        "rgb_sha256": "ddd8564569a8906c8fb944e3f713e83309de122003f8b501dd3ffa5193613240",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Baltic and Ukraine updates, retained rail and cyber evidence, links and footer readable. No overlap or clipping observed."
+      },
+      {
+        "page": 8,
+        "rgb_sha256": "c569b6a3ed88b1f264570bb7c0d6bfbb7cfec4ed23de40e80a3fcd651a77ee31",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Moldova, Netherlands, Poland, Ukraine and Finland sections readable; Ukraine narrative continues naturally. No overlap or clipping observed."
+      },
+      {
+        "page": 9,
+        "rgb_sha256": "c8bae571a6fd2ed079c00e641ca76b83bb5077f025da60d3245862926e9d9cc4",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Linked Kherson follow-up, Moldova and Poland register context, source limitations and rail text readable. No overlap or clipping observed."
+      },
+      {
+        "page": 10,
+        "rgb_sha256": "f87bdb416cb3ed1a4bd171eb47f1e3f5adf62e2295a817ad48c2ae624535e93b",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Portugal aviation and maritime sections, Finland and Ukraine evidence, links and footer clear. No overlap or clipping observed."
+      },
+      {
+        "page": 11,
+        "rgb_sha256": "3fdfd6b06adb63a4bfe8e30bfd029b4a4060ac62bdf295919e74686ab77a79f1",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Ukraine trade, utility and rail narratives, Krakow section continues naturally; no clipping. No overlap or clipping observed."
+      },
+      {
+        "page": 12,
+        "rgb_sha256": "eee76127643043027df25e123eee5a8e76185379a70b7dd95900b2da5416b4b1",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 13,
+        "rgb_sha256": "763670be16fb770930671f0ed859fcde2672c42ec19f4b07b5594711284c1e56",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Ukraine, Portugal, EU and Spain narratives readable; bottom telecom paragraph continues to next page."
+      },
+      {
+        "page": 14,
+        "rgb_sha256": "6116a16d3f5c87bf8e69bc097ec6b9345e756bce241fecbc90f2334a5f6947a7",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Telecom continuation, cyber, aviation, Ukraine and Spain port narratives readable; footer clear."
+      },
+      {
+        "page": 15,
+        "rgb_sha256": "ef906fc424700a1fb0c60c11308a3f77f7610e6c66557cb6dd89db608418c544",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 16,
+        "rgb_sha256": "91f988e33398e46db5f6b18876c555659e4d67f1cd480dcac02c800e4ca6149b",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 17,
+        "rgb_sha256": "ada20c54be22d14fcc159649e57f0cc49b9edbeef2a46e2edd02a08bc7fbddce",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 18,
+        "rgb_sha256": "2c6e5440d15f68f5a7101406a03fc560e4f97e10a0459b91430d0ee90268c446",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 19,
+        "rgb_sha256": "79f22390238cb7ee330119ff77de305f0e4663cffbf6f9f82bacaf40320d55f2",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 20,
+        "rgb_sha256": "6bfeeefd7f81b31afca8b86990df3acd6c6dcebdbd4557c4cf2a104c6bd12914",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Incident records 004\u2013009 with limitations and metadata readable. No overlap or clipping observed."
+      },
+      {
+        "page": 21,
+        "rgb_sha256": "5da74d70ea09207bd1c6dd94b1b912694389b587f5c4236e8b5eb9eff0115032",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 22,
+        "rgb_sha256": "24b5c5e6c8f5676ca9885ff26ac3bd130aa39d9eb0007dec4855609575af6c3c",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Incident entries 014\u2013019 readable; long Netherlands heading wraps; no clipping. No overlap or clipping observed."
+      },
+      {
+        "page": 23,
+        "rgb_sha256": "52933ca4b726cb5e2d187852d66610e0949589a9d9a065e1845d2790f344af8c",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Incident entries 019\u2013024 readable, source links and evidence qualifiers clear. No overlap or clipping observed."
+      },
+      {
+        "page": 24,
+        "rgb_sha256": "07dadcc24fb343702ee4b259585c3fc75613885e55869a4879b50099f7202e9b",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Incident entries 025\u2013028, utility and telecom narratives readable; source links fit. No overlap or clipping observed."
+      },
+      {
+        "page": 25,
+        "rgb_sha256": "da402feda598373cca73d98ed7e13e7b62b38ce40ebf57b2296d64895489eb86",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Incident entries 029\u2013034 readable; final record heading and metadata continue to next page. No overlap or clipping observed."
+      },
+      {
+        "page": 26,
+        "rgb_sha256": "315642336dd73fbb41be9f1c9d5ff4b7cce4064350b87720010c8f88f6f1d119",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Continuation of airport record and records 35\u201338; links and text clear. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 27,
+        "rgb_sha256": "fb11f5f91af4a5f174189447ca625ea3965d3b48ab90d21ece38e73e561dd764",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 39\u201344; record 44 heading and metadata carry into following page; no overlap. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 28,
+        "rgb_sha256": "e371e76fba782de97711a2581af927bf1c7a0f596a6d9bb7251f34ab6522d767",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 44 continuation and records 45\u201349, links readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 29,
+        "rgb_sha256": "9e70b24bfed5d4f9553827a41017572bc6c4c6ee3ff5030d7b4ac89df195cf29",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 50\u201354, clear hierarchy and continuation. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 30,
+        "rgb_sha256": "7ffc38366b5cf9750f92428012441093bcbae0319c7cbdba6d7121771e20f341",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 55\u201360; final heading and metadata continue on next page. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 31,
+        "rgb_sha256": "d83d4c5692b02dc60e9b4ddfdd60f61d868e26931d58d87097962eb5a2b341d1",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 60 continuation and 61\u201365; body continues onto next page. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 32,
+        "rgb_sha256": "19bd9db4889e58d9b43caca9647af4cae3a58a963a7fbe53c17c614ecad62c3a",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 65 continuation and 66\u201369; links readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 33,
+        "rgb_sha256": "9eba36ea3608a02a25942c635bb91d59f2629bf857631a95b56488289ac8b905",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 70\u201375; record 75 continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 34,
+        "rgb_sha256": "2c5716a23ea3705825c44186946ae9511960fbe0063a778fb916eaa80901af9c",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Continuation and 76\u201380; source line continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 35,
+        "rgb_sha256": "3bf28abe48b9b51ef7250cf221aaac7ccfe59a4bb4c6ac0edb7584f82779eda9",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Source continuation and 81\u201387; final heading has metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 36,
+        "rgb_sha256": "15d70f6ece82af2f2a0b307a3230971a4c2394baa8f0c104c3d2376baf647957",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 87 continuation and 88\u201392, all legible. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 37,
+        "rgb_sha256": "a0b51da4c06103bb7def945842ec3cfc44dfc2d1c48f5ee284453dfa02371b59",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 93\u201398, final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 38,
+        "rgb_sha256": "77bd4e4b3549484478c2fb444988c55ea155cfe6abac2d4bbe085476cabc24a9",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 98 continuation and 99\u2013103; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 39,
+        "rgb_sha256": "e8d5873407c0e781084da76e2fa6f649b2bdb956c42ae7e15edbb73e2a195ee7",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 103 continuation and 104\u2013108, source links clear. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 40,
+        "rgb_sha256": "0a87c00565b667048143cc297b60361c1f6feeb1a61bed42311cced78044b5ea",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 109\u2013114; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 41,
+        "rgb_sha256": "bd0fc7e360344f4a78117bf89e24742fdf66a4fd5cb7a136adc03001e13c9e2f",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 114 continuation and 115\u2013119; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 42,
+        "rgb_sha256": "1f99a9a9f90264ba6dd9457ccc54f1d2132100bd927baa266d7a1d94ee4414cc",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 119 continuation and 120\u2013124; sources clear. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 43,
+        "rgb_sha256": "d98669110af9c1f648fd015c85f3e2969e0fc7bfdd2866f48a933833dc8cfeb4",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 125\u2013130; clean margins. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 44,
+        "rgb_sha256": "b3cb770dbb551ba43520a9a260be21625cd52373aaf5e7f70a15eb892c86dccc",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 131\u2013137; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 45,
+        "rgb_sha256": "f43931e1eddc0a1b428d82f88a6db581e3876d8de310a9d2253c0bb978e2d8ba",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 137 continuation and 138\u2013142; readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 46,
+        "rgb_sha256": "afdeb9d2f0a657cb0e5a2fb9bfea8d2918aaefbad0bd5024aa4beddbec390260",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 143\u2013148; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 47,
+        "rgb_sha256": "0bc736c860de38e7a0ea20a5e9ba1f05d49b21657ef6f4e779bcc8efa2e91ed5",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 148 continuation and 149\u2013154; links visible. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 48,
+        "rgb_sha256": "056770f18e4a8c90a75b30cbc1984960bd9ba3d1e47491c5d9df9d09aecc87bb",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 155\u2013160; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 49,
+        "rgb_sha256": "601f23a295e653a4fd418c271d81393426c0dd2658c4c06e179cac7bdaa89597",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 160 continuation and 161\u2013165; readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 50,
+        "rgb_sha256": "9d3ebb8844305cfd9dfb683f546fd448b44ab7597a0751829e7442961165c27e",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 165 continuation and 166\u2013171; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 51,
+        "rgb_sha256": "8090c71ed94ad09ea295ca5dd4eb607094c3ec7e9b392c26d12bf4044c081b83",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 171 continuation and 172\u2013176; readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 52,
+        "rgb_sha256": "713579a5b8c4cff13c8ecb24ff60d1da44e38a25d9e8a32246c836ea36b273a0",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 177\u2013181; consistent hierarchy. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 53,
+        "rgb_sha256": "6f488f3dba9bd10be975ed4f390cf496be7e84d3a8f4751010833228b74d2c5b",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 182\u2013187; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 54,
+        "rgb_sha256": "e44f01939ca3fbce8776b6fd7108a049d23055eb7fc250c7b36d2a2fbf0b2cd9",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 187 continuation and 188\u2013192; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 55,
+        "rgb_sha256": "e44f469b8fd6cac475bb006dde067d45ec97b97231d56022d76d4b7b445ce95e",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 192 continuation and 193\u2013197; sources visible. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 56,
+        "rgb_sha256": "637f719536d9a3bb6545e42c88ba85e1542e0dd6d05762a32ac9d964ab3a1441",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 198\u2013203; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 57,
+        "rgb_sha256": "c01c136ad6cbcc9498b259ebbcf7396d69561f4b88f82f9bce2fa9863dd3f498",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 203 continuation and 204\u2013208; clean margins. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 58,
+        "rgb_sha256": "6b553b1752ae961a79b1140d12d081bf5bcf69686cc31713d8ae1b399b0d53d7",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 209\u2013214; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 59,
+        "rgb_sha256": "d0feaa9b892761190d6beb8fa8877c37a6dbe4c181759a4a2bcb848b73d203b9",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 214 continuation and 215\u2013220; no clipping. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 60,
+        "rgb_sha256": "4442df91734d40ac943dde80d99d19fe9974747d00bbbfdf27a30f81ab22b5d8",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 221\u2013227; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 61,
+        "rgb_sha256": "7585bbc41f28c456e4e8e5d196b2e204467ceaed3ec62b371c8fe246778e4778",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 227 continuation and 228\u2013233; end of incident sequence. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 62,
+        "rgb_sha256": "cf62037b6064b2e1f28f61a8e1326e6ec51d0803a9f67a8cb3cc3bebf0c58355",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 63,
+        "rgb_sha256": "43743989feca26f38705a288eb24a7ab90cf584f0e1b18dffeb212f6684b89c4",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Readiness records 238\u2013244; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 64,
+        "rgb_sha256": "c062f408d36d335a6c8e010150825bdd9d2892a2db69339d198c0affd52f6135",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 244 continuation and 245\u2013250; sources clear. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 65,
+        "rgb_sha256": "ad846c0cf30c8ad697002e040c3fb067864e637f8e1557562841191ae72b51c5",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Readiness records 251\u2013257; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 66,
+        "rgb_sha256": "ae3eae9a11c5f466297d8c9afc626985da319c6960f439def2fbbf04818f28ca",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 67,
+        "rgb_sha256": "ca7444c73847db1db0ef47bc9e66d08d73ff14349bd226d8a6b33f08b9201ac6",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Strategic records 263\u2013268; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 68,
+        "rgb_sha256": "8b1164a2c7c365594d3e12fb1917394ba402f2152f699ff43f63e7663c9094f5",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 268 continuation and 269\u2013273; clean margins. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 69,
+        "rgb_sha256": "40171555b6bf657d722e31c34313a684b5f9f755eaae2d911c64b7839f532a41",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 274\u2013279; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 70,
+        "rgb_sha256": "5869380cddf2fb6c41653b1743bcacc9e0ad0002caea0dcd141da78ec4aee026",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 279 continuation and 280\u2013284; readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 71,
+        "rgb_sha256": "53f57fd24cadeae27aea7c879b55ea2d59efba00e59d43e5abb2df7b27ee8278",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 285\u2013290; sources visible. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 72,
+        "rgb_sha256": "c957fc729cc4f6ac0286e17b4cc61e615e0b260368d242ddf5df512892406efb",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 291\u2013294; long record and all source links fit. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 73,
+        "rgb_sha256": "a9d845488d9b4a202d9ce95a11dd18ecd973d300cb92376888bf495ad7e4b182",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 295\u2013300; readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 74,
+        "rgb_sha256": "6894b993315465572e84e09e6357e85aacb1cc9ce427cdceb48756548ed21318",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 301\u2013306; consistent hierarchy. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 75,
+        "rgb_sha256": "a5559dde32767bbda50c8cb657f6118f540c0cf26751d9be0f18e81de09af74d",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 307\u2013312; clean margins. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 76,
+        "rgb_sha256": "12033d18c25e6e98075b43f7a75f893ded292dd0953db3be2354391ea5a224ce",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 313\u2013319; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 77,
+        "rgb_sha256": "165e6b1baa9ce443079c7f69667af2e8e1938809e080dc8be87582c70c2b46e4",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 319 continuation and 320\u2013325; links clear. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 78,
+        "rgb_sha256": "29f8011be100eafd2a98219d25d734b72805595f7a25933a08cea5c531c691c9",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 326\u2013332; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 79,
+        "rgb_sha256": "e0789ed77a94436bbd78f8529e60681ad73656ff8e0d6874ee863e18285e598f",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 332 continuation and 333\u2013338; legible. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 80,
+        "rgb_sha256": "59d188262dd95bec7877c0daa7dfaa781992036aa7f8277d0d775619dc77dc1f",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 339\u2013344; clear margins. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 81,
+        "rgb_sha256": "f1dc8473ee2d517bd0ca9e96d293af300b10f0e56e296c9e5ff72db10e835e85",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 345\u2013351; readable. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 82,
+        "rgb_sha256": "83e3b8a3b8a4718cb3537f1988ed2f409480e7ec3fd40a1eddb1aed56dd7f34e",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 351 continuation and 352\u2013358; final record continues. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 83,
+        "rgb_sha256": "9328ee7bf06b36e61fad0532bb43734eba1e7b1fa3dfb77b705941e95330b0d7",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Record 358 continuation and 359\u2013364; sources clear. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 84,
+        "rgb_sha256": "a898ee8fe48bada54cea8d2b849e205738a884cbfa4c19895a50396eae3c250f",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Records 365\u2013371; final heading with metadata. Date and page footer visible; no observed clipping or overlap."
+      },
+      {
+        "page": 85,
+        "rgb_sha256": "ad1b11400bdde42061bad1ad90794591deafcc3fd2769d3abc814e22a7411779",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 86,
+        "rgb_sha256": "fd41acf6f438c436b1799c10d3fe9515d160d21e73c8fab517c728d982e6b28b",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Final geographic sources paragraph and links; substantial intentional natural whitespace, correct footer. Date and page footer visible; no observed clipping or overlap."
+      }
+    ],
+    "ABBR": [
+      {
+        "page": 1,
+        "rgb_sha256": "361d864f26db1a6d329af17202f8ab060da4e9154d785728bd780b7c635b04fe",
+        "review": "Identical rendered body to FULL1; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 2,
+        "rgb_sha256": "a2750e536d35d29c84dbd3c88e0559788bac150a844ac8cbcce135b8a3bdf278",
+        "review": "Identical rendered body to FULL2; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 3,
+        "rgb_sha256": "ab4a0bdaebfa0884b6cf34477d8c4223be798d425f72acd1380ad37f18bdab96",
+        "review": "Identical rendered body to FULL3; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 4,
+        "rgb_sha256": "7d86c6bfa889a6bba69720241a8ee1c1833e68be3c708ccab90bd41c0950af39",
+        "review": "Identical rendered body to FULL4; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 5,
+        "rgb_sha256": "62e23fa0f77c4500a85e48e75a26dd99b8cfd8e1e4e8879812c6605a85ab13d3",
+        "review": "Identical rendered body to FULL5; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 6,
+        "rgb_sha256": "22d8bf5dce23af380232fc575a8b0d82e324b0fde3f75f60a5c881ce935c9cac",
+        "review": "Identical rendered body to FULL6; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 7,
+        "rgb_sha256": "cd31cb0c46d01d6aca064fbc0c612f18958eaf823765267d2e98cb21600ddb04",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Finland continuation and Baltic, Ukraine, NATO and earlier evidence entries readable; inline links visible, no overlap."
+      },
+      {
+        "page": 8,
+        "rgb_sha256": "1aafef742304640eb8c8a98f7252449faf2b229328c4b0d56130c492cbcdb549",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Moldova, Netherlands, Poland, Kyiv and Finland entries readable; Ukraine utility narrative continues onto page 9."
+      },
+      {
+        "page": 9,
+        "rgb_sha256": "c0e0ace15c80bb6ff529439ceeea0071d09eaa6cf2e0d140ccf823729e9fa6b3",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Utility continuation, Moldova, source gaps and prior evidence readable; footer separate."
+      },
+      {
+        "page": 10,
+        "rgb_sha256": "c704bdaa263c5c06ce25bb152e63828331aa31f76713893a0e2a5609c3af59cd",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Portuguese aviation/maritime and retained Finland/Ukraine evidence legible, source links fit."
+      },
+      {
+        "page": 11,
+        "rgb_sha256": "97eb3f9a1727a42e7aaa6fa5c5d3f19cb0f1eaa4bf9987d61a252935183270eb",
+        "review": "Identical rendered body to FULL11; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 12,
+        "rgb_sha256": "f6a8a9c505dec52f9ee6de891d55b81dc8a69af91bcbf2853f2f41ec5055928b",
+        "review": "Identical rendered body to FULL12; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 13,
+        "rgb_sha256": "b1bad7be8d718b19b7d9a82d143ece322e0eec201590dbeca5e6bdc7de7582c9",
+        "review": "Identical rendered body to FULL13; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 14,
+        "rgb_sha256": "b0fc2a1ab8963ce15011b2e758bde4507f60659fb7eb49eb1d840d8b8f657e58",
+        "review": "Identical rendered body to FULL14; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 15,
+        "rgb_sha256": "6a6a640bad1e7a53fd06349db12828a79c3618e84ef34b1f5eb55ef82d1fc23f",
+        "review": "Identical rendered body to FULL15; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 16,
+        "rgb_sha256": "f5d535908dd54e8ed7e70ee13f1487dbe5d9a5aa5f3199a27bc5ee5c02e4fb02",
+        "review": "Identical rendered body to FULL16; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 17,
+        "rgb_sha256": "25cf2e32ff898a9b14122108e098c62889b3602925d9e04cfd001980540fcdfa",
+        "review": "Identical rendered body to FULL17; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 18,
+        "rgb_sha256": "f2f976a0f3d3d1d2f8d7d26ac6c3be3590c6e4ec4cdb71c0f79c7c56db4a62f3",
+        "review": "Identical rendered body to FULL18; footer verified separately",
+        "prior_observation": null
+      },
+      {
+        "page": 19,
+        "rgb_sha256": "99be1b8db665988c5380db22a23eb3e7e2c18e531b3fb6b71326e75e2ed1046e",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 20,
+        "rgb_sha256": "ce1b17d71aad936757729af13f1938f84cb7479163ec4b15f43738ab44c04b44",
+        "review": "Identical rendered body to FULL86; footer verified separately",
+        "prior_observation": null
+      }
+    ],
+    "LINKEDIN": [
+      {
+        "page": 1,
+        "rgb_sha256": "64e7d18ca06593d1dd957b01743fb25346a9e801503e133c90ae5676ec33a0c5",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Cover, date, metric JPEG, executive paragraph and footer legible; no clipping observed."
+      },
+      {
+        "page": 2,
+        "rgb_sha256": "f2d4e35f0a75c620cb06cabe0242e5cf7cf6b2756fe24211148078d43b0e36d0",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 3,
+        "rgb_sha256": "d31ae838345e24aad72154ebfd8fc99da5001cfd888a312fddcc32d81ae62ce2",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 4,
+        "rgb_sha256": "483b5fbff9c29a9d4f90066402bc062447479cc6b401c94d4654439cf2fef884",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 5,
+        "rgb_sha256": "c1329c8239d4f4f10f67e268f71a879899de22e8ae9982112e47c73f3e007e0c",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Corrected dated basemap, borders, labels, nine markers, legend, scale and attribution legible; no overlap."
+      },
+      {
+        "page": 6,
+        "rgb_sha256": "a1633abba7d758cdb3e20fc566c5be51f25894dd57729ccb8162109c6921b525",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 7,
+        "rgb_sha256": "614a6e6d30496d066c09102cf1fb8cb1c9917ac8a3a5d6675b75a2ebb94ab3e6",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 8,
+        "rgb_sha256": "6d5875a2972c13c6695f37c85e12779198a9aab2a53b8ea98ff88345c70726c7",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Continued source line and evidence blocks readable; no clipping."
+      },
+      {
+        "page": 9,
+        "rgb_sha256": "87a8b9a67dde5814a70f6fce9b24d8e8e7cc00a203a7585ff4abb5effdd0d70e",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Retained evidence and caveats readable; no overlap."
+      },
+      {
+        "page": 10,
+        "rgb_sha256": "5c4c1264e3b9b20d8f32ea119672e0bb4186cb78d5a1db53cf297c89bd6c1632",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Retained evidence readable; rail evidence continues naturally to p11."
+      },
+      {
+        "page": 11,
+        "rgb_sha256": "b5f3c297aba53e1a352136c3aaa4323d0261982a3c00760c66b922633a5f31af",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Evidence and source lines readable; no overlap; Ukraine evidence continues to p12."
+      },
+      {
+        "page": 12,
+        "rgb_sha256": "de7383e7106c7cb6e8639ef87af58de17e858fcea2dc9523d99217e1513158cf",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Retained evidence and source lines readable; no clipping; Kyiv entry continues."
+      },
+      {
+        "page": 13,
+        "rgb_sha256": "950446b2fd77c3a019384aba97fe18833317060005bbae1053a6c63e746d82f0",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 14,
+        "rgb_sha256": "71d5b9bc50133cfba6e9267b3be8b654374c2f19a286b6fd8ea1060064886e28",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Continued diplomacy, Kyiv, bridge, rail and digital service evidence readable."
+      },
+      {
+        "page": 15,
+        "rgb_sha256": "49879cdef4ee8e4ef8eab1e4f75b0ccf802f71ac6edaf985602b105d69f7374d",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Continued evidence, cyber and rail narratives readable; Gijon narrative continues."
+      },
+      {
+        "page": 16,
+        "rgb_sha256": "b88a1acf931889ed67fd668ea49827a28acce83b0b76d41e37f7687e8c1a965d",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 17,
+        "rgb_sha256": "d3d59fa6710343a21593c7653d03041b0b5dab1fbf4d1af7f594702c649393cc",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 18,
+        "rgb_sha256": "a4679006b254fbfe0c75d439b0feec04973a45daa53e50828c9997b16cd83256",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Standing indicators and source lines legible; no clipping."
+      },
+      {
+        "page": 19,
+        "rgb_sha256": "d8e0495a501d8f235eac6180593810add15650f0cb2f492ed1ca4049a15309cb",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 20,
+        "rgb_sha256": "6b0e6333d4e365a8ee36d96660cef8ac8a3003307944dd0d4771b4c5b9378a5d",
+        "review": "Current inspection",
+        "prior_observation": null
+      },
+      {
+        "page": 21,
+        "rgb_sha256": "b2c35a03b3d82d849558b887212ad74f7357d661336bb35efdcdc6b505cf43ce",
+        "review": "Matched reviewed 182 DPI page and identical current export pixels at 115.2 DPI",
+        "prior_observation": "Final methodology, geographic sources and links readable; no clipping; footer correct."
+      }
+    ]
+  },
+  "links": {
+    "FULL": {
+      "total": 1101,
+      "internal_pages": [
+        85,
+        66,
+        62,
+        19,
+        15,
+        6,
+        4
+      ]
+    },
+    "ABBR": {
+      "total": 364,
+      "internal_pages": [
+        19,
+        15,
+        6,
+        4
+      ]
+    },
+    "LINKEDIN": {
+      "total": 364,
+      "internal_pages": [
+        20,
+        16,
+        7,
+        4
+      ]
+    }
+  },
+  "artifacts": {
+    "master_docx": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+    "pdf": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+    "abbreviated_docx": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+    "abbreviated_pdf": "aecd5a06eb66b0af7eb409ac05eb5930a5b1050868bd80909622054bb251b9df",
+    "linkedin_docx": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+    "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+  },
+  "handoff": {
+    "date": "2026-12-29",
+    "counts": {
+      "Incident": 233,
+      "Readiness": 27,
+      "Strategic": 112
+    },
+    "mode": "limited-collection",
+    "checked": {
+      "snapshot": "3029d71021c591a3eba61172131d237eef0bebec6b9d5ae1c4d29717924d970d",
+      "master": "d084d6a7b9bb45bc436c25c3443989052c706c4b03130f406f9d7e54d3bdad7a",
+      "short": "fba0ebe800b6fb9ea2ebfeca320c9e5c0992e13aa06fd8fb7116f5094d940c80",
+      "linkedin": "da4fff200663e236dc16bcb6e53f261515aa8900b8192b14cdf5ea3378e3f62e",
+      "blurb": "8ddcadb0d6c906300f0b3fd0e530a702b11f462486bb8b8715dab30f8a292c3c"
+    }
+  },
+  "markers": [
+    {
+      "marker": 1,
+      "id": "GBR-SANDWELL-DUDLEY-RAIL-20261219",
+      "date": "2026-12-19",
+      "location": "United Kingdom - Birmingham New Street / Wolverhampton",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://www.nationalrail.co.uk/disruptions/sandwell-dudley-20261219/"
+      ]
+    },
+    {
+      "marker": 2,
+      "id": "FRA-TRESOR-CYBER-20261210",
+      "date": "2026-12-10",
+      "location": "France - national Treasury",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+      ]
+    },
+    {
+      "marker": 3,
+      "id": "IRL-ROSSLARE-PEMBROKE-WEATHER-20261219",
+      "date": "2026-12-19",
+      "location": "Ireland / United Kingdom - Rosslare\u2013Pembroke ferry route",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://www.irishferries.com/ie-en/sailing-updates/rosslare-pembroke/"
+      ]
+    },
+    {
+      "marker": 4,
+      "id": "DEU-BERLIN-SBAHN-FIRE-20261218",
+      "date": "2026-12-18",
+      "location": "Germany - Berlin S-Bahn",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-stadtbahn-rauch-unterbrochen.html",
+        "https://www.tagesspiegel.de/berlin/brand-auf-der-strecke-am-hackeschen-markt-berliner-s-bahn-zwischen-ostbahnhof-und-friedrichstrasse-eingeschrankt-16427546.html"
+      ]
+    },
+    {
+      "marker": 5,
+      "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+      "date": "2026-12-19",
+      "location": "Spain - Toledo, Madrid\u2013Andalusia rail corridor",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/12/restablecida-parcialmente-la-circulacion-ferroviaria-en-el-corredor-sur",
+        "https://efe.com/economia/2026-12-19/interrumpida-alta-velocidad-madrid-andalucia/",
+        "https://www.europapress.es/sociedad/noticia-interrumpida-circulacion-trenes-madrid-andalucia-falta-tension-catenaria-causa-viento-20261219171806.html"
+      ]
+    },
+    {
+      "marker": 6,
+      "id": "UKR-ODESA-KYIVSKYI-POWER-20261218",
+      "date": "2026-12-18",
+      "location": "Ukraine - Odesa",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://www.dtek-oem.com.ua/ua/news/u-kijivskomu-rayoni-odesi-vidsutnye-svitlo-cherez-avariyu-na-obladnanni",
+        "https://www.dtek-oem.com.ua/ua/news/energetiki-povernuli-svitlo-dlya-mayzhe-40-tis-kliyentiv-v-kijivskomu-rayoni-odesi-remontni-roboti-trivayut",
+        "https://suspilne.media/odesa/1467550-361-tisaci-rodin-dosi-bez-svitla-naslidki-avarii-v-odesi/"
+      ]
+    },
+    {
+      "marker": 7,
+      "id": "ROU-GMA-SULTAN-20261218",
+      "date": "2026-12-18",
+      "location": "Romania / western Black Sea - GMA Sultan",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://agerpres.ro/comunicate/2026/12/18/comunicat-de-presa---autoritatea-navala-romana--1623961",
+        "https://www.news.ro/social/update-misiune-arsvom-marea-neagra-dupa-primirea-unui-apel-mayday-autoritatea-navala-doua-nave-pericol-zona-barei-sulina-nava-transmis-apelul-mayday-incendiu-bord-incendiul-stins-video-1922400518002026121923067325",
+        "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+        "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
+        "https://apnews.com/article/1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+        "https://www.mai.gov.ro/sedinta-operativa-la-mai-privind-securitatea-la-marea-neagra-si-protectia-populatiei/"
+      ]
+    },
+    {
+      "marker": 8,
+      "id": "POL-ORLEN-CYBER-20261217",
+      "date": "2026-12-17",
+      "location": "Poland / Czechia / Lithuania - ORLEN group",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://live.euronext.com/en/financial-news/cyberattack-hits-orlen-gas-trading-plus-czech-and-lithuanian-operations",
+        "https://www.pb.pl/cyberatak-na-infrastrukture-orlenu-rafineria-pracuje-bez-zaklocen-1272418",
+        "https://xyz.pl/dzieje-sie/orlen-wznowil-wydawanie-paliw-po-cyberataku-wciaz-trwa-przywracanie-systemu-1414",
+        "https://www.lrt.lt/naujienos/eismas/7/3148062/lietuvoje-jau-atkurta-25-iu-orlen-degaliniu-veikla",
+        "https://www.polskieradio.pl/395/7786/Artykul/3765310%2Cpolands-orlen-restores-operations-at-all-fuel-depots-after-cyberattack",
+        "https://www.pb.pl/orlen-po-cyberataku-przywrocono-prace-wszystkich-baz-paliwowych-1272493"
+      ]
+    },
+    {
+      "marker": 9,
+      "id": "BGR-SOFIA-AIRPORT-DEICING-20261219",
+      "date": "2026-12-19",
+      "location": "Bulgaria - Sofia",
+      "classification": "Incident",
+      "eligibility": "dated",
+      "sources": [
+        "https://www.mtc.government.bg/bg/category/1/ministr-georgi-peev-naznachi-proverka-na-letishche-vasil-levski-zaradi-novite-zaksneniya-na-poleti",
+        "https://www.bta.bg/en/news/economy/1270901-transport-minister-orders-sofia-airport-inspection-after-further-flight-delays"
+      ]
+    }
+  ]
+}
