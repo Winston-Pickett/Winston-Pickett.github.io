@@ -1,0 +1,30 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "European country-sector coverage",
+      "what_was_not_assessed": "Comprehensive independent coverage across all 18 sectors, especially municipal water, health, manufacturing, finance, telecommunications, energy and cyber operators outside documented sources.",
+      "reason": "Bounded research and incomplete historical source reopening; no inference of zero incidents."
+    },
+    {
+      "scope": "Russian/NATO border force posture",
+      "what_was_not_assessed": "Comprehensive independently corroborated armored formations, garrisons, depot, personnel, logistics, and naval/air posture changes across Nordic, Baltic, Polish and Black Sea regions.",
+      "reason": "Selected official and press checks do not establish new combat-ready formations; coverage incomplete, not a finding of absence."
+    },
+    {
+      "scope": "Ukraine utility and Finland airspace",
+      "what_was_not_assessed": "Complete local restoration, independent onset of linked Kherson outage, final Finnish investigation and intent, exact financial losses.",
+      "reason": "Named reporting supports described effects; evidence does not support separate onset or final attribution."
+    },
+    {
+      "scope": "Poland, UK, Spain and Portugal transport",
+      "what_was_not_assessed": "Complete cancellation, freight and financial loss totals, all operator services, Portuguese aggregate restriction count and Spanish theft intent.",
+      "reason": "Local operator/named reporting and official alert evidence only; aggregate inconsistencies and uncertain causation retained."
+    },
+    {
+      "scope": "European cyber, water and other legacy disclosures",
+      "what_was_not_assessed": "Full historical reopening, unknown-onset cyber intrusion dates, complete restoration and quantified losses.",
+      "reason": "Limited collection; older continuing effects retained separately only when documented."
+    }
+  ]
+}

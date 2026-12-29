@@ -1,0 +1,53 @@
+[
+  {
+    "id": "KHerson-linked",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Separate outage identity retained nonadditive; distinct onset not established; existing grouped event updated.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://www.ukrinform.net/rubric-ato/4199432-russian-shelling-leaves-kherson-and-part-of-district-without-power.html",
+      "https://en.interfax.com.ua/news/general/1258597.html",
+      "https://www.pravda.com.ua/eng/news/2026/12/27/8069649/"
+    ]
+  },
+  {
+    "id": "FIN-DEC25",
+    "kind": "unsupported_material_claim",
+    "status": "resolved",
+    "resolution": "Separate suspected occurrence retained nonadditive; attribution only as reported, no final finding or commercial loss asserted.",
+    "reviewer": "Europe editorial review",
+    "evidence": [
+      "https://valtioneuvosto.fi/-/236553176/epailty-alueloukkaus-suomenlahdella",
+      "https://www.epressi.com/tiedotteet/turvallisuus/the-border-guard-has-launched-an-investigation-into-a-suspected-territorial-violation-in-the-gulf-of-finland.html?c=Laki",
+      "https://www.reuters.com/business/aerospace-defense/presidents-finland-ukraine-discuss-russian-cruise-missile-incident-2026-12-28/",
+      "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed",
+      "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
+      "https://yle.fi/a/74-20263911/64-3-316755"
+    ]
+  },
+  {
+    "id": "NATO-JAN-PLAN",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Reported previously planned January surveillance is not an implemented incremental action; no new business disruption established.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "Attributed future surveillance plan only; not counted.",
+    "next_action": "Reassess implementation in next edition.",
+    "evidence": [
+      "https://yle.fi/a/74-20264138",
+      "https://www.helsinkitimes.com/finland/finland-news/domestic/29647-yle-nato-to-deploy-radar-surveillance-aircraft-over-nordics-after-russian-missile-incursion.html"
+    ]
+  },
+  {
+    "id": "EU-RRF-CLOSE",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Reported general recovery-fund payment is not a documented realized continuity incident; no immediate incremental sector disruption established.",
+    "reviewer": "Europe editorial review",
+    "disclosure": "EU funding development not independently primary-verified in bounded collection.",
+    "next_action": "Reassess strategic materiality and official release in next edition."
+  }
+]
