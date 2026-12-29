@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-29",
+  "deadline_eastern": "2026-12-29T10:00:00-05:00",
+  "observed_at_eastern": "2026-12-29T10:10:32-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "public_verified": false,
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "interim_private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "primary_blocker": "Approved R1 Build02 package and repository publication exist; live public deployment/verification has not passed. Independent verifier at 10:03:37 Eastern reported expected date absent; live manifest latest December 27.",
+  "secondary_blocker": "Both exact-name private files are older Build01 publication-pending copies; current Build02 and verified live links not yet delivered. Active recovery writer and release retry preserved.",
+  "last_verified_public_edition": "2026-12-27",
+  "last_verified_public_at_eastern": "2026-12-27T13:57:06.974722-05:00",
+  "package_path": "european-readiness/production/packages/2026-12-29/r1-build02/package.json",
+  "approved_pdf_sha256": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
+  "collection_status": "limited-collection",
+  "public_verifier_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52547728001",
+  "release_retry_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52545048290",
+  "release_retry_status": "in_progress",
+  "verification_limitation": "Direct public URL and DNS checks unavailable; current web search lists December 27; independent GitHub verifier log confirms missing expected edition. No direct live PDF hash established.",
+  "next_action": "Complete active retry; independently verify public bytes and URLs; update and verify existing private files after live confirmation. Preserve original deadline exception."
+}
