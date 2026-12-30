@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-30",
+  "deadline_eastern": "2026-12-30T10:00:00-05:00",
+  "observed_at_eastern": "2026-12-30T10:04:04-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "public_verified": false,
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "interim_private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "primary_blocker": "R1 Build03 has 110/110 documented visual inspections, but exact final PDF and mandatory release gate certification, immutable freeze and approved package are not established.",
+  "secondary_blocker": "Both exact-name private files exist and match the current preserved derivative hashes, but are publication-pending; final dated links and article hashtags missing.",
+  "last_verified_public_edition": "2026-12-29",
+  "last_verified_public_at_eastern": "2026-12-29T10:11:32.866807-05:00",
+  "collection_status": "limited-collection",
+  "public_verifier_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52722823141",
+  "verification_limitation": "Current public search and repository manifest latest December 29; prior same-date verifier log reports expected_edition_missing. Direct live endpoint access and DNS failed. Current live PDF hash not established.",
+  "next_action": "Preserve current editorial recovery; complete exact artifact release gate and freeze, then stage approved package, deploy, verify and synchronize existing private deliverables. Do not reopen research or race a writer."
+}
