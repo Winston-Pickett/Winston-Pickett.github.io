@@ -1,0 +1,30 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "European country-sector collection",
+      "what_was_not_assessed": "Exhaustive coverage across all 18 sectors and all European countries, particularly water, healthcare, finance, manufacturing, telecommunications and cyber operators outside named sources; full historical source reopening.",
+      "reason": "Bounded research and inherited historical evidence limits; collection counts are not population incident rates."
+    },
+    {
+      "scope": "Russian and Belarusian force posture / NATO border readiness",
+      "what_was_not_assessed": "Comprehensive independent current verification of changes in armor, formations, personnel, garrisons, depots, logistics, air, maritime and border posture across Nordic, Baltic, Polish and Black Sea approaches.",
+      "reason": "Selected official and secondary checks only. No newly verified combat-ready formation in collected material; not an inference of absence or imminent conflict."
+    },
+    {
+      "scope": "Ukraine electricity and civilian continuity",
+      "what_was_not_assessed": "Independent local restoration, exact asset and financial impacts, independent confirmation of each region, direct text of latest Ukrenergo Telegram message.",
+      "reason": "Named reports quoting operator distinguish December 30 new outages from December 29 restrictions; no forecast counted as a realized event."
+    },
+    {
+      "scope": "Germany and Slovenia freight",
+      "what_was_not_assessed": "Direct TFG Transfracht outage bulletin, cause of depot IT disruption, current clearance, exact losses, complete rail/port throughput and distinct onset of congestion.",
+      "reason": "Carrier customer advisories support realized disruption and source-specific scope; no unsupported cyber attribution or duplicate congestion count."
+    },
+    {
+      "scope": "Finland, Poland, UK, Portugal and continuing impacts",
+      "what_was_not_assessed": "Final Finnish airspace inquiry, complete attribution and financial impacts in Poland, independent direct Lanark clearance, Portuguese aggregate status discrepancy, complete onset and restoration of nonadditive cyber/weather cases.",
+      "reason": "Known evidence and status distinctions are disclosed; no additional dated counts for uncertain onset, no current outage inference from stale evidence."
+    }
+  ]
+}

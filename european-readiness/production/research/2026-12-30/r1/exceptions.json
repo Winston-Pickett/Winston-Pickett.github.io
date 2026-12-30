@@ -1,0 +1,55 @@
+[
+  {
+    "id": "DEU-DEPOT-DEC21",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "reviewer": "Europe editorial worker",
+    "resolution": "Kuehne+Nagel customer advisory explicitly distinguishes DB IS outage beginning December 21 from DB InfraGO scheduling issue. Include documented logistics disruption, cause unresolved, E3, current restoration unknown.",
+    "evidence": [
+      "https://mykn.kuehne-nagel.com/news/article/it-disruptions-affect-container-depots-and",
+      "https://www.worldports.org/it-disruptions-affect-container-depots-and-railway-operations-in-germany/"
+    ]
+  },
+  {
+    "id": "UKR-DEC30-NEW-OUTAGE",
+    "kind": "late_incident",
+    "status": "resolved",
+    "reviewer": "Europe editorial worker",
+    "resolution": "Named reports describe new overnight attack and resulting emergency outages; group as one new dated incident, distinct from December 29 and planned cuts. No attack specifics or monetary loss inferred.",
+    "evidence": [
+      "https://www.ukrinform.ua/rubric-economy/4200202-u-kievi-ta-devati-oblastah-diut-avarijni-vidklucenna-svitla-ukrenergo.html",
+      "https://en.interfax.com.ua/news/general/1259640-amp.html",
+      "https://t.me/Ukrenergo/5795"
+    ]
+  },
+  {
+    "id": "SVN-CONGESTION",
+    "kind": "supplementary_research",
+    "status": "resolved",
+    "reviewer": "Europe editorial worker",
+    "resolution": "Retain documented congestion in related incident narrative; no distinct onset established. No duplicate count.",
+    "evidence": [
+      "https://www.adriakombi.si/news/traffic/1012"
+    ]
+  },
+  {
+    "id": "GBR-LANARK-RESTORATION",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "reviewer": "Europe editorial worker",
+    "assessment": "Original disruption established; indexed clearance report is qualified, so no unverified current restoration claim or new onset. This does not alter the main executive assessment.",
+    "disclosure": "Direct operator page did not yet show indexed later clearance.",
+    "next_action": "Recheck operator source in next edition."
+  },
+  {
+    "id": "FIN-AIRSPACE-DEC25",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "reviewer": "Europe editorial worker",
+    "assessment": "Suspected separate violation remains nonadditive, expressly reported as unresolved; no intent or commercial outage inferred. Does not change current business continuity recommendations.",
+    "disclosure": "Final investigation not obtained.",
+    "next_action": "Recheck official investigation in next edition."
+  }
+]
