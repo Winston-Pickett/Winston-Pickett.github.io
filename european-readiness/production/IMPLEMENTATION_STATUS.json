@@ -46,7 +46,7 @@
     "static_content_inspection": "no_targeted_active_content_found; not_an_antivirus_clearance",
     "email": "not_sent; provider_PDF_classification_unresolved"
   },
-  "last_verified_public_edition": "2026-12-29",
+  "last_verified_public_edition": "2026-12-30",
   "release_evidence": {
     "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/49409949404",
     "publication_commit": "400c7b0d5ba9564995c895a145acde3c931c86db",
@@ -265,15 +265,33 @@
         "linkedin_blurb": true
       },
       "all_three_independently_verified_by_deadline": false
+    },
+    "2026-12-31": {
+      "status": "critical_publication_exception",
+      "verified_by_deadline": false,
+      "receipt": "european-readiness/production/cycles/2026-12-31/monitor-deadline-observation.json",
+      "primary_blocker": "R3 local release approval recovered; exact approved PDF bytes absent from preserved archive and no current repository package or ready pointer. Cannot safely retry deployment of an unavailable payload.",
+      "secondary_blocker": "Both prescribed private files match R3 approved interim hashes and contain publication-pending wording; verified dated reader URL absent.",
+      "last_verified_public_edition": "2026-12-30",
+      "final_outcomes_verified": 0,
+      "private_delivery_verified": {
+        "linkedin_word": false,
+        "linkedin_blurb": false
+      },
+      "interim_private_delivery_verified": {
+        "linkedin_word": true,
+        "linkedin_blurb": true
+      },
+      "all_three_independently_verified_by_deadline": false
     }
   },
   "latest_public_release_evidence": {
-    "edition_date": "2026-12-29",
-    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52549325183",
-    "receipt": "european-readiness/production/cycles/2026-12-29/52549325183-1-monitor-live-verification.json",
-    "verified_at_eastern": "2026-12-29T10:11:32.866807-05:00",
-    "pdf_sha256": "b8b539bfd715bc318c3832a75c9c1f9763335bb7c65b66085592ad9f1484d0a9",
-    "pages": 86,
+    "edition_date": "2026-12-30",
+    "workflow_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52876513124",
+    "receipt": "european-readiness/production/cycles/2026-12-30/52876513124-1-release.json",
+    "verified_at_eastern": "2026-12-30T20:12:46.558854-05:00",
+    "pdf_sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+    "pages": 81,
     "status": "limited-collection",
     "verified_by_deadline": false
   },
@@ -313,6 +331,12 @@
       "verified_at_eastern": "2026-12-29T10:11:32.866807-05:00",
       "receipt": "european-readiness/production/cycles/2026-12-29/52549325183-1-monitor-live-verification.json",
       "original_deadline_exception_preserved": true
+    },
+    "2026-12-30": {
+      "status": "public_verified_late_recovery",
+      "verified_at_eastern": "2026-12-30T20:12:46.558854-05:00",
+      "receipt": "european-readiness/production/cycles/2026-12-30/52876513124-1-release.json",
+      "original_deadline_exception_preserved": true
     }
   },
   "seven_cycle_summary": {
@@ -334,5 +358,5 @@
     "original_deadline_summary_preserved": true
   },
   "latest_required_three_outcomes_complete": false,
-  "latest_required_three_outcomes_edition": "2026-12-30"
+  "latest_required_three_outcomes_edition": "2026-12-31"
 }
