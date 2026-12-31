@@ -1,5 +1,6 @@
 {
   "edition_date": "2026-12-31",
   "kind": "correction",
-  "ready_sha256": "7e4cbf549a926289587e797f170423f01fe3bed7ebc5e077f49c77a0753f1b11"
+  "ready_sha256": "7e4cbf549a926289587e797f170423f01fe3bed7ebc5e077f49c77a0753f1b11",
+  "reason": "Verify the deployed 255-page correction after initial manifest mismatch and duplicate Pages artifacts on retry. Preserve approved bytes."
 }
