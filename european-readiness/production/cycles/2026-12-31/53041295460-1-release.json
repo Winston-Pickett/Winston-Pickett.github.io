@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-31",
+  "recorded_at": "2026-12-31T21:31:04+00:00",
+  "status": "critical_exception",
+  "execution_status": "failure",
+  "verified": false,
+  "failed_stage": "public_verification",
+  "details": {
+    "stage": "public_manifest",
+    "code": "unexpected_package_hash",
+    "message": "Public manifest digest differs from the independently expected package digest.",
+    "retryable": false
+  },
+  "publication_commit": "f864fbaa1ba3fa2138d2c2636bac92935b361b0d",
+  "workflow_run": "53041295460",
+  "verified_by_deadline": false,
+  "public_verification": {
+    "schema_version": 1,
+    "publication": "Europe Readiness Daily",
+    "expected_date": "2026-12-31",
+    "scope": "current_daily_release",
+    "status": "failed",
+    "verified": false,
+    "attempt_history": [
+      {
+        "attempt": 1,
+        "stage": "public_manifest",
+        "code": "unexpected_package_hash",
+        "message": "Public manifest digest differs from the independently expected package digest.",
+        "retryable": false
+      }
+    ],
+    "editorial_and_full_visual_certification": "separate_mandatory_release_gate",
+    "error": {
+      "stage": "public_manifest",
+      "code": "unexpected_package_hash",
+      "message": "Public manifest digest differs from the independently expected package digest.",
+      "retryable": false
+    },
+    "attempts": 1,
+    "checked_at_utc": "2026-12-31T21:31:04.258246+00:00",
+    "checked_at_eastern": "2026-12-31T16:31:04.258246-05:00",
+    "deadline_eastern": "2026-12-31T10:00:00-05:00",
+    "verified_by_deadline": false
+  },
+  "recovery_instruction": "Preserve the last valid public edition. Retry the failed stage with the same approved package. Do not restart research or relabel an old edition."
+}
