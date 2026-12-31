@@ -8,9 +8,9 @@
       "title": "Europe Readiness Daily",
       "page": "/european-readiness/2026-12-31/",
       "pdf": "/european-readiness/editions/Europe_Readiness_Daily_2026-12-31.pdf",
-      "pages": 86,
-      "bytes": 2266133,
-      "sha256": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+      "pages": 255,
+      "bytes": 4616775,
+      "sha256": "ca486e382ab41afb122f67c5befe156ba2066d6b2aa248cb3db7edadd5a5c644",
       "status": "limited-collection",
       "window_start": "2026-11-02",
       "window_end": "2026-12-31",
@@ -31,14 +31,20 @@
       ],
       "snapshot_sha256": "9579cad93d09be26f9f8e05cd9b53a1fbacdedc6628ac9b6c515c339047c6c54",
       "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
-      "qa_sha256": "b0761a13ea0191a4de183f5ec8b84bdb183352aa6b9373f764937fc8d4b2586d",
-      "package_path": "european-readiness/production/packages/2026-12-31/r3-reexport-recovery/package.json",
-      "package_sha256": "4805aff0303bd4045fa7fca6f3b8710a11362eda107501610930532141dc3974",
-      "prepared_for_release_at": "2026-12-31T18:38:41+00:00",
+      "qa_sha256": "5266e0f3a7d5595728ed739b37a728eb19ed0adbbe0c65c6cf670f9302e03a67",
+      "package_path": "european-readiness/production/packages/2026-12-31/r3-full-restoration/package.json",
+      "package_sha256": "343199e103bce5bc94aaa9acabbba9f027099e7054aaf4f1f4ba91ccb73080d0",
+      "prepared_for_release_at": "2026-12-31T21:30:45+00:00",
       "format_certified": true,
       "critical_checks_passed": true,
       "public_verification": "see_independent_receipt",
-      "verification_workflow": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/workflows/europe-readiness-public-verification.yml"
+      "verification_workflow": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/workflows/europe-readiness-public-verification.yml",
+      "previous_revision": {
+        "manifest_entry": "/european-readiness/revisions/2026-12-31/c9fcd2170de1d4a2/manifest-entry.json",
+        "sha256": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "pdf": "/european-readiness/revisions/2026-12-31/c9fcd2170de1d4a2/Europe_Readiness_Daily_2026-12-31.pdf",
+        "page": "/european-readiness/revisions/2026-12-31/c9fcd2170de1d4a2/"
+      }
     },
     {
       "date": "2026-12-30",
