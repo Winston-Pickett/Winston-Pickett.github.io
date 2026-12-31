@@ -1,5 +1,5 @@
 {
   "edition_date": "2026-12-31",
-  "package_path": "european-readiness/production/packages/2026-12-31/r3-reexport-recovery/package.json",
-  "package_sha256": "4805aff0303bd4045fa7fca6f3b8710a11362eda107501610930532141dc3974"
+  "package_path": "european-readiness/production/packages/2026-12-31/r3-full-restoration/package.json",
+  "package_sha256": "343199e103bce5bc94aaa9acabbba9f027099e7054aaf4f1f4ba91ccb73080d0"
 }

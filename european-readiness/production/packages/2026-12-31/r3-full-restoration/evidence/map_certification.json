@@ -1,0 +1,50 @@
+{
+ "finding": "Identical map asset to approved December 31 R3. Page four retains nine numbered references, country-level caveat, borders, legend and source keys.",
+ "metrics": {
+  "appendix_start_page_and_words": {
+   "A": [
+    12,
+    53917
+   ],
+   "B": [
+    97,
+    5125
+   ],
+   "C": [
+    106,
+    20190
+   ],
+   "D": [
+    141,
+    70860
+   ]
+  },
+  "pages": 255,
+  "words": 155572,
+  "baseline_dec14": [
+   207,
+   133835
+  ],
+  "delta_percent": [
+   23.19,
+   16.24
+  ],
+  "record_counts": {
+   "excluded historical": 182,
+   "dated": 383,
+   "outside_public_scope": 34,
+   "nonadditive_pending": 18,
+   "unverified disclosure": 13,
+   "status observation": 8,
+   "linked follow-up (nonadditive)": 6,
+   "unknown onset disclosure": 30
+  },
+  "unique_headings": 674,
+  "source_coverage": 674,
+  "unique_uris": 1393
+ },
+ "media_sha256": [
+  "5e8e43cafe5a4f09df525bb7951694f2f568b657aebaab332b7004774a945b80",
+  "388558387d335af77b1226a01f41325cf945409dfd459430e81993ef88cfd30f"
+ ]
+}
