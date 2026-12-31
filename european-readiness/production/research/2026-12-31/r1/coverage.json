@@ -1,0 +1,25 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "All European countries and 18 sectors",
+      "what_was_not_assessed": "Exhaustive national, local and sector operator sources; complete reopening of inherited historic evidence; precise financial impacts and recovery for individual firms. Selective banking, rail, energy and regulatory sources reviewed.",
+      "reason": "Bounded collection; counts are documented occurrences, not population rates."
+    },
+    {
+      "scope": "Russia/Belarus and NATO border posture",
+      "what_was_not_assessed": "Comprehensive independent review of current armor, formations, personnel, infrastructure, depots, logistics, air and maritime activity across Nordic, Baltic, Polish and Black Sea regions.",
+      "reason": "Selective public reports and attributed assessments; no confirmed new implemented combat-ready posture established in reviewed material."
+    },
+    {
+      "scope": "Malta and Cyprus financial services; Italy, Poland and Switzerland cyber",
+      "what_was_not_assessed": "Mapfre Malta exact onset and current restoration; direct bank statements for some cases; full actor attribution, common origin, affected customer totals and losses; exact Axpo onset; Xchanging investigation closure.",
+      "reason": "Source-limited; retain supported service effects and separately disclose unresolved date/current effect."
+    },
+    {
+      "scope": "Ukraine energy and European transportation",
+      "what_was_not_assessed": "All regional restoration, asset-specific availability, direct primary grid update retrieval, passenger and logistics losses, actual weather disruptions after cutoff.",
+      "reason": "Selective operator-attributed evidence; distinguish restoration and forecast from occurrence."
+    }
+  ]
+}

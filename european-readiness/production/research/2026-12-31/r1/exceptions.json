@@ -1,0 +1,84 @@
+[
+  {
+    "id": "CYP-BOC-DIGITAL-SUSPENSION-20261227",
+    "status": "resolved",
+    "resolution": "dated historical discovery, one incident; restoration update not counted",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "evidence": [
+      "https://www.cbn.com.cy/article/137776/bank-of-cyprus-temporarily-suspends-services-due-to-possible-cyberattack",
+      "https://www.cbn.com.cy/article/137792/bank-of-cyprus-full-restoration-of-services-no-indication-of-customer-data-breach",
+      "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack"
+    ]
+  },
+  {
+    "id": "UKR-ENERGY-ATTACK-20261230",
+    "status": "resolved",
+    "resolution": "linked improvement; count unchanged; local reports on December 31, not a new outage or national restoration",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "evidence": [
+      "https://www.ukrinform.ua/rubric-regions/4200498-slidom-za-stoliceu-energetiki-stabilizuvali-situaciu-z-energopostacannam-na-kiivsini.html",
+      "https://interfax.com.ua/news/general/1260216-amp.html",
+      "https://www.pravda.com.ua/eng/news/2026/12/31/8070168/"
+    ]
+  },
+  {
+    "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+    "status": "resolved",
+    "resolution": "preserve December 11–13 occurrence interval; exact onset not established; nonadditive customer notification exposure; no electricity or gas disruption",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "evidence": [
+      "https://www.axpo.com/pl/en/legal-information.html",
+      "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html"
+    ]
+  },
+  {
+    "id": "MLT-Mapfre-lead",
+    "status": "resolved",
+    "resolution": "December 28 reporting quotes operator announcing temporary digital-service interruption; no exact start, current service effect or attribution established. Disclose as dated report of unknown-onset service effect, no added count or current impact. Follow up tomorrow. Spain Mapfre is separate, not conflated.",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "evidence": [
+      "https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks"
+    ]
+  },
+  {
+    "id": "MLT-banking-counterevidence",
+    "status": "resolved",
+    "resolution": "regulator December 30 says funds safeguarded; no systemwide loss asserted; distinct operators not proof of common perpetrator",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "evidence": [
+      "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+    ]
+  },
+  {
+    "id": "NATO-posture-closure",
+    "status": "resolved",
+    "resolution": "Finland radar procurement already represented; new reporting on Poland attribution is a follow-up not a new incursion. Baltic monitoring and attributed NATO/Estonian assessments do not establish implemented combat-ready deployments; disclose incomplete independent evidence. No new posture count from claims alone.",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "evidence": [
+      "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+      "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+      "https://baltic-monitor.com/en/issues/2026-12-31/",
+      "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia"
+    ]
+  },
+  {
+    "id": "MAPFRE-MT-FOLLOWUP",
+    "status": "deferred",
+    "kind": "supplementary_research",
+    "materiality": "not_material",
+    "assessment": "Temporary service interruption reported, but no established precise onset or current service restriction. Excluded from counts and continuing impacts, no claimed absence or restoration. No evidence in reviewed material of additional realized financial loss.",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "disclosure": "Mapfre Malta temporary interruption reported Dec 28; onset, current status and attribution unverified.",
+    "next_action": "Next edition check operator notice and exact onset."
+  },
+  {
+    "id": "UK-RAIL-SUPPLEMENTAL",
+    "status": "deferred",
+    "kind": "supplementary_research",
+    "materiality": "not_material",
+    "assessment": "Other clearances lack adjudicated distinct onset and duplication checks; forecasts are not realized incidents. Exclude rather than infer.",
+    "reviewer": "Europe Readiness Daily editorial review",
+    "disclosure": "Other UK rail clearances, weather warnings and planned strike effects not fully adjudicated.",
+    "next_action": "Next edition review separately dated realized events."
+  }
+]
