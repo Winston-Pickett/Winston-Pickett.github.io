@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-31",
+  "deadline_eastern": "2026-12-31T10:00:00-05:00",
+  "observed_at_eastern": "2026-12-31T10:03:25.711266-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "public_verified": false,
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "interim_private_delivery_verified": {
+    "linkedin_word": true,
+    "linkedin_blurb": true
+  },
+  "all_three_independently_verified_by_deadline": false,
+  "primary_blocker": "R3 local release approval recovered; exact approved PDF bytes absent from preserved archive and no current repository package or ready pointer. Cannot safely retry deployment of an unavailable payload.",
+  "secondary_blocker": "Both prescribed private files match R3 approved interim hashes and contain publication-pending wording; verified dated reader URL absent.",
+  "last_verified_public_edition": "2026-12-30",
+  "last_verified_public_at_eastern": "2026-12-30T20:12:46.558854-05:00",
+  "collection_status": "limited-collection",
+  "public_verifier_run": "https://github.com/Winston-Pickett/Winston-Pickett.github.io/actions/runs/52984457897",
+  "verification_limitation": "Same-date verifier at 09:47:08 Eastern reported expected_edition_missing after four attempts. Current public search and repository manifest latest December 30. Direct independent verifier at 10:03:25 encountered DNS resolution failure.",
+  "next_action": "Recover exact approved R3 PDF and stage public-safe package under repository contract; confirm writer ownership before changes; deploy and verify, then synchronize existing private files."
+}
