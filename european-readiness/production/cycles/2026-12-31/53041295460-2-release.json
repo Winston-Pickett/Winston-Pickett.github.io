@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-31",
+  "recorded_at": "2026-12-31T21:32:09+00:00",
+  "status": "critical_exception",
+  "execution_status": "failure",
+  "verified": false,
+  "failed_stage": "pages_deployment",
+  "details": {
+    "stage": "pages_deployment",
+    "message": "Inspect the failed workflow step for its execution error. The approved package and recovery artifacts are preserved."
+  },
+  "publication_commit": "20e28deb108c69fa47f4388b6c3d5eea292e2f05",
+  "workflow_run": "53041295460",
+  "verified_by_deadline": false,
+  "public_verification": null,
+  "recovery_instruction": "Preserve the last valid public edition. Retry the failed stage with the same approved package. Do not restart research or relabel an old edition."
+}
