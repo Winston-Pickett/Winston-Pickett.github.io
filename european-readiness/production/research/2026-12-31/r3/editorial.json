@@ -1,0 +1,974 @@
+{
+  "edition_date": "2026-12-31",
+  "window_start": "2026-11-02",
+  "window_end": "2026-12-31",
+  "collection_closed_at": "2026-12-31T04:30:09.566248-05:00",
+  "editorial_acceptance_at": "2026-12-31T04:34:34.675983-05:00",
+  "collection_mode": "limited-collection review edition",
+  "counts": {
+    "Strategic": 112,
+    "Incident": 244,
+    "Readiness": 27
+  },
+  "continuing_impact_count": 7,
+  "research_and_adjudication": {
+    "edition": "2026-12-31",
+    "reviewed_at": "2026-12-31T00:31:01.705491-05:00",
+    "baseline_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+    "baseline_identity_count": 663,
+    "previous_counts": {
+      "Strategic": 112,
+      "Incident": 241,
+      "Readiness": 28
+    },
+    "age_offs": [
+      {
+        "id": "LVA-UAS-20261101",
+        "date": "2026-11-01",
+        "population": "Incident",
+        "previous_eligibility": "dated",
+        "previous_release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained."
+      },
+      {
+        "id": "RUS-NNOV-INDUSTRY-20261101",
+        "date": "2026-11-01",
+        "population": "Incident",
+        "previous_eligibility": "dated",
+        "previous_release_reason": "Retained on cumulative dated occurrence evidence with bounded E3 limitations; incomplete prior reopening was not an exclusion basis."
+      },
+      {
+        "id": "RUS-STOYKIY-ESCORT-20261101",
+        "date": "2026-11-01",
+        "population": "Readiness",
+        "previous_eligibility": "dated",
+        "previous_release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved."
+      },
+      {
+        "id": "UKR-ZEL-PATRIOT-REFINERY-OFFER-20261101",
+        "date": "2026-11-01",
+        "population": "Strategic",
+        "previous_eligibility": "dated",
+        "previous_release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved."
+      },
+      {
+        "id": "UKR-DRONE-WAVE-20261101",
+        "date": "2026-11-01",
+        "population": "Incident",
+        "previous_eligibility": "dated",
+        "previous_release_reason": "Retained on cumulative dated occurrence evidence with bounded E3 limitations; incomplete prior reopening was not an exclusion basis."
+      },
+      {
+        "id": "UKR-ALERT-APP-CYBER-20261101",
+        "date": "2026-11-01",
+        "population": "Incident",
+        "previous_eligibility": "dated",
+        "previous_release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained. Primary-sector correction: The affected dependency is civilian air-raid and public-safety warning. The reviewed occurrence is fabricated app messages, not a telecommunications-network outage; alternative warning circuits remained separate."
+      }
+    ],
+    "provisional_new_ids": [
+      "GBR-MILTON-KEYNES-POINTS-20261230",
+      "EUR-EUROSTAR-PARIS-BRUSSELS-CANCEL-20261230",
+      "UKR-POW-EXCHANGE-20261230"
+    ],
+    "counts": {
+      "Strategic": 112,
+      "Incident": 243,
+      "Readiness": 27
+    },
+    "identity_count": 673,
+    "continuing_impacts_retained": 4,
+    "continuing_impacts_pending": 3,
+    "continuing_review": {
+      "CHORNOBYL-NSC-20250214": [
+        "retain",
+        "EBRD project reopened; repair engineering and 2030 functionality target remain documented. No new radiological incident."
+      ],
+      "FRA-RESE-CYBER-DISCLOSURE-20261203": [
+        "retain",
+        "Live operator notice still shows phased IT restoration and morning-only reception. No water-service outage inferred."
+      ],
+      "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE": [
+        "retain",
+        "Current detailed authority rows show Douro and Esposende closed; Figueira da Foz restricted for vessels under 35m. Avoid aggregate status. Onset remains unknown."
+      ],
+      "CHE-AXPO-CYBER-DISCLOSURE-20261216": [
+        "pending",
+        "December 22 operator notification and unchanged energy supply confirmed on reopened page; no fresh evidence that notification work is still ongoing on December 31."
+      ],
+      "GBR-VODAFONE-CYBER-DISCLOSURE-20261227": [
+        "pending",
+        "December 27 company-attributed notice reopened; no newer evidence of ongoing service impact or incomplete notifications."
+      ],
+      "UKR-WEATHER-POWER-DISCLOSURE-20261213": [
+        "pending",
+        "December 29 weather-related outage source reopened. December 30 outage reporting concerns attack-related disruption, not verified continuation of weather outage. No fresh confirmation of distinct weather-related effects."
+      ]
+    },
+    "updates": [
+      {
+        "id": "UKR-ENERGY-ATTACK-20261230",
+        "finding": "Later December 30 midday operator-attributed update confirms emergency cuts in eight named regions plus Kyiv region; restoration prioritized essential services. Later reporting also describes widespread Kyiv outages. No new onset or separate count assigned; full restoration is unverified.",
+        "url": "https://en.interfax.com.ua/news/general/1259856-amp.html"
+      }
+    ],
+    "queue": [
+      {
+        "scope": "Dutch high-speed rail",
+        "finding": "December 30 disruption database body reports resolved Schiphol–Rotterdam breakdown; title year conflicts with body. Confirm operator or second dated source before inclusion.",
+        "url": "https://www.rijdendetreinen.nl/en/disruptions/70625-december-30-2026-broken-down-train-schiphol-rotterdam"
+      },
+      {
+        "scope": "New Year truce",
+        "finding": "Reuters reports temporary truce started December 30; verify distinct event vs prior announcement and separate implemented exchange. No durable settlement inferred.",
+        "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+      },
+      {
+        "scope": "UK rail",
+        "finding": "Several other December 30 clearances on National Rail; check specific onset, mechanism, duplicates and materiality. December 31 strike schedule/weather warnings are not realized disruption until verified.",
+        "url": "https://www.nationalrail.co.uk/disruptions/"
+      },
+      {
+        "scope": "Continuing impacts",
+        "finding": "Recheck Axpo, Vodafone and weather-related outage effect with newer evidence; no current confirmation asserted."
+      },
+      {
+        "scope": "Russia/Belarus/NATO posture",
+        "finding": "Finland December 29 radar procurement already recorded; further source checks required for formations, posture, equipment and logistics. No new deployment inference.",
+        "url": "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+      }
+    ],
+    "scope_limit": "Third working review; no accepted or frozen snapshot. All counts provisional.",
+    "second_review": {
+      "reviewed_at": "2026-12-31T01:33:12.852821-05:00",
+      "notes": [
+        {
+          "id": "MLT-BOV-DIGITAL-SUSPENSION-20261227",
+          "disposition": "provisional addition",
+          "finding": "Bank of Valletta suspended digital banking after suspicious activity late December 27; its December 28 exchange filing confirms customer information confidentiality affected. December 30 management reported partial payment restoration including payroll, while online and mobile services remained unavailable. Branch and card channels remained available.",
+          "limitation": "Intrusion onset and actor are unknown; the dated occurrence is the service suspension, not the intrusion. No unauthorized transactions or deposit losses established. No separate counts for payment effects or December 30 recovery. Earlier Christmas Eve suspension requires separate evidence review.",
+          "urls": [
+            "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf",
+            "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored",
+            "https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-branches-to-retain-extended-opening-hours-for-tomorrow-final-day-of-2026-6736295857",
+            "https://tvmnews.mt/en/news/bov-suspends-online-banking-services-after-identifying-suspicious-activity/",
+            "https://whoswho.mt/en/bov-temporarily-suspends-internet-and-mobile-banking-as-precautionary-measure"
+          ]
+        },
+        {
+          "id": "NLD-HSL-BROKEN-TRAIN-20261230",
+          "disposition": "provisional addition",
+          "finding": "A train breakdown on December 30 interrupted high-speed services between Schiphol and Rotterdam, affecting domestic and international trains. Dutch-language archive reports service resumption that afternoon; a separate NS-feed archive corroborates the date and disruption.",
+          "limitation": "English archive title year is inconsistent with its body and Dutch-language version. No passenger counts or costs established. Related diversions and secondary route notices are not separate incidents.",
+          "urls": [
+            "https://www.rijdendetreinen.nl/storingen/70625-30-december-2026-defecte-trein-schiphol-rotterdam",
+            "https://fleetspot.nl/storingenarchief/"
+          ]
+        },
+        {
+          "id": "ITA-XCHANGING-CYBER-DISCLOSURE-20261230",
+          "disposition": "nonadditive historical discovery",
+          "finding": "Reuters December 30 describes a shared-provider breach affecting financial firms with reported occurrence in late September or early October. Saxo SIM publicly notified customers December 21 of data exposure and said accounts and access credentials were not directly affected. Recent customer notices include an Eurizon notice reported December 28.",
+          "limitation": "Underlying onset is outside November 2–December 31; exact date and complete impacted population unverified. Current notification activity or service outage not established; retain separate continuing-effect candidate for editorial disposition, not as a new December occurrence.",
+          "urls": [
+            "https://live.euronext.com/en/financial-news/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say",
+            "https://www.home.saxo/it-it/legal/privacy-policy/notices"
+          ]
+        },
+        {
+          "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+          "disposition": "existing ID evidence update; no new count",
+          "finding": "New official Axpo Polska legal notice bounds the cyberattack to December 11–13, 2026 and confirms copying of provider-hosted data, remediation, regulatory notification and direct notification guidance. Power and gas supply unaffected. Exact onset day within the range remains unestablished; retain provisional nonadditive status until the date-range counting convention is adjudicated. No new ID or separate outage.",
+          "urls": [
+            "https://www.axpo.com/pl/en/legal-information.html",
+            "https://www.axpo.com/pl/en/newsroom/media-releases/2026/cyberattack-update.html"
+          ]
+        },
+        {
+          "id": "UKR-RUS-HOLIDAY-TRUCE-20261211",
+          "disposition": "existing ID evidence update; no new count",
+          "finding": "Ukrainian armed forces December 30 official statement reiterates the scheduled New Year pause and commitment to comply. Treat as follow-up to existing holiday-truce identity, not a new strategic count; actual bilateral compliance and durable de-escalation unverified.",
+          "urls": [
+            "https://www.zsu.gov.ua/en/news/important-information-on-the-ceasefire-over-the-new-year-holidays"
+          ]
+        },
+        {
+          "id": "UKR-ENERGY-ATTACK-20261230",
+          "disposition": "existing ID evidence update; no new count",
+          "finding": "Later December 30 reporting quoting the grid operator and utility describes wider power interruptions and restoration activity. No separate incident for subsequent transit effects or regional outages; no verified full restoration.",
+          "urls": [
+            "https://www.pravda.com.ua/eng/news/2026/12/30/8070123/",
+            "https://www.aol.com/articles/most-kyiv-without-electricity-russian-192157000.html"
+          ]
+        },
+        {
+          "id": "GBR-VODAFONE-CYBER-DISCLOSURE-20261227",
+          "disposition": "do not reinstate continuing impacts absent renewed evidence",
+          "finding": "No current distinct operational effect established in this targeted second review; preserve historical identity. Not evidence of resolution."
+        },
+        {
+          "id": "UKR-WEATHER-POWER-DISCLOSURE-20261213",
+          "disposition": "do not reinstate continuing impacts absent renewed evidence",
+          "finding": "No current distinct operational effect established in this targeted second review; preserve historical identity. Not evidence of resolution."
+        },
+        {
+          "scope": "NS holiday timetable",
+          "disposition": "planned ordinary service schedule, not realized incident",
+          "finding": "Operator identifies recurring New Year timetable changes; no incident count.",
+          "urls": [
+            "https://www.ns.nl/en/travel/messages/changed-timetable-for-the-christmas-holidays-and-new-year"
+          ]
+        },
+        {
+          "scope": "Russia/Belarus/NATO posture",
+          "disposition": "open coverage gap",
+          "finding": "Targeted search returned no new verified material change in NATO-border combat-ready formations; not a comprehensive posture review. Remaining geographic and readiness source checks required."
+        }
+      ],
+      "remaining": [
+        "Resolve Axpo bounded interval eligibility and determine current separate notification effects without double counting",
+        "Close Italy continuing effect adjudication and earlier Malta event/other affected banks evidence",
+        "Review remaining rail, current restoration and European posture/source coverage gaps",
+        "Validate accepted snapshot only after material dispositions"
+      ]
+    },
+    "third_review": {
+      "reviewed_at": "2026-12-31T02:35:45.636318-05:00",
+      "prior_sha256": "5b365b5058fe79a8bf2d3d4cc83692a69e945c570d162c824f4051f871868c4d",
+      "prior_counts": {
+        "Strategic": 112,
+        "Incident": 241,
+        "Readiness": 27
+      },
+      "counts": {
+        "Strategic": 112,
+        "Incident": 243,
+        "Readiness": 27
+      },
+      "identity_count": 670,
+      "continuing_impacts": 4,
+      "notes": [
+        {
+          "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+          "disposition": "provisional existing identity reclassified dated +1",
+          "finding": "Axpo Polska confirms a cyberattack occurred within December 11–13, affecting group IT including its Polish business; data was copied from an external provider. The operator reports containment, notification and monitoring; no interruption of energy delivery, grids or generation.",
+          "urls": [
+            "https://www.axpo.com/pl/en/legal-information.html",
+            "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html"
+          ],
+          "limitation": "Exact onset day and total exposure or cost are not established. The entire confirmed occurrence interval falls within the 60-day window and the latest 30 days, but not either latest-seven-day comparison. December 13 is a representative interval-end sorting key only, not an asserted attack day. Count once; exclude from exact-day frequency; do not separately count ongoing notification.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "MLT-APS-DIGITAL-RESTRICTION-20261228",
+          "disposition": "provisional historical discovery +1",
+          "finding": "APS Bank confirmed restrictions on overseas access to myAPS and suspension of bill payments and donations on December 28. The bank said on December 30 these restrictions remained, standard transfers and ATM services were available, and it had not identified harm to customer funds or data.",
+          "urls": [
+            "https://www.maltatoday.com.mt/news/national/146555/aps_restricts_access_to_online_banking_from_abroad_as_a_precaution_to_cyber_threats",
+            "https://www.independent.com.mt/articles/2026-12-30/local-news/APS-Bank-maintains-temporary-online-banking-restrictions-as-cyber-threats-continue-6736295853",
+            "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+          ],
+          "limitation": "Actual service restrictions are documented separately from BOV; cyber threats are the stated reason for precaution, but successful compromise, shared attacker and quantified losses are not established. December 28 is the documented restriction date, not intrusion onset. Earlier December 23–24 interruption retained in historical context pending exact restoration and separate-event review.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "MLT-BOV-DIGITAL-SUSPENSION-20261227",
+          "disposition": "existing identity follow-up, no added count",
+          "finding": "Reopened and visually inspected December 28 exchange filing and reviewed December 30 operator-attributed update; core restrictions, data confidentiality impact and partial payments recovery confirmed. Joint regulator statement describes intensified sector cyber incidents and banks reporting safeguarded customer funds.",
+          "urls": [
+            "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf",
+            "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored",
+            "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/",
+            "https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016"
+          ],
+          "limitation": "No new count for December 30 restoration or regulator statement. December 23–24 precautionary suspensions reported by two banks; do not merge or count an additional attack solely from repeated restrictions. Distinct onset, restoration, operational footprint and materiality require closure review.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "ITA-XCHANGING-CYBER-DISCLOSURE-20261230",
+          "disposition": "retain one separate continuing impact +1, zero dated count",
+          "finding": "Reuters December 30 reports that Italy’s data-protection authority confirmed an active investigation in a response to the news service; recent customer notifications include December 21 Saxo and a December 28 Eurizon notice. Ongoing regulatory response and customer-data exposure require compliance follow-up and vendor concentration review; no payment outage or account compromise asserted.",
+          "urls": [
+            "https://live.euronext.com/en/financial-news/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say"
+          ],
+          "limitation": "September/October onset is outside the reporting window. Retain one separate continuing impact, not a new dated incident. Approximate affected-firm count is attributed to unnamed sources; no confirmed monetary loss, exact onset, investigation end or present service outage.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "GBR-VODAFONE-CYBER-DISCLOSURE-20261227",
+          "disposition": "remain outside separate continuing effects",
+          "finding": "No renewed operational effect established in prior reviews; do not reinstate solely on old report.",
+          "urls": [],
+          "limitation": "No assertion of resolution.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "UKR-WEATHER-POWER-DISCLOSURE-20261213",
+          "disposition": "remain outside separate continuing effects",
+          "finding": "Ukrenergo December 30 reporting concerns attack-related outages, not verified continuation of the older weather episode.",
+          "urls": [
+            "https://en.interfax.com.ua/news/general/1259856-amp.html"
+          ],
+          "limitation": "No assertion that the weather episode has fully resolved.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "posture_coverage",
+          "disposition": "open coverage gap",
+          "finding": "ISW December 29 and 30 assessment reviewed for contextual distinction between the ongoing war and NATO-border posture. No newly verified material change in NATO-border combat-ready deployment from selective collection. Finnish radar procurement already recorded; no additional count.",
+          "urls": [
+            "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/",
+            "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-29-2026/",
+            "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+          ],
+          "limitation": "Not a comprehensive review of NATO-border posture or logistics; country and sector coverage remain incomplete.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        },
+        {
+          "id": "UKR-ENERGY-ATTACK-20261230",
+          "disposition": "existing identity follow-up, no added count",
+          "finding": "December 30 Ukrenergo update confirmed emergency cuts across the named regions; operator cautioned near-term outage forecasts remain uncertain. Restoration prioritized essential facilities.",
+          "urls": [
+            "https://en.interfax.com.ua/news/general/1259856-amp.html",
+            "https://ukranews.com/en/news/1197200-emergency-power-outages-continue-in-9-regions-according-to-ukrenergo"
+          ],
+          "limitation": "Second report published December 31 cites same December 30 update; no separate onset.",
+          "reviewed_at": "2026-12-31T02:35:45.636318-05:00"
+        }
+      ],
+      "remaining": [
+        "Validate bounded Axpo interval representation in executable handoff and ensure no exact-day trend misstatement.",
+        "Close earlier Malta December 23–24 service episode identity and materiality review; current dated APS and BOV distinct operator effects supported.",
+        "Complete selective NATO-border and remaining sector/operator coverage review, including current restoration and continuing-effect rechecks.",
+        "Close material exceptions, record explicit coverage gaps, then accept bounded review snapshot and generate documents; no final deliverable verified."
+      ],
+      "scope_limit": "Working checkpoint only; not frozen, not approved, no claim of complete geographic or sector coverage."
+    },
+    "fourth_review": {
+      "reviewed_at": "2026-12-31T03:28:59.823985-05:00",
+      "prior_sha256": "52b24ef137bb4bddf5351b0fd21730e91d60c19736c412613516e6fb815afa8b",
+      "counts": {
+        "Strategic": 112,
+        "Incident": 243,
+        "Readiness": 27
+      },
+      "identity_count": 673,
+      "continuing_impacts": 7,
+      "notes": [
+        {
+          "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+          "disposition": "remove provisional dated count; separate bounded-onset impact",
+          "finding": "Axpo confirms an attack affecting group IT and Polish customer data within December 11–13; containment and notification are reported, and monitoring continues. Electricity and gas supply were unaffected.",
+          "urls": [
+            "https://www.axpo.com/pl/en/legal-information.html",
+            "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html"
+          ],
+          "limitation": "Do not count as an exact-date incident under current executable contract; interval and identity retained, no new attack or energy outage inferred.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "MLT-APS-DIGITAL-RESTRICTION-20261228",
+          "disposition": "correct occurrence date, no additional count",
+          "finding": "APS suspended online and mobile banking on December 23; most functions returned December 24 but bill payments and donations remained unavailable. Overseas access restrictions were reported subsequently and persisted in the December 30 update.",
+          "urls": [
+            "https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats",
+            "https://www.maltatoday.com.mt/news/national/146588/what_we_know_so_far_about_the_cyber_threats_closing_down_digital_banking_services",
+            "https://www.maltatoday.com.mt/news/national/146592/aps_bank_says_some_online_functions_remain_suspended_amid_ongoing_cyber_threats"
+          ],
+          "limitation": "Retain one identity and count; later overseas restriction is an evolution of an episode without confirmed complete restoration. No successful compromise, common attacker or quantified loss established.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "MLT-BOV-DIGITAL-SUSPENSION-20261223",
+          "disposition": "provisional dated addition",
+          "finding": "BOV temporarily suspended internet and mobile banking on December 23, with service subsequently restored. December 30 retrospective reporting establishes customers used digital services again before the distinct December 27 episode.",
+          "urls": [
+            "https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats",
+            "https://www.maltatoday.com.mt/news/national/146588/what_we_know_so_far_about_the_cyber_threats_closing_down_digital_banking_services"
+          ],
+          "limitation": "Count one restored service episode, including any same-day repeat restriction, not an additional verified cyberattack or confirmed compromise.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "MLT-BOV-DIGITAL-SUSPENSION-20261227",
+          "disposition": "update linked effects, no new count",
+          "finding": "Bank of Valletta suspended digital banking after suspicious activity late December 27; its December 28 exchange filing confirms customer information confidentiality affected. December 30 management reported partial payment restoration including payroll, while online and mobile services remained unavailable. Branch and card channels remained available. On December 29 the Identità public agency reported that the suspension prevented processing affected payments.",
+          "urls": [
+            "https://www.maltatoday.com.mt/news/national/146588/what_we_know_so_far_about_the_cyber_threats_closing_down_digital_banking_services",
+            "https://identita.gov.mt/temporary-disruption-to-payment-processing/"
+          ],
+          "limitation": "Intrusion onset and actor unknown; count December 27 service suspension once. December 23 restored interruption is separately documented. Agency payment effects and partial restoration are linked effects, not additional incidents.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228",
+          "disposition": "nonadditive continuing impact",
+          "finding": "FIMBank confirmed continued unavailability of both digital banking platforms while completing cyber incident investigations and security assessment. Customers can request assistance with urgent payments.",
+          "urls": [
+            "https://www.easisave.com/en/news-details/important-update",
+            "https://whoswho.mt/en/fimbank-says-its-fimbank-direct-and-easisave-services-remain-unavailable-as-a-precaution-after-cybersecurity-incident",
+            "https://www.maltatoday.com.mt/news/national/146588/what_we_know_so_far_about_the_cyber_threats_closing_down_digital_banking_services"
+          ],
+          "limitation": "Exact onset and full restoration date unknown; do not count discovery date or split platforms into two events. Bank says funds remain safe. Operator notice retrieved in search result; direct open unavailable, corroborating reporting available.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230",
+          "disposition": "nonadditive continuing impact",
+          "finding": "Izola informed customers on December 30 that web and mobile access had been suspended as a security precaution. Support remained available.",
+          "urls": [
+            "https://whoswho.mt/en/izola-bank-suspends-online-services-as-cyber-attacks-on-maltese-banks-intensify",
+            "https://www.maltatoday.com.mt/news/national/146594/izola_bank_suspends_mobile_and_online_banking_services_amid_wave_of_cyberattacks",
+            "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+          ],
+          "limitation": "Exact start of the suspension not established independently; keep outside dated counts. No verified intrusion or loss of deposits.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "malta_recovery",
+          "disposition": "counterevidence and linked mitigation; no new incident",
+          "finding": "Malta Social Security Department reports nearly 111,000 scheduled benefit payments totaling more than EUR90m credited December 30; central bank assisted critical payments. Do not infer every commercial payment channel has recovered.",
+          "urls": [
+            "https://departmentofinformation.gov.mt/press-release/2026/pr262237",
+            "https://www.centralbankmalta.org/en/news/94/2026/11444",
+            "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+          ],
+          "limitation": "Official central bank statement indexed but direct open unavailable; ministry statement indexed; bank-specific recovery remains uneven.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "GBR-storm-eric-watch",
+          "disposition": "forecast only, zero new incident",
+          "finding": "National Rail weather warning through January 1; no actual service disruption established by general weather notice.",
+          "urls": [
+            "https://www.nationalrail.co.uk/disruptions/poor-weather-20261230/"
+          ],
+          "limitation": "Queue for verification of actual impacts; forecast does not qualify as realized event.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "SWE-intelligence-agency-watch",
+          "disposition": "previously announced future development; no new dated event",
+          "finding": "Swedish government August announcement confirms January 1 2027 planned service start; December 30 report does not establish implementation before January 1.",
+          "urls": [
+            "https://archive.government.se/press-releases/2026/08/director-general-and-deputy-director-general-for-swedish-foreign-intelligence-service-appointed/",
+            "https://swedenherald.com/article/swedens-new-foreign-intelligence-service-und-to-begin-operating-on-january-1"
+          ],
+          "limitation": "No additional dated count; verify actual launch in next edition.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "FIN-border-review",
+          "disposition": "prior development, no new count",
+          "finding": "Finnish presidency December 28 account confirms diplomatic contact and continuing investigation of December 23 airspace incident.",
+          "urls": [
+            "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/"
+          ],
+          "limitation": "Does not establish any newly changed force deployment. Not comprehensive military posture assessment.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        },
+        {
+          "id": "MLT-Mapfre-lead",
+          "disposition": "unresolved lead, not counted",
+          "finding": "Named reporting describes temporary digital service disruption at insurance provider; exact onset and restoration not yet established.",
+          "urls": [
+            "https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks"
+          ],
+          "limitation": "Further review needed; no attack attribution or separate count until supported.",
+          "reviewed_at": "2026-12-31T03:28:59.823985-05:00"
+        }
+      ],
+      "remaining": [
+        "Close Mapfre and other material European coverage leads; verify current effects and deduplication.",
+        "Confirm exact-date handling of Axpo in closure; preserve interval and separately disclose notification exposure.",
+        "Complete bounded coverage and exceptions; actual accepted_at and executable snapshot validation remain outstanding.",
+        "Generate Word-first derivatives and visual QA after acceptance."
+      ],
+      "scope_limit": "Working checkpoint only. Selective Malta, Axpo, UK weather and Finnish/Swedish policy review; remaining country, sector and posture coverage unassessed. No release certification."
+    },
+    "closure01": {
+      "reviewed_at": "2026-12-31T04:30:09.566248-05:00",
+      "prior_sha256": "fa67c9cedd07758639c9af78737c6996f9d60ce3e2869b0d3db148be798a6ca0",
+      "notes": [
+        {
+          "id": "CYP-BOC-DIGITAL-SUSPENSION-20261227",
+          "decision": "dated historical discovery, one incident; restoration update not counted",
+          "sources": [
+            "https://www.cbn.com.cy/article/137776/bank-of-cyprus-temporarily-suspends-services-due-to-possible-cyberattack",
+            "https://www.cbn.com.cy/article/137792/bank-of-cyprus-full-restoration-of-services-no-indication-of-customer-data-breach",
+            "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack"
+          ]
+        },
+        {
+          "id": "UKR-ENERGY-ATTACK-20261230",
+          "decision": "linked improvement; count unchanged; local reports on December 31, not a new outage or national restoration",
+          "sources": [
+            "https://www.ukrinform.ua/rubric-regions/4200498-slidom-za-stoliceu-energetiki-stabilizuvali-situaciu-z-energopostacannam-na-kiivsini.html",
+            "https://interfax.com.ua/news/general/1260216-amp.html",
+            "https://www.pravda.com.ua/eng/news/2026/12/31/8070168/"
+          ]
+        },
+        {
+          "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+          "decision": "preserve December 11–13 occurrence interval; exact onset not established; nonadditive customer notification exposure; no electricity or gas disruption",
+          "sources": [
+            "https://www.axpo.com/pl/en/legal-information.html",
+            "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html"
+          ]
+        },
+        {
+          "id": "MLT-Mapfre-lead",
+          "decision": "December 28 reporting quotes operator announcing temporary digital-service interruption; no exact start, current service effect or attribution established. Disclose as dated report of unknown-onset service effect, no added count or current impact. Follow up tomorrow. Spain Mapfre is separate, not conflated.",
+          "sources": [
+            "https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks"
+          ]
+        },
+        {
+          "id": "MLT-banking-counterevidence",
+          "decision": "regulator December 30 says funds safeguarded; no systemwide loss asserted; distinct operators not proof of common perpetrator",
+          "sources": [
+            "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+          ]
+        },
+        {
+          "id": "NATO-posture-closure",
+          "decision": "Finland radar procurement already represented; new reporting on Poland attribution is a follow-up not a new incursion. Baltic monitoring and attributed NATO/Estonian assessments do not establish implemented combat-ready deployments; disclose incomplete independent evidence. No new posture count from claims alone.",
+          "sources": [
+            "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+            "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+            "https://baltic-monitor.com/en/issues/2026-12-31/",
+            "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia"
+          ]
+        }
+      ],
+      "coverage": [
+        {
+          "scope": "All European countries and 18 sectors",
+          "what_was_not_assessed": "Exhaustive national, local and sector operator sources; complete reopening of inherited historic evidence; precise financial impacts and recovery for individual firms. Selective banking, rail, energy and regulatory sources reviewed.",
+          "reason": "Bounded collection; counts are documented occurrences, not population rates."
+        },
+        {
+          "scope": "Russia/Belarus and NATO border posture",
+          "what_was_not_assessed": "Comprehensive independent review of current armor, formations, personnel, infrastructure, depots, logistics, air and maritime activity across Nordic, Baltic, Polish and Black Sea regions.",
+          "reason": "Selective public reports and attributed assessments; no confirmed new implemented combat-ready posture established in reviewed material."
+        },
+        {
+          "scope": "Malta and Cyprus financial services; Italy, Poland and Switzerland cyber",
+          "what_was_not_assessed": "Mapfre Malta exact onset and current restoration; direct bank statements for some cases; full actor attribution, common origin, affected customer totals and losses; exact Axpo onset; Xchanging investigation closure.",
+          "reason": "Source-limited; retain supported service effects and separately disclose unresolved date/current effect."
+        },
+        {
+          "scope": "Ukraine energy and European transportation",
+          "what_was_not_assessed": "All regional restoration, asset-specific availability, direct primary grid update retrieval, passenger and logistics losses, actual weather disruptions after cutoff.",
+          "reason": "Selective operator-attributed evidence; distinguish restoration and forecast from occurrence."
+        }
+      ],
+      "counts": {
+        "Strategic": 112,
+        "Incident": 244,
+        "Readiness": 27
+      },
+      "continuing_impacts": 7,
+      "identity_count": 674,
+      "mechanical_checks": {
+        "unique_ids": true,
+        "window": true,
+        "contribution": true,
+        "continuing_disjoint": true
+      },
+      "limitations": "Previous native register independently hash-recovery and canonical checkpoint/handoff CLI still required; no accepted snapshot or pointer asserted."
+    }
+  },
+  "controlling_closure": {
+    "reviewed_at": "2026-12-31T04:30:09.566248-05:00",
+    "prior_sha256": "fa67c9cedd07758639c9af78737c6996f9d60ce3e2869b0d3db148be798a6ca0",
+    "notes": [
+      {
+        "id": "CYP-BOC-DIGITAL-SUSPENSION-20261227",
+        "decision": "dated historical discovery, one incident; restoration update not counted",
+        "sources": [
+          "https://www.cbn.com.cy/article/137776/bank-of-cyprus-temporarily-suspends-services-due-to-possible-cyberattack",
+          "https://www.cbn.com.cy/article/137792/bank-of-cyprus-full-restoration-of-services-no-indication-of-customer-data-breach",
+          "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack"
+        ]
+      },
+      {
+        "id": "UKR-ENERGY-ATTACK-20261230",
+        "decision": "linked improvement; count unchanged; local reports on December 31, not a new outage or national restoration",
+        "sources": [
+          "https://www.ukrinform.ua/rubric-regions/4200498-slidom-za-stoliceu-energetiki-stabilizuvali-situaciu-z-energopostacannam-na-kiivsini.html",
+          "https://interfax.com.ua/news/general/1260216-amp.html",
+          "https://www.pravda.com.ua/eng/news/2026/12/31/8070168/"
+        ]
+      },
+      {
+        "id": "CHE-AXPO-CYBER-DISCLOSURE-20261216",
+        "decision": "preserve December 11–13 occurrence interval; exact onset not established; nonadditive customer notification exposure; no electricity or gas disruption",
+        "sources": [
+          "https://www.axpo.com/pl/en/legal-information.html",
+          "https://www.axpo.com/group/en/news-and-stories/media-releases/2026/cyberattack-update--customer-data-in-poland-and-data-of-axpo-gro.html"
+        ]
+      },
+      {
+        "id": "MLT-Mapfre-lead",
+        "decision": "December 28 reporting quotes operator announcing temporary digital-service interruption; no exact start, current service effect or attribution established. Disclose as dated report of unknown-onset service effect, no added count or current impact. Follow up tomorrow. Spain Mapfre is separate, not conflated.",
+        "sources": [
+          "https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks"
+        ]
+      },
+      {
+        "id": "MLT-banking-counterevidence",
+        "decision": "regulator December 30 says funds safeguarded; no systemwide loss asserted; distinct operators not proof of common perpetrator",
+        "sources": [
+          "https://www.mfsa.mt/news-item/joint-statement-by-the-malta-financial-services-authority-and-the-central-bank-of-malta/"
+        ]
+      },
+      {
+        "id": "NATO-posture-closure",
+        "decision": "Finland radar procurement already represented; new reporting on Poland attribution is a follow-up not a new incursion. Baltic monitoring and attributed NATO/Estonian assessments do not establish implemented combat-ready deployments; disclose incomplete independent evidence. No new posture count from claims alone.",
+        "sources": [
+          "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+          "https://www.reuters.com/world/poland-warns-russian-attempts-divide-nato-over-airspace-incursions-2026-12-29/",
+          "https://baltic-monitor.com/en/issues/2026-12-31/",
+          "https://www.theguardian.com/world/2026/dec/31/ukraine-war-briefing-new-year-truce-begins-russia"
+        ]
+      }
+    ],
+    "coverage": [
+      {
+        "scope": "All European countries and 18 sectors",
+        "what_was_not_assessed": "Exhaustive national, local and sector operator sources; complete reopening of inherited historic evidence; precise financial impacts and recovery for individual firms. Selective banking, rail, energy and regulatory sources reviewed.",
+        "reason": "Bounded collection; counts are documented occurrences, not population rates."
+      },
+      {
+        "scope": "Russia/Belarus and NATO border posture",
+        "what_was_not_assessed": "Comprehensive independent review of current armor, formations, personnel, infrastructure, depots, logistics, air and maritime activity across Nordic, Baltic, Polish and Black Sea regions.",
+        "reason": "Selective public reports and attributed assessments; no confirmed new implemented combat-ready posture established in reviewed material."
+      },
+      {
+        "scope": "Malta and Cyprus financial services; Italy, Poland and Switzerland cyber",
+        "what_was_not_assessed": "Mapfre Malta exact onset and current restoration; direct bank statements for some cases; full actor attribution, common origin, affected customer totals and losses; exact Axpo onset; Xchanging investigation closure.",
+        "reason": "Source-limited; retain supported service effects and separately disclose unresolved date/current effect."
+      },
+      {
+        "scope": "Ukraine energy and European transportation",
+        "what_was_not_assessed": "All regional restoration, asset-specific availability, direct primary grid update retrieval, passenger and logistics losses, actual weather disruptions after cutoff.",
+        "reason": "Selective operator-attributed evidence; distinguish restoration and forecast from occurrence."
+      }
+    ],
+    "counts": {
+      "Strategic": 112,
+      "Incident": 244,
+      "Readiness": 27
+    },
+    "continuing_impacts": 7,
+    "identity_count": 674,
+    "mechanical_checks": {
+      "unique_ids": true,
+      "window": true,
+      "contribution": true,
+      "continuing_disjoint": true
+    },
+    "limitations": "Previous native register independently hash-recovery and canonical checkpoint/handoff CLI still required; no accepted snapshot or pointer asserted."
+  },
+  "interpretation": "Working notes retained for provenance; final register and controlling closure override earlier provisional decisions. No further optional research. No asserted complete coverage or independently confirmed new combat-ready border deployment.",
+  "management_priorities": [
+    "Verify alternative bank channels and payment cutoffs for Malta and Cyprus; track failed payments and working-capital timing.",
+    "Review Ukraine regional power availability and continuity plans; local restoration is not nationwide restoration.",
+    "Check actual rail cancellations and delivery service commitments; do not assume weather forecasts are realized disruptions.",
+    "Review third-party data exposure and compliance follow-up for Xchanging and Axpo; no outage or loss asserted beyond evidence."
+  ],
+  "dec31_r2_correction": {
+    "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+    "original_evidence_closed_at": "2026-12-31T04:30:09.566248-05:00",
+    "original_editorial_cutoff": "2026-12-31T04:34:34.675983-05:00",
+    "corrections": [
+      {
+        "id": "EU-RUS-22SANCTIONS-PROPOSED-20261123",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Correct stale pending language using adopted measure dated before original cutoff.",
+        "prior": {
+          "release_finding": "Commission representation republishes Nov 23 proposal statement. December 11 reporting describes ambassador-level agreement; formal adoption pending.",
+          "release_limitations": "Proposal not adoption.",
+          "release_sources": [
+            "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en?prefLang=bg",
+            "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+          ],
+          "urls": [
+            [
+              "EU Neighbours East, Nov 23: Commission sanctions proposal",
+              "https://euneighbourseast.eu/news/latest-news/ursula-von-der-leyen-presents-22nd-package-of-eu-sanctions-against-russia/"
+            ],
+            [
+              "Reuters, Nov 23: 22nd EU sanctions proposal",
+              "https://www.streetinsider.com/Reuters/EU+Commission+proposes+22nd+sanctions+package+on+Russia/27385738.html"
+            ],
+            [
+              "Reuters syndicated December 11 ambassadors agreement",
+              "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes"
+            ],
+            [
+              "Council December 11 forward look",
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+            ]
+          ]
+        },
+        "after": {
+          "release_finding": "Commission proposed the package on Nov 23. Envoys reportedly agreed Dec 11; Council adopted it Dec 17.",
+          "release_limitations": "Historical proposal; separate adoption milestone EU-RUS-22SANCTIONS-ADOPTED-20261217. Neither is an incident.",
+          "release_sources": [
+            "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en?prefLang=bg",
+            "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+          ],
+          "urls": [
+            [
+              "EU Neighbours East, Nov 23: Commission sanctions proposal",
+              "https://euneighbourseast.eu/news/latest-news/ursula-von-der-leyen-presents-22nd-package-of-eu-sanctions-against-russia/"
+            ],
+            [
+              "Reuters, Nov 23: 22nd EU sanctions proposal",
+              "https://www.streetinsider.com/Reuters/EU+Commission+proposes+22nd+sanctions+package+on+Russia/27385738.html"
+            ],
+            [
+              "Reuters syndicated December 11 ambassadors agreement",
+              "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes"
+            ],
+            [
+              "Council December 11 forward look",
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+            ],
+            [
+              "R2 correction reference",
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "EU-UKR-SUPPORT-20261112",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Official statement reopened for correction; actual mobilisation described, not mere announcement.",
+        "prior": {
+          "release_finding": "Council confirms mobilization announcement.",
+          "release_limitations": "Delivery not verified.",
+          "classification_basis": "Reviewed full retained record and legacy heading for occurrence versus implementation versus policy/claim. Underlying source not necessarily reopened."
+        },
+        "after": {
+          "release_finding": "Council states that 500 rescEU generators are being mobilised for Ukraine.",
+          "release_limitations": "Reported operational mobilisation; completed delivery not verified.",
+          "classification_basis": "Readiness: officially reported operational mobilisation, not a financial pledge or verified delivery."
+        }
+      },
+      {
+        "id": "RUS-KERCH-BRIDGE-20261116",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Geographic status corrected; event identity and count unchanged.",
+        "prior": {
+          "loc": "Russia - Crimea / Kerch Bridge",
+          "release_sources": [
+            "https://www.streetinsider.com/Reuters/Ukraine%2Bhits%2Bbridge%2Blinking%2BRussia%2Band%2BCrimea%2Bbut%2Bsome%2Btraffic%2Bback%2C%2BMoscow%2Bsays/27346659.html",
+            "https://www.reutersconnect.com/collection/video/kremlin-says-ukrainian-drone-attack-on-crimean-bridge-caused-minor-damage/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBODY3ODE2MTEyMDI2UlAx"
+          ],
+          "urls": [
+            [
+              "Reuters Nov 16 Kerch",
+              "https://www.reuters.com/world/ukraine-hits-key-crimean-bridge-curbing-traffic-russian-governor-says-2026-11-16/"
+            ]
+          ]
+        },
+        "after": {
+          "loc": "Ukraine (Russian-occupied Crimea) / Russia - Kerch Strait bridge",
+          "release_sources": [
+            "https://www.streetinsider.com/Reuters/Ukraine%2Bhits%2Bbridge%2Blinking%2BRussia%2Band%2BCrimea%2Bbut%2Bsome%2Btraffic%2Bback%2C%2BMoscow%2Bsays/27346659.html",
+            "https://www.reutersconnect.com/collection/video/kremlin-says-ukrainian-drone-attack-on-crimean-bridge-caused-minor-damage/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBODY3ODE2MTEyMDI2UlAx",
+            "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+          ],
+          "urls": [
+            [
+              "Reuters Nov 16 Kerch",
+              "https://www.reuters.com/world/ukraine-hits-key-crimean-bridge-curbing-traffic-russian-governor-says-2026-11-16/"
+            ],
+            [
+              "R2 correction reference",
+              "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "RUS-KERCH-RAIL-20261119",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Geographic status corrected; event identity and count unchanged.",
+        "prior": {
+          "loc": "Russia - Crimean Bridge / Kerch Strait",
+          "release_sources": [
+            "https://arabnews.maestronewsroom.com/world/third-attack-in-a-week-suspends-traffic-over-crimean-bridge-russian-official-says-3012816"
+          ],
+          "urls": [
+            [
+              "BRIDGE",
+              "https://www.reuters.com/world/china/third-attack-week-suspends-traffic-over-crimean-bridge-russian-official-says-2026-11-19/"
+            ]
+          ]
+        },
+        "after": {
+          "loc": "Ukraine (Russian-occupied Crimea) / Russia - Kerch Strait bridge",
+          "release_sources": [
+            "https://arabnews.maestronewsroom.com/world/third-attack-in-a-week-suspends-traffic-over-crimean-bridge-russian-official-says-3012816",
+            "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+          ],
+          "urls": [
+            [
+              "BRIDGE",
+              "https://www.reuters.com/world/china/third-attack-week-suspends-traffic-over-crimean-bridge-russian-official-says-2026-11-19/"
+            ],
+            [
+              "R2 correction reference",
+              "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "RUS-KERCH-BRIDGE-20261117",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Geographic status clarified; event identity and count unchanged.",
+        "prior": {
+          "loc": "Russia / occupied Crimea - Kerch Strait Bridge",
+          "release_sources": [
+            "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113",
+            "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+          ],
+          "urls": [
+            [
+              "Reuters, Nov 17 Kerch/Kyiv",
+              "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+            ],
+            [
+              "AP, Nov 17 Kerch bridge",
+              "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+            ],
+            [
+              "R3 source recovery evidence",
+              "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113"
+            ]
+          ]
+        },
+        "after": {
+          "loc": "Ukraine (Russian-occupied Crimea) / Russia - Kerch Strait bridge",
+          "release_sources": [
+            "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113",
+            "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c",
+            "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+          ],
+          "urls": [
+            [
+              "Reuters, Nov 17 Kerch/Kyiv",
+              "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+            ],
+            [
+              "AP, Nov 17 Kerch bridge",
+              "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+            ],
+            [
+              "R3 source recovery evidence",
+              "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113"
+            ],
+            [
+              "R2 correction reference",
+              "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "GBR-ARONDITE-20261112",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Official statement reopened; contract stage distinguished from deployment.",
+        "prior": {
+          "release_finding": "UK government confirms contract announcement.",
+          "release_limitations": "Deployment remains future.",
+          "classification_basis": "Reviewed full retained record and legacy heading for occurrence versus implementation versus policy/claim. Underlying source not necessarily reopened."
+        },
+        "after": {
+          "release_finding": "UK government confirms an agreed contract; deployment is prospective.",
+          "release_limitations": "Contract agreement, not completed deployment or operational capability.",
+          "classification_basis": "Readiness: agreed procurement contract, not confirmed deployment."
+        }
+      },
+      {
+        "id": "GBR-RAIL-CROSSCOUNTRY-20261212",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Reconcile stale limitation with retained operator recovery confirmation.",
+        "prior": {
+          "release_limitations": "Possible cancellations and shortened journeys are not realized counts; recovery and financial loss not yet established. Recovery only, not a new incident."
+        },
+        "after": {
+          "release_limitations": "Operator reports interruption ended December 15; journey completion and financial loss not quantified. Recovery only, not a new incident."
+        }
+      },
+      {
+        "id": "FIN-RADAR-PROCUREMENT-20261229",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Ministry statement confirms procurement authorization; evidence reopened after original cutoff.",
+        "prior": {
+          "release_limitations": "Award/authorization is not verified delivery, operational deployment, cash disbursement, or evidence of imminent conflict. Original ministry release not retrieved; Yle and Reuters report ministerial statement.",
+          "source_review_scope": "December 30 second bounded review; Yle article opened; Reuters indexed reporting; final acceptance pending.",
+          "classification_basis": "Readiness procurement award; Defence & military; no incident cause or severity.",
+          "release_sources": [
+            "https://yle.fi/a/74-20264335",
+            "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+          ],
+          "urls": [
+            [
+              "Source 1",
+              "https://yle.fi/a/74-20264335"
+            ],
+            [
+              "Source 2",
+              "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+            ]
+          ]
+        },
+        "after": {
+          "release_limitations": "Award/authorization is not verified delivery, deployment or disbursement. Ministry statement reopened during R2 correction.",
+          "source_review_scope": "December 30 bounded review: Yle and Reuters; original ministry statement reopened during December 31 R2 correction.",
+          "classification_basis": "Readiness: documented procurement award and ministerial authorization; not delivery or operational capability.",
+          "release_sources": [
+            "https://yle.fi/a/74-20264335",
+            "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+            "https://valtioneuvosto.fi/-/236553176/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia"
+          ],
+          "urls": [
+            [
+              "Source 1",
+              "https://yle.fi/a/74-20264335"
+            ],
+            [
+              "Source 2",
+              "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+            ],
+            [
+              "R2 correction reference",
+              "https://valtioneuvosto.fi/-/236553176/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia"
+            ]
+          ]
+        }
+      }
+    ],
+    "counts_unchanged": true
+  },
+  "dec31_r3_correction": {
+    "id": "UKR-ENERGY-UTILITY-ATTACK-20261226",
+    "reviewed_at": "2026-12-31T08:48:29.916425-05:00",
+    "reason": "Public package validation correctly rejects literal non-counted stable identities within dated appendices. Replace display cross-reference with descriptive text only; excluded identity and original cross-reference remain in native historical audit, and no occurrence or classification changes.",
+    "prior": {
+      "release_finding": "Reuters and AP report renewed strikes after the Christmas ceasefire ended. Ukraine’s Energy Ministry, as reported by UNN, described new electricity interruptions in Kyiv and the Volyn, Zhytomyr and Zaporizhzhia regions on December 26. Kyiv authorities also reported water-supply disruption. Restoration was underway where feasible. At 17:44 local time on December 26, Interfax-Ukraine cited the Kyiv military administration reporting power restored to approximately 300,000 customers while left-bank electricity disruption persisted. This is partial recovery, not another occurrence. December 27 operator-derived reports describe continued household and industrial power restrictions and Dnipro-area outages. Ukraine’s president reported damage to energy infrastructure in eight regions during the night of December 26–27 and morning of December 27. Separate onset versus grouped episode not established; no additional count, full restoration or financial loss inferred. On December 27 evening, Kherson’s regional administration also reported a city and partial district electricity outage following a strike, with restoration estimated no earlier than the latter part of December 28. The separately preserved Kherson follow-up identity UKR-KHERSON-POWER-20261227 is nonadditive because causal separation from this grouped episode is not established. December 29: Ukrenergo reported emergency outages persisted in Kyiv; scheduled cuts resumed in surrounding region with substantial restrictions. Restoration outcome remains uncertain; no distinct initiating occurrence established."
+    },
+    "after": {
+      "release_finding": "Reuters and AP report renewed strikes after the Christmas ceasefire ended. Ukraine’s Energy Ministry, as reported by UNN, described new electricity interruptions in Kyiv and the Volyn, Zhytomyr and Zaporizhzhia regions on December 26. Kyiv authorities also reported water-supply disruption. Restoration was underway where feasible. At 17:44 local time on December 26, Interfax-Ukraine cited the Kyiv military administration reporting power restored to approximately 300,000 customers while left-bank electricity disruption persisted. This is partial recovery, not another occurrence. December 27 operator-derived reports describe continued household and industrial power restrictions and Dnipro-area outages. Ukraine’s president reported damage to energy infrastructure in eight regions during the night of December 26–27 and morning of December 27. Separate onset versus grouped episode not established; no additional count, full restoration or financial loss inferred. On December 27 evening, Kherson’s regional administration also reported a city and partial district electricity outage following a strike, with restoration estimated no earlier than the latter part of December 28. The separately preserved Kherson follow-up report for December 27 is nonadditive because causal separation from this grouped episode is not established. December 29: Ukrenergo reported emergency outages persisted in Kyiv; scheduled cuts resumed in surrounding region with substantial restrictions. Restoration outcome remains uncertain; no distinct initiating occurrence established."
+    }
+  }
+}

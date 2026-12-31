@@ -1,0 +1,65 @@
+{
+  "previous_R3_review": {
+    "master": {
+      "page_count": 86,
+      "nonempty_paragraph_count": 2524,
+      "unmatched_paragraph_indices": [],
+      "unmatched_table_cells": [],
+      "footer_sequence": true
+    },
+    "abbreviated": {
+      "page_count": 13,
+      "nonempty_paragraph_count": 226,
+      "unmatched_paragraph_indices": [],
+      "unmatched_table_cells": [],
+      "footer_sequence": true
+    },
+    "linkedin": {
+      "page_count": 14,
+      "nonempty_paragraph_count": 228,
+      "unmatched_paragraph_indices": [],
+      "unmatched_table_cells": [],
+      "footer_sequence": true
+    }
+  },
+  "previous_evidence_sha256": "756bf75dfcee20b203c6f27e646819f3a7cc75f0b0471a3d81f648957189a56a",
+  "previous_reviewer": "Europe Readiness Daily editorial recovery",
+  "previous_completed_at": "2026-12-31T08:49:45.056921-05:00",
+  "reexport_check_at": "2026-12-31T09:36:27.869361-05:00",
+  "new_artifact_hashes": {
+    "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+    "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+    "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+    "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+    "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+    "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+    "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+  },
+  "reexport_equivalence": {
+    "full": {
+      "file": "Europe_Readiness_Daily_2026-12-31_R3_FULL_QA_PENDING.pdf",
+      "sha256": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+      "bytes": 2266133,
+      "page_count": 86,
+      "pixel_matches": 86,
+      "text_matches": 86
+    },
+    "abbreviated": {
+      "file": "Europe_Readiness_Daily_2026-12-31_R3_ABBREVIATED_QA_PENDING.pdf",
+      "sha256": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+      "bytes": 886484,
+      "page_count": 13,
+      "pixel_matches": 13,
+      "text_matches": 13
+    },
+    "linkedin": {
+      "file": "Europe_Readiness_Daily_2026-12-31_R3_LINKEDIN_QA_PENDING.pdf",
+      "sha256": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+      "bytes": 1701682,
+      "page_count": 14,
+      "pixel_matches": 14,
+      "text_matches": 14
+    }
+  },
+  "note": "Identical source DOCX and dataset bytes; re-exported PDF bytes differ but every physical page matches prior inspected R3 pixel samples at 1.4x and extracted text SHA-256. Prior editorial review is retained, not repeated."
+}

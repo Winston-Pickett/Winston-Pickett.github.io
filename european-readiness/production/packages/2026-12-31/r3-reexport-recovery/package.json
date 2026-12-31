@@ -1,0 +1,39 @@
+{
+  "edition_date": "2026-12-31",
+  "evidence_root": "european-readiness/production/packages/2026-12-31/r3-reexport-recovery/evidence",
+  "gate_receipt": {
+    "bytes": 3268,
+    "path": "european-readiness/production/packages/2026-12-31/r3-reexport-recovery/gate.json",
+    "sha256": "e139b0bda9dd8fe33a69f6988e12c817dbf29ccc1bdfdba9884bb724ef51c6d3"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "All European countries and 18 sectors: Exhaustive national, local and sector operator sources; complete reopening of inherited historic evidence; precise financial impacts and recovery for individual firms. Selective banking, rail, energy and regulatory sources reviewed. Reason: Bounded collection; counts are documented occurrences, not population rates.",
+      "Russia/Belarus and NATO border posture: Comprehensive independent review of current armor, formations, personnel, infrastructure, depots, logistics, air and maritime activity across Nordic, Baltic, Polish and Black Sea regions. Reason: Selective public reports and attributed assessments; no confirmed new implemented combat-ready posture established in reviewed material.",
+      "Malta and Cyprus financial services; Italy, Poland and Switzerland cyber: Mapfre Malta exact onset and current restoration; direct bank statements for some cases; full actor attribution, common origin, affected customer totals and losses; exact Axpo onset; Xchanging investigation closure. Reason: Source-limited; retain supported service effects and separately disclose unresolved date/current effect.",
+      "Ukraine energy and European transportation: All regional restoration, asset-specific availability, direct primary grid update retrieval, passenger and logistics losses, actual weather disruptions after cutoff. Reason: Selective operator-attributed evidence; distinguish restoration and forecast from occurrence."
+    ],
+    "publication_type": "correction",
+    "recovery_disclosure": "R3 targeted editorial corrections following R2 package scope rejection. Original 04:30:09 EST evidence closure and 04:34:34 EST editorial cutoff preserved; no new occurrence admitted. Prior R1/R2 snapshots preserved.",
+    "research_cutoff": "2026-12-31T04:34:34.675983-05:00",
+    "summary": "December 31 limited-collection review: payment-channel resilience in Malta and Cyprus, Ukrainian electricity availability and European transport continuity. Corrected editorial cutoff and historical record labels; counts unchanged.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2266133,
+    "path": "european-readiness/production/packages/2026-12-31/r3-reexport-recovery/payload.pdf",
+    "sha256": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 17493,
+    "path": "european-readiness/production/packages/2026-12-31/r3-reexport-recovery/qa.json",
+    "sha256": "b0761a13ea0191a4de183f5ec8b84bdb183352aa6b9373f764937fc8d4b2586d"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 23660,
+    "path": "european-readiness/production/research/2026-12-31/r3/snapshot.json",
+    "sha256": "9579cad93d09be26f9f8e05cd9b53a1fbacdedc6628ac9b6c515c339047c6c54"
+  }
+}

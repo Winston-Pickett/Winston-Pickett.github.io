@@ -1,0 +1,348 @@
+{
+  "previous_R3_review": {
+    "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+    "original_evidence_closed_at": "2026-12-31T04:30:09.566248-05:00",
+    "original_editorial_cutoff": "2026-12-31T04:34:34.675983-05:00",
+    "corrections": [
+      {
+        "id": "EU-RUS-22SANCTIONS-PROPOSED-20261123",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Correct stale pending language using adopted measure dated before original cutoff.",
+        "prior": {
+          "release_finding": "Commission representation republishes Nov 23 proposal statement. December 11 reporting describes ambassador-level agreement; formal adoption pending.",
+          "release_limitations": "Proposal not adoption.",
+          "release_sources": [
+            "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en?prefLang=bg",
+            "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+          ],
+          "urls": [
+            [
+              "EU Neighbours East, Nov 23: Commission sanctions proposal",
+              "https://euneighbourseast.eu/news/latest-news/ursula-von-der-leyen-presents-22nd-package-of-eu-sanctions-against-russia/"
+            ],
+            [
+              "Reuters, Nov 23: 22nd EU sanctions proposal",
+              "https://www.streetinsider.com/Reuters/EU+Commission+proposes+22nd+sanctions+package+on+Russia/27385738.html"
+            ],
+            [
+              "Reuters syndicated December 11 ambassadors agreement",
+              "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes"
+            ],
+            [
+              "Council December 11 forward look",
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+            ]
+          ]
+        },
+        "after": {
+          "release_finding": "Commission proposed the package on Nov 23. Envoys reportedly agreed Dec 11; Council adopted it Dec 17.",
+          "release_limitations": "Historical proposal; separate adoption milestone EU-RUS-22SANCTIONS-ADOPTED-20261217. Neither is an incident.",
+          "release_sources": [
+            "https://cyprus.representation.ec.europa.eu/news/statement-president-von-der-leyen-22nd-package-sanctions-against-russia-2026-11-23_en?prefLang=bg",
+            "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/",
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+          ],
+          "urls": [
+            [
+              "EU Neighbours East, Nov 23: Commission sanctions proposal",
+              "https://euneighbourseast.eu/news/latest-news/ursula-von-der-leyen-presents-22nd-package-of-eu-sanctions-against-russia/"
+            ],
+            [
+              "Reuters, Nov 23: 22nd EU sanctions proposal",
+              "https://www.streetinsider.com/Reuters/EU+Commission+proposes+22nd+sanctions+package+on+Russia/27385738.html"
+            ],
+            [
+              "Reuters syndicated December 11 ambassadors agreement",
+              "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/eu-envoys-agree-new-russia-sanctions-banning-russian-combatants-and-athletes"
+            ],
+            [
+              "Council December 11 forward look",
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+            ],
+            [
+              "R2 correction reference",
+              "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "EU-UKR-SUPPORT-20261112",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Official statement reopened for correction; actual mobilisation described, not mere announcement.",
+        "prior": {
+          "release_finding": "Council confirms mobilization announcement.",
+          "release_limitations": "Delivery not verified.",
+          "classification_basis": "Reviewed full retained record and legacy heading for occurrence versus implementation versus policy/claim. Underlying source not necessarily reopened."
+        },
+        "after": {
+          "release_finding": "Council states that 500 rescEU generators are being mobilised for Ukraine.",
+          "release_limitations": "Reported operational mobilisation; completed delivery not verified.",
+          "classification_basis": "Readiness: officially reported operational mobilisation, not a financial pledge or verified delivery."
+        }
+      },
+      {
+        "id": "RUS-KERCH-BRIDGE-20261116",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Geographic status corrected; event identity and count unchanged.",
+        "prior": {
+          "loc": "Russia - Crimea / Kerch Bridge",
+          "release_sources": [
+            "https://www.streetinsider.com/Reuters/Ukraine%2Bhits%2Bbridge%2Blinking%2BRussia%2Band%2BCrimea%2Bbut%2Bsome%2Btraffic%2Bback%2C%2BMoscow%2Bsays/27346659.html",
+            "https://www.reutersconnect.com/collection/video/kremlin-says-ukrainian-drone-attack-on-crimean-bridge-caused-minor-damage/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBODY3ODE2MTEyMDI2UlAx"
+          ],
+          "urls": [
+            [
+              "Reuters Nov 16 Kerch",
+              "https://www.reuters.com/world/ukraine-hits-key-crimean-bridge-curbing-traffic-russian-governor-says-2026-11-16/"
+            ]
+          ]
+        },
+        "after": {
+          "loc": "Ukraine (Russian-occupied Crimea) / Russia - Kerch Strait bridge",
+          "release_sources": [
+            "https://www.streetinsider.com/Reuters/Ukraine%2Bhits%2Bbridge%2Blinking%2BRussia%2Band%2BCrimea%2Bbut%2Bsome%2Btraffic%2Bback%2C%2BMoscow%2Bsays/27346659.html",
+            "https://www.reutersconnect.com/collection/video/kremlin-says-ukrainian-drone-attack-on-crimean-bridge-caused-minor-damage/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBODY3ODE2MTEyMDI2UlAx",
+            "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+          ],
+          "urls": [
+            [
+              "Reuters Nov 16 Kerch",
+              "https://www.reuters.com/world/ukraine-hits-key-crimean-bridge-curbing-traffic-russian-governor-says-2026-11-16/"
+            ],
+            [
+              "R2 correction reference",
+              "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "RUS-KERCH-RAIL-20261119",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Geographic status corrected; event identity and count unchanged.",
+        "prior": {
+          "loc": "Russia - Crimean Bridge / Kerch Strait",
+          "release_sources": [
+            "https://arabnews.maestronewsroom.com/world/third-attack-in-a-week-suspends-traffic-over-crimean-bridge-russian-official-says-3012816"
+          ],
+          "urls": [
+            [
+              "BRIDGE",
+              "https://www.reuters.com/world/china/third-attack-week-suspends-traffic-over-crimean-bridge-russian-official-says-2026-11-19/"
+            ]
+          ]
+        },
+        "after": {
+          "loc": "Ukraine (Russian-occupied Crimea) / Russia - Kerch Strait bridge",
+          "release_sources": [
+            "https://arabnews.maestronewsroom.com/world/third-attack-in-a-week-suspends-traffic-over-crimean-bridge-russian-official-says-3012816",
+            "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+          ],
+          "urls": [
+            [
+              "BRIDGE",
+              "https://www.reuters.com/world/china/third-attack-week-suspends-traffic-over-crimean-bridge-russian-official-says-2026-11-19/"
+            ],
+            [
+              "R2 correction reference",
+              "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "RUS-KERCH-BRIDGE-20261117",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Geographic status clarified; event identity and count unchanged.",
+        "prior": {
+          "loc": "Russia / occupied Crimea - Kerch Strait Bridge",
+          "release_sources": [
+            "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113",
+            "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+          ],
+          "urls": [
+            [
+              "Reuters, Nov 17 Kerch/Kyiv",
+              "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+            ],
+            [
+              "AP, Nov 17 Kerch bridge",
+              "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+            ],
+            [
+              "R3 source recovery evidence",
+              "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113"
+            ]
+          ]
+        },
+        "after": {
+          "loc": "Ukraine (Russian-occupied Crimea) / Russia - Kerch Strait bridge",
+          "release_sources": [
+            "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113",
+            "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c",
+            "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+          ],
+          "urls": [
+            [
+              "Reuters, Nov 17 Kerch/Kyiv",
+              "https://www.reuters.com/world/europe/ukraine-strikes-crimean-bridge-second-day-russia-pounds-kyiv-bridges-2026-11-17/"
+            ],
+            [
+              "AP, Nov 17 Kerch bridge",
+              "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"
+            ],
+            [
+              "R3 source recovery evidence",
+              "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113"
+            ],
+            [
+              "R2 correction reference",
+              "https://mandates.un.org/mandate/A/RES/76/70?subject=Crimea+%28Ukraine%29"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "GBR-ARONDITE-20261112",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Official statement reopened; contract stage distinguished from deployment.",
+        "prior": {
+          "release_finding": "UK government confirms contract announcement.",
+          "release_limitations": "Deployment remains future.",
+          "classification_basis": "Reviewed full retained record and legacy heading for occurrence versus implementation versus policy/claim. Underlying source not necessarily reopened."
+        },
+        "after": {
+          "release_finding": "UK government confirms an agreed contract; deployment is prospective.",
+          "release_limitations": "Contract agreement, not completed deployment or operational capability.",
+          "classification_basis": "Readiness: agreed procurement contract, not confirmed deployment."
+        }
+      },
+      {
+        "id": "GBR-RAIL-CROSSCOUNTRY-20261212",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Reconcile stale limitation with retained operator recovery confirmation.",
+        "prior": {
+          "release_limitations": "Possible cancellations and shortened journeys are not realized counts; recovery and financial loss not yet established. Recovery only, not a new incident."
+        },
+        "after": {
+          "release_limitations": "Operator reports interruption ended December 15; journey completion and financial loss not quantified. Recovery only, not a new incident."
+        }
+      },
+      {
+        "id": "FIN-RADAR-PROCUREMENT-20261229",
+        "reviewed_at": "2026-12-31T08:37:56.612168-05:00",
+        "reason": "Ministry statement confirms procurement authorization; evidence reopened after original cutoff.",
+        "prior": {
+          "release_limitations": "Award/authorization is not verified delivery, operational deployment, cash disbursement, or evidence of imminent conflict. Original ministry release not retrieved; Yle and Reuters report ministerial statement.",
+          "source_review_scope": "December 30 second bounded review; Yle article opened; Reuters indexed reporting; final acceptance pending.",
+          "classification_basis": "Readiness procurement award; Defence & military; no incident cause or severity.",
+          "release_sources": [
+            "https://yle.fi/a/74-20264335",
+            "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+          ],
+          "urls": [
+            [
+              "Source 1",
+              "https://yle.fi/a/74-20264335"
+            ],
+            [
+              "Source 2",
+              "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+            ]
+          ]
+        },
+        "after": {
+          "release_limitations": "Award/authorization is not verified delivery, deployment or disbursement. Ministry statement reopened during R2 correction.",
+          "source_review_scope": "December 30 bounded review: Yle and Reuters; original ministry statement reopened during December 31 R2 correction.",
+          "classification_basis": "Readiness: documented procurement award and ministerial authorization; not delivery or operational capability.",
+          "release_sources": [
+            "https://yle.fi/a/74-20264335",
+            "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+            "https://valtioneuvosto.fi/-/236553176/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia"
+          ],
+          "urls": [
+            [
+              "Source 1",
+              "https://yle.fi/a/74-20264335"
+            ],
+            [
+              "Source 2",
+              "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/"
+            ],
+            [
+              "R2 correction reference",
+              "https://valtioneuvosto.fi/-/236553176/puolustusministeri-hakkanen-suomi-hankkii-droonintorjuntatutkia"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "UKR-ENERGY-UTILITY-ATTACK-20261226",
+        "reviewed_at": "2026-12-31T08:48:29.916425-05:00",
+        "reason": "Public package validation correctly rejects literal non-counted stable identities within dated appendices. Replace display cross-reference with descriptive text only; excluded identity and original cross-reference remain in native historical audit, and no occurrence or classification changes.",
+        "prior": {
+          "release_finding": "Reuters and AP report renewed strikes after the Christmas ceasefire ended. Ukraine’s Energy Ministry, as reported by UNN, described new electricity interruptions in Kyiv and the Volyn, Zhytomyr and Zaporizhzhia regions on December 26. Kyiv authorities also reported water-supply disruption. Restoration was underway where feasible. At 17:44 local time on December 26, Interfax-Ukraine cited the Kyiv military administration reporting power restored to approximately 300,000 customers while left-bank electricity disruption persisted. This is partial recovery, not another occurrence. December 27 operator-derived reports describe continued household and industrial power restrictions and Dnipro-area outages. Ukraine’s president reported damage to energy infrastructure in eight regions during the night of December 26–27 and morning of December 27. Separate onset versus grouped episode not established; no additional count, full restoration or financial loss inferred. On December 27 evening, Kherson’s regional administration also reported a city and partial district electricity outage following a strike, with restoration estimated no earlier than the latter part of December 28. The separately preserved Kherson follow-up identity UKR-KHERSON-POWER-20261227 is nonadditive because causal separation from this grouped episode is not established. December 29: Ukrenergo reported emergency outages persisted in Kyiv; scheduled cuts resumed in surrounding region with substantial restrictions. Restoration outcome remains uncertain; no distinct initiating occurrence established."
+        },
+        "after": {
+          "release_finding": "Reuters and AP report renewed strikes after the Christmas ceasefire ended. Ukraine’s Energy Ministry, as reported by UNN, described new electricity interruptions in Kyiv and the Volyn, Zhytomyr and Zaporizhzhia regions on December 26. Kyiv authorities also reported water-supply disruption. Restoration was underway where feasible. At 17:44 local time on December 26, Interfax-Ukraine cited the Kyiv military administration reporting power restored to approximately 300,000 customers while left-bank electricity disruption persisted. This is partial recovery, not another occurrence. December 27 operator-derived reports describe continued household and industrial power restrictions and Dnipro-area outages. Ukraine’s president reported damage to energy infrastructure in eight regions during the night of December 26–27 and morning of December 27. Separate onset versus grouped episode not established; no additional count, full restoration or financial loss inferred. On December 27 evening, Kherson’s regional administration also reported a city and partial district electricity outage following a strike, with restoration estimated no earlier than the latter part of December 28. The separately preserved Kherson follow-up report for December 27 is nonadditive because causal separation from this grouped episode is not established. December 29: Ukrenergo reported emergency outages persisted in Kyiv; scheduled cuts resumed in surrounding region with substantial restrictions. Restoration outcome remains uncertain; no distinct initiating occurrence established."
+        }
+      }
+    ],
+    "counts_unchanged": true,
+    "r3_reviewed_at": "2026-12-31T08:48:29.916425-05:00",
+    "additional_flag_dispositions": [
+      {
+        "id": "ITA-ROME-FIUMICINO-RAIL-20261227",
+        "decision": "Retain natural hazards as closest initiating mechanism for documented animal collision, as explicitly supported by retained operator evidence and taxonomy mapping; no claim of weather or sabotage."
+      },
+      {
+        "id": "POL-MFA-SUMMONS-20261124",
+        "decision": "Retain Aviation & airspace subject sector for diplomatic response to a reported airspace incident; strategic primary register only; no incident matrix contribution."
+      }
+    ],
+    "limitation": "Limited collection; inherited historical evidence is not comprehensively reopened. The identified material flags were adjudicated; no new occurrence admitted."
+  },
+  "previous_evidence_sha256": "b1dac2722ef26af370470288fb33d34b59c5137e9ee626e1f78f207eafe16c5d",
+  "previous_reviewer": "Europe Readiness Daily editorial recovery",
+  "previous_completed_at": "2026-12-31T08:49:41.577262-05:00",
+  "reexport_check_at": "2026-12-31T09:36:27.869361-05:00",
+  "new_artifact_hashes": {
+    "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+    "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+    "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+    "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+    "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+    "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+    "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+  },
+  "reexport_equivalence": {
+    "full": {
+      "file": "Europe_Readiness_Daily_2026-12-31_R3_FULL_QA_PENDING.pdf",
+      "sha256": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+      "bytes": 2266133,
+      "page_count": 86,
+      "pixel_matches": 86,
+      "text_matches": 86
+    },
+    "abbreviated": {
+      "file": "Europe_Readiness_Daily_2026-12-31_R3_ABBREVIATED_QA_PENDING.pdf",
+      "sha256": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+      "bytes": 886484,
+      "page_count": 13,
+      "pixel_matches": 13,
+      "text_matches": 13
+    },
+    "linkedin": {
+      "file": "Europe_Readiness_Daily_2026-12-31_R3_LINKEDIN_QA_PENDING.pdf",
+      "sha256": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+      "bytes": 1701682,
+      "page_count": 14,
+      "pixel_matches": 14,
+      "text_matches": 14
+    }
+  },
+  "note": "Identical source DOCX and dataset bytes; re-exported PDF bytes differ but every physical page matches prior inspected R3 pixel samples at 1.4x and extracted text SHA-256. Prior editorial review is retained, not repeated."
+}

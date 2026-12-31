@@ -1,0 +1,61 @@
+{
+  "artifact_observations": {
+    "abbreviated_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 13,
+      "parse": "passed"
+    },
+    "master_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "pdf": {
+      "page_count": 86,
+      "parse": "passed"
+    }
+  },
+  "artifact_sha256": {
+    "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+    "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+    "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786",
+    "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+    "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+    "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+    "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1"
+  },
+  "checked_at": "2026-12-31T14:36:29+00:00",
+  "collection_disclosures": [
+    {
+      "reason": "Bounded collection; counts are documented occurrences, not population rates.",
+      "scope": "All European countries and 18 sectors",
+      "what_was_not_assessed": "Exhaustive national, local and sector operator sources; complete reopening of inherited historic evidence; precise financial impacts and recovery for individual firms. Selective banking, rail, energy and regulatory sources reviewed."
+    },
+    {
+      "reason": "Selective public reports and attributed assessments; no confirmed new implemented combat-ready posture established in reviewed material.",
+      "scope": "Russia/Belarus and NATO border posture",
+      "what_was_not_assessed": "Comprehensive independent review of current armor, formations, personnel, infrastructure, depots, logistics, air and maritime activity across Nordic, Baltic, Polish and Black Sea regions."
+    },
+    {
+      "reason": "Source-limited; retain supported service effects and separately disclose unresolved date/current effect.",
+      "scope": "Malta and Cyprus financial services; Italy, Poland and Switzerland cyber",
+      "what_was_not_assessed": "Mapfre Malta exact onset and current restoration; direct bank statements for some cases; full actor attribution, common origin, affected customer totals and losses; exact Axpo onset; Xchanging investigation closure."
+    },
+    {
+      "reason": "Selective operator-attributed evidence; distinguish restoration and forecast from occurrence.",
+      "scope": "Ukraine energy and European transportation",
+      "what_was_not_assessed": "All regional restoration, asset-specific availability, direct primary grid update retrieval, passenger and logistics losses, actual weather disruptions after cutoff."
+    }
+  ],
+  "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+  "edition_date": "2026-12-31",
+  "errors": [],
+  "public_verification": "not_performed",
+  "qa_sha256": "b0761a13ea0191a4de183f5ec8b84bdb183352aa6b9373f764937fc8d4b2586d",
+  "release_approved": true,
+  "release_mode": "limited-collection",
+  "schema_version": 1,
+  "snapshot_sha256": "9579cad93d09be26f9f8e05cd9b53a1fbacdedc6628ac9b6c515c339047c6c54"
+}

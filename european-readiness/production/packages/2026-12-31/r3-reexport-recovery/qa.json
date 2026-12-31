@@ -1,0 +1,354 @@
+{
+  "snapshot_sha256": "9579cad93d09be26f9f8e05cd9b53a1fbacdedc6628ac9b6c515c339047c6c54",
+  "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+  "artifacts": {
+    "master_docx": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_FULL_QA_PENDING.docx",
+      "sha256": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+      "bytes": 827768
+    },
+    "pdf": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_FULL_QA_PENDING.pdf",
+      "sha256": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+      "bytes": 2266133
+    },
+    "abbreviated_docx": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_ABBREVIATED_QA_PENDING.docx",
+      "sha256": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+      "bytes": 746451
+    },
+    "abbreviated_pdf": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_ABBREVIATED_QA_PENDING.pdf",
+      "sha256": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+      "bytes": 886484
+    },
+    "linkedin_docx": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_LINKEDIN_QA_PENDING.docx",
+      "sha256": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+      "bytes": 2071415
+    },
+    "linkedin_pdf": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_LINKEDIN_QA_PENDING.pdf",
+      "sha256": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+      "bytes": 1701682
+    },
+    "blurb": {
+      "path": "Europe_Readiness_Daily_2026-12-31_R3_LinkedIn_Blurb_PUBLICATION_PENDING.txt",
+      "sha256": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786",
+      "bytes": 1398
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "Nine targeted record corrections and cutoff clarification, plus two additional flag dispositions. Official references reopened for material corrections; no complete historical recertification claimed. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "e80a600b99d1d0e180c372ec7fc336b043fdde27e99c2547564819bb9459ad68",
+        "bytes": 22052
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "Canonical snapshot validation and handoff passed; 383 distinct dated IDs in the three registers, 244/27/112. Nine corrected record fields match the authoritative register. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "82b45266af046d9376ee9f41cebe3b7c8130ab2bc0312cc496de41eb33f50b64",
+        "bytes": 2508
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "V2 content, executive cover, common matrices, posture section, nine dashboard indicators, distinct dated appendices, seven separate continuing impacts and collection limitations retained; editorial cutoff and source closure separately disclosed. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "e89c6022122cace8e2eb345bf075142b0922221b71002e03bcd0e1025909ad1c",
+        "bytes": 5773
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "All nonempty document paragraphs and table cells located in corresponding Word-exported PDF after whitespace/Unicode normalization; continuous page numbering checked on all 113 pages. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "178138e68a359ab317a17010661196ff7d17c6e8bde15859697ccc75d3a15c8e",
+        "bytes": 2666
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "113/113 page findings: 109 exact reviewed R2 pixel/text matches and four newly inspected at readable size. No new clipping or material layout issue observed. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "6ceba06b37086c213e8c5a2e980dd42c5d1b311de0b88aaade3c9977a44091ea",
+        "bytes": 90430
+      },
+      "pdf_page_count": 86,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "abbreviated_page_count": 13,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "linkedin_page_count": 14,
+      "linkedin_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "Page 4 inspected at readable size; genuine Natural Earth geographic basemap, international borders, broad country-level markers, legend, scale, attribution and Crimea hatching. All nine markers match dated Incident identities; unchanged in both derivatives by pixel/text comparison. Not a precise facility-location map. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "9e1c53da7f6d0a79a4a6319488697314de72ed75b15d03a62c8127678b041404",
+        "bytes": 4812
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "All structural hyperlink destinations use HTTP(S); PDF bookmark page bounds and internal links valid. Targeted correction references checked; retained historical external source reachability limited. Dated private reader link deliberately withheld pending verified deployment. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "59adf9e229f4a944f1178494c28c259a1325f90d0aa4ea3e1259d70968b35ce6",
+        "bytes": 3794
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "ZIP CRC integrity, selectable PDF text, anonymous document metadata, exact current revision hashes; LinkedIn has eight inline images and zero native tables. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "b3d9ceb1a047ba658b0fa5ad92525d4fe92f6377a174520272c14bf70330aedd",
+        "bytes": 3431
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "Europe Readiness Daily re-export recovery (prior R3 review retained and hash-compared)",
+      "completed_at": "2026-12-31T09:36:27.869361-05:00",
+      "finding": "Common editorial paragraphs match master except explicit publication-pending cover and register omission notices; three canonical table JPEGs embedded; short tables exact. Dated link not yet live, final private delivery separately blocked. Re-export recovery: source documents unchanged; all 113 pages matched archived R3 text and visual fingerprints; current PDF checks repeated. Final dated reader remains pending.",
+      "dataset_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "artifact_sha256": {
+        "master_docx": "f2ef1bf95576ef82d6e771c4ddbe9011db4e0c0b85b3a65e234ec6292b55e5d9",
+        "pdf": "af4af8d5e6fb468308d75e8ee2d80a810b4b0db3ef6579c94f9f424226e08ef1",
+        "abbreviated_docx": "54af21ac3d56852f5e131fcb642cb80881fa545eaa4ad7e6b24ba51aee63af46",
+        "abbreviated_pdf": "d18ca5a9a705e05df5f9cb4aac751aca12149d19cba119bfeac568e51f5e25fd",
+        "linkedin_docx": "dc8a8680b43813de4c0f3b7f658d8dd9490bbca370a407562837bab8521c0e27",
+        "linkedin_pdf": "9d53400104bc77639d27c9a8d4369e90deef5279990e6dc13d5d8035c42596f4",
+        "blurb": "98df3d153e7853f139475c7d7f68ea02f4b6f22d3e1d436fe82b8df5cee1b786"
+      },
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "2d689b67dfdc4f5c7e14f0ef1032131b4fa3e11dcc85b859197a468005cfccba",
+        "bytes": 4357
+      }
+    }
+  }
+}
