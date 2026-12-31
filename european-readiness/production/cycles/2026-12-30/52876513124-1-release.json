@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-30",
+  "recorded_at": "2026-12-31T01:12:46+00:00",
+  "status": "public_verified",
+  "execution_status": "success",
+  "verified": true,
+  "failed_stage": null,
+  "details": null,
+  "publication_commit": "2d9b91be48aff1e6491d2f84157b910fd2b6862b",
+  "workflow_run": "52876513124",
+  "verified_by_deadline": false,
+  "public_verification": {
+    "schema_version": 1,
+    "publication": "Europe Readiness Daily",
+    "expected_date": "2026-12-30",
+    "scope": "current_daily_release",
+    "status": "verified",
+    "verified": true,
+    "attempt_history": [
+      {
+        "attempt": 1,
+        "stage": "public_manifest",
+        "code": "expected_edition_missing",
+        "message": "Expected 2026-12-30 is absent from the public manifest; listed latest is 2026-12-29.",
+        "retryable": true
+      }
+    ],
+    "editorial_and_full_visual_certification": "separate_mandatory_release_gate",
+    "attempts": 2,
+    "manifest_url": "https://winston-pickett.github.io/european-readiness/editions.json",
+    "manifest_sha256": "1b1aaad53436d0aa872b3fadb3592c10631acac1442069bc85207085d970e962",
+    "homepage_url": "https://winston-pickett.github.io/european-readiness/",
+    "dated_page_url": "https://winston-pickett.github.io/european-readiness/2026-12-30/",
+    "pdf_url": "https://winston-pickett.github.io/european-readiness/editions/Europe_Readiness_Daily_2026-12-30.pdf",
+    "public_pdf_url": "https://winston-pickett.github.io/european-readiness/editions/Europe_Readiness_Daily_2026-12-30.pdf",
+    "pdf_sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+    "snapshot_sha256": "bed85d9141d9bec22e4827361988a282bb8a3988f100b1f1c797a50ad1128972",
+    "release_status": "limited-collection",
+    "research_cutoff": "2026-12-30T04:33:29.380213-05:00",
+    "pdf": {
+      "sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+      "bytes": 2220579,
+      "pages": 81,
+      "pages_rendered": 81,
+      "selectable_text_characters": 296938,
+      "parser": "PyMuPDF",
+      "parser_version": "1.26.6"
+    },
+    "checks_passed": [
+      "live_expected_manifest",
+      "manifest_metadata",
+      "live_dated_page",
+      "archive_links",
+      "pdf_sha256",
+      "pdf_length",
+      "pdf_page_count",
+      "pdf_edition_date",
+      "selectable_text",
+      "all_pages_renderable",
+      "latest_manifest_entry",
+      "latest_homepage_card",
+      "first_archive_row"
+    ],
+    "checked_at_utc": "2026-12-31T01:12:46.558854+00:00",
+    "checked_at_eastern": "2026-12-30T20:12:46.558854-05:00",
+    "deadline_eastern": "2026-12-30T10:00:00-05:00",
+    "verified_by_deadline": false
+  },
+  "recovery_instruction": null
+}
