@@ -1,0 +1,65 @@
+{
+  "artifact_observations": {
+    "abbreviated_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "abbreviated_pdf": {
+      "page_count": 14,
+      "parse": "passed"
+    },
+    "master_docx": {
+      "document_xml": "parsed",
+      "zip_integrity": "passed"
+    },
+    "pdf": {
+      "page_count": 81,
+      "parse": "passed"
+    }
+  },
+  "artifact_sha256": {
+    "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+    "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+    "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+    "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b",
+    "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+    "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4"
+  },
+  "checked_at": "2026-12-31T01:09:16+00:00",
+  "collection_disclosures": [
+    {
+      "reason": "Bounded research and inherited historical evidence limits; collection counts are not population incident rates.",
+      "scope": "European country-sector collection",
+      "what_was_not_assessed": "Exhaustive coverage across all 18 sectors and all European countries, particularly water, healthcare, finance, manufacturing, telecommunications and cyber operators outside named sources; full historical source reopening."
+    },
+    {
+      "reason": "Selected official and secondary checks only. No newly verified combat-ready formation in collected material; not an inference of absence or imminent conflict.",
+      "scope": "Russian and Belarusian force posture / NATO border readiness",
+      "what_was_not_assessed": "Comprehensive independent current verification of changes in armor, formations, personnel, garrisons, depots, logistics, air, maritime and border posture across Nordic, Baltic, Polish and Black Sea approaches."
+    },
+    {
+      "reason": "Named reports quoting operator distinguish December 30 new outages from December 29 restrictions; no forecast counted as a realized event.",
+      "scope": "Ukraine electricity and civilian continuity",
+      "what_was_not_assessed": "Independent local restoration, exact asset and financial impacts, independent confirmation of each region, direct text of latest Ukrenergo Telegram message."
+    },
+    {
+      "reason": "Carrier customer advisories support realized disruption and source-specific scope; no unsupported cyber attribution or duplicate congestion count.",
+      "scope": "Germany and Slovenia freight",
+      "what_was_not_assessed": "Direct TFG Transfracht outage bulletin, cause of depot IT disruption, current clearance, exact losses, complete rail/port throughput and distinct onset of congestion."
+    },
+    {
+      "reason": "Known evidence and status distinctions are disclosed; no additional dated counts for uncertain onset, no current outage inference from stale evidence.",
+      "scope": "Finland, Poland, UK, Portugal and continuing impacts",
+      "what_was_not_assessed": "Final Finnish airspace inquiry, complete attribution and financial impacts in Poland, independent direct Lanark clearance, Portuguese aggregate status discrepancy, complete onset and restoration of nonadditive cyber/weather cases."
+    }
+  ],
+  "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+  "edition_date": "2026-12-30",
+  "errors": [],
+  "public_verification": "not_performed",
+  "qa_sha256": "c5bf85b5e52b250f49ee6df3a2ca3a118b66f1b81770fc4d3f35430af11c9ab1",
+  "release_approved": true,
+  "release_mode": "limited-collection",
+  "schema_version": 1,
+  "snapshot_sha256": "bed85d9141d9bec22e4827361988a282bb8a3988f100b1f1c797a50ad1128972"
+}

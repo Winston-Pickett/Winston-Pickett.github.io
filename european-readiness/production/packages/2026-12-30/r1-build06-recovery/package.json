@@ -1,0 +1,40 @@
+{
+  "edition_date": "2026-12-30",
+  "evidence_root": "european-readiness/production/packages/2026-12-30/r1-build06-recovery/evidence",
+  "gate_receipt": {
+    "bytes": 3778,
+    "path": "european-readiness/production/packages/2026-12-30/r1-build06-recovery/gate.json",
+    "sha256": "5ff3783764e28bcbb79010603b295abc99a42d741c9b3b63f4fe00705a096b0a"
+  },
+  "metadata": {
+    "collection_limitations": [
+      "European country-sector collection: Exhaustive coverage across all 18 sectors and all European countries, particularly water, healthcare, finance, manufacturing, telecommunications and cyber operators outside named sources; full historical source reopening. Reason: Bounded research and inherited historical evidence limits; collection counts are not population incident rates.",
+      "Russian and Belarusian force posture / NATO border readiness: Comprehensive independent current verification of changes in armor, formations, personnel, garrisons, depots, logistics, air, maritime and border posture across Nordic, Baltic, Polish and Black Sea approaches. Reason: Selected official and secondary checks only. No newly verified combat-ready formation in collected material; not an inference of absence or imminent conflict.",
+      "Ukraine electricity and civilian continuity: Independent local restoration, exact asset and financial impacts, independent confirmation of each region, direct text of latest Ukrenergo Telegram message. Reason: Named reports quoting operator distinguish December 30 new outages from December 29 restrictions; no forecast counted as a realized event.",
+      "Germany and Slovenia freight: Direct TFG Transfracht outage bulletin, cause of depot IT disruption, current clearance, exact losses, complete rail/port throughput and distinct onset of congestion. Reason: Carrier customer advisories support realized disruption and source-specific scope; no unsupported cyber attribution or duplicate congestion count.",
+      "Finland, Poland, UK, Portugal and continuing impacts: Final Finnish airspace inquiry, complete attribution and financial impacts in Poland, independent direct Lanark clearance, Portuguese aggregate status discrepancy, complete onset and restoration of nonadditive cyber/weather cases. Reason: Known evidence and status distinctions are disclosed; no additional dated counts for uncertain onset, no current outage inference from stale evidence."
+    ],
+    "publication_type": "scheduled",
+    "recovery_disclosure": "",
+    "research_cutoff": "2026-12-30T04:33:29.380213-05:00",
+    "summary": "Limited-collection review: renewed Ukrainian emergency electricity restrictions and documented German and Slovenian intermodal freight disruption. 241 incidents, 28 readiness actions, 112 strategic developments and six separately disclosed continuing impacts. Research cutoff retained; public release delayed.",
+    "title": "Europe Readiness Daily"
+  },
+  "pdf": {
+    "bytes": 2220579,
+    "path": "european-readiness/production/packages/2026-12-30/r1-build06-recovery/payload.pdf",
+    "sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4"
+  },
+  "publication": "Europe Readiness Daily",
+  "qa_attestation": {
+    "bytes": 14286,
+    "path": "european-readiness/production/packages/2026-12-30/r1-build06-recovery/qa.json",
+    "sha256": "c5bf85b5e52b250f49ee6df3a2ca3a118b66f1b81770fc4d3f35430af11c9ab1"
+  },
+  "schema_version": 1,
+  "snapshot": {
+    "bytes": 21358,
+    "path": "european-readiness/production/research/2026-12-30/r1/snapshot.json",
+    "sha256": "bed85d9141d9bec22e4827361988a282bb8a3988f100b1f1c797a50ad1128972"
+  }
+}

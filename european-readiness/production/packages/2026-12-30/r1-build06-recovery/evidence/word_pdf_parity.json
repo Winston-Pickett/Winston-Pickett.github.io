@@ -1,0 +1,27 @@
+{
+  "MASTER": {
+    "pages": 81,
+    "pixel_mismatch": [
+      1,
+      2,
+      3
+    ],
+    "text_mismatch": [],
+    "pdf_sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4"
+  },
+  "ABBREVIATED": {
+    "pages": 14,
+    "pixel_mismatch": [
+      1,
+      3
+    ],
+    "text_mismatch": [],
+    "pdf_sha256": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321"
+  },
+  "LINKEDIN": {
+    "pages": 15,
+    "pixel_mismatch": [],
+    "text_mismatch": [],
+    "pdf_sha256": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+  }
+}

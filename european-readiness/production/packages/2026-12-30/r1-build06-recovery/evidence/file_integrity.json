@@ -1,0 +1,29 @@
+{
+  "master": {
+    "docx_crc": null,
+    "pages": 81,
+    "selectable_pages": 81,
+    "tables": 6,
+    "inline_images": 2,
+    "encrypted": false,
+    "repaired": false
+  },
+  "abbreviated": {
+    "docx_crc": null,
+    "pages": 14,
+    "selectable_pages": 14,
+    "tables": 6,
+    "inline_images": 2,
+    "encrypted": false,
+    "repaired": false
+  },
+  "linkedin": {
+    "docx_crc": null,
+    "pages": 15,
+    "selectable_pages": 15,
+    "tables": 0,
+    "inline_images": 8,
+    "encrypted": false,
+    "repaired": false
+  }
+}

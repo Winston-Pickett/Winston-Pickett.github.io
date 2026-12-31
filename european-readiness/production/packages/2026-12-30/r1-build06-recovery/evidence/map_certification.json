@@ -1,0 +1,105 @@
+{
+  "map_sha256": "30c1893b5a31ffc4a0e918c4c40d387a36bed26018f61e5a61f3e81e080f3a83",
+  "mapped_records": [
+    {
+      "id": "GBR-SANDWELL-DUDLEY-RAIL-20261219",
+      "location": "United Kingdom - Birmingham New Street / Wolverhampton",
+      "date": "2026-12-19",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 1
+    },
+    {
+      "id": "FRA-TRESOR-CYBER-20261210",
+      "location": "France - national Treasury",
+      "date": "2026-12-10",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 1
+    },
+    {
+      "id": "IRL-ROSSLARE-PEMBROKE-WEATHER-20261219",
+      "location": "Ireland / United Kingdom - Rosslare–Pembroke ferry route",
+      "date": "2026-12-19",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 1
+    },
+    {
+      "id": "DEU-BERLIN-SBAHN-FIRE-20261218",
+      "location": "Germany - Berlin S-Bahn",
+      "date": "2026-12-18",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 2
+    },
+    {
+      "id": "ESP-TOLEDO-RAIL-DIANE-20261219",
+      "location": "Spain - Toledo, Madrid–Andalusia rail corridor",
+      "date": "2026-12-19",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 3
+    },
+    {
+      "id": "UKR-ODESA-KYIVSKYI-POWER-20261218",
+      "location": "Ukraine - Odesa",
+      "date": "2026-12-18",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 3
+    },
+    {
+      "id": "ROU-GMA-SULTAN-20261218",
+      "location": "Romania / western Black Sea - GMA Sultan",
+      "date": "2026-12-18",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 6
+    },
+    {
+      "id": "POL-ORLEN-CYBER-20261217",
+      "location": "Poland / Czechia / Lithuania - ORLEN group",
+      "date": "2026-12-17",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 6
+    },
+    {
+      "id": "BGR-SOFIA-AIRPORT-DEICING-20261219",
+      "location": "Bulgaria - Sofia",
+      "date": "2026-12-19",
+      "register": "Incident",
+      "eligibility": "dated",
+      "source_count": 2
+    }
+  ],
+  "prior_rendered_map_findings": [
+    {
+      "page": 4,
+      "pixel_sha256": "d7e078298917f92b00cba4a78bc79a5496f12cfb254732555feeded02963c9fd",
+      "text_sha256": "8e0762567c29c86b0ff95bb64b890c98a8f395aadc48f899534d855316fce43a",
+      "footer_correct": true,
+      "nonempty": true,
+      "links": 27,
+      "inspected": true,
+      "finding": "Actual geographic basemap, international boundaries, labeled NATO member borders, legend, scale, attribution and nine country-level references visible; source-supported location audit remains to be finalized.",
+      "reviewed_at": "2026-12-30T06:38:25.681821-05:00",
+      "reused_exact_pixel_match": true
+    },
+    {
+      "page": 4,
+      "pixel_sha256": "6cd5fa35e94e53714ad3cea01ff53224da2f940b0579915d90ae94eac5f73fe8",
+      "text_sha256": "a8f7e1b86e1284afea4fa2f169ea6bbcfc5228dfdcbcbac785cff0304a80d3ba",
+      "footer_correct": true,
+      "nonempty": true,
+      "links": 27,
+      "inspected": true,
+      "finding": "Actual basemap with borders, NATO boundary, scale, attribution, legend and nine geographic reference markers visible; independent source-location audit remains.",
+      "reviewed_at": "2026-12-30T08:35:37.831315-05:00",
+      "reused_exact_pixel_match": false
+    }
+  ],
+  "exact_pixel_match": true,
+  "source": "Natural Earth 1:110m; NATO December 17 baseline; UN A/RES/68/262"
+}

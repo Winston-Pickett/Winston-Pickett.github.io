@@ -1,0 +1,112 @@
+{
+  "prior_master": {
+    "appendix_headings": 381,
+    "zip_crc_ok": true,
+    "pdf_pages_selectable": 81,
+    "pdf_encrypted": false,
+    "pdf_repaired": false,
+    "external_links": 966,
+    "duplicate_appendix_ids": [],
+    "missing_eligible_ids_in_appendix": [],
+    "unexpected_appendix_ids": []
+  },
+  "prior_abbreviated": {
+    "appendix_headings": 0,
+    "zip_crc_ok": true,
+    "pdf_pages_selectable": 14,
+    "pdf_encrypted": false,
+    "pdf_repaired": false,
+    "external_links": 205,
+    "duplicate_appendix_ids": [],
+    "appendix_notice_texts": [
+      "Appendix A | Incident register",
+      "Full dated register available only in the complete PDF. December 30 public deployment pending. European Readiness archive",
+      "Appendix B | Readiness register",
+      "Full dated register available only in the complete PDF. December 30 public deployment pending. European Readiness archive",
+      "Appendix C | Strategic register",
+      "Full dated register available only in the complete PDF. December 30 public deployment pending. European Readiness archive"
+    ],
+    "shared_missing": [],
+    "shared_added": []
+  },
+  "prior_linkedin": {
+    "appendix_headings": 0,
+    "zip_crc_ok": true,
+    "pdf_pages_selectable": 15,
+    "pdf_encrypted": false,
+    "pdf_repaired": false,
+    "external_links": 205,
+    "duplicate_appendix_ids": [],
+    "appendix_notice_texts": [
+      "Appendix A | Incident register",
+      "Full dated register available only in the complete PDF. December 30 public deployment pending. European Readiness archive",
+      "Appendix B | Readiness register",
+      "Full dated register available only in the complete PDF. December 30 public deployment pending. European Readiness archive",
+      "Appendix C | Strategic register",
+      "Full dated register available only in the complete PDF. December 30 public deployment pending. European Readiness archive"
+    ],
+    "shared_missing": [
+      "https://winston-pickett.github.io/european-readiness/"
+    ],
+    "shared_added": [
+      "https://winston-pickett.github.io/european-readiness/ | December 30 publication pending; final dated reader link will be inserted only after verification."
+    ]
+  },
+  "current": {
+    "master": {
+      "docx_crc": null,
+      "pages": 81,
+      "selectable_pages": 81,
+      "tables": 6,
+      "inline_images": 2,
+      "encrypted": false,
+      "repaired": false
+    },
+    "abbreviated": {
+      "docx_crc": null,
+      "pages": 14,
+      "selectable_pages": 14,
+      "tables": 6,
+      "inline_images": 2,
+      "encrypted": false,
+      "repaired": false
+    },
+    "linkedin": {
+      "docx_crc": null,
+      "pages": 15,
+      "selectable_pages": 15,
+      "tables": 0,
+      "inline_images": 8,
+      "encrypted": false,
+      "repaired": false
+    }
+  },
+  "comparison": {
+    "MASTER": {
+      "pages": 81,
+      "pixel_mismatch": [
+        1,
+        2,
+        3
+      ],
+      "text_mismatch": [],
+      "pdf_sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4"
+    },
+    "ABBREVIATED": {
+      "pages": 14,
+      "pixel_mismatch": [
+        1,
+        3
+      ],
+      "text_mismatch": [],
+      "pdf_sha256": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321"
+    },
+    "LINKEDIN": {
+      "pages": 15,
+      "pixel_mismatch": [],
+      "text_mismatch": [],
+      "pdf_sha256": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+    }
+  },
+  "publication_note": "LinkedIn interim; finalize dated link and hashtags after public verification"
+}

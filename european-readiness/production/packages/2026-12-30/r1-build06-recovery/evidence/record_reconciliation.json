@@ -1,0 +1,44 @@
+{
+  "snapshot_sha256": "bed85d9141d9bec22e4827361988a282bb8a3988f100b1f1c797a50ad1128972",
+  "file_checks": {
+    "coverage": true,
+    "editorial": true,
+    "exceptions": true,
+    "previous_register": true,
+    "register": true
+  },
+  "register": {
+    "counts": {
+      "Strategic": 112,
+      "Incident": 241,
+      "Readiness": 28
+    },
+    "identities": 663,
+    "duplicate_ids": [],
+    "missing_prior_ids": [],
+    "out_of_window": [],
+    "new_ids": [
+      "DEU-DBIS-DEPOT-IT-20261221",
+      "FIN-BORDER-GUARD-POWERS-20261229",
+      "FIN-RADAR-PROCUREMENT-20261229",
+      "GBR-DARTFORD-LONDON-BRIDGE-CABLE-THEFT-20261230",
+      "GBR-LANARK-SIGNAL-20261229",
+      "GBR-LOUGHBOROUGH-TRESPASS-20261229",
+      "GBR-SHIPLEY-POINTS-20261229",
+      "SVN-KOPER-RAIL-CLOSURE-20261213",
+      "SVN-ZIDANI-MOST-DERAILMENT-20261215",
+      "UKR-ENERGY-ATTACK-20261229",
+      "UKR-ENERGY-ATTACK-20261230"
+    ],
+    "continuing_impacts": 6,
+    "public_scope": "dated_with_continuing_impacts"
+  },
+  "mechanism_matrix": {
+    "total": 241,
+    "mismatches": []
+  },
+  "severity_matrix": {
+    "total": 241,
+    "mismatches": []
+  }
+}

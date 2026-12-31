@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "edition_date": "2026-12-30",
+  "snapshot_sha256": "bed85d9141d9bec22e4827361988a282bb8a3988f100b1f1c797a50ad1128972",
+  "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+  "artifacts": {
+    "master_docx": {
+      "path": "master.docx",
+      "sha256": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+      "bytes": 817851
+    },
+    "pdf": {
+      "path": "master.pdf",
+      "sha256": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+      "bytes": 2220579
+    },
+    "abbreviated_docx": {
+      "path": "abbreviated.docx",
+      "sha256": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+      "bytes": 740853
+    },
+    "abbreviated_pdf": {
+      "path": "abbreviated.pdf",
+      "sha256": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+      "bytes": 926233
+    },
+    "linkedin_docx": {
+      "path": "linkedin.docx",
+      "sha256": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+      "bytes": 2453358
+    },
+    "linkedin_pdf": {
+      "path": "linkedin.pdf",
+      "sha256": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b",
+      "bytes": 1862348
+    }
+  },
+  "checks": {
+    "editorial_evidence": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery: preserved prior signed-off evidence and current exact-render revalidation",
+      "completed_at": "2026-12-30T15:36:07.375884+00:00",
+      "finding": "Reused the accepted R1 source review, record-level adjudications, and five explicit collection limitations; unchanged snapshot, no research reopened. Source coverage remains incomplete and no unsupported new finding is asserted.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "editorial_evidence.json",
+        "sha256": "0247b1e024febdb057ddab1b32479e7da67f62e214c2fe5cd430970ed6e1f23d",
+        "bytes": 28176
+      }
+    },
+    "record_reconciliation": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery: preserved prior signed-off evidence and current exact-render revalidation",
+      "completed_at": "2026-12-30T15:36:07.375884+00:00",
+      "finding": "Current canonical snapshot and master/abbreviated handoff passed. 381 dated entries, 663 cumulative identities, 6 continuing impacts separate, matrices total 241 each; no duplicate or missing previous IDs.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "record_reconciliation.json",
+        "sha256": "d7398bfb894ab598529283871e8269021926eee581d2b35562a702e977bb0c6a",
+        "bytes": 1141
+      }
+    },
+    "mandatory_content": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery: preserved prior signed-off evidence and current exact-render revalidation",
+      "completed_at": "2026-12-30T15:36:07.375884+00:00",
+      "finding": "Revalidated current V2 section order, dates, required caveats and separate geographic/posture/register sections, with identical page text to preserved editorial build. Limited collection explicit.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "mandatory_content.json",
+        "sha256": "53f1cf9dc15d89ffbdf0ef988eff318e9a3e129def9a8734710df45803baf0d9",
+        "bytes": 4846
+      }
+    },
+    "word_pdf_parity": {
+      "status": "passed",
+      "reviewer": "Recovery revalidation of preserved source artifacts and current rendered pages",
+      "completed_at": "2026-12-31T01:09:06.534560+00:00",
+      "finding": "All 110 text fingerprints match the inspected build; 105 pixel matches, five changed raster pages re-inspected visually on current render. All original Word files byte-identical.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "word_pdf_parity.json",
+        "sha256": "327d5a36362509a9f36aee70eb3bd9710bbfdf63ea1d2c0018bc378db4f97997",
+        "bytes": 579
+      }
+    },
+    "full_page_visual": {
+      "status": "passed",
+      "reviewer": "Recovery revalidation of preserved source artifacts and current rendered pages",
+      "completed_at": "2026-12-31T01:09:06.534560+00:00",
+      "finding": "Current 81 master, 14 abbreviated, 15 LinkedIn pages: 105 exact previously inspected raster matches and five individual current visual reviews; all page text fingerprints match.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "full_page_visual.json",
+        "sha256": "13d01c99362a89ce3e47c718236f206bcd960c100de79f97ed3b20b16eb825ee",
+        "bytes": 148345
+      },
+      "pdf_page_count": 81,
+      "pdf_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "abbreviated_page_count": 14,
+      "abbreviated_pages_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "map_certification": {
+      "status": "passed",
+      "reviewer": "Europe editorial recovery: preserved prior signed-off evidence and current exact-render revalidation",
+      "completed_at": "2026-12-30T15:36:07.375884+00:00",
+      "finding": "Current map visually inspected: international country borders, NATO overlay, relevant water labels, scale, legend, Crimea notation and attribution visible; nine selected approximate country reference markers, not precise locations. All nine matched the supported dated incident register, and exact same map bytes retained in all three documents.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "map_certification.json",
+        "sha256": "a34dd9a0239ca2fd030d2bab5ac223c97c2637dff6ed0c9ac34e8d5a2023267f",
+        "bytes": 3537
+      }
+    },
+    "links_navigation": {
+      "status": "passed",
+      "reviewer": "Recovery revalidation of preserved source artifacts and current rendered pages",
+      "completed_at": "2026-12-31T01:09:06.534560+00:00",
+      "finding": "All Word internal bookmark targets present and PDF internal destinations in range. Dated link pending public verification in private LinkedIn interim.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "links_navigation.json",
+        "sha256": "3116006a614a8191a90998e8eb4ec1df317913bcfb521eee956429d2438c52f4",
+        "bytes": 443
+      }
+    },
+    "file_integrity": {
+      "status": "passed",
+      "reviewer": "Recovery revalidation of preserved source artifacts and current rendered pages",
+      "completed_at": "2026-12-31T01:09:06.534560+00:00",
+      "finding": "All three Word CRCs pass; all three current PDFs parsed without repair/encryption and every page contains selectable text.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "file_integrity.json",
+        "sha256": "dc73152451d733a6ff7f8a79cbc367878ef83196313b1cf0a7e59c4d6780bf02",
+        "bytes": 529
+      }
+    },
+    "derivative_parity": {
+      "status": "passed",
+      "reviewer": "Recovery revalidation of preserved source artifacts and current rendered pages",
+      "completed_at": "2026-12-31T01:09:06.534560+00:00",
+      "finding": "Original Word files and prior derivative structure preserved. Current text fingerprints match across all 110 pages; five changed raster pages visually reviewed. Final dated LinkedIn link pending live verification.",
+      "dataset_sha256": "4b856930b3f98a53b4def55ed673d0f5ba3fb864ca18ca60d021b684cffdadee",
+      "artifact_sha256": {
+        "master_docx": "ae6af3068bf0d6fc58046c3aa70eb2a1cfee8d8749e5f4ba69aa390514718584",
+        "pdf": "572df55e60cbe5cd0b5c512092e7c407536f384cd103be5e875ce2b49c36afb4",
+        "abbreviated_docx": "b49e357b3787f557f96b17264eecfe24719095966eca4481381a3933a31bf77b",
+        "abbreviated_pdf": "5880acbf23838739e436f0e1ba24eb0328b1d42e4f280f5ffc3423de052ad321",
+        "linkedin_docx": "786e6d20a0f1a60448776e34778e4f3d7646f5e87afa468c1f32e8c2b38b80e9",
+        "linkedin_pdf": "c8e946aec10e233c7724b01cb13776058fa1ade1a15c0c22abc9dfcb7ca7636b"
+      },
+      "evidence": {
+        "path": "derivative_parity.json",
+        "sha256": "a19b530221d2fa819554a2269880760864845c2dc4da6182602fcf6b0b5ac5d0",
+        "bytes": 3551
+      }
+    }
+  }
+}
