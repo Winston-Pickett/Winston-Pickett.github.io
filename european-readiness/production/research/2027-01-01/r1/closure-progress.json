@@ -1,0 +1,39 @@
+{
+  "edition_date": "2027-01-01",
+  "window_start": "2026-11-03",
+  "window_end": "2027-01-01",
+  "closure_at": "2027-01-01T04:35:52.307728-05:00",
+  "status": "limited-collection research closure; not an accepted snapshot or release authorization",
+  "counts": {
+    "Incident": 232,
+    "Readiness": 27,
+    "Strategic": 117
+  },
+  "dated_records": 376,
+  "nonadditive_records": 306,
+  "identities": 682,
+  "continuing_impacts": 5,
+  "prior_identities": 674,
+  "missing_prior_ids": 0,
+  "prior_register_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+  "closure_register_sha256": "a1aab22599da6876132bd81cfdf75e930c4392fbf43ba089304c4bb5631b151b",
+  "dispositions": [
+    {
+      "id": "CHORNOBYL-NSC-20250214",
+      "decision": "Existing continuing-impact identity missing in native records; restored as nonadditive historical identity, no new occurrence.",
+      "source": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    },
+    {
+      "id": "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228",
+      "decision": "Current service status not established; historical disclosure preserved; not counted as continuing impact.",
+      "source": "https://www.fimbank.com/en/news-details/important-update"
+    },
+    {
+      "id": "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230",
+      "decision": "Current service status not established; historical disclosure preserved; not counted as continuing impact.",
+      "source": "https://whoswho.mt/en/izola-bank-suspends-online-services-as-cyber-attacks-on-maltese-banks-intensify"
+    }
+  ],
+  "coverage": "Selective collection; comprehensive national, sector, historic source reopening and Russia/Belarus/NATO posture review incomplete. No blanket no-change assertion. No inferred freight effects, firm losses or current bank restoration.",
+  "next_action": "Execute checkpoint audit and accepted-candidate contract on exact reconciled register and editorial inputs; full-depth Word production and mandatory QA. No optional research reopening."
+}
