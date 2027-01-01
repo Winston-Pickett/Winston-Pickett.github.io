@@ -1,0 +1,20 @@
+{
+  "status": "limited",
+  "disclosures": [
+    {
+      "scope": "Europe-wide country and sector collection, all 18 sectors",
+      "what_was_not_assessed": "Exhaustive local, national and operator source coverage; independent reopening of every historical source; precise firm-level losses, recovery and service availability.",
+      "reason": "Bounded selective review; documented collection counts are not incident rates."
+    },
+    {
+      "scope": "Russia/Belarus and NATO border posture",
+      "what_was_not_assessed": "Comprehensive independently verified armor, formations, infrastructure, logistics, air and maritime posture across Nordic, Baltic, Polish and Black Sea regions.",
+      "reason": "Coverage incomplete. Do not assert new combat-ready deployment or blanket no-change conclusion from the selective material."
+    },
+    {
+      "scope": "Malta banking, Cyprus payment recovery, France/Portugal transport and Ukraine energy",
+      "what_was_not_assessed": "January 1 FIMBank and Izola service status; current firm-level restoration, disruption duration, financial losses, common actor attribution, actual freight effects or all regional grid availability.",
+      "reason": "Preserve historical evidence and operational uncertainty; exclude two unsupported current-impact claims from the current continuing total."
+    }
+  ]
+}

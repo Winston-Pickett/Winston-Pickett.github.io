@@ -1,0 +1,61 @@
+[
+  {
+    "id": "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228",
+    "kind": "editorial_disposition",
+    "status": "resolved",
+    "resolution": "historical disclosure retained; current effect not confirmed, excluded from current continuing-impact count; Bank statement indexed as December 28 confirms temporary digital channel suspension and no restoration date then; direct opening failed and January 1 service availability not confirmed.",
+    "reviewer": "editorial production, recorded bounded review",
+    "evidence": "https://www.fimbank.com/en/news-details/important-update"
+  },
+  {
+    "id": "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230",
+    "kind": "editorial_disposition",
+    "status": "resolved",
+    "resolution": "historical disclosure retained; current effect not confirmed, excluded from current continuing-impact count; December 30 reporting attributes precautionary digital suspension to bank. No current operator status or confirmed restoration obtained.",
+    "reviewer": "editorial production, recorded bounded review",
+    "evidence": "https://whoswho.mt/en/izola-bank-suspends-online-services-as-cyber-attacks-on-maltese-banks-intensify"
+  },
+  {
+    "id": "CHORNOBYL-NSC-20250214",
+    "kind": "editorial_disposition",
+    "status": "resolved",
+    "resolution": "restore missing native identity as nonadditive historical continuing impact; Historical incident outside the rolling window, previously present under the same ID in the separate continuing-impact list but missing from the native identity list. This is a bookkeeping correction, not new occurrence or a duplicate of the October 15 UK funding pledge. No current radiation release or new outage claimed.",
+    "reviewer": "editorial production, recorded bounded review",
+    "evidence": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+  },
+  {
+    "id": "FRA-RAIL-STORM-ERIC-20270101",
+    "kind": "editorial_disposition",
+    "status": "resolved",
+    "resolution": "Existing closure includes actual passenger service disruption; weather forecast not a separate count; no freight loss inferred.",
+    "reviewer": "editorial production, recorded bounded review",
+    "evidence": "https://transport.data.gouv.fr/resources/83196"
+  },
+  {
+    "id": "SWE-UND-ORDINANCE-EFFECTIVE-20270101",
+    "kind": "editorial_disposition",
+    "status": "resolved",
+    "resolution": "Legal effective date included as strategic; operational launch not established.",
+    "reviewer": "editorial production, recorded bounded review",
+    "evidence": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261633-med-instruktion-for_sfs-2026-1633/"
+  },
+  {
+    "id": "UKR-ENERGY-STATUS-LINK",
+    "kind": "editorial_disposition",
+    "status": "resolved",
+    "resolution": "Status/forecast linked to December 30 incident; no new occurrence counted.",
+    "reviewer": "editorial production, recorded bounded review",
+    "evidence": "https://en.lb.ua/news/2026/12/31/57050_ukrenergo_power_cuts_scheduled.html"
+  },
+  {
+    "id": "TENNET-GRID-CONTEXT",
+    "kind": "supplementary_research",
+    "status": "deferred",
+    "materiality": "not_material",
+    "assessment": "Existing bounded review identifies recurrent security concerns but no distinct dated occurrence or incremental operational effect. Exclusion from additive counts preserves the supported assessment; no claim of absence of risk.",
+    "reviewer": "editorial production, based on documented bounded review",
+    "disclosure": "Specific incident dates, effects and corroboration not established; Germany grid security context only.",
+    "next_action": "Review original operator evidence next edition.",
+    "evidence": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471"
+  }
+]

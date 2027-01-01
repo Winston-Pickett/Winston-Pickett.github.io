@@ -1,0 +1,727 @@
+{
+  "edition_date": "2027-01-01",
+  "window_start": "2026-11-03",
+  "window_end": "2027-01-01",
+  "collection_closed_at": "2027-01-01T04:35:52.307728-05:00",
+  "candidate_prepared_at": "2027-01-01T06:35:25.288731-05:00",
+  "collection_mode": "limited-collection review edition",
+  "counts": {
+    "Strategic": 117,
+    "Incident": 232,
+    "Readiness": 27
+  },
+  "continuing_impact_count": 5,
+  "research_and_adjudication": {
+    "jan01_initial_audit": {
+      "edition": "2027-01-01",
+      "window_start": "2026-11-03",
+      "window_end": "2027-01-01",
+      "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+      "baseline_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+      "baseline_snapshot_sha256": "9579cad93d09be26f9f8e05cd9b53a1fbacdedc6628ac9b6c515c339047c6c54",
+      "baseline_identity_count": 674,
+      "old_counts": {
+        "Strategic": 112,
+        "Incident": 244,
+        "Readiness": 27
+      },
+      "new_counts": {
+        "Strategic": 111,
+        "Incident": 231,
+        "Readiness": 27
+      },
+      "age_offs": [
+        {
+          "id": "BEL-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "EST-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "FIN-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "FRA-EFS-PLASMA-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+            "overlap_basis": "",
+            "counting_review_date": null
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "IRL-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "LUX-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "NLD-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "RUS-EMERG-APP-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained. Primary-sector correction: The affected dependency is the public emergency-warning application. False app alerts do not establish disruption of the telecommunications network; other warning channels reportedly remained available.",
+            "overlap_basis": "",
+            "counting_review_date": null
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "SWE-REFRIG-CYBER-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "UKR-KHARKIV-ATTACKS-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+            "overlap_basis": "",
+            "counting_review_date": null
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "UKR-KHERSON-ATTACKS-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Supported occurrence and in-window date retained after all-register duplicate review; bounded counting unit documented. Primary-sector correction: The reviewed core establishes local attacks, injured residents and medical response. It does not establish disruption of a specific government service, so the primary affected dependency remains undetermined.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "UKR-KOMYSHUVAKHA-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+            "overlap_basis": "",
+            "counting_review_date": null
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "UKR-ODESA-ATTACKS-20261102",
+          "date": "2026-11-02",
+          "primary_register": "Incident",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Core date/effect supported in completed reviews; ancillary evidence limitations retained.",
+            "overlap_basis": "",
+            "counting_review_date": null
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        },
+        {
+          "id": "USA-UKR-ABUDHABI-ANN-20261103",
+          "date": "2026-11-02",
+          "primary_register": "Strategic",
+          "reviewed_at": "2027-01-01T00:30:23.574256-05:00",
+          "reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+          "prior": {
+            "eligibility": "dated",
+            "count_contribution": 1,
+            "release_disposition": "included",
+            "release_reason": "Reviewed source text supports the specified core development and its in-window date; the inherited generic source-review hold is resolved.",
+            "overlap_basis": "",
+            "counting_review_date": "2026-12-03"
+          },
+          "after": {
+            "eligibility": "excluded historical",
+            "count_contribution": 0,
+            "release_disposition": "nonadditive",
+            "release_reason": "Occurrence 2026-11-02 precedes the 2027-01-01 60-date window beginning 2026-11-03. Preserve identity and all source history; no independently established continuing effect admitted in this initial review.",
+            "overlap_basis": "",
+            "counting_review_date": "2027-01-01"
+          }
+        }
+      ],
+      "new_accepted_records": 0,
+      "continuing_reviews": {
+        "CHORNOBYL-NSC-20250214": [
+          "retain provisional",
+          "EBRD current project page re-opened; contracted engineering and 2030 target remain documented. No new radiation event.",
+          "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+        ],
+        "FRA-RESE-CYBER-DISCLOSURE-20261203": [
+          "retain provisional",
+          "Operator live notice still describes phased IT restoration and morning-only agency reception. Data exposure, not verified water outage.",
+          "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+        ],
+        "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE": [
+          "retain provisional",
+          "Authority detailed rows show Douro and Caminha closed and Figueira da Foz restrictions for smaller vessels. Current live status, onset unknown; exact update timestamp and aggregate require recheck.",
+          "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx"
+        ],
+        "ITA-XCHANGING-CYBER-DISCLOSURE-20261230": [
+          "retain provisional",
+          "Reuters December 30 confirms regulator investigation and recent customer disclosures; December 31 republication does not establish new onset. Recheck closure before acceptance.",
+          "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+        ],
+        "CHE-AXPO-CYBER-DISCLOSURE-20261216": [
+          "retain provisional",
+          "Operator notice remains visible; security monitoring and data precautions continue; no current unauthorized activity indicated and no supply interruption.",
+          "https://www.axpo.com/pl/en/legal-information.html"
+        ],
+        "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228": [
+          "retain provisional",
+          "December 28 bank notice states channels unavailable and urgent payment assistance available; no newer restoration established by initial search.",
+          "https://www.fimbank.com/en/news-details/important-update"
+        ],
+        "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230": [
+          "retain provisional",
+          "December 30 bank-attributed report and December 31 follow-up confirm restrictions; no later restoration established by initial search.",
+          "https://timesofmalta.com/article/izola-bank-suspends-online-services-cyberattack.1139255"
+        ]
+      },
+      "research_leads": [
+        {
+          "disposition": "linked update; no new incident counted",
+          "existing_id": "UKR-ENERGY-ATTACK-20261230",
+          "source_date": "2026-12-31",
+          "finding": "Ukrenergo forecasts scheduled household and industrial restrictions on January 1 following December 30 attack; emergency cuts were reintroduced December 31. Verify actual January 1 status and distinct new attacks before adding incidents.",
+          "url": "https://en.lb.ua/news/2026/12/31/57050_ukrenergo_power_cuts_scheduled.html"
+        },
+        {
+          "disposition": "strategic candidate; duplicate/date adjudication pending",
+          "source_date": "2027-01-01",
+          "finding": "Lithuania assumes rotating EU Council presidency January 1 through June 30; security, resilience and competitiveness are stated priorities, not implemented readiness actions.",
+          "url": "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+        },
+        {
+          "disposition": "strategic candidate; verify separate exchange/date against Dec 30 record before counting",
+          "source_date": "2026-12-31",
+          "finding": "Reuters reports prisoner exchange December 31, competing ceasefire violation allegations and no independent verification of aggregate claims. No ceasefire success inferred.",
+          "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+        },
+        {
+          "disposition": "contextual risk assessment; no discrete new occurrence established",
+          "source_date": "2026-12-30",
+          "finding": "TenneT Germany CEO describes recurrent grid security incidents; specific dates and effects not sufficiently identified for new count.",
+          "url": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471"
+        }
+      ],
+      "scope": "initial working checkpoint only; bounded research and material dispositions open; no publication approval"
+    },
+    "jan01_second_audit": {
+      "reviewed_at": "2027-01-01T01:31:40.020154-05:00",
+      "prior_counts": {
+        "Strategic": 111,
+        "Incident": 231,
+        "Readiness": 27
+      },
+      "counts": {
+        "Strategic": 114,
+        "Incident": 231,
+        "Readiness": 27
+      },
+      "new_ids": [
+        "UKR-POW-EXCHANGE-20261216",
+        "UKR-POW-EXCHANGE-20261231",
+        "LTU-EU-COUNCIL-PRESIDENCY-20270101"
+      ],
+      "linked_update": "UKR-ENERGY-ATTACK-20261230",
+      "continuing_reviews": {
+        "CHORNOBYL-NSC-20250214": [
+          "retain",
+          "EBRD project page confirms engineering contract and 2030 full functionality target; ongoing repair exposure, not new radiological event.",
+          "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+        ],
+        "FRA-RESE-CYBER-DISCLOSURE-20261203": [
+          "retain",
+          "Live operator notice still displays phased IT recovery and morning-only agency reception; no water outage inferred.",
+          "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes"
+        ],
+        "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE": [
+          "retain provisional",
+          "Maritime authority detailed rows show Caminha and Douro closed. Exact onset and status timestamp not established; aggregate not used.",
+          "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx"
+        ],
+        "ITA-XCHANGING-CYBER-DISCLOSURE-20261230": [
+          "retain provisional",
+          "December 30 Reuters account confirms historical shared-provider breach and recent customer notifications. No new onset or current service failure shown; verify current investigation and notification obligations before closure.",
+          "https://live.euronext.com/en/financial-news/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say"
+        ],
+        "CHE-AXPO-CYBER-DISCLOSURE-20261216": [
+          "retain provisional",
+          "Operator states no indication of ongoing unauthorized activity and unaffected supply; monitoring and data precautions remain. Assess current data-protection consequence, not service interruption.",
+          "https://www.axpo.com/pl/en/legal-information.html"
+        ],
+        "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228": [
+          "retain provisional",
+          "December 29 reporting quotes bank stating digital services remain unavailable and urgent payment assistance available. Direct notice inaccessible; no newer restoration verified, so do not assert current outage with certainty.",
+          "https://whoswho.mt/en/fimbank-says-its-fimbank-direct-and-easisave-services-remain-unavailable-as-a-precaution-after-cybersecurity-incident"
+        ],
+        "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230": [
+          "retain provisional",
+          "December 30 named reporting confirms precautionary suspension per bank; no later restoration confirmed in this limited search. Current availability requires recheck.",
+          "https://www.maltatoday.com.mt/news/national/146594/izola_bank_suspends_mobile_and_online_banking_services_amid_wave_of_cyberattacks"
+        ]
+      },
+      "scope": "Selective current source review; military and broad regional collection incomplete. No material change asserted for unassessed posture.",
+      "deferred": [
+        "TenneT recurrent incidents: no distinct dated occurrence established.",
+        "Current banking restoration and Italian/Axpo continuing impact materiality require closure adjudication."
+      ]
+    },
+    "jan01_third_audit": {
+      "reviewed_at": "2027-01-01T02:33:30.753706-05:00",
+      "prior_counts": {
+        "Strategic": 114,
+        "Incident": 231,
+        "Readiness": 27
+      },
+      "counts": {
+        "Strategic": 116,
+        "Incident": 231,
+        "Readiness": 27
+      },
+      "new_ids": [
+        "EUR-OSCE-CHAIRS-20261231",
+        "EU-RUS-LNG-TRANSITION-END-20270101"
+      ],
+      "pending_leads": [
+        {
+          "date": "2027-01-01",
+          "url": "https://www.sncf-connect.com/aide/informations-situation-perturbee?wpmobileexternal=true",
+          "description": "Operator forecasts storm Eric service interruptions and cancellations on Jan 1, including Brittany and Normandy; confirm actual operational start and check existing December 31 related record before adding incident; no freight impact established.",
+          "jan01_disposition": "Material transport watch; not counted from forecast alone."
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays-vendredi-1er-janvier-et-le-temps",
+          "description": "Official forecast for Jan 1 storm and adverse travel conditions.",
+          "jan01_disposition": "Supporting evidence for storm Eric; not separate incident."
+        },
+        {
+          "date": "2027-01-01",
+          "url": "https://archive.government.se/press-releases/2026/08/director-general-and-deputy-director-general-for-swedish-foreign-intelligence-service-appointed/",
+          "description": "Official August 28 announcement schedules Swedish Foreign Intelligence Service start for Jan 1; same-day operational confirmation not obtained.",
+          "jan01_disposition": "Readiness/strategic candidate pending actual launch evidence; no additive count now."
+        }
+      ],
+      "scope": "Selected official EU, OSCE, Sweden, France weather and rail sources; military posture searches did not establish a new material event; comprehensive review remains incomplete. No change asserted for unassessed areas."
+    },
+    "jan01_fourth_audit": {
+      "reviewed_at": "2027-01-01T03:31:07.813523-05:00",
+      "prior_counts": {
+        "Strategic": 116,
+        "Incident": 231,
+        "Readiness": 27
+      },
+      "counts": {
+        "Strategic": 117,
+        "Incident": 232,
+        "Readiness": 27
+      },
+      "new_ids": [
+        "FRA-RAIL-STORM-ERIC-20270101",
+        "SWE-UND-ORDINANCE-EFFECTIVE-20270101"
+      ],
+      "continuing_impacts_review": {
+        "CHORNOBYL-NSC-20250214": {
+          "status": "retain",
+          "finding": "EBRD current project page records engineering contract, restoration target and continuing funding exposure. No new radiological event.",
+          "source": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+          "evidence_date": "2026-11-09"
+        },
+        "FRA-RESE-CYBER-DISCLOSURE-20261203": {
+          "status": "retain",
+          "finding": "Operator page still displays phased IT recovery and morning reception; current advisory describes ongoing service disruption, not drinking-water or wastewater treatment interruption.",
+          "source": "https://www.eau17.fr/actualites/fuite-de-donnees-personnelles-la-rese-informe-ses-abonnes",
+          "evidence_date": "2027-01-01"
+        },
+        "PRT-MARITIME-BAR-CLOSURE-20261219-DISCLOSURE": {
+          "status": "retain",
+          "finding": "Authority detailed rows show Caminha, Douro and Esposende closed; Figueira da Foz conditional for smaller vessels; Leixões and Lisbon listed open. Onset and source status timestamp not established; do not use aggregate.",
+          "source": "https://www.amn.pt/DGAM/Capitanias/Paginas/Estado-das-Barras.aspx",
+          "evidence_date": "2027-01-01"
+        },
+        "ITA-XCHANGING-CYBER-DISCLOSURE-20261230": {
+          "status": "retain",
+          "finding": "December 30 Reuters report carries regulator confirmation of investigation and recent customer notifications following earlier breach. Ongoing regulatory and notification exposure, not current service disruption.",
+          "source": "https://live.euronext.com/en/financial-news/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say",
+          "evidence_date": "2026-12-30"
+        },
+        "CHE-AXPO-CYBER-DISCLOSURE-20261216": {
+          "status": "retain",
+          "finding": "Axpo Polska operator notice describes monitoring and payment-impersonation precautions following containment; expressly states no indication of ongoing unauthorized activity and no energy-supply disruption. Retain data-protection remediation only.",
+          "source": "https://www.axpo.com/pl/en/legal-information.html",
+          "evidence_date": "2027-01-01"
+        },
+        "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228": {
+          "status": "provisional",
+          "finding": "December 28 bank notice surfaced in indexed text but direct opening failed; December 29 attributed reporting supports digital channels unavailable at that time and no restoration date. No Jan 1 live service confirmation. Review again at bounded closure; no new incident count.",
+          "source": "https://whoswho.mt/en/fimbank-says-its-fimbank-direct-and-easisave-services-remain-unavailable-as-a-precaution-after-cybersecurity-incident",
+          "evidence_date": "2026-12-29"
+        },
+        "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230": {
+          "status": "provisional",
+          "finding": "December 30 reporting attributes precautionary mobile and online suspension to bank; no January 1 restoration or continued service restriction independently established. Review again at bounded closure.",
+          "source": "https://www.maltatoday.com.mt/news/national/146594/izola_bank_suspends_mobile_and_online_banking_services_amid_wave_of_cyberattacks",
+          "evidence_date": "2026-12-30"
+        }
+      },
+      "scope": "Official French transport feed, SNCF regional advisory, Swedish legal sources, named continuing-impact sources; broad coverage remains incomplete."
+    }
+  },
+  "controlling_closure": {
+    "closed_at": "2027-01-01T04:35:52.307728-05:00",
+    "prior_register_sha256": "210fa7ad544feb5dc2911f9799fcb82bbdb62729745889fd24b64bab97261bdd",
+    "previous_identity_count": 674,
+    "current_identity_count": 682,
+    "missing_prior_ids": [],
+    "new_native_ids": [
+      "CHORNOBYL-NSC-20250214",
+      "EU-RUS-LNG-TRANSITION-END-20270101",
+      "EUR-OSCE-CHAIRS-20261231",
+      "FRA-RAIL-STORM-ERIC-20270101",
+      "LTU-EU-COUNCIL-PRESIDENCY-20270101",
+      "SWE-UND-ORDINANCE-EFFECTIVE-20270101",
+      "UKR-POW-EXCHANGE-20261216",
+      "UKR-POW-EXCHANGE-20261231"
+    ],
+    "population_bridge": {
+      "Strategic": {
+        "previous": 112,
+        "current": 117,
+        "additions": [
+          "UKR-POW-EXCHANGE-20261216",
+          "UKR-POW-EXCHANGE-20261231",
+          "LTU-EU-COUNCIL-PRESIDENCY-20270101",
+          "EUR-OSCE-CHAIRS-20261231",
+          "EU-RUS-LNG-TRANSITION-END-20270101",
+          "SWE-UND-ORDINANCE-EFFECTIVE-20270101"
+        ],
+        "exclusions": [
+          "USA-UKR-ABUDHABI-ANN-20261103"
+        ]
+      },
+      "Incident": {
+        "previous": 244,
+        "current": 232,
+        "additions": [
+          "FRA-RAIL-STORM-ERIC-20270101"
+        ],
+        "exclusions": [
+          "BEL-REFRIG-CYBER-20261102",
+          "EST-REFRIG-CYBER-20261102",
+          "FIN-REFRIG-CYBER-20261102",
+          "FRA-EFS-PLASMA-20261102",
+          "IRL-REFRIG-CYBER-20261102",
+          "LUX-REFRIG-CYBER-20261102",
+          "NLD-REFRIG-CYBER-20261102",
+          "RUS-EMERG-APP-CYBER-20261102",
+          "SWE-REFRIG-CYBER-20261102",
+          "UKR-KHARKIV-ATTACKS-20261102",
+          "UKR-KHERSON-ATTACKS-20261102",
+          "UKR-KOMYSHUVAKHA-20261102",
+          "UKR-ODESA-ATTACKS-20261102"
+        ]
+      },
+      "Readiness": {
+        "previous": 27,
+        "current": 27,
+        "additions": [],
+        "exclusions": []
+      }
+    },
+    "continuing_impact_count": 5,
+    "new_additive_since_working04": 0,
+    "scope": {
+      "status": "limited",
+      "disclosures": [
+        {
+          "scope": "Europe-wide country and sector collection, all 18 sectors",
+          "what_was_not_assessed": "Exhaustive local, national and operator source coverage; independent reopening of every historical source; precise firm-level losses, recovery and service availability.",
+          "reason": "Bounded selective review; documented collection counts are not incident rates."
+        },
+        {
+          "scope": "Russia/Belarus and NATO border posture",
+          "what_was_not_assessed": "Comprehensive independently verified armor, formations, infrastructure, logistics, air and maritime posture across Nordic, Baltic, Polish and Black Sea regions.",
+          "reason": "Coverage incomplete. Do not assert new combat-ready deployment or blanket no-change conclusion from the selective material."
+        },
+        {
+          "scope": "Malta banking, Cyprus payment recovery, France/Portugal transport and Ukraine energy",
+          "what_was_not_assessed": "January 1 FIMBank and Izola service status; current firm-level restoration, disruption duration, financial losses, common actor attribution, actual freight effects or all regional grid availability.",
+          "reason": "Preserve historical evidence and operational uncertainty; exclude two unsupported current-impact claims from the current continuing total."
+        }
+      ]
+    },
+    "dispositions": [
+      {
+        "id": "MLT-FIMBANK-DIGITAL-DISCLOSURE-20261228",
+        "decision": "historical disclosure retained; current effect not confirmed, excluded from current continuing-impact count",
+        "evidence": "https://www.fimbank.com/en/news-details/important-update",
+        "date": "2026-12-28",
+        "finding": "Bank statement indexed as December 28 confirms temporary digital channel suspension and no restoration date then; direct opening failed and January 1 service availability not confirmed."
+      },
+      {
+        "id": "MLT-IZOLA-DIGITAL-DISCLOSURE-20261230",
+        "decision": "historical disclosure retained; current effect not confirmed, excluded from current continuing-impact count",
+        "evidence": "https://whoswho.mt/en/izola-bank-suspends-online-services-as-cyber-attacks-on-maltese-banks-intensify",
+        "date": "2026-12-30",
+        "finding": "December 30 reporting attributes precautionary digital suspension to bank. No current operator status or confirmed restoration obtained."
+      },
+      {
+        "id": "CHORNOBYL-NSC-20250214",
+        "decision": "restore missing native identity as nonadditive historical continuing impact",
+        "evidence": "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html",
+        "finding": "Historical incident outside the rolling window, previously present under the same ID in the separate continuing-impact list but missing from the native identity list. This is a bookkeeping correction, not new occurrence or a duplicate of the October 15 UK funding pledge. No current radiation release or new outage claimed."
+      }
+    ],
+    "current_source_links": [
+      "https://www.fimbank.com/en/news-details/important-update",
+      "https://whoswho.mt/en/izola-bank-suspends-online-services-as-cyber-attacks-on-maltese-banks-intensify",
+      "https://www.sncf-connect.com/en-en/help/disruption-information",
+      "https://transport.data.gouv.fr/resources/83196",
+      "https://www.consilium.europa.eu/en/policies/ending-russian-energy-imports/",
+      "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/",
+      "https://www.osce.org/chairpersonship/671185",
+      "https://mod.gov.ua/en/news/prisoner-exchanges-in-2026-3-681-ukrainians-brought-home",
+      "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261633-med-instruktion-for_sfs-2026-1633/",
+      "https://www.ebrd.com/home/what-we-do/focus-areas/nuclear-safety/making-chornobyl-safe.html"
+    ],
+    "release_status": "not_evaluated"
+  },
+  "postclosure_reconciliation": {
+    "at": "2027-01-01T05:30:38.015685-05:00",
+    "prior_closure_sha256": "a1aab22599da6876132bd81cfdf75e930c4392fbf43ba089304c4bb5631b151b",
+    "prior_release_disposition_summary": {
+      "included": 369,
+      "nonadditive": 305,
+      "note": "Working arithmetic only; final evidence and classification review outstanding."
+    },
+    "correction": "Derived summary reconciled to unchanged record eligibility; missing narrative fields populated verbatim from existing release findings and limitations. No evidence reopened, cutoff or accepted_at changed.",
+    "narrative_fields_restored": [
+      "GBR-LOCKERBIE-TRACK-INSPECTION-20261228",
+      "ESP-RODALIES-R11-CABLE-THEFT-20261228"
+    ]
+  },
+  "interpretation": "Use the corrected native register and final closure; earlier working dispositions are provenance, not current decisions. No broad no-change or confirmed combat-ready deployment claim. No new post-cutoff research included.",
+  "management_priorities": [
+    "Confirm Russian LNG origin and contractual compliance; assess replacement costs without inferring a physical supply interruption.",
+    "Check French passenger rail notices and employee travel arrangements; freight losses not established.",
+    "Monitor local Ukrainian power restrictions and contingency capacity; forecasts are not new occurrences.",
+    "Check alternative payment channels and restoration evidence for Malta; current service availability remains unknown.",
+    "Track Lithuanian presidency priorities and Swedish legal transition without assuming implementation or new readiness capabilities."
+  ]
+}
