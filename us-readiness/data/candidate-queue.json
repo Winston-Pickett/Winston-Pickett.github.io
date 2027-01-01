@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T14:01:00Z",
+  "updated_at": "2027-01-01T18:07:44.114Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -10484,10 +10484,10 @@
       "first_public_source": "https://www.trustage.com/outage",
       "source_date": "2026-07-11",
       "first_discovery_time": "2026-12-15T13:42:07Z",
-      "last_review": "2026-12-31T18:05:04Z",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "review_status": "Dec31 operator page confirms July11 cyber recovery still underway and claims/servicing backlogs (Dec15 detailed update).",
       "continuity_impact": "Operator confirms July 11 attack and Dec 8 continuing claims, disbursement, servicing impairments. In-window overlap, not new onset; payment page conflicts on phone availability.",
-      "decision": "Retain US26-0186 separately; verify payouts and account servicing; not new occurrence.",
+      "decision": "Retain US26-0186 separately; product-specific payment channel and actual settlement verification. General dashboard and detailed payment page differ on phone availability; verify directly.",
       "pre_release_decision_20261217": "H1/S4; preserve stable ID, no foreign attribution established.",
       "publication_ref": "/us-readiness/2026-12-17/",
       "review_history": [
@@ -10513,7 +10513,8 @@
         }
       ],
       "source_urls": [
-        "https://www.trustage.com/outage"
+        "https://www.trustage.com/outage",
+        "https://www.trustage.com/outage/individual/payments"
       ],
       "exception_revision_history": [
         {
@@ -10710,12 +10711,30 @@
             "start": "2026-12-31T18:02:33Z",
             "end": "2026-12-31T18:05:04Z"
           }
+        },
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "window_status": "Older continuing impact, separately counted; Nov2–Dec31",
+            "operational_status": "partial services/backlogs",
+            "decision": "Retain US26-0186 separately; verify payouts and account servicing; not new occurrence."
+          },
+          "changes": {
+            "window_status": "Older continuing impact, outside Nov3-Jan1 onset window",
+            "operational_status": "partial payment channels and backlogs; Jan1 dated individual payment page confirms online one-time payment restriction",
+            "decision": "Retain US26-0186 separately; product-specific payment channel and actual settlement verification. General dashboard and detailed payment page differ on phone availability; verify directly."
+          },
+          "sources": [
+            "https://www.trustage.com/outage",
+            "https://www.trustage.com/outage/individual/payments"
+          ]
         }
       ],
       "eligibility_review_20261218": "Older July11 occurrence; operator Dec15 claims update and Dec18 retrieval confirm partial claims processing and residual backlogs.",
-      "operational_status": "partial services/backlogs",
+      "operational_status": "partial payment channels and backlogs; Jan1 dated individual payment page confirms online one-time payment restriction",
       "latest_review_sources": [
-        "https://www.trustage.com/outage"
+        "https://www.trustage.com/outage",
+        "https://www.trustage.com/outage/individual/payments"
       ],
       "eligibility_review_20261219": {
         "date": "2026-12-19T18:01:21.028Z",
@@ -10742,7 +10761,7 @@
       },
       "eligibility_review_20261227": "Retain older continuing impact US26-0186 separately; current operator page dated Dec27 displays Dec15 detailed partial servicing/disbursement and backlog limitations.",
       "eligibility_review_20261228": "Retain separately based on current Dec28 operator page identifying substantial backlogs and partially available claims processing/payout; underlying latest substantive claims update Dec15. Not a new onset.",
-      "window_status": "Older continuing impact, separately counted; Nov2–Dec31"
+      "window_status": "Older continuing impact, outside Nov3-Jan1 onset window"
     },
     {
       "candidate_id": "US-CAND-20261214-DOE-TVA-CUMBERLAND",
@@ -13068,7 +13087,7 @@
       "location": "Carbon County, Pennsylvania",
       "sector": "Rail, road and logistics",
       "primary_risk_type": "Essential Services",
-      "status": "published",
+      "status": "excluded",
       "proposed_incident_id": "US26-0206",
       "first_public_source": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-5/2026/update-on-emergency-work-to-repair--reopen-u-s--209-in-carbon-co0",
       "source_date": "2026-11-24",
@@ -13077,8 +13096,8 @@
       "malicious_evidence": "None reported",
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Rail restored in November; operator confirms current rail service and continuing road closure. End-of-December estimate not verified reopening.",
-      "decision": "Retain separately subject to route-specific confirmation of current restriction; no new occurrence.",
-      "last_review": "2026-12-31T18:05:04Z",
+      "decision": "Preserve US26-0206 and historical evidence; exclude from current public count unless fresh documented material effect supports continuing impact.",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "additional_sources": [
         {
           "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pema/documents/daily-operations-reports/2026/daily%20report%20121826.pdf"
@@ -13125,17 +13144,39 @@
             "start": "2026-12-31T18:02:33Z",
             "end": "2026-12-31T18:05:04Z"
           }
+        },
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "status": "published",
+            "window_status": "Older continuing impact, separately counted; Nov2–Dec31",
+            "review_status": "Dec22 PennDOT notice specifies single-lane access for additional wall stabilization; R12 reports Dec22 borough spring repair evidence; no later full reopening verified.",
+            "decision": "Retain separately subject to route-specific confirmation of current restriction; no new occurrence."
+          },
+          "changes": {
+            "status": "excluded",
+            "window_status": "Older onset outside Nov3-Jan1; not retained in Jan1 published incident population",
+            "review_status": "Morning exclusion synchronized; current material effect not established in this scan, not proof of restoration",
+            "decision": "Preserve US26-0206 and historical evidence; exclude from current public count unless fresh documented material effect supports continuing impact."
+          },
+          "sources": [
+            "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view",
+            "https://winston-pickett.github.io/us-readiness/2027-01-01/"
+          ]
         }
       ],
       "latest_review_sources": [
-        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-5/2026/shapiro-administration-announces-u-s--209-in-carbon-county-will-"
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view",
+        "https://winston-pickett.github.io/us-readiness/2027-01-01/"
       ],
       "source_urls": [
         "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-5/2026/shapiro-administration-announces-u-s--209-in-carbon-county-will-",
-        "https://drive.google.com/file/d/1N7woBR0wWweO_k-l_wcD2Uib_oSJPcCk/view?usp=drivesdk"
+        "https://drive.google.com/file/d/1N7woBR0wWweO_k-l_wcD2Uib_oSJPcCk/view?usp=drivesdk",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view",
+        "https://winston-pickett.github.io/us-readiness/2027-01-01/"
       ],
-      "window_status": "Older continuing impact, separately counted; Nov2–Dec31",
-      "review_status": "Dec22 PennDOT notice specifies single-lane access for additional wall stabilization; R12 reports Dec22 borough spring repair evidence; no later full reopening verified."
+      "window_status": "Older onset outside Nov3-Jan1; not retained in Jan1 published incident population",
+      "review_status": "Morning exclusion synchronized; current material effect not established in this scan, not proof of restoration"
     },
     {
       "candidate_id": "US-CAND-20261217-ADVANCEDMD-PLATFORM",
@@ -13506,8 +13547,8 @@
       "malicious_evidence": "Not confirmed",
       "foreign_warfare_attribution": "None established",
       "continuity_impact": "Home Health and Hospice access returned December 20 at 8 p.m. EST with MFA; dashboard remains partial outage. December 21 04:00 EST update: Personal Care final testing; payroll and scheduling prioritized, functionality staged. No full restoration or confirmed malicious mechanism.",
-      "decision": "Retain US26-0208; verify invoice, form and screening workflows prior to stand-down.",
-      "last_review": "2026-12-31T18:05:04Z",
+      "decision": "Retain US26-0208; verify restored invoice and forms functionality and remaining background-screening integration. No new incident.",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "additional_sources": [
         {
           "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
@@ -13711,6 +13752,20 @@
             "start": "2026-12-31T18:02:33Z",
             "end": "2026-12-31T18:05:04Z"
           }
+        },
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "operational_status": "recovering",
+            "decision": "Retain US26-0208; verify invoice, form and screening workflows prior to stand-down."
+          },
+          "changes": {
+            "operational_status": "recovering; Dec31 14:50 CST only Checkr integration listed as remaining",
+            "decision": "Retain US26-0208; verify restored invoice and forms functionality and remaining background-screening integration. No new incident."
+          },
+          "sources": [
+            "https://status.home.wellsky.com/"
+          ]
         }
       ],
       "incident_id": "US26-0208",
@@ -13721,7 +13776,7 @@
       "register_class": "incident",
       "proposed_class": "D2",
       "severity": "S4",
-      "operational_status": "recovering",
+      "operational_status": "recovering; Dec31 14:50 CST only Checkr integration listed as remaining",
       "latest_review_sources": [
         "https://status.home.wellsky.com/"
       ],
@@ -14660,8 +14715,8 @@
       "root_cause": "Supply interruption substantiated; mechanical and contractual responsibility disputed.",
       "malicious_evidence": "none established",
       "foreign_warfare_attribution": "none established",
-      "decision": "Retain separately pending current fuel receipt and cost confirmation; supplier production restart not proof of domestic supply restoration.",
-      "last_review": "2026-12-31T18:05:04Z",
+      "decision": "Provisional continuing impact as in morning master; Dec31 reporting documents ongoing procurement uncertainty following restart in Mexico. No confirmed Jan1 deliveries or substitute cost; verify current material financial effect daily, exclude if unsupported.",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "additional_sources": [
         {
           "url": "https://www.elnuevodia.com/english/news/story/delay-in-mexico-new-fortress-energy-reports-that-repairs-to-the-gas-distribution-plant-will-take-longer/",
@@ -14688,7 +14743,10 @@
         "https://wipr.pr/nfenergia-reitera-su-disposicion-a-negociar-con-crowley-el-suministro-de-gas-natural/",
         "https://787daily.com/news/2026-12-21-puerto-rico-governor-says-new-fortress-energy-wants-to-meet/",
         "https://caribbean.business/prepa-demands-answers-from-new-fortress-energy-as-mexico-lng-facility-resumes-operations/",
-        "https://oversightboard.pr.gov/newsletter-no-07-2026/"
+        "https://oversightboard.pr.gov/newsletter-no-07-2026/",
+        "https://www.sanjuandailystar.com/post/new-fortress-restarts-lng-production-in-mexico-amid-pr-fuel-supply-crisis",
+        "https://www.elnuevodia.com/noticias/locales/notas/habra-gas-natural-negociado-de-energia-ordena-a-genera-pr-evidenciar-proyecciones-sobre-la-falta-de-suministro/",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
       ],
       "previous_disposition": "qualified_unpublished",
       "publication_ref": "/us-readiness/2026-12-22/",
@@ -14726,13 +14784,30 @@
             "start": "2026-12-31T18:02:33Z",
             "end": "2026-12-31T18:05:04Z"
           }
+        },
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "window_status": "Older continuing impact, separately counted; Nov2–Dec31",
+            "decision": "Retain separately pending current fuel receipt and cost confirmation; supplier production restart not proof of domestic supply restoration."
+          },
+          "changes": {
+            "window_status": "Older continuing impact, outside Nov3-Jan1 onset window",
+            "decision": "Provisional continuing impact as in morning master; Dec31 reporting documents ongoing procurement uncertainty following restart in Mexico. No confirmed Jan1 deliveries or substitute cost; verify current material financial effect daily, exclude if unsupported."
+          },
+          "sources": [
+            "https://www.sanjuandailystar.com/post/new-fortress-restarts-lng-production-in-mexico-amid-pr-fuel-supply-crisis",
+            "https://www.elnuevodia.com/noticias/locales/notas/habra-gas-natural-negociado-de-energia-ordena-a-genera-pr-evidenciar-proyecciones-sobre-la-falta-de-suministro/",
+            "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
+          ]
         }
       ],
       "latest_review_sources": [
         "https://www.sanjuandailystar.com/post/new-fortress-restarts-lng-production-in-mexico-amid-pr-fuel-supply-crisis",
-        "https://www.puertorico.com/news/negotiations-for-crowley-nfe-tolling-agreement-see-minimal-progress"
+        "https://www.elnuevodia.com/noticias/locales/notas/habra-gas-natural-negociado-de-energia-ordena-a-genera-pr-evidenciar-proyecciones-sobre-la-falta-de-suministro/",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
       ],
-      "window_status": "Older continuing impact, separately counted; Nov2–Dec31",
+      "window_status": "Older continuing impact, outside Nov3-Jan1 onset window",
       "review_status": "Dec30 San Juan Daily Star reports LNG restart in Mexico on Dec24, no specified resumption of Puerto Rico deliveries as of early Tuesday; prior documented costlier diesel substitution and PREPA procurement evidence. No fresh delivery confirmation."
     },
     {
@@ -16654,7 +16729,7 @@
         "end": "2026-12-28T18:05:11.670Z"
       },
       "discovery_note": "Observed within actual scan interval; exact per-source first observation not separately instrumented. For morning master entries this is queue reconciliation, not original production discovery.",
-      "last_review": "2026-12-31T18:05:04Z",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "first_public_report_timestamp": null,
       "malicious_evidence": "None established for domestic disruption",
       "foreign_warfare_attribution": "No foreign hostile direction of domestic disruption established",
@@ -16678,16 +16753,18 @@
         "https://www.appalachianpower.com/outages/storms/details?id=128&stormUpdateID=587",
         "https://www.appalachianpower.com/outages/storms/details?id=128",
         "https://www.wdbj7.com/2026/12/29/thousands-still-without-power-across-hometowns-after-sunday-storm/",
-        "https://pcpatriot.com/appalachian-power-storm-response-7/"
+        "https://pcpatriot.com/appalachian-power-storm-response-7/",
+        "https://www.appalachianpower.com/outages/storms/details?id=128&stormUpdateID=598",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
       ],
       "earliest_retrieved_report_note": "Morning master cites midnight regional reports; earliest direct operator notice retrieved 10:15 EST Dec28; exact first public report unverified.",
       "occurrence": "At 11:30 EST operator reports ~144,000 without electric service, 123,000 VA and 21,000 WV; 11:43 published update; ~1,800 repair locations. 75% restored by Dec29 23:00 EST is a target, not actual restoration.",
       "root_cause": "Winter storm damage to distribution and transmission lines.",
-      "operational_status": "recovering",
+      "operational_status": "recovering; Dec31 19:00 EST operator reports 6,130 remaining, 90% milestone met; not current Jan1 count",
       "continuity_impact": "Facility power, access, cold-chain and emergency costs; restoration crew access constrained.",
       "duplicate_check": "US26-0260 confirmed in R9 full Word master. No matching queue ID; synchronize rather than count new. Separate road disruption candidate linked.",
       "review_status": "APCo Dec31 10:10 ET: approximately 16,658 customers out at 10am; state components 14,954 and 1,800 do not reconcile exactly to operator total. >143,800 cumulative restored; 90% by 6pm target, not achieved milestone.",
-      "decision": "Retain US26-0260 D1/S4. Verify local power before dispatch and stand-down; no new incident. Also recorded in R12 post-cutoff progress.",
+      "decision": "Retain US26-0260; milestone already in morning master; verify site-specific restoration.",
       "first_public_source": "https://www.appalachianpower.com/outages/storms/details?id=128&stormUpdateID=587",
       "review_history": [
         {
@@ -16739,11 +16816,27 @@
             "start": "2026-12-31T18:02:33Z",
             "end": "2026-12-31T18:05:04Z"
           }
+        },
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "operational_status": "recovering",
+            "decision": "Retain US26-0260 D1/S4. Verify local power before dispatch and stand-down; no new incident. Also recorded in R12 post-cutoff progress."
+          },
+          "changes": {
+            "operational_status": "recovering; Dec31 19:00 EST operator reports 6,130 remaining, 90% milestone met; not current Jan1 count",
+            "decision": "Retain US26-0260; milestone already in morning master; verify site-specific restoration."
+          },
+          "sources": [
+            "https://www.appalachianpower.com/outages/storms/details?id=128&stormUpdateID=598",
+            "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
+          ]
         }
       ],
       "afternoon_update": "Dec30 10 a.m. ET utility statement reproduced by Patriot: 45,232 without power (43,184 VA, 2,048 WV), ~111,000 restored since Monday; 90% by 11 p.m. target only.",
       "latest_review_sources": [
-        "https://www.appalachianpower.com/outages/storms/details?id=128&stormUpdateID=596"
+        "https://www.appalachianpower.com/outages/storms/details?id=128&stormUpdateID=598",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
       ]
     },
     {
@@ -16879,7 +16972,7 @@
         "end": "2026-12-28T18:05:11.670Z"
       },
       "discovery_note": "Observed within actual scan interval; exact per-source first observation not separately instrumented. For morning master entries this is queue reconciliation, not original production discovery.",
-      "last_review": "2027-01-01T14:01:00Z",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "first_public_report_timestamp": "2026-12-28T08:45:00-05:00",
       "malicious_evidence": "None established for domestic disruption",
       "foreign_warfare_attribution": "No foreign hostile direction of domestic disruption established",
@@ -16899,16 +16992,18 @@
       "status": "published",
       "source_urls": [
         "https://news.miami-airport.com/mia-statement-about-flights-to-cuba/",
-        "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
+        "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217",
+        "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+        "https://www.local10.com/news/local/2026/12/31/commercial-flights-to-and-from-cuba-expected-to-resume-soon-as-americans-seek-ways-home/"
       ],
       "earliest_retrieved_report_note": "Earliest retrieved primary MIA notice 08:45 EST; earlier FAA restrictions/reporting not fully reconciled.",
       "occurrence": "MIA confirmed morning Cuba flights canceled; other routes delayed, baggage and rebooking impaired. AP reports nearly 80 MIA cancellations and >150 delays at 09:45; those aggregates not solely attributable to Cuba.",
       "root_cause": "FAA airspace restrictions following reported U.S. military action in Cuba; direct domestic disruption protective/regulatory, not an attack on US infrastructure. Initiating mechanism provisional 01, linked external action, subject to editorial adjudication.",
-      "operational_status": "disrupted as of 08:45 operator notice; complete restoration not established.",
+      "operational_status": "partial rerouting recovery, scheduled Cuba flights still paused per Dec31 reporting; charter service restarted; no full restoration confirmed",
       "continuity_impact": "Air freight, passenger movement, staffing, rebooking, baggage and schedule costs.",
       "duplicate_check": "No Cuba match in R9 master or current queue; distinct from weather-related aviation US26-0242. Do not count the foreign strike itself as a domestic incident.",
       "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
-      "decision": "Included as the domestic aviation consequence, not the foreign action.",
+      "decision": "Retain US26-0265; verify carrier-specific bookings, do not infer full resumption or add incident.",
       "first_public_source": "https://news.miami-airport.com/mia-statement-about-flights-to-cuba/",
       "review_history": [
         {
@@ -16930,7 +17025,28 @@
         }
       ],
       "incident_id": "US26-0265",
-      "publication_ref": "/us-readiness/2027-01-01/"
+      "publication_ref": "/us-readiness/2027-01-01/",
+      "exception_revision_history": [
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "operational_status": "disrupted as of 08:45 operator notice; complete restoration not established.",
+            "decision": "Included as the domestic aviation consequence, not the foreign action."
+          },
+          "changes": {
+            "operational_status": "partial rerouting recovery, scheduled Cuba flights still paused per Dec31 reporting; charter service restarted; no full restoration confirmed",
+            "decision": "Retain US26-0265; verify carrier-specific bookings, do not infer full resumption or add incident."
+          },
+          "sources": [
+            "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+            "https://www.local10.com/news/local/2026/12/31/commercial-flights-to-and-from-cuba-expected-to-resume-soon-as-americans-seek-ways-home/"
+          ]
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+        "https://www.local10.com/news/local/2026/12/31/commercial-flights-to-and-from-cuba-expected-to-resume-soon-as-americans-seek-ways-home/"
+      ]
     },
     {
       "first_discovery_date": "2026-12-28",
@@ -17706,7 +17822,7 @@
       "window_status": "November 2 through December 31, 2026 inclusive; no additive count pending adjudication",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "last_review": "2027-01-01T14:01:00Z",
+      "last_review": "2027-01-01T18:07:44.114Z",
       "candidate_id": "US-CAND-20261231-SC-LADYS-ISLAND-WATER",
       "event_name": "Lady's Island water main break and service interruption",
       "event_date_local": "2026-12-31; outage notice 09:03 EST, advisory 11:01 EST",
@@ -17724,15 +17840,16 @@
       "first_public_source": "https://www.bjwsa.org/182/Known-Outages",
       "source_urls": [
         "https://www.bjwsa.org/182/Known-Outages",
-        "https://yourislandnews.com/water-main-break-prompts-boil-water-advisory-on-ladys-island/"
+        "https://yourislandnews.com/water-main-break-prompts-boil-water-advisory-on-ladys-island/",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
       ],
       "occurrence": "Operator confirms loss of pressure/service interruption and precautionary advisory affecting ~500 customer accounts; local report states 748 residents, not directly comparable.",
       "root_cause": "Water main failure; underlying cause not established.",
-      "operational_status": "recovering; advisory in effect at 11:01, potable restoration unverified",
+      "operational_status": "main repaired; Dec31 11:01 EST notice still lists precautionary boil advisory until further notice; no later rescission retrieved",
       "continuity_impact": "Local sanitation, food service and emergency water; facilities manager verify potable water clearance; CFO track substitute-water expenses.",
       "duplicate_check": "No matching candidate ID/name in persistent queue; 09:03 operator notice after 04:45 cutoff; full public card text not directly retrieved.",
       "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
-      "decision": "Published as the water interruption.",
+      "decision": "Published US26-0292; verify advisory rescission, not assumed persistence beyond last dated evidence.",
       "review_history": [
         {
           "review": "2027-01-01T14:01:00Z",
@@ -17744,7 +17861,28 @@
         }
       ],
       "incident_id": "US26-0292",
-      "publication_ref": "/us-readiness/2027-01-01/"
+      "publication_ref": "/us-readiness/2027-01-01/",
+      "exception_revision_history": [
+        {
+          "review_time": "2027-01-01T18:07:44.114Z",
+          "previous": {
+            "operational_status": "recovering; advisory in effect at 11:01, potable restoration unverified",
+            "decision": "Published as the water interruption."
+          },
+          "changes": {
+            "operational_status": "main repaired; Dec31 11:01 EST notice still lists precautionary boil advisory until further notice; no later rescission retrieved",
+            "decision": "Published US26-0292; verify advisory rescission, not assumed persistence beyond last dated evidence."
+          },
+          "sources": [
+            "https://www.bjwsa.org/182/Known-Outages",
+            "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
+          ]
+        }
+      ],
+      "latest_review_sources": [
+        "https://www.bjwsa.org/182/Known-Outages",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
+      ]
     },
     {
       "first_discovery_date": "2026-12-31",
@@ -17861,6 +17999,244 @@
       "duplicate_check": "Potential linked California storm; full readiness register not retrieved.",
       "review_status": "Separate readiness candidate, nonadditive; reconcile morning records.",
       "decision": "Verify primary county notice and existing readiness record, no incident denominator change."
+    },
+    {
+      "first_discovery_date": "2027-01-01",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2027-01-01T18:03:53Z",
+        "end": "2027-01-01T18:07:44.114Z"
+      },
+      "discovery_note": "Actual run bounds, individual source retrieval timestamp not recorded; first public report is distinct. For morning-published records first production discovery predates this scan; time unknown.",
+      "last_review": "2027-01-01T18:07:44.114Z",
+      "window_status": "2026-11-03 through 2027-01-01 inclusive",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "candidate_id": "US-CAND-20261230-WA-GTN-KINGSGATE",
+      "incident_id": "US26-0296",
+      "event_name": "Gas Transmission Northwest equipment failure and scheduling constraint",
+      "event_date_local": "2026-12-30",
+      "location": "Rosalia, Washington; Flow Past Kingsgate",
+      "region": "West incl AK/HI",
+      "primary_sector": "01",
+      "primary_mechanism": "08",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "evidence_grade": "E1",
+      "business_relevance": "R3",
+      "status": "published",
+      "first_public_report_timestamp": "2026-12-30 14:25 operator notice; time zone not specified",
+      "first_public_source": "https://tcplus.com/GTN/Notice/ShowDetails/1678",
+      "source_urls": [
+        "https://tcplus.com/GTN/Notice/ShowDetails/1678",
+        "https://www.piperiv.com/ip/gas-transmission-northwest/notice/1678",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
+      ],
+      "occurrence": "Equipment failure and effective scheduling restriction: 2,775 MMcf/d Dec31-Jan8; no additional volumes scheduled intraday Dec30.",
+      "root_cause": "Equipment failure per operator",
+      "operational_status": "restricted per dated notice; actual nominations, flow and restoration not verified",
+      "continuity_impact": "Gas procurement and potential curtailment; verify nominations and delivered volumes before calculating replacement expense.",
+      "duplicate_check": "Morning master includes US26-0296; no matching queue candidate located. Existing incident identity preserved; no denominator increase.",
+      "review_status": "Morning synchronization; operator notice directly rechecked",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2027-01-01/",
+      "decision": "Published, retain US26-0296. Monitor actual capacity recovery."
+    },
+    {
+      "first_discovery_date": "2027-01-01",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2027-01-01T18:03:53Z",
+        "end": "2027-01-01T18:07:44.114Z"
+      },
+      "discovery_note": "Actual run bounds, individual source retrieval timestamp not recorded; first public report is distinct. For morning-published records first production discovery predates this scan; time unknown.",
+      "last_review": "2027-01-01T18:07:44.114Z",
+      "window_status": "2026-11-03 through 2027-01-01 inclusive",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "candidate_id": "US-CAND-20261229-CA-COASTAL-HIGHWAY",
+      "incident_id": "US26-0294",
+      "event_name": "Central California coastal and Bay Area storm-related highway closures",
+      "event_date_local": "2026-12-29 to 2026-12-31 PST",
+      "location": "Central California coast and Bay Area",
+      "region": "West incl AK/HI",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "evidence_grade": "E2",
+      "business_relevance": "R3",
+      "status": "published",
+      "first_public_report_timestamp": "Dec29 Caltrans closure; exact initial time unavailable",
+      "first_public_source": "https://roads.dot.ca.gov/?roadnumber=1%29%29%E0%A5%A4",
+      "source_urls": [
+        "https://roads.dot.ca.gov/?roadnumber=1%29%29%E0%A5%A4",
+        "https://drive.google.com/file/d/18aUsTOIdnNSOncyqpCMOHrQxTFMjruxk/view"
+      ],
+      "occurrence": "Morning master documents 49-mile coastal closure and additional Bay Area road closures. Jan1 09:17 PST Caltrans lists Santa Barbara County flooding closures and partial reopening at 08:06.",
+      "root_cause": "Storm, flooding and debris",
+      "operational_status": "mixed, route-specific restrictions and restoration",
+      "continuity_impact": "Check route access and actual freight delay or incremental cost.",
+      "duplicate_check": "Existing morning identity US26-0294; distinct from Sonoma US26-0255; no matching dedicated queue record found. New southern and Sierra impacts require grouping review.",
+      "review_status": "Morning synchronization plus dated road-status update",
+      "publication_ref": "https://winston-pickett.github.io/us-readiness/2027-01-01/",
+      "decision": "Retain US26-0294; no additional count for route updates."
+    },
+    {
+      "first_discovery_date": "2027-01-01",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2027-01-01T18:03:53Z",
+        "end": "2027-01-01T18:07:44.114Z"
+      },
+      "discovery_note": "Actual run bounds, individual source retrieval timestamp not recorded; first public report is distinct. For morning-published records first production discovery predates this scan; time unknown.",
+      "last_review": "2027-01-01T18:07:44.114Z",
+      "window_status": "2026-11-03 through 2027-01-01 inclusive",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "candidate_id": "US-CAND-20270101-CA-SIERRA-I80",
+      "event_name": "Sierra Nevada I-80 storm closure and commercial truck restrictions",
+      "event_date_local": "2027-01-01 PST; earlier storm restrictions Dec31 also reported",
+      "location": "Applegate to Nevada state line, California; Mogul, Nevada",
+      "region": "West incl AK/HI",
+      "primary_sector": "09",
+      "primary_mechanism": "11",
+      "register_class": "incident",
+      "proposed_class": "D1",
+      "severity": "S3",
+      "evidence_grade": "E1",
+      "business_relevance": "R4",
+      "status": "qualified_unpublished",
+      "first_public_report_timestamp": "2027-01-01 06:44 PST Caltrans snapshot; earliest exact notice time not established",
+      "first_public_source": "https://roads.dot.ca.gov/?roadnumber=80",
+      "source_urls": [
+        "https://roads.dot.ca.gov/?roadnumber=80",
+        "https://watchers.news/2027/01/01/california-i-80-winter-storm-warnings/"
+      ],
+      "occurrence": "All tractor-semitrailer combinations restricted across Sierra corridor per Caltrans 10:00 PST snapshot; earlier all-traffic closure reported due to spinouts.",
+      "root_cause": "Snow and traction conditions",
+      "operational_status": "truck restrictions as of 10:00 PST Jan1; no claim current beyond snapshot",
+      "continuity_impact": "Freight delays, rerouting and delivery commitments; confirm dispatch eligibility and alternate routes.",
+      "duplicate_check": "I-80 Sierra details absent in recovered morning text; compare US26-0294 regional highway episode before any additive count.",
+      "review_status": "Verified material operational effect after cutoff; parent grouping pending",
+      "decision": "Include evidence in next master, separate ID only if independently qualifying distinct occurrence."
+    },
+    {
+      "first_discovery_date": "2027-01-01",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2027-01-01T18:03:53Z",
+        "end": "2027-01-01T18:07:44.114Z"
+      },
+      "discovery_note": "Actual run bounds, individual source retrieval timestamp not recorded; first public report is distinct. For morning-published records first production discovery predates this scan; time unknown.",
+      "last_review": "2027-01-01T18:07:44.114Z",
+      "window_status": "2026-11-03 through 2027-01-01 inclusive",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "candidate_id": "US-CAND-20261230-CT-WATERBURY-MAIN",
+      "event_name": "Waterbury water-main break and road collapse",
+      "event_date_local": "2026-12-30 night EST",
+      "location": "Chase River Road, Waterbury, Connecticut",
+      "region": "Northeast",
+      "primary_sector": "02",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "S3",
+      "evidence_grade": "E3",
+      "business_relevance": "R3",
+      "status": "qualified_unpublished",
+      "first_public_report_timestamp": "2026-12-31 11:21 EST WTIC report; earlier municipal release time unknown",
+      "first_public_source": "https://www.audacy.com/wtic/news/local/waterbury-water-main-break-roadway-collapse-repaired-overnight",
+      "source_urls": [
+        "https://www.audacy.com/wtic/news/local/waterbury-water-main-break-roadway-collapse-repaired-overnight",
+        "https://www.nbcconnecticut.com/news/local/water-main-break-leads-to-road-collapse-in-waterbury/3810019/",
+        "https://www.newstimes.com/waterbury/article/waterbury-chase-river-road-water-main-break-22604657.php"
+      ],
+      "occurrence": "Mayor-office attributed reports confirm main break and road collapse; water service restored around 01:00 EST Dec31, roadway passable by business day.",
+      "root_cause": "Underlying break cause under investigation",
+      "operational_status": "service restored and road passable per Dec31 report",
+      "continuity_impact": "Localized water and site access interruption; reconcile actual repair and downtime costs; no ongoing outage implied.",
+      "duplicate_check": "No matching water-main record in queue or recovered master text; US26-0119 is unrelated school cyber incident. Multiple reports share mayor-office origin.",
+      "review_status": "Historical material candidate; original municipal statement and footprint still to verify",
+      "decision": "Reconcile as resolved historical occurrence, not Jan1 onset. Confirm severity by footprint."
+    },
+    {
+      "first_discovery_date": "2027-01-01",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2027-01-01T18:03:53Z",
+        "end": "2027-01-01T18:07:44.114Z"
+      },
+      "discovery_note": "Actual run bounds, individual source retrieval timestamp not recorded; first public report is distinct. For morning-published records first production discovery predates this scan; time unknown.",
+      "last_review": "2027-01-01T18:07:44.114Z",
+      "window_status": "2026-11-03 through 2027-01-01 inclusive",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "candidate_id": "US-CAND-20261231-WA-LONGVIEW-MILL-FIRE",
+      "event_name": "Nippon Dynawave Packaging Longview paper mill fire",
+      "event_date_local": "2026-12-31 late night PST",
+      "location": "Longview, Washington",
+      "region": "West incl AK/HI",
+      "primary_sector": "11",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "evidence_grade": "E3",
+      "business_relevance": "R2",
+      "status": "verifying",
+      "first_public_report_timestamp": "2027-01-01 07:20 PST KPTV report; first emergency notice unknown",
+      "first_public_source": "https://www.kptv.com/2027/01/01/oil-tank-catches-fire-nippon-dynawave-plant-longview/",
+      "source_urls": [
+        "https://www.kptv.com/2027/01/01/oil-tank-catches-fire-nippon-dynawave-plant-longview/"
+      ],
+      "occurrence": "Fire contained by responding crews; no injuries reported.",
+      "root_cause": "Undetermined",
+      "operational_status": "fire controlled; production status unknown",
+      "continuity_impact": "Verify whether manufacturing output or employee access was affected before materiality designation.",
+      "duplicate_check": "Not found in master text; unrelated earlier May event and Longview TX telecom record.",
+      "review_status": "Unresolved candidate; no production interruption established",
+      "decision": "Nonadditive pending official confirmation and materiality."
+    },
+    {
+      "first_discovery_date": "2027-01-01",
+      "first_discovery_time": null,
+      "first_discovery_interval": {
+        "start": "2027-01-01T18:03:53Z",
+        "end": "2027-01-01T18:07:44.114Z"
+      },
+      "discovery_note": "Actual run bounds, individual source retrieval timestamp not recorded; first public report is distinct. For morning-published records first production discovery predates this scan; time unknown.",
+      "last_review": "2027-01-01T18:07:44.114Z",
+      "window_status": "2026-11-03 through 2027-01-01 inclusive",
+      "malicious_evidence": "None established",
+      "foreign_warfare_attribution": "None established",
+      "candidate_id": "US-CAND-20261231-BW-LAX-DATACENTER",
+      "event_name": "Bandwidth LAX datacenter call impairment",
+      "event_date_local": "2026-12-31 EST",
+      "location": "Los Angeles, California / affected network traffic",
+      "region": "National/multiregion",
+      "primary_sector": "04",
+      "primary_mechanism": "15",
+      "register_class": "incident",
+      "proposed_class": "D2",
+      "severity": "NR",
+      "evidence_grade": "E2",
+      "business_relevance": "R2",
+      "status": "watch_only",
+      "first_public_report_timestamp": "2026-12-31T09:11:00-05:00",
+      "first_public_source": "https://bandwidth.statuspage.io/",
+      "source_urls": [
+        "https://bandwidth.statuspage.io/"
+      ],
+      "occurrence": "Small subset of calls potentially impaired; resolved 10:15 EST.",
+      "root_cause": "Not established",
+      "operational_status": "resolved",
+      "continuity_impact": "Review failed-call logs if exposed; actual material downstream failures not established.",
+      "duplicate_check": "No matching queue or master text found; unrelated to other Bandwidth notices.",
+      "review_status": "Nonadditive watch",
+      "decision": "No new incident count without documented material consequences."
     }
   ],
   "scan_log": [
@@ -21173,18 +21549,83 @@
         "US-CAND-20261229-TW-WEST-TEXAS-LATERAL"
       ],
       "decision": "Notify SC water interruption, Benteler historical candidate, significant Orlando and vendor recovery and persistent queue reconciliation gap. No publication, manifest, email, standards or Europe changes."
+    },
+    {
+      "date": "2027-01-01",
+      "review_time": "2027-01-01T18:07:44.114Z",
+      "scan_start": "2027-01-01T18:03:53Z",
+      "scope": "Prior 72 hours and 7-day retrospective (Dec26-Jan1 calendar dates); rolling 2026-11-03 through 2027-01-01 inclusive. Bounded category and operator review, individual discovery timestamps not captured.",
+      "coverage": "NC",
+      "sector_coverage": {
+        "10": "WellSky and AdvancedMD status, HHS rule page only; no complete hospital or HHS breach-register coverage",
+        "11": "Longview fire local reporting; Benteler primary status outstanding",
+        "12": "FSIS inaccessible; no comprehensive food and agriculture review",
+        "13": "PHMSA newsroom, chemical fire category query; case-level incomplete",
+        "14": "Storm access and regional searches only; inadequate commercial-facility coverage",
+        "15": "Morning master and regional searches; no comprehensive government-service sweep",
+        "16": "State/local storm and DOE reporting; no complete FEMA/emergency coverage",
+        "17": "No dedicated domestic defense source sweep",
+        "18": "Partial grouping and duplicate audit only",
+        "01": "GTN original notice and mirror, PHMSA newsroom, APCo, DOE Guam, PR reporting; case-level coverage incomplete",
+        "02": "BJWSA notice, Waterbury mayor-attributed reports, regional query; incomplete",
+        "03": "NRC event index inaccessible",
+        "04": "Bandwidth and RedSky incident histories accessed; other carriers incomplete",
+        "05": "Google Cloud dashboard; AWS unreadable and CISA inaccessible; broad search incomplete",
+        "06": "Forte, TruStage current pages; Stripe loading shell",
+        "07": "FAA daily report stale Dec23; CBS/AP/Reuters carrier reporting",
+        "08": "USCG inaccessible; maritime case-level collection incomplete",
+        "09": "Caltrans I80 and SR1, BNSF holiday plan, Brightline homepage not historical service notices; incomplete"
+      },
+      "region_coverage": {
+        "Northeast": "Waterbury retrospective; other states incomplete",
+        "Southeast": "BJWSA, Appalachian Power, Cuba flights; incomplete",
+        "Midwest": "Regional water/cyber/transport search, limited direct evidence; incomplete",
+        "South/Central": "Pipeline and industrial category search; Benteler primary unverified",
+        "West incl AK/HI": "CA I80 and coastal road status, WA pipeline/mill; Alaska/Hawaii insufficient",
+        "National/multiregion": "Operator status histories and agency pages; incomplete",
+        "Territories": "Guam DOE and PR fuel reporting; USVI category query limited, NMI/American Samoa not independently assessed"
+      },
+      "public_comparison": {
+        "date": "2027-01-01",
+        "cutoff": "2027-01-01T05:02:00-05:00",
+        "pages": 121,
+        "in_window": 241,
+        "continuing_impacts": 2,
+        "total": 243,
+        "status": "Manifest published-review format_certified false; actual 121-page private PDF text recovered, selected headings and opening counts checked, not complete matrix/card audit. R16 receipt records prior verified public SHA and 67/121 pages inspected. Direct public HTML/PDF retrieval failed in this scan.",
+        "map": "No new issue authorized; no fresh rendered map inspection or certification."
+      },
+      "historical_discoveries": "Waterbury restored historical candidate; I80 material post-cutoff effect pending parent reconciliation; GTN US26-0296 and coastal highway US26-0294 already published, synchronized without new count. Longview and Bandwidth nonadditive. Existing older carryovers reassessed and Carbon exclusion synchronized.",
+      "added": [
+        "US-CAND-20261230-WA-GTN-KINGSGATE",
+        "US-CAND-20261229-CA-COASTAL-HIGHWAY",
+        "US-CAND-20270101-CA-SIERRA-I80",
+        "US-CAND-20261230-CT-WATERBURY-MAIN",
+        "US-CAND-20261231-WA-LONGVIEW-MILL-FIRE",
+        "US-CAND-20261231-BW-LAX-DATACENTER"
+      ],
+      "records_revised": [
+        "US-CAND-20261228-VA-WV-STORM-POWER",
+        "US-CAND-20261220-WELLSKY",
+        "US-CAND-20261228-FL-MIA-CUBA-AIRSPACE",
+        "US-CAND-20261231-SC-LADYS-ISLAND-WATER",
+        "US-CAND-20261215-TRUSTAGE-OVERLAP",
+        "US-CAND-20261221-PR-GAS-RECHECK",
+        "US-CAND-20261031-PA-CARBON-US209"
+      ],
+      "decision": "Alert material I80 truck restrictions, Waterbury retrospective gap and queue synchronization. No release, manifest, email or Europe changes."
     }
   ],
   "latest_review": {
-    "date": "2026-12-31",
-    "review_time": "2026-12-31T18:05:04Z",
+    "date": "2027-01-01",
+    "review_time": "2027-01-01T18:07:44.114Z",
     "coverage": "NC",
-    "candidate_count": 367,
-    "added": 4,
-    "revised": 13,
-    "window_start": "2026-11-02",
-    "window_end": "2026-12-31",
-    "note": "Afternoon exception scan; see scan_log; no release or denominator change."
+    "candidate_count": 373,
+    "added": 6,
+    "revised": 7,
+    "window_start": "2026-11-03",
+    "window_end": "2027-01-01",
+    "note": "Afternoon exception scan; see scan_log; no publication or denominator change."
   },
   "latest_release": {
     "date": "2027-01-01",
