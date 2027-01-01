@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31T18:05:04Z",
+  "updated_at": "2027-01-01T14:01:00Z",
   "purpose": "Persistent incident discovery and disposition queue. This is NOT the 60-day incident register. The published November 23 full master is the historical continuity baseline; do not recreate a blank incident register.",
   "status_values": [
     "new",
@@ -16879,7 +16879,7 @@
         "end": "2026-12-28T18:05:11.670Z"
       },
       "discovery_note": "Observed within actual scan interval; exact per-source first observation not separately instrumented. For morning master entries this is queue reconciliation, not original production discovery.",
-      "last_review": "2026-12-29T18:02:08Z",
+      "last_review": "2027-01-01T14:01:00Z",
       "first_public_report_timestamp": "2026-12-28T08:45:00-05:00",
       "malicious_evidence": "None established for domestic disruption",
       "foreign_warfare_attribution": "No foreign hostile direction of domestic disruption established",
@@ -16896,7 +16896,7 @@
       "severity": "S4",
       "evidence_grade": "E1",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://news.miami-airport.com/mia-statement-about-flights-to-cuba/",
         "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
@@ -16907,8 +16907,8 @@
       "operational_status": "disrupted as of 08:45 operator notice; complete restoration not established.",
       "continuity_impact": "Air freight, passenger movement, staffing, rebooking, baggage and schedule costs.",
       "duplicate_check": "No Cuba match in R9 master or current queue; distinct from weather-related aviation US26-0242. Do not count the foreign strike itself as a domestic incident.",
-      "review_status": "Dec29 private production progress identifies US26-0265; full PDF unavailable, publication card not independently verified.",
-      "decision": "Preserve candidate and production-assigned ID; confirm exact published card before setting published.",
+      "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
+      "decision": "Included as the domestic aviation consequence, not the foreign action.",
       "first_public_source": "https://news.miami-airport.com/mia-statement-about-flights-to-cuba/",
       "review_history": [
         {
@@ -16919,9 +16919,18 @@
             "decision": "Reconcile as domestic aviation consequence only, verify actual flight and cargo movements and alternative itineraries; no inference of hostile attack against U.S."
           },
           "decision": "Preserve candidate and production-assigned ID; confirm exact published card before setting published."
+        },
+        {
+          "review": "2027-01-01T14:01:00Z",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Preserve candidate and production-assigned ID; confirm exact published card before setting published.",
+          "previous_review_status": "Dec29 private production progress identifies US26-0265; full PDF unavailable, publication card not independently verified.",
+          "previous_incident_id": "US26-0265",
+          "decision": "Included as the domestic aviation consequence, not the foreign action."
         }
       ],
-      "incident_id": "US26-0265"
+      "incident_id": "US26-0265",
+      "publication_ref": "/us-readiness/2027-01-01/"
     },
     {
       "first_discovery_date": "2026-12-28",
@@ -16931,7 +16940,7 @@
         "end": "2026-12-28T18:05:11.670Z"
       },
       "discovery_note": "Observed within actual scan interval; exact per-source first observation not separately instrumented. For morning master entries this is queue reconciliation, not original production discovery.",
-      "last_review": "2026-12-28T18:05:11.670Z",
+      "last_review": "2027-01-01T14:01:00Z",
       "first_public_report_timestamp": "2026-12-28T04:30:00-05:00",
       "malicious_evidence": "None established for domestic disruption",
       "foreign_warfare_attribution": "No foreign hostile direction of domestic disruption established",
@@ -16948,7 +16957,7 @@
       "severity": "S4",
       "evidence_grade": "E1",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://www.vdot.virginia.gov/news-events/news/staunton-district/heavy-snow-making-many-roads-hazardous-in-the-shenandoah-valley.php",
         "https://www.vdot.virginia.gov/news-events/news/statewide/do-not-travel-in-parts-of-virginia-monday-morning.php",
@@ -16961,9 +16970,21 @@
       "operational_status": "partially recovering; route-specific status unresolved.",
       "continuity_impact": "Freight, workforce access, emergency response and repair logistics.",
       "duplicate_check": "No I-81/I-77 named card in R9 master; US26-0260 mentions regional road closures as linked consequence. Separate operational disruption candidate only after parent-event/additive reconciliation.",
-      "review_status": "Verified pre-cutoff material road interruption; permanent ID and nonduplication adjudication pending.",
-      "decision": "Reconcile with US26-0260; keep linked if same occurrence under frozen standard, no automatic additional count; confirm freight route before dispatch.",
-      "first_public_source": "https://www.vdot.virginia.gov/news-events/news/staunton-district/heavy-snow-making-many-roads-hazardous-in-the-shenandoah-valley.php"
+      "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
+      "decision": "Linked road disruption grouped with the regional storm incident; no separate incident count.",
+      "first_public_source": "https://www.vdot.virginia.gov/news-events/news/staunton-district/heavy-snow-making-many-roads-hazardous-in-the-shenandoah-valley.php",
+      "review_history": [
+        {
+          "review": "2027-01-01T14:01:00Z",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Reconcile with US26-0260; keep linked if same occurrence under frozen standard, no automatic additional count; confirm freight route before dispatch.",
+          "previous_review_status": "Verified pre-cutoff material road interruption; permanent ID and nonduplication adjudication pending.",
+          "previous_incident_id": null,
+          "decision": "Linked road disruption grouped with the regional storm incident; no separate incident count."
+        }
+      ],
+      "incident_id": "US26-0260",
+      "publication_ref": "/us-readiness/2027-01-01/"
     },
     {
       "first_discovery_date": "2026-12-28",
@@ -16973,7 +16994,7 @@
         "end": "2026-12-28T18:05:11.670Z"
       },
       "discovery_note": "Observed within actual scan interval; exact per-source first observation not separately instrumented. For morning master entries this is queue reconciliation, not original production discovery.",
-      "last_review": "2026-12-28T18:05:11.670Z",
+      "last_review": "2027-01-01T14:01:00Z",
       "first_public_report_timestamp": null,
       "malicious_evidence": "None established for domestic disruption",
       "foreign_warfare_attribution": "No foreign hostile direction of domestic disruption established",
@@ -16990,7 +17011,7 @@
       "severity": "NA",
       "evidence_grade": "E2",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "source_urls": [
         "https://governor.wv.gov/article/governor-morrisey-declares-state-emergency-15-counties-following-severe-winter-storm"
       ],
@@ -16999,9 +17020,21 @@
       "operational_status": "declaration issued",
       "continuity_impact": "Emergency resource mobilization, road access and power restoration coordination.",
       "duplicate_check": "No matching 15-county declaration in R9 master or queue; link to US26-0260 and road candidate; nonadditive to incident denominator.",
-      "review_status": "Verified readiness candidate; exact original posting time unknown.",
-      "decision": "Add separate readiness entry; verify local emergency orders and site access.",
-      "first_public_source": "https://governor.wv.gov/article/governor-morrisey-declares-state-emergency-15-counties-following-severe-winter-storm"
+      "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
+      "decision": "Published in readiness register only; excluded from incident matrices.",
+      "first_public_source": "https://governor.wv.gov/article/governor-morrisey-declares-state-emergency-15-counties-following-severe-winter-storm",
+      "review_history": [
+        {
+          "review": "2027-01-01T14:01:00Z",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Add separate readiness entry; verify local emergency orders and site access.",
+          "previous_review_status": "Verified readiness candidate; exact original posting time unknown.",
+          "previous_incident_id": null,
+          "decision": "Published in readiness register only; excluded from incident matrices."
+        }
+      ],
+      "incident_id": "US26-RDY-WV-STORM-2026-12-28",
+      "publication_ref": "/us-readiness/2027-01-01/"
     },
     {
       "first_discovery_date": "2026-12-28",
@@ -17441,7 +17474,7 @@
       "severity": "S4",
       "evidence_grade": "E2",
       "business_relevance": "R4",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_discovery_date": "2026-12-30",
       "first_discovery_time": null,
       "first_discovery_interval": {
@@ -17463,9 +17496,9 @@
       "foreign_warfare_attribution": "None established",
       "window_status": "2026-11-01 through 2026-12-30 inclusive",
       "duplicate_check": "No matching new PG&E storm heading identified in recovered morning PDF or prior queue; reconcile with Sonoma road access and earlier BART incident; no permanent ID assigned.",
-      "review_status": "PG&E Dec30 21:00 PST update: about 275,000 cumulative restorations and 34,000 systemwide out. Dec31 aggregator reports 27,335 California accounts out at 08:45 PST, different population; not a utility count. R12/R4M logs indicate storm included in morning production; exact card ID requires full register recovery.",
-      "decision": "Do not add duplicate or assign new ID; reconcile actual published card, preserve current candidate ID. Latest operator snapshot predates 04:45 ET cutoff; distinguish cumulative restorations and unique affected accounts.",
-      "last_review": "2026-12-31T18:05:04Z",
+      "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
+      "decision": "Published as the regional storm electricity interruption.",
+      "last_review": "2027-01-01T14:01:00Z",
       "exception_revision_history": [
         {
           "review_date": "2026-12-31",
@@ -17494,7 +17527,19 @@
       "latest_review_sources": [
         "https://www.pge.com/en/newsroom/currents/safety/pg-e-prepares-for-strong-winter-storm-across-northern-and-centra.html?vnt=active-currents-article",
         "https://theoutagedesk.com/press/"
-      ]
+      ],
+      "review_history": [
+        {
+          "review": "2027-01-01T14:01:00Z",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Do not add duplicate or assign new ID; reconcile actual published card, preserve current candidate ID. Latest operator snapshot predates 04:45 ET cutoff; distinguish cumulative restorations and unique affected accounts.",
+          "previous_review_status": "PG&E Dec30 21:00 PST update: about 275,000 cumulative restorations and 34,000 systemwide out. Dec31 aggregator reports 27,335 California accounts out at 08:45 PST, different population; not a utility count. R12/R4M logs indicate storm included in morning production; exact card ID requires full register recovery.",
+          "previous_incident_id": null,
+          "decision": "Published as the regional storm electricity interruption."
+        }
+      ],
+      "incident_id": "US26-0280",
+      "publication_ref": "/us-readiness/2027-01-01/"
     },
     {
       "candidate_id": "US-CAND-20261229-VA-LORTON-ER-FIRE",
@@ -17509,7 +17554,7 @@
       "severity": "S3",
       "evidence_grade": "E1",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_discovery_date": "2026-12-30",
       "first_discovery_time": null,
       "first_discovery_interval": {
@@ -17531,9 +17576,9 @@
       "foreign_warfare_attribution": "None established",
       "window_status": "2026-11-01 through 2026-12-30 inclusive",
       "duplicate_check": "No matching Lorton heading or candidate identified; pre-cutoff historical discovery; verify full card audit.",
-      "review_status": "Dec31 private production progress cites Lorton source and confirms map marker matched to incident ID; exact card ID not retrieved independently.",
-      "decision": "Reconcile with Dec31 published full register before assigning ID; do not count again.",
-      "last_review": "2026-12-31T18:05:04Z",
+      "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
+      "decision": "Published as the emergency department fire and evacuation.",
+      "last_review": "2027-01-01T14:01:00Z",
       "exception_revision_history": [
         {
           "review_date": "2026-12-31",
@@ -17558,7 +17603,19 @@
       ],
       "latest_review_sources": [
         "https://dailyvoice.com/article/inova-healthplex-fire-forces-er-evacuation-in-lorton/"
-      ]
+      ],
+      "review_history": [
+        {
+          "review": "2027-01-01T14:01:00Z",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Reconcile with Dec31 published full register before assigning ID; do not count again.",
+          "previous_review_status": "Dec31 private production progress cites Lorton source and confirms map marker matched to incident ID; exact card ID not retrieved independently.",
+          "previous_incident_id": null,
+          "decision": "Published as the emergency department fire and evacuation."
+        }
+      ],
+      "incident_id": "US26-0281",
+      "publication_ref": "/us-readiness/2027-01-01/"
     },
     {
       "candidate_id": "US-CAND-20261229-CA-CALTRAIN-STORM",
@@ -17649,7 +17706,7 @@
       "window_status": "November 2 through December 31, 2026 inclusive; no additive count pending adjudication",
       "malicious_evidence": "None established",
       "foreign_warfare_attribution": "None established",
-      "last_review": "2026-12-31T18:05:04Z",
+      "last_review": "2027-01-01T14:01:00Z",
       "candidate_id": "US-CAND-20261231-SC-LADYS-ISLAND-WATER",
       "event_name": "Lady's Island water main break and service interruption",
       "event_date_local": "2026-12-31; outage notice 09:03 EST, advisory 11:01 EST",
@@ -17662,7 +17719,7 @@
       "severity": "S3",
       "evidence_grade": "E1",
       "business_relevance": "R3",
-      "status": "qualified_unpublished",
+      "status": "published",
       "first_public_report_timestamp": "2026-12-31 09:03 EST earliest operator notice retrieved",
       "first_public_source": "https://www.bjwsa.org/182/Known-Outages",
       "source_urls": [
@@ -17674,8 +17731,20 @@
       "operational_status": "recovering; advisory in effect at 11:01, potable restoration unverified",
       "continuity_impact": "Local sanitation, food service and emergency water; facilities manager verify potable water clearance; CFO track substitute-water expenses.",
       "duplicate_check": "No matching candidate ID/name in persistent queue; 09:03 operator notice after 04:45 cutoff; full public card text not directly retrieved.",
-      "review_status": "Qualified post-cutoff candidate; no permanent ID assigned.",
-      "decision": "Add to next master after exact register duplicate check; no contamination or business loss asserted."
+      "review_status": "Exact published Review edition card verified; no independent full evidence certification implied.",
+      "decision": "Published as the water interruption.",
+      "review_history": [
+        {
+          "review": "2027-01-01T14:01:00Z",
+          "previous_status": "qualified_unpublished",
+          "previous_decision": "Add to next master after exact register duplicate check; no contamination or business loss asserted.",
+          "previous_review_status": "Qualified post-cutoff candidate; no permanent ID assigned.",
+          "previous_incident_id": null,
+          "decision": "Published as the water interruption."
+        }
+      ],
+      "incident_id": "US26-0292",
+      "publication_ref": "/us-readiness/2027-01-01/"
     },
     {
       "first_discovery_date": "2026-12-31",
@@ -21118,19 +21187,19 @@
     "note": "Afternoon exception scan; see scan_log; no release or denominator change."
   },
   "latest_release": {
-    "date": "2026-12-17",
-    "issue_date": "2026-12-17",
-    "verified_at": "2026-12-17T19:28:27Z",
-    "publication_commit": "b3a2cf8d139f0deaebd2748a9290a46307f8b8b5",
-    "public_verification_run": 50138329620,
-    "incident_count": 153,
+    "date": "2027-01-01",
+    "issue_date": "2027-01-01",
+    "verified_at": "2027-01-01T13:53:52Z",
+    "publication_commit": "5056eb7d421dded90ed25ab308ea0da4d80d33c1",
+    "public_verification_run": 53147843648,
+    "incident_count": 243,
+    "in_window": 241,
+    "continuing_impacts": 2,
     "source_coverage": "NC",
-    "pdf_sha256": "e143e75457277ece3148f469d2ed367cf26d229cecfebf76bdf27479cac44681",
-    "pages": 105,
+    "pdf_sha256": "55588c2fccb88f7e4a8af6d09673af0ee40f7221d336482e4b9b35629b20fb31",
+    "pages": 121,
     "status": "published-review",
-    "note": "Revised 1. The 60-day population includes documented operational disruptions. Prior events require current material impact. Historical access incomplete.",
-    "in_window": 150,
-    "continuing_impacts": 3
+    "note": "Review edition; historical evidence, source coverage and visual certification incomplete. Six queue records reconciled; grouped and readiness records are nonadditive."
   },
   "dec15_checkpoint": {
     "date": "2026-12-15",
@@ -21674,5 +21743,22 @@
       }
     ],
     "coverage": "Partial. Counts reflect documented disruptions, not the national incidence rate."
-  }
+  },
+  "release_history": [
+    {
+      "date": "2026-12-17",
+      "issue_date": "2026-12-17",
+      "verified_at": "2026-12-17T19:28:27Z",
+      "publication_commit": "b3a2cf8d139f0deaebd2748a9290a46307f8b8b5",
+      "public_verification_run": 50138329620,
+      "incident_count": 153,
+      "source_coverage": "NC",
+      "pdf_sha256": "e143e75457277ece3148f469d2ed367cf26d229cecfebf76bdf27479cac44681",
+      "pages": 105,
+      "status": "published-review",
+      "note": "Revised 1. The 60-day population includes documented operational disruptions. Prior events require current material impact. Historical access incomplete.",
+      "in_window": 150,
+      "continuing_impacts": 3
+    }
+  ]
 }
