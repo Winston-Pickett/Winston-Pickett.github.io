@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "edition_date": "2027-01-01",
+  "phase": "freeze",
+  "recorded_at": "2027-01-01T19:46:34+00:00",
+  "publication_verified": false,
+  "status": "passed",
+  "errors": [],
+  "snapshot_sha256": "3e17e903b7898004082e84cfec23b6c1e4c6698067bd759d1cbd6ec0bf61f016",
+  "finding": "Research snapshot is immutable; publication has not yet been evaluated."
+}
