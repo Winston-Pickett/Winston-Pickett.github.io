@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2027-01-01",
   "themes": [
     {
       "id": "planning",
@@ -5284,6 +5284,28 @@
       },
       "addedOn": "2026-12-28",
       "updatedOn": "2026-12-28",
+      "status": "active"
+    },
+    {
+      "id": "P-33",
+      "theme": "planning",
+      "themeLabel": "Planning & forecasting",
+      "metric": "$3.84 vs. $3.52 per gallon",
+      "title": "U.S. regular gasoline retail price outlook for 2027",
+      "finding": "In its December 2026 outlook, EIA estimated that U.S. regular gasoline would average $3.84 per gallon in 2026 and forecast an average of $3.52 in 2027. Both figures are annual averages from the December outlook.",
+      "coverage": "U.S. regular-grade retail gasoline, dollars per gallon. National averages do not measure individual firms’ fuel costs or margins.",
+      "period": "Calendar years 2026 (estimate) and 2027 (forecast). Forecast completed December 3, 2026.",
+      "published": "December 8, 2026",
+      "type": "Annual price estimate and forecast",
+      "studyYear": 2026,
+      "source": {
+        "publisher": "U.S. Energy Information Administration",
+        "title": "Short-Term Energy Outlook, December 2026",
+        "url": "https://www.eia.gov/outlooks/steo/archives/dec26.pdf",
+        "accessedOn": "2027-01-01"
+      },
+      "addedOn": "2027-01-01",
+      "updatedOn": "2027-01-01",
       "status": "active"
     }
   ]
