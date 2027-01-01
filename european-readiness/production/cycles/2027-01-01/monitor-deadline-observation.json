@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_date": "2027-01-01",
+  "deadline_eastern": "2027-01-01T10:00:00-05:00",
+  "observation_started_eastern": "2027-01-01T10:00:46-05:00",
+  "status": "critical_publication_exception",
+  "verified_by_deadline": false,
+  "final_outcomes_verified": 0,
+  "all_three_independently_verified_by_deadline": false,
+  "primary_blocker": "Current R1 Build05 working documents remain QA_PENDING; exact-artifact mandatory QA, freeze and approved release package not established; repository ready pointer and manifest still December 31.",
+  "secondary_blocker": "Current exact private final names absent; working derivatives publication pending. Direct public retrieval failed; no current live checksum or depth verification.",
+  "last_verified_public_edition": "2026-12-31",
+  "last_verified_public_receipt": "european-readiness/production/cycles/2026-12-31/53041709026-1-release.json",
+  "private_delivery_verified": {
+    "linkedin_word": false,
+    "linkedin_blurb": false
+  },
+  "prior_build_reported_metrics": {
+    "pages": 356,
+    "words": 216383,
+    "final": false
+  },
+  "recovery": "Respect recent editorial progress. Complete exact-artifact QA and package; no deployment retry until approved; verify public bytes and private final deliverables.",
+  "us_publication_modified": false
+}
